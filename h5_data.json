@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:54:56",
+  "generated_at": "2026-11-29T03:02:47",
   "base_date": "2026-11-26",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -359,7 +359,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-28T20:54:56",
+        "as_of": "2026-11-29T03:02:47",
         "next_review_date": "2026-11-30",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3435,7 +3435,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-28T20:54:56",
+        "as_of": "2026-11-29T03:02:47",
         "next_review_date": "2026-11-29",
         "source_param": "P110/P206",
         "state": "expired",
@@ -6773,7 +6773,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-28T20:54:56",
+        "as_of": "2026-11-29T03:02:47",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -8226,6 +8226,98 @@
         "writes": 0
       },
       "data_issues": [
+        {
+          "issue_key": "dimension:2026-11-28:024328:sentiments",
+          "source": "同基准衍生数据",
+          "target_key": "024328",
+          "metric": "情绪",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-11-28\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-11-28\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "024328的情绪未取得2026-11-28基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "open",
+          "attempt_count": 1,
+          "escalation_count": 0,
+          "first_seen_at": "2026-11-28T16:28:48+00:00",
+          "last_attempt_at": "2026-11-28T16:28:48+00:00",
+          "resolved_at": null,
+          "created_at": "2026-11-28T16:28:48+00:00",
+          "updated_at": "2026-11-28T16:28:48+00:00",
+          "expected_coverage": [
+            "2026-11-28"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-11-28"
+          ]
+        },
+        {
+          "issue_key": "local_amount_refresh:931250",
+          "source": "东方财富妙想",
+          "target_key": "HSSCID.HI",
+          "metric": "成交额",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-11-28\"]",
+          "actual_coverage_json": "[\"2026-11-27\"]",
+          "missing_coverage_json": "[\"2026-11-28\"]",
+          "last_success_date": "2026-11-27",
+          "error_category": "SourceContractError",
+          "raw_error": "目标标的表格数量不等于1:HSSCID.HI",
+          "human_message": "本地成交额序列增量回补失败：目标标的表格数量不等于1:HSSCID.HI",
+          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
+          "status": "open",
+          "attempt_count": 6,
+          "escalation_count": 3,
+          "first_seen_at": "2026-11-25T08:46:02+00:00",
+          "last_attempt_at": "2026-11-28T16:28:46+00:00",
+          "resolved_at": null,
+          "created_at": "2026-11-25T08:46:02+00:00",
+          "updated_at": "2026-11-28T16:28:46+00:00",
+          "expected_coverage": [
+            "2026-11-28"
+          ],
+          "actual_coverage": [
+            "2026-11-27"
+          ],
+          "missing_coverage": [
+            "2026-11-28"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-11-28:024328:trends",
+          "source": "同基准衍生数据",
+          "target_key": "024328",
+          "metric": "趋势",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-11-28\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-11-28\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "024328的趋势未取得2026-11-28基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "open",
+          "attempt_count": 1,
+          "escalation_count": 0,
+          "first_seen_at": "2026-11-28T16:28:19+00:00",
+          "last_attempt_at": "2026-11-28T16:28:19+00:00",
+          "resolved_at": null,
+          "created_at": "2026-11-28T16:28:19+00:00",
+          "updated_at": "2026-11-28T16:28:19+00:00",
+          "expected_coverage": [
+            "2026-11-28"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-11-28"
+          ]
+        },
         {
           "issue_key": "dimension:2026-11-20:005693:trends",
           "source": "同基准衍生数据",
@@ -11997,8 +12089,191 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "当前0项待处理；系统持续自动补数与升级，不依赖人工识别",
+                        "text": "当前3项待处理；系统持续自动补数与升级，不依赖人工识别",
                         "style": "lead"
+                      },
+                      {
+                        "type": "details",
+                        "summary": "024328 · 情绪",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "同基准衍生数据",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试1次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "HSSCID.HI · 成交额",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "本地成交额序列增量回补失败：目标标的表格数量不等于1:HSSCID.HI",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "东方财富妙想",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "1/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试6次 · 升级3次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "024328 · 趋势",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "同基准衍生数据",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试1次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
                       },
                       {
                         "type": "details",
@@ -13881,7 +14156,7 @@
                       {
                         "type": "parameter_node",
                         "title": "周日｜分批执行计划",
-                        "state_label": "已失效",
+                        "state_label": "正式评估缺数未完成",
                         "children": [
                           {
                             "type": "text",
@@ -14127,7 +14402,7 @@
                       {
                         "type": "parameter_node",
                         "title": "你本人执行｜真实账户",
-                        "state_label": "已失效",
+                        "state_label": "正式评估缺数未完成",
                         "children": [
                           {
                             "type": "text",
@@ -14358,7 +14633,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "已接线",
+                              "value": "未接线",
                               "format": "text"
                             },
                             {
@@ -14366,7 +14641,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "已接线：周日只读本周期预算锁。",
+                              "value": "预算锁或完成证据缺失。",
                               "format": "text"
                             }
                           ],
@@ -14376,7 +14651,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "已接线",
+                              "value": "未接线",
                               "format": "text"
                             },
                             {
@@ -14384,7 +14659,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "已接线：月度写、周日读。",
+                              "value": "卫星锁或完成证据缺失。",
                               "format": "text"
                             }
                           ],
@@ -14613,7 +14888,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-28T20:54:56",
+        "as_of": "2026-11-29T03:02:47",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -18535,7 +18810,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-28T20:54:56",
+    "generated_at": "2026-11-29T03:02:47",
     "projection_id": "wf_e6d9f25047616457",
     "visual": {
       "title": "操作流程总览",
@@ -18543,7 +18818,7 @@
       "action_branches": [],
       "current_step": "execution",
       "current_text": "① 定投流程·本人真实账户执行",
-      "completed_formal_bands": 4,
+      "completed_formal_bands": 3,
       "next_action": "2026-11-23按106元计划执行，完成后回传实际扣款。",
       "missing": [
         "本轮无加仓指令",
@@ -19077,7 +19352,7 @@
         "title": "周日｜分批执行计划",
         "trigger": "每周日，月度之后",
         "state": "blocked",
-        "state_label": "已失效",
+        "state_label": "正式评估缺数未完成",
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-11-20",
         "review_date": "2026-11-20",
@@ -19162,7 +19437,7 @@
         "title": "你本人执行｜真实账户",
         "trigger": "按有效报告操作",
         "state": "blocked",
-        "state_label": "已失效",
+        "state_label": "正式评估缺数未完成",
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-11-20",
         "review_date": "2026-11-20",
@@ -19241,19 +19516,19 @@
         "source": "monthly",
         "target": "weekly",
         "label": "周期预算锁",
-        "status": "wired",
+        "status": "missing",
         "actual": "2026-11-20",
-        "guidance": "已接线：周日只读本周期预算锁。",
-        "status_label": "已接线"
+        "guidance": "预算锁或完成证据缺失。",
+        "status_label": "未接线"
       },
       {
         "source": "monthly",
         "target": "weekly",
         "label": "卫星结构锁",
-        "status": "wired",
+        "status": "missing",
         "actual": "2026-11-20 → 2026-12-19",
-        "guidance": "已接线：月度写、周日读。",
-        "status_label": "已接线"
+        "guidance": "卫星锁或完成证据缺失。",
+        "status_label": "未接线"
       },
       {
         "source": "weekly",
@@ -19328,13 +19603,13 @@
     "summary": {
       "formal_band_count": 4,
       "edge_counts": {
-        "wired": 4,
+        "wired": 2,
         "derived": 0,
         "none": 1,
         "control": 1,
         "manual": 2,
         "feedback": 1,
-        "missing": 0
+        "missing": 2
       },
       "guidance": "点击各档查看真实输入、输出、锁周期和去向；颜色只表示链路类型，不表示买卖建议。"
     }

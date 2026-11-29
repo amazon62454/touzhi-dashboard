@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:02:18",
+  "generated_at": "2026-11-29T14:23:32",
   "base_date": "2026-11-27",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -359,7 +359,7 @@
       "summary": "当前有 1 项操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T14:02:18",
+        "as_of": "2026-11-29T14:23:32",
         "next_review_date": "2026-11-30",
         "source_param": "P142/P206",
         "state": "active",
@@ -3915,32 +3915,13 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T14:02:18",
+        "as_of": "2026-11-29T14:23:32",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
         "headline": "部分操作可执行，其余受规则/结构限制",
         "data_complete": true,
         "actions": [
-          {
-            "fund_code": "017140",
-            "fund_name": "华宝中证有色金属ETF联接A",
-            "action": "定投",
-            "reason": "按月度排名与剩余结构额度分配",
-            "params": {
-              "role": "satellite",
-              "reason_code": "satellite_ranked_allocation"
-            },
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
-            "is_postponed": false,
-            "postpone_days": 0,
-            "long_postpone": false,
-            "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T08:00:00",
-            "amount": 34.0,
-            "archive_label": ""
-          },
           {
             "fund_code": "160119",
             "fund_name": "南方中证500ETF联接(LOF)A",
@@ -4056,6 +4037,24 @@
             "blocked_reason": "已达卫星结构上限，新增额度顺延下一名"
           },
           {
+            "fund_code": "017140",
+            "fund_name": "华宝中证有色金属ETF联接A",
+            "action": "暂停",
+            "reason": "回撤达强制减仓线，本期暂停定投",
+            "params": {
+              "role": "satellite",
+              "reason_code": "halt_dca_reduce_stop"
+            },
+            "planned_execution_date": "2026-11-30",
+            "actual_execution_date": "2026-11-30",
+            "is_postponed": false,
+            "postpone_days": 0,
+            "long_postpone": false,
+            "long_postpone_limit": 10,
+            "valid_until": "2026-11-30T08:00:00",
+            "blocked_reason": "回撤达强制减仓线，本期暂停定投"
+          },
+          {
             "fund_code": "004253",
             "fund_name": "国泰黄金ETF联接C",
             "action": "暂停",
@@ -4084,11 +4083,11 @@
         "valid_until": "2026-11-30T08:00:00",
         "next_review_at": "2026-12-06T03:30:00",
         "result_visible_until": "2026-12-06T03:30:00",
-        "result_effective_from": "2026-11-29T11:05:49",
+        "result_effective_from": "2026-11-29T14:20:22",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-11-27",
-      "generated_at": "2026-11-29T11:05:49",
+      "generated_at": "2026-11-29T14:20:22",
       "run_kind": "manual_formal",
       "items": [
         {
@@ -4128,8 +4127,8 @@
         {
           "fund_code": "017140",
           "fund_name": "华宝中证有色金属ETF联接A",
-          "action": "定投",
-          "amount": 34.0,
+          "action": "暂停",
+          "amount": 0.0,
           "reason": "估值分位排名第3，按对应档位定投",
           "params": {
             "rank": 3,
@@ -4292,10 +4291,10 @@
             "fund_count": 3,
             "erp_amount": 102,
             "regular": {
-              "amount": 34.0,
-              "display": "34",
-              "compact_display": "34",
-              "tone": "pos"
+              "amount": 0.0,
+              "display": "0",
+              "compact_display": "0",
+              "tone": "muted"
             },
             "addon": {
               "amount": 0.0,
@@ -4313,8 +4312,8 @@
             "role": "satellite",
             "role_label": "卫星",
             "fund_codes": [
-              "017140",
               "012544",
+              "017140",
               "024328"
             ]
           },
@@ -4458,7 +4457,7 @@
               "compact_display": "0",
               "tone": "muted"
             },
-            "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投182元（预算测算，不是现金余额）",
+            "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投284元（预算测算，不是现金余额）",
             "role": "cash",
             "role_label": "现金层",
             "fund_codes": []
@@ -4469,9 +4468,9 @@
           "fund_count": 11,
           "erp_amount": 1800,
           "regular": {
-            "amount": 444.0,
-            "display": "444",
-            "compact_display": "444",
+            "amount": 410.0,
+            "display": "410",
+            "compact_display": "410",
             "tone": "pos"
           },
           "addon": {
@@ -4564,42 +4563,6 @@
             "display_name": "02. 南方中证500ETF联接(LOF)A"
           },
           {
-            "fund_code": "017140",
-            "fund_name": "华宝中证有色金属ETF联接A",
-            "role": "satellite",
-            "role_label": "卫星",
-            "role_order": 20,
-            "regular": {
-              "amount": 34.0,
-              "decision": "定投",
-              "display": "定投34元",
-              "compact_display": "34",
-              "tone": "pos",
-              "reason": "按月度排名与剩余结构额度分配"
-            },
-            "addon": {
-              "amount": 0.0,
-              "decision": "不参与",
-              "display": "加仓0元",
-              "compact_display": "0",
-              "tone": "muted",
-              "reason": "分位31.65%未进真低估区(<30.0%)"
-            },
-            "conversion": {
-              "amount": 0.0,
-              "decision": "不转换",
-              "display": "转换0元",
-              "compact_display": "0",
-              "tone": "muted",
-              "reason": "评分43.0低于转换线60.0"
-            },
-            "detail_lines": [
-              "按月度排名与剩余结构额度分配"
-            ],
-            "serial_no": 3,
-            "display_name": "03. 华宝中证有色金属ETF联接A"
-          },
-          {
             "fund_code": "012544",
             "fund_name": "嘉实中证新能源汽车指数C",
             "role": "satellite",
@@ -4632,8 +4595,44 @@
             "detail_lines": [
               "已达卫星结构上限，新增额度顺延下一名"
             ],
+            "serial_no": 3,
+            "display_name": "03. 嘉实中证新能源汽车指数C"
+          },
+          {
+            "fund_code": "017140",
+            "fund_name": "华宝中证有色金属ETF联接A",
+            "role": "satellite",
+            "role_label": "卫星",
+            "role_order": 20,
+            "regular": {
+              "amount": 0.0,
+              "decision": "暂停",
+              "display": "定投0元",
+              "compact_display": "0",
+              "tone": "muted",
+              "reason": "回撤达强制减仓线，本期暂停定投"
+            },
+            "addon": {
+              "amount": 0.0,
+              "decision": "不参与",
+              "display": "加仓0元",
+              "compact_display": "0",
+              "tone": "muted",
+              "reason": "分位31.65%未进真低估区(<30.0%)"
+            },
+            "conversion": {
+              "amount": 0.0,
+              "decision": "不转换",
+              "display": "转换0元",
+              "compact_display": "0",
+              "tone": "muted",
+              "reason": "评分43.0低于转换线60.0"
+            },
+            "detail_lines": [
+              "回撤达强制减仓线，本期暂停定投"
+            ],
             "serial_no": 4,
-            "display_name": "04. 嘉实中证新能源汽车指数C"
+            "display_name": "04. 华宝中证有色金属ETF联接A"
           },
           {
             "fund_code": "024328",
@@ -4892,23 +4891,6 @@
       "attention_items": [],
       "normal_items": [
         {
-          "fund_code": "017140",
-          "fund_name": "华宝中证有色金属ETF联接A",
-          "action": "定投",
-          "amount": 34.0,
-          "reason": "估值分位排名第3，按对应档位定投",
-          "params": {
-            "rank": 3,
-            "amount": 25.0,
-            "valuation_pct": 31.65,
-            "valuation_band": "合理",
-            "market_value": 280.23,
-            "cost": 339.0,
-            "profit_rate": -17.34,
-            "current_amount": 25.0
-          }
-        },
-        {
           "fund_code": "010267",
           "fund_name": "兴全安泰积极养老目标五年FOF A",
           "action": "定投",
@@ -5076,18 +5058,18 @@
       "allocation": {
         "amounts": {
           "现金": 322.16,
-          "权益": 5819.799999999999,
-          "养老FOF": 1166.58,
           "黄金": 1143.94,
-          "债券": 12831.18
+          "债券": 12831.18,
+          "养老FOF": 1166.58,
+          "权益": 5819.799999999999
         },
         "total": 21283.66,
         "weights": {
           "现金": 1.51,
-          "权益": 27.34,
-          "养老FOF": 5.48,
           "黄金": 5.37,
-          "债券": 60.29
+          "债券": 60.29,
+          "养老FOF": 5.48,
+          "权益": 27.34
         }
       },
       "asset_allocation": {
@@ -5568,9 +5550,9 @@
           },
           {
             "fund_code": "017140",
-            "allocated": 34.0,
+            "allocated": 0.0,
             "remaining": 0.0,
-            "reason": "按月度排名与剩余结构额度分配",
+            "reason": "回撤达强制减仓线，本期暂停定投",
             "global_room": 2912.319,
             "amount": 1081.644789608609,
             "satellite_layer_room": 2890.45,
@@ -5581,7 +5563,7 @@
             "valuation": 21.03,
             "score": 43.0,
             "rank": 3,
-            "reason_code": "satellite_ranked_allocation",
+            "reason_code": "halt_dca_reduce_stop",
             "fund_name": "华宝中证有色金属ETF联接A"
           }
         ],
@@ -5620,16 +5602,16 @@
           "017140": {
             "fund_code": "017140",
             "fund_name": "华宝中证有色金属ETF联接A",
-            "amount": 34.0,
+            "amount": 0.0,
             "role": "satellite",
-            "reason_code": "satellite_ranked_allocation",
-            "allowed": true,
+            "reason_code": "halt_dca_reduce_stop",
+            "allowed": false,
             "invest_min": 0.0,
             "execution_date": "2026-11-30",
             "valuation": 21.03,
             "score": 43.0,
             "rank": 3,
-            "reason": "按月度排名与剩余结构额度分配"
+            "reason": "回撤达强制减仓线，本期暂停定投"
           },
           "160119": {
             "fund_code": "160119",
@@ -5752,16 +5734,16 @@
             {
               "fund_code": "017140",
               "fund_name": "华宝中证有色金属ETF联接A",
-              "amount": 34.0,
+              "amount": 0.0,
               "role": "satellite",
-              "reason_code": "satellite_ranked_allocation",
-              "allowed": true,
+              "reason_code": "halt_dca_reduce_stop",
+              "allowed": false,
               "invest_min": 0.0,
               "execution_date": "2026-11-30",
               "valuation": 21.03,
               "score": 43.0,
               "rank": 3,
-              "reason": "按月度排名与剩余结构额度分配"
+              "reason": "回撤达强制减仓线，本期暂停定投"
             }
           ],
           "fof": [
@@ -5807,14 +5789,14 @@
             {
               "fund_code": null,
               "fund_name": "现金留存",
-              "amount": 120.67,
+              "amount": 154.67,
               "role": "cash",
               "reason_code": "strategic_cash_and_withheld_budget"
             }
           ]
         },
-        "weekly_total": 444.0,
-        "cash_retained": 120.67,
+        "weekly_total": 410.0,
+        "cash_retained": 154.67,
         "blockers": [],
         "scope_note": "普通定投按周期锁与实际扣款核销；再平衡资金单独记账，不重复占月预算"
       },
@@ -5875,10 +5857,10 @@
           {
             "fund_code": "017140",
             "fund_name": "华宝中证有色金属ETF联接A",
-            "amount": 34.0,
+            "amount": 0.0,
             "role": "satellite",
-            "reason_code": "satellite_ranked_allocation",
-            "allowed": true,
+            "reason_code": "halt_dca_reduce_stop",
+            "allowed": false,
             "invest_min": 0.0,
             "execution_date": "2026-11-30",
             "valuation": 21.03,
@@ -5926,7 +5908,7 @@
           {
             "fund_code": null,
             "fund_name": "现金留存",
-            "amount": 120.67,
+            "amount": 154.67,
             "role": "cash",
             "reason_code": "strategic_cash_and_withheld_budget"
           }
@@ -6235,7 +6217,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-11-29T11:05:49",
+        "generated_at": "2026-11-29T14:20:22",
         "total_assets": 20961.5,
         "position_count": 10,
         "peak_reduce": {
@@ -6310,7 +6292,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-11-29 11:05"
+              "now": "2026-11-29 14:20"
             }
           }
         },
@@ -6549,10 +6531,10 @@
           "daily_amounts": {
             "009290": 330.0
           },
-          "equity_total": 114.0,
+          "equity_total": 80.0,
           "gold_total": 0,
           "debt_total": 330.0,
-          "total": 444.0,
+          "total": 410.0,
           "shortfall": 0.0,
           "status": "预算可覆盖",
           "current_period_start": "2026-11-20",
@@ -6571,9 +6553,9 @@
               "period_start": "2026-11-20",
               "period_end": "2026-12-19",
               "is_current_period": true,
-              "equity_total": 114.0,
+              "equity_total": 80.0,
               "debt_total": 330.0,
-              "total": 444.0,
+              "total": 410.0,
               "debt_days": 5,
               "debit_dates": [
                 "2026-11-30"
@@ -6589,7 +6571,7 @@
               },
               "available": 1694.0,
               "available_source": "本周期剩余",
-              "remaining_after": 1250.0,
+              "remaining_after": 1284.0,
               "shortfall": 0.0,
               "status": "预算可覆盖",
               "full_cycle": {
@@ -6599,11 +6581,11 @@
                 "debt_budget": 990.0,
                 "gold_reserved": 180.0,
                 "cash_reserved": 180.0,
-                "projected_equity": 342.0,
+                "projected_equity": 240.0,
                 "projected_debt": 990.0,
                 "projected_gold": 0,
-                "projected_total": 1512.0,
-                "projected_remaining": 182.0,
+                "projected_total": 1410.0,
+                "projected_remaining": 284.0,
                 "equity_excess": 0.0,
                 "debt_excess": 0.0,
                 "gold_excess": 0.0,
@@ -6614,17 +6596,6 @@
             }
           ],
           "debits": [
-            {
-              "fund_code": "017140",
-              "kind": "equity",
-              "date": "2026-11-30",
-              "period_start": "2026-11-20",
-              "amount": 34.0,
-              "valuation": 21.03,
-              "score": 43.0,
-              "rank": 3,
-              "fund_name": "华宝中证有色金属ETF联接A"
-            },
             {
               "fund_code": "160119",
               "kind": "equity",
@@ -7215,11 +7186,12 @@
         "action_view": {
           "engine_contract": "h5_band_action_v1",
           "complete": false,
-          "headline": "2026-11-30执行5只，合计444元",
+          "headline": "2026-11-30执行4只，合计410元",
           "note": "暂停项不补买、不替代扣款；逐只金额见下方执行明细。",
           "pending_title": "当前限制与阻断项",
           "pending_items": [
             "已达卫星结构上限，新增额度顺延下一名（2只）",
+            "回撤达强制减仓线，本期暂停定投",
             "黄金信号未通过或目标不缺，额度留现金",
             "加仓流程：买入条件未通过"
           ]
@@ -7240,7 +7212,7 @@
         "template_basis": "四资产ERP {label}态：权益目标与债券派生均扣除黄金目标和现金目标；完整配置见季度档"
       },
       "next_review": [],
-      "source_file": "band_eval|2026-11-27|2026-11-29|2026-11-27#R1#live",
+      "source_file": "band_eval|2026-11-27|2026-11-29|2026-11-27#R2#live",
       "display": {
         "header": {
           "title": "周日档 · 定投评估",
@@ -7259,7 +7231,7 @@
             "children": [
               {
                 "type": "text",
-                "text": "2026-11-30执行5只，合计444元",
+                "text": "2026-11-30执行4只，合计410元",
                 "style": "decision-main"
               },
               {
@@ -7308,7 +7280,7 @@
                     ],
                     "current_detail": {
                       "label": "当前步骤",
-                      "text": "2026-11-30执行444元；计划不等于成交。",
+                      "text": "2026-11-30执行410元；计划不等于成交。",
                       "kind": "current"
                     },
                     "time_rows": [
@@ -7516,38 +7488,8 @@
                     "detail": "本周额度34元；按月度排名与结构上限顺延",
                     "rows": [
                       {
-                        "fund_code": "017140",
-                        "fund_name": "03. 华宝中证有色金属ETF联接A",
-                        "role_label": "卫星",
-                        "regular": {
-                          "amount": 34.0,
-                          "decision": "定投",
-                          "display": "定投34元",
-                          "compact_display": "34",
-                          "tone": "pos",
-                          "reason": "按月度排名与剩余结构额度分配"
-                        },
-                        "addon": {
-                          "amount": 0.0,
-                          "decision": "不参与",
-                          "display": "加仓0元",
-                          "compact_display": "0",
-                          "tone": "muted",
-                          "reason": "分位31.65%未进真低估区(<30.0%)"
-                        },
-                        "conversion": {
-                          "amount": 0.0,
-                          "decision": "不转换",
-                          "display": "转换0元",
-                          "compact_display": "0",
-                          "tone": "muted",
-                          "reason": "评分43.0低于转换线60.0"
-                        },
-                        "detail": "按月度排名与剩余结构额度分配"
-                      },
-                      {
                         "fund_code": "012544",
-                        "fund_name": "04. 嘉实中证新能源汽车指数C",
+                        "fund_name": "03. 嘉实中证新能源汽车指数C",
                         "role_label": "卫星",
                         "regular": {
                           "amount": 0.0,
@@ -7574,6 +7516,36 @@
                           "reason": "被动池内部占比超过核心单基金参考上限，仅限制新增"
                         },
                         "detail": "已达卫星结构上限，新增额度顺延下一名"
+                      },
+                      {
+                        "fund_code": "017140",
+                        "fund_name": "04. 华宝中证有色金属ETF联接A",
+                        "role_label": "卫星",
+                        "regular": {
+                          "amount": 0.0,
+                          "decision": "暂停",
+                          "display": "定投0元",
+                          "compact_display": "0",
+                          "tone": "muted",
+                          "reason": "回撤达强制减仓线，本期暂停定投"
+                        },
+                        "addon": {
+                          "amount": 0.0,
+                          "decision": "不参与",
+                          "display": "加仓0元",
+                          "compact_display": "0",
+                          "tone": "muted",
+                          "reason": "分位31.65%未进真低估区(<30.0%)"
+                        },
+                        "conversion": {
+                          "amount": 0.0,
+                          "decision": "不转换",
+                          "display": "转换0元",
+                          "compact_display": "0",
+                          "tone": "muted",
+                          "reason": "评分43.0低于转换线60.0"
+                        },
+                        "detail": "回撤达强制减仓线，本期暂停定投"
                       },
                       {
                         "fund_code": "024328",
@@ -7828,7 +7800,7 @@
                     "fund_count": 0,
                     "role_label": "现金层",
                     "erp_amount": 180,
-                    "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投182元（预算测算，不是现金余额）",
+                    "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投284元（预算测算，不是现金余额）",
                     "rows": []
                   }
                 ],
@@ -7837,9 +7809,9 @@
                   "fund_count": 11,
                   "erp_amount": 1800,
                   "regular": {
-                    "amount": 444.0,
-                    "display": "444",
-                    "compact_display": "444",
+                    "amount": 410.0,
+                    "display": "410",
+                    "compact_display": "410",
                     "tone": "pos"
                   },
                   "addon": {
@@ -8127,7 +8099,7 @@
                     "type": "kv",
                     "label": "评估与风控",
                     "value": {
-                      "value": "2026-11-27数据基准；暂停3只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金",
+                      "value": "2026-11-27数据基准；暂停4只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；华宝中证有色金属ETF联接A：回撤达强制减仓线，本期暂停定投；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金",
                       "format": "text"
                     },
                     "tone": "",
@@ -8137,7 +8109,7 @@
                     "type": "kv",
                     "label": "形成整数买入计划",
                     "value": {
-                      "value": "计划合计444元；金额源已统一向下取整到元。",
+                      "value": "计划合计410元；金额源已统一向下取整到元。",
                       "format": "text"
                     },
                     "tone": "",
@@ -8147,7 +8119,7 @@
                     "type": "kv",
                     "label": "本人真实账户执行",
                     "value": {
-                      "value": "2026-11-30执行444元；计划不等于成交。",
+                      "value": "2026-11-30执行410元；计划不等于成交。",
                       "format": "text"
                     },
                     "tone": "",
@@ -8358,7 +8330,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T14:02:18",
+        "as_of": "2026-11-29T14:23:32",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -14024,7 +13996,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "5",
+                                  "value": "4",
                                   "format": "text"
                                 },
                                 {
@@ -14038,7 +14010,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "444元",
+                                  "value": "410元",
                                   "format": "text"
                                 },
                                 {
@@ -14655,7 +14627,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T14:02:18",
+        "as_of": "2026-11-29T14:23:32",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -18577,8 +18549,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-29T14:02:18",
-    "projection_id": "wf_81e11b382383b8b4",
+    "generated_at": "2026-11-29T14:23:32",
+    "projection_id": "wf_3a17fb9eb252ac9f",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -18586,7 +18558,7 @@
       "current_step": "execution",
       "current_text": "① 定投流程·本人真实账户执行",
       "completed_formal_bands": 4,
-      "next_action": "2026-11-30按444元计划执行，完成后回传实际扣款。",
+      "next_action": "2026-11-30按410元计划执行，完成后回传实际扣款。",
       "missing": [
         "本轮无加仓指令",
         "本轮无再平衡指令"
@@ -18599,12 +18571,12 @@
             "进行中｜等待本人执行",
             "周日评估 → 下周一执行 → 实际扣款回传",
             "当前：本人真实账户执行",
-            "暂停3只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金"
+            "暂停4只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；华宝中证有色金属ETF联接A：回撤达强制减仓线，本期暂停定投；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金"
           ],
           "status": "current",
           "status_label": "进行中｜等待本人执行",
           "out_label": "下一步",
-          "reason": "2026-11-30按444元计划执行，完成后回传实际扣款。"
+          "reason": "2026-11-30按410元计划执行，完成后回传实际扣款。"
         },
         {
           "id": "addon",
@@ -18692,22 +18664,22 @@
           "state": "进行中｜等待本人执行",
           "cadence": "周日评估 → 下周一执行 → 实际扣款回传",
           "current": 3,
-          "next": "2026-11-30按444元计划执行，完成后回传实际扣款。",
+          "next": "2026-11-30按410元计划执行，完成后回传实际扣款。",
           "steps": [
             {
               "name": "评估与风控",
               "status": "done",
-              "detail": "2026-11-27数据基准；暂停3只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金"
+              "detail": "2026-11-27数据基准；暂停4只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；华宝中证有色金属ETF联接A：回撤达强制减仓线，本期暂停定投；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金"
             },
             {
               "name": "形成整数买入计划",
               "status": "done",
-              "detail": "计划合计444元；金额源已统一向下取整到元。"
+              "detail": "计划合计410元；金额源已统一向下取整到元。"
             },
             {
               "name": "本人真实账户执行",
               "status": "current",
-              "detail": "2026-11-30执行444元；计划不等于成交。"
+              "detail": "2026-11-30执行410元；计划不等于成交。"
             },
             {
               "name": "回传并更新台账",
@@ -18718,7 +18690,7 @@
           "lines": [
             "易方达恒生港股通创新药ETF联接A：0元；已达卫星结构上限，新增额度顺延下一名",
             "嘉实中证新能源汽车指数C：0元；已达卫星结构上限，新增额度顺延下一名",
-            "华宝中证有色金属ETF联接A：34元",
+            "华宝中证有色金属ETF联接A：0元；回撤达强制减仓线，本期暂停定投",
             "南方中证500ETF联接(LOF)A：25元",
             "华夏沪深300ETF联接A：25元",
             "富国添享一年持有债券A：330元",
@@ -19121,7 +19093,7 @@
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T11:05:49",
+        "generated_at": "2026-11-29T14:20:22",
         "inputs": [
           {
             "label": "周期预算锁",
@@ -19147,12 +19119,12 @@
           },
           {
             "label": "可执行基金数",
-            "value": "5",
+            "value": "4",
             "source": "档位正式有效性"
           },
           {
             "label": "计划金额",
-            "value": "444元",
+            "value": "410元",
             "source": "execution_plan"
           },
           {
@@ -19206,7 +19178,7 @@
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T11:05:49",
+        "generated_at": "2026-11-29T14:20:22",
         "inputs": [
           {
             "label": "可执行计划",
@@ -22233,13 +22205,13 @@
       "base_label": "持仓基准 2026-11-27"
     },
     "hero": {
-      "headline": "本期5只基金需要定投",
+      "headline": "本期4只基金需要定投",
       "note": "普通定投按周期锁与实际扣款核销；再平衡资金单独记账，不重复占月预算",
       "tone": "info",
       "primary": {
         "label": "本期定投合计",
         "value": {
-          "value": 444.0,
+          "value": 410.0,
           "format": "money"
         },
         "tone": "info"
@@ -22296,31 +22268,6 @@
         "key": "invest",
         "title": "本期定投",
         "cards": [
-          {
-            "id": "invest-017140",
-            "title": "华宝中证有色金属ETF联接A",
-            "subtitle": "017140",
-            "status": {
-              "text": "本期定投",
-              "kind": "info"
-            },
-            "amount": {
-              "value": 34.0,
-              "format": "money"
-            },
-            "amount_label": "定投金额",
-            "reasons": [
-              "按月度排名与剩余结构额度分配",
-              "估值分位 21.03%",
-              "综合评分 43.0 分",
-              "月度排名第 3",
-              "组合角色：卫星"
-            ],
-            "detail": "",
-            "tone": "info",
-            "meta": [],
-            "collapsible": true
-          },
           {
             "id": "invest-160119",
             "title": "南方中证500ETF联接(LOF)A",
@@ -22938,17 +22885,7 @@
             "tone": "neg"
           }
         ],
-        "collapsible": true,
-        "actions": [
-          {
-            "text": "减仓 196元",
-            "kind": "warn"
-          },
-          {
-            "text": "本期定投 34元",
-            "kind": "info"
-          }
-        ]
+        "collapsible": true
       },
       {
         "id": "fund-160119",
@@ -23395,17 +23332,7 @@
                 "tone": "neg"
               }
             ],
-            "collapsible": true,
-            "actions": [
-              {
-                "text": "减仓 196元",
-                "kind": "warn"
-              },
-              {
-                "text": "本期定投 34元",
-                "kind": "info"
-              }
-            ]
+            "collapsible": true
           }
         ]
       },

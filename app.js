@@ -239,7 +239,8 @@ function renderAppMeta(items) {
 }
 
 function appCardInner(card) {
-  const status = card.status && card.status.text ? badge({ text: card.status.text, kind: card.status.kind }) : '';
+  const _stList = (card.actions && card.actions.length) ? card.actions : (card.status && card.status.text ? [card.status] : []);
+  const status = _stList.map(s => badge({ text: s.text, kind: s.kind })).join(' ');
   const amount = card.amount ? `<div class="app-card-amount ${esc((card.amount.tone || card.tone) || '')}">${formatCell(card.amount)}</div>${card.amount_label ? `<div class="app-card-amount-label">${esc(card.amount_label)}</div>` : ''}` : '';
   return `<div class="app-card-title-row"><div class="app-card-name"><strong>${esc(card.title || '')}</strong>${card.subtitle ? `<span>${esc(card.subtitle)}</span>` : ''}</div>${status}</div><div class="app-card-value-row">${amount}</div>`;
 }

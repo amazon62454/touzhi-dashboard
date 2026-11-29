@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:55:13",
+  "generated_at": "2026-11-29T11:13:50",
   "base_date": "2026-11-27",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -359,7 +359,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:55:13",
+        "as_of": "2026-11-29T11:13:50",
         "next_review_date": "2026-11-30",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3435,7 +3435,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:55:13",
+        "as_of": "2026-11-29T11:13:50",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -3604,11 +3604,11 @@
         "valid_until": "2026-11-30T08:00:00",
         "next_review_at": "2026-12-06T03:30:00",
         "result_visible_until": "2026-12-06T03:30:00",
-        "result_effective_from": "2026-11-29T10:52:27",
+        "result_effective_from": "2026-11-29T11:05:49",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-11-27",
-      "generated_at": "2026-11-29T10:52:27",
+      "generated_at": "2026-11-29T11:05:49",
       "run_kind": "manual_formal",
       "items": [
         {
@@ -4597,17 +4597,17 @@
         "amounts": {
           "现金": 322.16,
           "权益": 5819.799999999999,
+          "养老FOF": 1166.58,
           "黄金": 1143.94,
-          "债券": 12831.18,
-          "养老FOF": 1166.58
+          "债券": 12831.18
         },
         "total": 21283.66,
         "weights": {
           "现金": 1.51,
           "权益": 27.34,
+          "养老FOF": 5.48,
           "黄金": 5.37,
-          "债券": 60.29,
-          "养老FOF": 5.48
+          "债券": 60.29
         }
       },
       "asset_allocation": {
@@ -5755,7 +5755,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-11-29T10:52:27",
+        "generated_at": "2026-11-29T11:05:49",
         "total_assets": 20961.5,
         "position_count": 10,
         "peak_reduce": {
@@ -5830,7 +5830,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-11-29 10:52"
+              "now": "2026-11-29 11:05"
             }
           }
         },
@@ -7878,7 +7878,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:55:13",
+        "as_of": "2026-11-29T11:13:50",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -14082,7 +14082,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:55:13",
+        "as_of": "2026-11-29T11:13:50",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -18004,7 +18004,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-29T10:55:13",
+    "generated_at": "2026-11-29T11:13:50",
     "projection_id": "wf_8b44146ff501a234",
     "visual": {
       "title": "操作流程总览",
@@ -18549,7 +18549,7 @@
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T10:52:27",
+        "generated_at": "2026-11-29T11:05:49",
         "inputs": [
           {
             "label": "周期预算锁",
@@ -18634,7 +18634,7 @@
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T10:52:27",
+        "generated_at": "2026-11-29T11:05:49",
         "inputs": [
           {
             "label": "可执行计划",

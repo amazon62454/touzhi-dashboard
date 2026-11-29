@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:04:47",
+  "generated_at": "2026-11-29T10:12:44",
   "base_date": "2026-11-27",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -359,7 +359,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:04:47",
+        "as_of": "2026-11-29T10:12:44",
         "next_review_date": "2026-11-30",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3435,7 +3435,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:04:47",
+        "as_of": "2026-11-29T10:12:44",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -3603,11 +3603,11 @@
         "valid_until": "2026-11-30T08:00:00",
         "next_review_at": "2026-12-06T03:30:00",
         "result_visible_until": "2026-12-06T03:30:00",
-        "result_effective_from": "2026-11-29T09:56:09",
+        "result_effective_from": "2026-11-29T10:11:47",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-11-27",
-      "generated_at": "2026-11-29T09:56:09",
+      "generated_at": "2026-11-29T10:11:47",
       "run_kind": "manual_formal",
       "items": [
         {
@@ -4170,11 +4170,11 @@
             },
             "addon": {
               "amount": 0.0,
-              "decision": "评分通过,核定加仓100.0元(评级比例×现金池,受单次下限/上限约束)",
+              "decision": "已达结构上限（卫星/单只/预算），新增额度顺延，本期不新增",
               "display": "加仓0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "评分通过,核定加仓100.0元(评级比例×现金池,受单次下限/上限约束)"
+              "reason": "已达结构上限（卫星/单只/预算），新增额度顺延，本期不新增"
             },
             "conversion": {
               "amount": 0.0,
@@ -4578,19 +4578,19 @@
       ],
       "allocation": {
         "amounts": {
-          "养老FOF": 1166.58,
+          "现金": 322.16,
           "债券": 12831.18,
           "黄金": 1143.94,
-          "现金": 322.16,
-          "权益": 5819.799999999999
+          "权益": 5819.799999999999,
+          "养老FOF": 1166.58
         },
         "total": 21283.66,
         "weights": {
-          "养老FOF": 5.48,
+          "现金": 1.51,
           "债券": 60.29,
           "黄金": 5.37,
-          "现金": 1.51,
-          "权益": 27.34
+          "权益": 27.34,
+          "养老FOF": 5.48
         }
       },
       "asset_allocation": {
@@ -5741,7 +5741,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-11-29T09:56:09",
+        "generated_at": "2026-11-29T10:11:47",
         "total_assets": 20961.5,
         "position_count": 10,
         "peak_reduce": {
@@ -5816,7 +5816,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-11-29 09:56"
+              "now": "2026-11-29 10:11"
             }
           }
         },
@@ -5898,15 +5898,15 @@
             },
             "missing": [],
             "threshold": 70.0,
-            "eligible": true,
+            "eligible": false,
             "overheated": false,
-            "decision": "评分通过,核定加仓100.0元(评级比例×现金池,受单次下限/上限约束)",
-            "cash_channel": true,
+            "decision": "已达结构上限（卫星/单只/预算），新增额度顺延，本期不新增",
+            "cash_channel": false,
             "amount_floor": 100.0,
             "amount_cap": 100.432,
             "cash_available": 502.16,
-            "amount": 100.0,
-            "gate": "pass",
+            "amount": null,
+            "gate": "structure_cap",
             "dimensions": {
               "trend": {
                 "value": -1.23,
@@ -6034,7 +6034,7 @@
             "missing": []
           }
         ],
-        "add_on_summary": "1只通过加仓评分，按现金池与评级核定金额；补充加仓通道(现金池):易方达恒生港股通创新药ETF联接A真低估+评分达标,可启用,金额由你现场给定",
+        "add_on_summary": "2只低估候选均未形成可执行加仓；逐只原因见下方",
         "cash_pool": 502.16,
         "net_addition": {
           "triggered": false,
@@ -6719,7 +6719,8 @@
           "pending_items": [
             "已达卫星结构上限，新增额度顺延下一名（2只）",
             "核心买入条件未满足，对应额度留现金",
-            "黄金信号未通过或目标不缺，额度留现金"
+            "黄金信号未通过或目标不缺，额度留现金",
+            "加仓流程：买入条件未通过"
           ]
         }
       },
@@ -6823,10 +6824,10 @@
                   {
                     "id": "addon",
                     "title": "加仓流程",
-                    "tab_state": "待执行",
-                    "state_label": "待执行",
-                    "tone": "info",
-                    "progress": "4/5 步已完成",
+                    "tab_state": "本轮已终止",
+                    "state_label": "本轮已终止",
+                    "tone": "warn",
+                    "progress": "1/5 步已完成 · 3 步未启动",
                     "steps": [
                       {
                         "name": "评分与低估筛选",
@@ -6835,29 +6836,29 @@
                       },
                       {
                         "name": "现金池与买入条件",
-                        "status": "done",
-                        "status_label": "已完成"
+                        "status": "blocked",
+                        "status_label": "阻断"
                       },
                       {
                         "name": "事件驱动/补充加仓复核",
-                        "status": "done",
-                        "status_label": "已完成"
+                        "status": "skipped",
+                        "status_label": "未启动"
                       },
                       {
                         "name": "生成整数买入指令",
-                        "status": "done",
-                        "status_label": "已完成"
+                        "status": "skipped",
+                        "status_label": "未启动"
                       },
                       {
                         "name": "本人执行与回传",
-                        "status": "current",
-                        "status_label": "当前"
+                        "status": "skipped",
+                        "status_label": "未启动"
                       }
                     ],
                     "current_detail": {
-                      "label": "当前步骤",
-                      "text": "有有效指令才执行并回传；无指令不记成交。",
-                      "kind": "current"
+                      "label": "阻断原因",
+                      "text": "当前现金池322.16元；无评分达标标的",
+                      "kind": "blocked"
                     },
                     "time_rows": [
                       {
@@ -7087,11 +7088,11 @@
                         },
                         "addon": {
                           "amount": 0.0,
-                          "decision": "评分通过,核定加仓100.0元(评级比例×现金池,受单次下限/上限约束)",
+                          "decision": "已达结构上限（卫星/单只/预算），新增额度顺延，本期不新增",
                           "display": "加仓0元",
                           "compact_display": "0",
                           "tone": "muted",
-                          "reason": "评分通过,核定加仓100.0元(评级比例×现金池,受单次下限/上限约束)"
+                          "reason": "已达结构上限（卫星/单只/预算），新增额度顺延，本期不新增"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -7675,7 +7676,7 @@
                     "type": "kv",
                     "label": "现金池与买入条件",
                     "value": {
-                      "value": "当前现金池322.16元；评分通过,核定加仓100.0元(评级比例×现金池,受单次下限/上限约束)",
+                      "value": "当前现金池322.16元；无评分达标标的",
                       "format": "text"
                     },
                     "tone": "",
@@ -7695,7 +7696,7 @@
                     "type": "kv",
                     "label": "生成整数买入指令",
                     "value": {
-                      "value": "指令金额100元。",
+                      "value": "买入条件未通过，本步未启动，不生成金额。",
                       "format": "text"
                     },
                     "tone": "",
@@ -7856,7 +7857,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:04:47",
+        "as_of": "2026-11-29T10:12:44",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -14060,7 +14061,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:04:47",
+        "as_of": "2026-11-29T10:12:44",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -17982,8 +17983,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-29T10:04:47",
-    "projection_id": "wf_0c28bb7034fd9ff3",
+    "generated_at": "2026-11-29T10:12:44",
+    "projection_id": "wf_3092814be538fc3c",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -17993,6 +17994,7 @@
       "completed_formal_bands": 4,
       "next_action": "2026-11-30按419元计划执行，完成后回传实际扣款。",
       "missing": [
+        "本轮无加仓指令",
         "本轮无减仓指令",
         "本轮无再平衡指令"
       ],
@@ -18015,14 +18017,14 @@
           "id": "addon",
           "title": "② 加仓流程",
           "lines": [
-            "待执行｜100元",
+            "本轮已终止｜买入条件未通过",
             "周日评分 → 低估且评分达标 → 现金池闸门 → 买入回传",
-            "当前：本人执行与回传"
+            "当前：现金池与买入条件"
           ],
           "status": "waiting",
-          "status_label": "待执行｜100元",
+          "status_label": "本轮已终止｜买入条件未通过",
           "out_label": "下一步",
-          "reason": "按有效加仓指令执行100元并回传。"
+          "reason": "本轮无买入指令；下个评估日重新计算。"
         },
         {
           "id": "reduce",
@@ -18138,10 +18140,10 @@
         {
           "id": "addon",
           "title": "② 加仓流程",
-          "state": "待执行｜100元",
+          "state": "本轮已终止｜买入条件未通过",
           "cadence": "周日评分 → 低估且评分达标 → 现金池闸门 → 买入回传",
-          "current": 5,
-          "next": "按有效加仓指令执行100元并回传。",
+          "current": 2,
+          "next": "本轮无买入指令；下个评估日重新计算。",
           "steps": [
             {
               "name": "评分与低估筛选",
@@ -18150,31 +18152,31 @@
             },
             {
               "name": "现金池与买入条件",
-              "status": "done",
-              "detail": "当前现金池322.16元；评分通过,核定加仓100.0元(评级比例×现金池,受单次下限/上限约束)"
+              "status": "blocked",
+              "detail": "当前现金池322.16元；无评分达标标的"
             },
             {
               "name": "事件驱动/补充加仓复核",
-              "status": "done",
+              "status": "skipped",
               "detail": "事件驱动提前加仓须同时满足真低估、评分、利好真实；补充加仓按通道且需当次确认。净增评估：未触发。"
             },
             {
               "name": "生成整数买入指令",
-              "status": "done",
-              "detail": "指令金额100元。"
+              "status": "skipped",
+              "detail": "买入条件未通过，本步未启动，不生成金额。"
             },
             {
               "name": "本人执行与回传",
-              "status": "current",
+              "status": "skipped",
               "detail": "有有效指令才执行并回传；无指令不记成交。"
             }
           ],
           "lines": [
             "嘉实中证新能源汽车指数C：评分69.0/门槛70.0；未达到加仓门槛，本笔不操作",
-            "易方达恒生港股通创新药ETF联接A：评分70.5/门槛70.0；评分通过,核定加仓100.0元(评级比例×现金池,受单次下限/上限约束)"
+            "易方达恒生港股通创新药ETF联接A：评分70.5/门槛70.0；已达结构上限（卫星/单只/预算），新增额度顺延，本期不新增"
           ],
           "not_applicable_count": 0,
-          "skipped_count": 0,
+          "skipped_count": 3,
           "owner_band": "band_eval",
           "related_bands": [
             "band_monthly"
@@ -18526,7 +18528,7 @@
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T09:56:09",
+        "generated_at": "2026-11-29T10:11:47",
         "inputs": [
           {
             "label": "周期预算锁",
@@ -18611,7 +18613,7 @@
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T09:56:09",
+        "generated_at": "2026-11-29T10:11:47",
         "inputs": [
           {
             "label": "可执行计划",
@@ -21796,34 +21798,6 @@
             "collapsible": true
           }
         ]
-      },
-      {
-        "key": "addon",
-        "title": "加仓机会",
-        "cards": [
-          {
-            "id": "addon-024328",
-            "title": "易方达恒生港股通创新药ETF联接A",
-            "subtitle": "024328",
-            "status": {
-              "text": "补充加仓机会",
-              "kind": "info"
-            },
-            "amount": {
-              "value": 100.0,
-              "format": "money"
-            },
-            "amount_label": "可加仓(需确认)",
-            "reasons": [
-              "五维评分70.5达门槛70.0",
-              "已达结构上限，走补充加仓通道(现金池)，金额需你现场确认"
-            ],
-            "detail": "",
-            "tone": "info",
-            "meta": [],
-            "collapsible": true
-          }
-        ]
       }
     ],
     "empty": null
@@ -22265,46 +22239,6 @@
         "collapsible": true
       },
       {
-        "id": "fund-024328",
-        "title": "易方达恒生港股通创新药ETF联接A",
-        "subtitle": "024328 · 卫星",
-        "status": {
-          "text": "补充加仓机会",
-          "kind": "info"
-        },
-        "amount": {
-          "value": 1888.97,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "五维评分70.5达门槛70.0",
-          "已达结构上限，走补充加仓通道(现金池)，金额需你现场确认",
-          "五维合计75.5分（估值50/趋势0/资金12.5/基本面9/情绪4），评分与数据闸门通过，再核现金池和频率闸门"
-        ],
-        "detail": "五维评分70.5达门槛70.0",
-        "tone": "info",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -258.01,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -12.02,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true
-      },
-      {
         "id": "fund-010267",
         "title": "兴全安泰积极养老目标五年FOF A",
         "subtitle": "010267 · 养老FOF",
@@ -22425,6 +22359,44 @@
             "label": "持仓收益率",
             "value": {
               "value": -3.81,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true
+      },
+      {
+        "id": "fund-024328",
+        "title": "易方达恒生港股通创新药ETF联接A",
+        "subtitle": "024328 · 卫星",
+        "status": {
+          "text": "持有",
+          "kind": "muted"
+        },
+        "amount": {
+          "value": 1888.97,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "五维合计75.5分（估值50/趋势0/资金12.5/基本面9/情绪4），评分与数据闸门通过，再核现金池和频率闸门"
+        ],
+        "detail": "正常定投",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -258.01,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -12.02,
               "format": "pct"
             },
             "tone": "neg"
@@ -22687,8 +22659,8 @@
             "title": "易方达恒生港股通创新药ETF联接A",
             "subtitle": "024328 · 卫星",
             "status": {
-              "text": "补充加仓机会",
-              "kind": "info"
+              "text": "持有",
+              "kind": "muted"
             },
             "amount": {
               "value": 1888.97,
@@ -22696,12 +22668,10 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "五维评分70.5达门槛70.0",
-              "已达结构上限，走补充加仓通道(现金池)，金额需你现场确认",
               "五维合计75.5分（估值50/趋势0/资金12.5/基本面9/情绪4），评分与数据闸门通过，再核现金池和频率闸门"
             ],
-            "detail": "五维评分70.5达门槛70.0",
-            "tone": "info",
+            "detail": "正常定投",
+            "tone": "muted",
             "meta": [
               {
                 "label": "持仓收益",

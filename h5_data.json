@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:46:10",
+  "generated_at": "2026-11-29T09:49:01",
   "base_date": "2026-11-27",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -359,7 +359,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:46:10",
+        "as_of": "2026-11-29T09:49:01",
         "next_review_date": "2026-11-30",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3435,7 +3435,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:46:10",
+        "as_of": "2026-11-29T09:49:01",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -7856,7 +7856,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:46:10",
+        "as_of": "2026-11-29T09:49:01",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -14060,7 +14060,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:46:10",
+        "as_of": "2026-11-29T09:49:01",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -17982,7 +17982,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-29T09:46:10",
+    "generated_at": "2026-11-29T09:49:01",
     "projection_id": "wf_20133bf4095c6379",
     "visual": {
       "title": "操作流程总览",
@@ -21663,7 +21663,7 @@
       "primary": {
         "label": "本期定投合计",
         "value": {
-          "value": 419.0,
+          "value": 155.0,
           "format": "money"
         },
         "tone": "info"
@@ -21747,16 +21747,15 @@
             "title": "富国添享一年持有债券A",
             "subtitle": "009290",
             "status": {
-              "text": "本周定投",
+              "text": "本期定投",
               "kind": "info"
             },
             "amount": {
-              "value": 330.0,
+              "value": 66.0,
               "format": "money"
             },
-            "amount_label": "本周定投金额",
+            "amount_label": "定投金额",
             "reasons": [
-              "每交易日66.0元",
               "债券低于目标且仍有剩余预算，按日分批",
               "组合角色：债基",
               "计划扣款日：2026-11-30"
@@ -22193,7 +22192,7 @@
         "title": "富国添享一年持有债券A",
         "subtitle": "009290 · 债基",
         "status": {
-          "text": "本周定投",
+          "text": "本期定投",
           "kind": "info"
         },
         "amount": {
@@ -22202,14 +22201,13 @@
         },
         "amount_label": "当前持有市值",
         "reasons": [
-          "每交易日66.0元",
           "债券低于目标且仍有剩余预算，按日分批",
           "组合角色：债基",
           "计划扣款日：2026-11-30",
           "本期持有，无新增动作",
           "本档未评分，不按0分处理"
         ],
-        "detail": "每交易日66.0元",
+        "detail": "债券低于目标且仍有剩余预算，按日分批",
         "tone": "info",
         "meta": [
           {
@@ -22902,7 +22900,7 @@
             "title": "富国添享一年持有债券A",
             "subtitle": "009290 · 债基",
             "status": {
-              "text": "本周定投",
+              "text": "本期定投",
               "kind": "info"
             },
             "amount": {
@@ -22911,14 +22909,13 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "每交易日66.0元",
               "债券低于目标且仍有剩余预算，按日分批",
               "组合角色：债基",
               "计划扣款日：2026-11-30",
               "本期持有，无新增动作",
               "本档未评分，不按0分处理"
             ],
-            "detail": "每交易日66.0元",
+            "detail": "债券低于目标且仍有剩余预算，按日分批",
             "tone": "info",
             "meta": [
               {

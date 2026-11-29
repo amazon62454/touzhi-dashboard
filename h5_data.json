@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:05:37",
+  "generated_at": "2026-11-30T03:32:58",
   "base_date": "2026-11-27",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -359,8 +359,8 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-30T03:05:37",
-        "next_review_date": "2026-11-30",
+        "as_of": "2026-11-30T03:32:58",
+        "next_review_date": "2026-12-01",
         "source_param": "P142/P206",
         "state": "blocked",
         "headline": "本次不操作：数据不足",
@@ -390,14 +390,14 @@
         "long_postpone": false,
         "long_postpone_limit": 10,
         "valid_until": "2026-11-30T10:30:00",
-        "next_review_at": "2026-11-30T03:30:00",
-        "result_visible_until": "2026-11-30T03:30:00",
-        "result_effective_from": "2026-11-29T20:29:13",
+        "next_review_at": "2026-12-01T03:30:00",
+        "result_visible_until": "2026-12-01T03:30:00",
+        "result_effective_from": "2026-11-30T03:31:36",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-11-27",
-      "generated_at": "2026-11-29T20:29:13",
-      "run_kind": "manual_formal",
+      "generated_at": "2026-11-30T03:31:36",
+      "run_kind": "scheduled_formal",
       "items": [
         {
           "fund_code": "010363",
@@ -1130,19 +1130,19 @@
       ],
       "allocation": {
         "amounts": {
+          "养老FOF": 1166.58,
           "权益": 5819.799999999999,
-          "黄金": 1143.94,
-          "现金": 322.16,
           "债券": 12831.18,
-          "养老FOF": 1166.58
+          "现金": 322.16,
+          "黄金": 1143.94
         },
         "total": 21283.66,
         "weights": {
+          "养老FOF": 5.48,
           "权益": 27.34,
-          "黄金": 5.37,
-          "现金": 1.51,
           "债券": 60.29,
-          "养老FOF": 5.48
+          "现金": 1.51,
+          "黄金": 5.37
         }
       },
       "asset_allocation": {
@@ -1601,7 +1601,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-11-29T20:29:13",
+        "generated_at": "2026-11-30T03:31:36",
         "total_assets": 20961.5,
         "position_count": 10,
         "peak_reduce": {
@@ -1737,19 +1737,19 @@
         "execution_timing": {
           "status": "ok",
           "can_change_amount": {
-            "allowed": false,
-            "reason": "非定投日(周一)不可改额",
-            "state": "wrong_weekday"
+            "allowed": true,
+            "reason": "未到08:00截止，可改额",
+            "state": "before"
           },
           "in_dca_place": {
             "inside": false,
             "detail": {
-              "state": "wrong_weekday",
+              "state": "before",
               "key": "dca_place",
-              "weekday_ok": false,
+              "weekday_ok": true,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-11-29 20:29"
+              "now": "2026-11-30 03:31"
             }
           }
         },
@@ -2316,7 +2316,7 @@
         "template_basis": "四资产ERP {label}态：权益目标与债券派生均扣除黄金目标和现金目标；完整配置见季度档"
       },
       "next_review": [],
-      "source_file": "band_daily|2026-11-27|2026-11-29|2026-11-27#R2#live",
+      "source_file": "band_daily|2026-11-27|2026-11-30|2026-11-27#R2#live",
       "display": {
         "header": {
           "title": "每日档 · 风控监控",
@@ -2395,7 +2395,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-11-30T03:30:00",
+                          "value": "2026-12-01T03:30:00",
                           "format": "datetime"
                         }
                       }
@@ -3871,7 +3871,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-30T03:05:37",
+        "as_of": "2026-11-30T03:32:58",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8275,7 +8275,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-30T03:05:37",
+        "as_of": "2026-11-30T03:32:58",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -14572,7 +14572,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-30T03:05:37",
+        "as_of": "2026-11-30T03:32:58",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -18494,7 +18494,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-30T03:05:37",
+    "generated_at": "2026-11-30T03:32:58",
     "projection_id": "wf_45f2280478933ed0",
     "visual": {
       "title": "操作流程总览",
@@ -19087,8 +19087,8 @@
         "state_label": "已阻断",
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-11-27",
-        "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T20:29:13",
+        "review_date": "2026-11-30",
+        "generated_at": "2026-11-30T03:31:36",
         "inputs": [
           {
             "label": "风控数据基准",

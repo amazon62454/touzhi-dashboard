@@ -259,14 +259,14 @@ function renderActionPage(display) {
   const hero = display.hero || {};
   const primary = hero.primary ? `<div class="app-summary-primary"><span>${esc(hero.primary.label || '')}</span><strong class="${esc(hero.primary.tone || '')}">${formatCell(hero.primary.value)}</strong></div>` : '';
   const summary = `<section class="card app-summary ${esc(hero.tone || '')}"><div class="app-summary-headline">${esc(hero.headline || '')}</div>${hero.note ? `<p>${esc(hero.note)}</p>` : ''}${primary}${renderAppMeta(hero.meta)}</section>`;
-  const groups = (display.groups || []).map(group => `<section class="app-action-group"><h2>${esc(group.title || '')}</h2><div class="app-card-list">${(group.cards || []).map(renderAppCard).join('')}</div></section>`).join('');
+  const groups = (display.groups || []).map(group => `<details class="app-action-group" open><summary><h2>${esc(group.title || '')}</h2></summary><div class="app-card-list">${(group.cards || []).map(renderAppCard).join('')}</div></details>`).join('');
   return renderAppHeader(display.header || {}) + summary + groups + renderNode(display.empty);
 }
 
 function renderFundGroups(groups) {
   const opts = groups.map((g, i) => `<option value="${i}">${esc(g.title)} · ${(g.cards || []).length}${U.ui_fund_count_unit||''}</option>`).join('');
   const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select></div>`;
-  const body = groups.map((g, i) => `<section class="app-action-group fund-group" data-group="${i}"><h2>${esc(g.title)}<span class="fund-group-count">${(g.cards || []).length}</span></h2><div class="app-card-list">${(g.cards || []).map(renderAppCard).join('')}</div></section>`).join('');
+  const body = groups.map((g, i) => `<details class="app-action-group fund-group" data-group="${i}" open><summary><h2>${esc(g.title)}<span class="fund-group-count">${(g.cards || []).length}</span></h2></summary><div class="app-card-list">${(g.cards || []).map(renderAppCard).join('')}</div></details>`).join('');
   return filter + body;
 }
 

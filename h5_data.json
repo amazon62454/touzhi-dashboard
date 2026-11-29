@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:22:44",
+  "generated_at": "2026-11-29T10:27:32",
   "base_date": "2026-11-27",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -359,7 +359,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:22:44",
+        "as_of": "2026-11-29T10:27:31",
         "next_review_date": "2026-11-30",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3435,7 +3435,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:22:44",
+        "as_of": "2026-11-29T10:27:31",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -3603,11 +3603,11 @@
         "valid_until": "2026-11-30T08:00:00",
         "next_review_at": "2026-12-06T03:30:00",
         "result_visible_until": "2026-12-06T03:30:00",
-        "result_effective_from": "2026-11-29T10:18:21",
+        "result_effective_from": "2026-11-29T10:26:19",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-11-27",
-      "generated_at": "2026-11-29T10:18:21",
+      "generated_at": "2026-11-29T10:26:19",
       "run_kind": "manual_formal",
       "items": [
         {
@@ -4579,18 +4579,18 @@
       "allocation": {
         "amounts": {
           "黄金": 1143.94,
-          "养老FOF": 1166.58,
           "权益": 5819.799999999999,
+          "债券": 12831.18,
           "现金": 322.16,
-          "债券": 12831.18
+          "养老FOF": 1166.58
         },
         "total": 21283.66,
         "weights": {
           "黄金": 5.37,
-          "养老FOF": 5.48,
           "权益": 27.34,
+          "债券": 60.29,
           "现金": 1.51,
-          "债券": 60.29
+          "养老FOF": 5.48
         }
       },
       "asset_allocation": {
@@ -5741,7 +5741,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-11-29T10:18:21",
+        "generated_at": "2026-11-29T10:26:19",
         "total_assets": 20961.5,
         "position_count": 10,
         "peak_reduce": {
@@ -5816,7 +5816,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-11-29 10:18"
+              "now": "2026-11-29 10:26"
             }
           }
         },
@@ -5930,8 +5930,7 @@
                 "caliber": "成交额3个月观察窗分位",
                 "source": "本地SQL·东方财富妙想"
               }
-            },
-            "cash_channel": false
+            }
           },
           {
             "fund_code": "017491",
@@ -6839,7 +6838,7 @@
                         "status_label": "阻断"
                       },
                       {
-                        "name": "事件驱动/补充加仓复核",
+                        "name": "事件驱动加仓复核",
                         "status": "skipped",
                         "status_label": "未启动"
                       },
@@ -7683,9 +7682,9 @@
                   },
                   {
                     "type": "kv",
-                    "label": "事件驱动/补充加仓复核",
+                    "label": "事件驱动加仓复核",
                     "value": {
-                      "value": "事件驱动提前加仓须同时满足真低估、评分、利好真实；补充加仓按通道且需当次确认。净增评估：未触发。",
+                      "value": "事件驱动提前加仓须同时满足真低估、评分、利好真实。净增评估：未触发。",
                       "format": "text"
                     },
                     "tone": "",
@@ -7856,7 +7855,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:22:44",
+        "as_of": "2026-11-29T10:27:31",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -14060,7 +14059,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:22:44",
+        "as_of": "2026-11-29T10:27:31",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -17982,8 +17981,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-29T10:22:44",
-    "projection_id": "wf_3092814be538fc3c",
+    "generated_at": "2026-11-29T10:27:32",
+    "projection_id": "wf_af0d506a7ca34976",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -18155,9 +18154,9 @@
               "detail": "当前现金池322.16元；无评分达标标的"
             },
             {
-              "name": "事件驱动/补充加仓复核",
+              "name": "事件驱动加仓复核",
               "status": "skipped",
-              "detail": "事件驱动提前加仓须同时满足真低估、评分、利好真实；补充加仓按通道且需当次确认。净增评估：未触发。"
+              "detail": "事件驱动提前加仓须同时满足真低估、评分、利好真实。净增评估：未触发。"
             },
             {
               "name": "生成整数买入指令",
@@ -18527,7 +18526,7 @@
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T10:18:21",
+        "generated_at": "2026-11-29T10:26:19",
         "inputs": [
           {
             "label": "周期预算锁",
@@ -18612,7 +18611,7 @@
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T10:18:21",
+        "generated_at": "2026-11-29T10:26:19",
         "inputs": [
           {
             "label": "可执行计划",
@@ -19412,7 +19411,7 @@
             [
               "现金池加仓（第一百零四条）",
               "< 且评分≥门槛",
-              "仅真低估(<)且评分达门槛时动用；不追高、不设小额加仓"
+              "仅真低估(<)且评分达门槛时动用；不追高、不设小额加仓。"
             ],
             [
               "事件驱动提前加仓（第九十一条）",
@@ -21080,8 +21079,8 @@
             ],
             [
               "②加仓",
-              "评分与低估筛选 → 现金池与买入条件 → 事件驱动/补充加仓复核 → 生成整数买入指令 → 本人执行与回传",
-              "五维评分与分位；现金池余额与单只/赛道/月预算闸门；事件真实性与补充通道确认；指令金额；成交回传"
+              "评分与低估筛选 → 现金池与买入条件 → 事件驱动加仓复核 → 生成整数买入指令 → 本人执行与回传",
+              "五维评分与分位；现金池余额与单只/赛道/月预算闸门；事件真实性与结构上限闸门确认；指令金额；成交回传"
             ],
             [
               "③每日风控与减仓",
@@ -21627,11 +21626,8 @@
     "ui_action_reason_daily_per": "每交易日{amount}元",
     "ui_action_group_addon": "加仓机会",
     "ui_addon_status_ready": "本期加仓",
-    "ui_addon_status_channel": "补充加仓机会",
     "ui_addon_amount": "建议加仓",
-    "ui_addon_amount_channel": "可加仓(需确认)",
-    "ui_addon_reason_score": "五维评分{score}达门槛{threshold}",
-    "ui_addon_reason_channel": "已达结构上限，走补充加仓通道(现金池)，金额需你现场确认"
+    "ui_addon_reason_score": "五维评分{score}达门槛{threshold}"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",

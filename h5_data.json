@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:31:19",
+  "generated_at": "2026-11-29T19:51:29",
   "base_date": "2026-11-27",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -356,19 +356,20 @@
     "band_daily": {
       "band": "band_daily",
       "title": "每日档 · 风控监控",
-      "summary": "当前有 1 项操作",
+      "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T14:31:19",
+        "as_of": "2026-11-29T19:51:28",
         "next_review_date": "2026-11-30",
         "source_param": "P142/P206",
-        "state": "active",
-        "headline": "当前有 1 项操作",
+        "state": "blocked",
+        "headline": "本次不操作：数据不足",
         "data_complete": true,
-        "actions": [
+        "actions": [],
+        "blocked": [
           {
-            "fund_code": "017140",
-            "fund_name": "华宝中证有色金属ETF联接A",
+            "fund_code": "010340",
+            "fund_name": "易方达高质量严选三年持有",
             "action": "减仓",
             "reason": "高点回撤达强制减仓线，按规则评估减仓",
             "planned_execution_date": "2026-11-30",
@@ -378,11 +379,9 @@
             "long_postpone": false,
             "long_postpone_limit": 10,
             "valid_until": "2026-11-30T10:30:00",
-            "amount": 196.0,
-            "archive_label": ""
+            "blocked_reason": "估值数据不完整"
           }
         ],
-        "blocked": [],
         "expired": [],
         "planned_execution_date": "2026-11-30",
         "actual_execution_date": "2026-11-30",
@@ -393,11 +392,11 @@
         "valid_until": "2026-11-30T10:30:00",
         "next_review_at": "2026-11-30T03:30:00",
         "result_visible_until": "2026-11-30T03:30:00",
-        "result_effective_from": "2026-11-29T13:45:26",
+        "result_effective_from": "2026-11-29T19:51:19",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-11-27",
-      "generated_at": "2026-11-29T13:45:26",
+      "generated_at": "2026-11-29T19:51:19",
       "run_kind": "manual_formal",
       "items": [
         {
@@ -431,12 +430,13 @@
         {
           "fund_code": "010340",
           "fund_name": "易方达高质量严选三年持有",
-          "action": "观察",
-          "amount": null,
-          "reason": "高点回撤达审视线，启动专项评估",
+          "action": "减仓",
+          "amount": 594.0,
+          "reason": "高点回撤达强制减仓线，按规则评估减仓",
           "params": {
-            "drawdown": 24.64,
-            "line": 20.0,
+            "drawdown": 38.22,
+            "line": 30.0,
+            "reduce_ratio": 70.0,
             "halt_dca": true,
             "review_window": 2,
             "market_value": 848.77,
@@ -448,13 +448,12 @@
         {
           "fund_code": "017140",
           "fund_name": "华宝中证有色金属ETF联接A",
-          "action": "减仓",
-          "amount": 196.0,
+          "action": "观察",
+          "amount": null,
           "reason": "估值分位排名第3，按对应档位定投",
           "params": {
-            "drawdown": 32.04,
-            "line": 30.0,
-            "reduce_ratio": 70.0,
+            "drawdown": 27.96,
+            "line": 20.0,
             "halt_dca": true,
             "review_window": 2,
             "valuation_pct": 31.65,
@@ -471,7 +470,7 @@
           "amount": null,
           "reason": "高点回撤达审视线，启动专项评估",
           "params": {
-            "drawdown": 24.48,
+            "drawdown": 24.73,
             "line": 20.0,
             "halt_dca": true,
             "review_window": 2,
@@ -500,18 +499,15 @@
         {
           "fund_code": "024328",
           "fund_name": "易方达恒生港股通创新药ETF联接A",
-          "action": "观察",
+          "action": "持有",
           "amount": null,
           "reason": "估值分位排名第2，按对应档位定投",
           "params": {
-            "drawdown": 21.54,
-            "line": 20.0,
-            "halt_dca": true,
-            "review_window": 2,
+            "profit_rate": -12.02,
+            "drawdown": 19.98,
             "valuation_pct": 5.09,
             "market_value": 1888.97,
             "cost": 2146.98,
-            "profit_rate": -12.02,
             "current_amount": 65.0
           }
         },
@@ -523,7 +519,7 @@
           "reason": "未触发需处理的风控条件",
           "params": {
             "profit_rate": -10.54,
-            "drawdown": 13.25,
+            "drawdown": 14.71,
             "market_value": 1166.58,
             "cost": 1304.0,
             "current_amount": 30.0
@@ -537,7 +533,7 @@
           "reason": "未触发需处理的风控条件",
           "params": {
             "profit_rate": -3.81,
-            "drawdown": 0.0,
+            "drawdown": 3.53,
             "valuation_pct": 62.38,
             "market_value": 30.78,
             "cost": 32.0,
@@ -552,7 +548,7 @@
           "reason": "未触发需处理的风控条件",
           "params": {
             "profit_rate": -0.9,
-            "drawdown": 1.92,
+            "drawdown": 1.99,
             "market_value": 12831.18,
             "cost": 12947.71,
             "current_amount": 45.0
@@ -566,7 +562,7 @@
           "reason": "未触发需处理的风控条件",
           "params": {
             "profit_rate": 0.0,
-            "drawdown": 0.0,
+            "drawdown": 2.03,
             "valuation_pct": 77.38,
             "market_value": 0.0,
             "cost": 0.0,
@@ -604,15 +600,15 @@
             "erp_amount": 102,
             "detail": "行业卫星；ERP按当期排名",
             "fund_codes": [
-              "017140",
               "012544",
+              "017140",
               "024328"
             ],
             "reduce": {
-              "amount": 196.0,
-              "display": "196",
-              "compact_display": "196",
-              "tone": "warn"
+              "amount": 0.0,
+              "display": "0",
+              "compact_display": "0",
+              "tone": "muted"
             }
           },
           {
@@ -679,10 +675,10 @@
               "017491"
             ],
             "reduce": {
-              "amount": 0.0,
-              "display": "0",
-              "compact_display": "0",
-              "tone": "muted"
+              "amount": 594.0,
+              "display": "594",
+              "compact_display": "594",
+              "tone": "warn"
             }
           },
           {
@@ -707,9 +703,9 @@
           "erp_amount": 1800,
           "monthly_remaining": 1694,
           "reduce": {
-            "amount": 196.0,
-            "display": "196",
-            "compact_display": "196",
+            "amount": 594.0,
+            "display": "594",
+            "compact_display": "594",
             "tone": "warn"
           },
           "detail": "11只基金；减仓以每日风控判决与实际成交回传为准"
@@ -717,7 +713,7 @@
         "amount_rule": "金额单位为元；减仓未定价时以实际成交回传为准",
         "structure_source": {
           "band": "band_eval",
-          "run_id": "band_eval|2026-11-27|2026-11-29|2026-11-27#R1#live",
+          "run_id": "band_eval|2026-11-27|2026-11-29|2026-11-27#R2#live",
           "base_date": "2026-11-27"
         },
         "rows": [
@@ -762,30 +758,10 @@
             ]
           },
           {
-            "fund_code": "017140",
-            "fund_name": "华宝中证有色金属ETF联接A",
-            "display_name": "03. 华宝中证有色金属ETF联接A",
-            "serial_no": 3,
-            "role": "satellite",
-            "role_label": "卫星",
-            "role_order": 20,
-            "reduce": {
-              "amount": 196.0,
-              "decision": "减仓",
-              "display": "减仓196元",
-              "compact_display": "196",
-              "tone": "warn",
-              "reason": "高点回撤达强制减仓线，按规则评估减仓"
-            },
-            "detail_lines": [
-              "减仓｜高点回撤达强制减仓线，按规则评估减仓"
-            ]
-          },
-          {
             "fund_code": "012544",
             "fund_name": "嘉实中证新能源汽车指数C",
-            "display_name": "04. 嘉实中证新能源汽车指数C",
-            "serial_no": 4,
+            "display_name": "03. 嘉实中证新能源汽车指数C",
+            "serial_no": 3,
             "role": "satellite",
             "role_label": "卫星",
             "role_order": 20,
@@ -802,10 +778,10 @@
             ]
           },
           {
-            "fund_code": "024328",
-            "fund_name": "易方达恒生港股通创新药ETF联接A",
-            "display_name": "05. 易方达恒生港股通创新药ETF联接A",
-            "serial_no": 5,
+            "fund_code": "017140",
+            "fund_name": "华宝中证有色金属ETF联接A",
+            "display_name": "04. 华宝中证有色金属ETF联接A",
+            "serial_no": 4,
             "role": "satellite",
             "role_label": "卫星",
             "role_order": 20,
@@ -819,6 +795,26 @@
             },
             "detail_lines": [
               "观察｜高点回撤达审视线，启动专项评估"
+            ]
+          },
+          {
+            "fund_code": "024328",
+            "fund_name": "易方达恒生港股通创新药ETF联接A",
+            "display_name": "05. 易方达恒生港股通创新药ETF联接A",
+            "serial_no": 5,
+            "role": "satellite",
+            "role_label": "卫星",
+            "role_order": 20,
+            "reduce": {
+              "amount": 0.0,
+              "decision": "持有",
+              "display": "持有·不减仓",
+              "compact_display": "0",
+              "tone": "muted",
+              "reason": "未触发需处理的风控条件"
+            },
+            "detail_lines": [
+              "持有｜未触发需处理的风控条件"
             ]
           },
           {
@@ -890,15 +886,15 @@
             "role_label": "主动权益",
             "role_order": 60,
             "reduce": {
-              "amount": 0.0,
-              "decision": "观察",
-              "display": "观察·不减仓",
-              "compact_display": "0",
-              "tone": "muted",
-              "reason": "高点回撤达审视线，启动专项评估"
+              "amount": 594.0,
+              "decision": "减仓",
+              "display": "减仓594元",
+              "compact_display": "594",
+              "tone": "warn",
+              "reason": "高点回撤达强制减仓线，按规则评估减仓"
             },
             "detail_lines": [
-              "观察｜高点回撤达审视线，启动专项评估"
+              "减仓｜高点回撤达强制减仓线，按规则评估减仓"
             ]
           },
           {
@@ -944,24 +940,23 @@
         ],
         "candidate_actions": []
       },
-      "attention_items": [
-        {
-          "fund_code": "017140",
-          "fund_name": "华宝中证有色金属ETF联接A",
-          "action": "减仓",
-          "reason": "高点回撤达强制减仓线，按规则评估减仓",
-          "planned_execution_date": "2026-11-30",
-          "actual_execution_date": "2026-11-30",
-          "is_postponed": false,
-          "postpone_days": 0,
-          "long_postpone": false,
-          "long_postpone_limit": 10,
-          "valid_until": "2026-11-30T10:30:00",
-          "amount": 196.0,
-          "archive_label": ""
-        }
-      ],
+      "attention_items": [],
       "normal_items": [
+        {
+          "fund_code": "024328",
+          "fund_name": "易方达恒生港股通创新药ETF联接A",
+          "action": "持有",
+          "amount": null,
+          "reason": "估值分位排名第2，按对应档位定投",
+          "params": {
+            "profit_rate": -12.02,
+            "drawdown": 19.98,
+            "valuation_pct": 5.09,
+            "market_value": 1888.97,
+            "cost": 2146.98,
+            "current_amount": 65.0
+          }
+        },
         {
           "fund_code": "010267",
           "fund_name": "兴全安泰积极养老目标五年FOF A",
@@ -970,7 +965,7 @@
           "reason": "未触发需处理的风控条件",
           "params": {
             "profit_rate": -10.54,
-            "drawdown": 13.25,
+            "drawdown": 14.71,
             "market_value": 1166.58,
             "cost": 1304.0,
             "current_amount": 30.0
@@ -984,7 +979,7 @@
           "reason": "未触发需处理的风控条件",
           "params": {
             "profit_rate": -3.81,
-            "drawdown": 0.0,
+            "drawdown": 3.53,
             "valuation_pct": 62.38,
             "market_value": 30.78,
             "cost": 32.0,
@@ -999,7 +994,7 @@
           "reason": "未触发需处理的风控条件",
           "params": {
             "profit_rate": -0.9,
-            "drawdown": 1.92,
+            "drawdown": 1.99,
             "market_value": 12831.18,
             "cost": 12947.71,
             "current_amount": 45.0
@@ -1013,7 +1008,7 @@
           "reason": "未触发需处理的风控条件",
           "params": {
             "profit_rate": 0.0,
-            "drawdown": 0.0,
+            "drawdown": 2.03,
             "valuation_pct": 77.38,
             "market_value": 0.0,
             "cost": 0.0,
@@ -1117,37 +1112,37 @@
           "rank": null
         },
         {
-          "fund_code": "017140",
+          "fund_code": "010340",
           "action": "减仓",
-          "amount": 196.0,
+          "amount": 594.0,
           "reason": "高点回撤达强制减仓线，按规则评估减仓",
           "params": {
-            "drawdown": 32.04,
+            "drawdown": 38.22,
             "line": 30.0,
             "reduce_ratio": 70.0,
             "halt_dca": true,
             "review_window": 2
           },
           "run_mode": "live",
-          "fund_name": "华宝中证有色金属ETF联接A",
-          "rank": 3
+          "fund_name": "易方达高质量严选三年持有",
+          "rank": null
         }
       ],
       "allocation": {
         "amounts": {
           "权益": 5819.799999999999,
-          "养老FOF": 1166.58,
-          "债券": 12831.18,
+          "现金": 322.16,
           "黄金": 1143.94,
-          "现金": 322.16
+          "养老FOF": 1166.58,
+          "债券": 12831.18
         },
         "total": 21283.66,
         "weights": {
           "权益": 27.34,
-          "养老FOF": 5.48,
-          "债券": 60.29,
+          "现金": 1.51,
           "黄金": 5.37,
-          "现金": 1.51
+          "养老FOF": 5.48,
+          "债券": 60.29
         }
       },
       "asset_allocation": {
@@ -1606,7 +1601,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-11-29T13:45:26",
+        "generated_at": "2026-11-29T19:51:19",
         "total_assets": 20961.5,
         "position_count": 10,
         "peak_reduce": {
@@ -1615,25 +1610,25 @@
             {
               "code": "024328",
               "name": "易方达恒生港股通创新药ETF联接A",
-              "drawdown_pct": 21.54,
-              "line_pct": 20.0,
-              "action": "观察",
-              "reason": "高点回撤达审视线，启动专项评估",
+              "drawdown_pct": 19.98,
+              "line_pct": null,
+              "action": "持有",
+              "reason": "未触发需处理的风控条件",
               "source": "rules_impl"
             },
             {
               "code": "010340",
               "name": "易方达高质量严选三年持有",
-              "drawdown_pct": 24.64,
-              "line_pct": 20.0,
-              "action": "观察",
-              "reason": "高点回撤达审视线，启动专项评估",
+              "drawdown_pct": 38.22,
+              "line_pct": 30.0,
+              "action": "减仓",
+              "reason": "高点回撤达强制减仓线，按规则评估减仓",
               "source": "rules_impl"
             },
             {
               "code": "010267",
               "name": "兴全安泰积极养老目标五年FOF A",
-              "drawdown_pct": 13.25,
+              "drawdown_pct": 14.71,
               "line_pct": null,
               "action": "持有",
               "reason": "未触发需处理的风控条件",
@@ -1642,16 +1637,16 @@
             {
               "code": "017140",
               "name": "华宝中证有色金属ETF联接A",
-              "drawdown_pct": 32.04,
-              "line_pct": 30.0,
-              "action": "减仓",
-              "reason": "高点回撤达强制减仓线，按规则评估减仓",
+              "drawdown_pct": 27.96,
+              "line_pct": 20.0,
+              "action": "观察",
+              "reason": "高点回撤达审视线，启动专项评估",
               "source": "rules_impl"
             },
             {
               "code": "004253",
               "name": "国泰黄金ETF联接C",
-              "drawdown_pct": 24.48,
+              "drawdown_pct": 24.73,
               "line_pct": 20.0,
               "action": "观察",
               "reason": "高点回撤达审视线，启动专项评估",
@@ -1660,7 +1655,7 @@
             {
               "code": "009290",
               "name": "富国添享一年持有债券A",
-              "drawdown_pct": 1.92,
+              "drawdown_pct": 1.99,
               "line_pct": null,
               "action": "持有",
               "reason": "未触发需处理的风控条件",
@@ -1669,7 +1664,7 @@
             {
               "code": "000051",
               "name": "华夏沪深300ETF联接A",
-              "drawdown_pct": 0.0,
+              "drawdown_pct": 2.03,
               "line_pct": null,
               "action": "持有",
               "reason": "未触发需处理的风控条件",
@@ -1678,7 +1673,7 @@
             {
               "code": "160119",
               "name": "南方中证500ETF联接(LOF)A",
-              "drawdown_pct": 0.0,
+              "drawdown_pct": 3.53,
               "line_pct": null,
               "action": "持有",
               "reason": "未触发需处理的风控条件",
@@ -1754,7 +1749,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-11-29 13:45"
+              "now": "2026-11-29 19:51"
             }
           }
         },
@@ -2278,30 +2273,32 @@
               "accuracy": null
             }
           },
-          "pending_count": 5,
+          "pending_count": 6,
           "next_settle_date": "2027-05-20",
-          "signal_count": 5,
+          "signal_count": 6,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；5条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；6条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "backtest": {
-          "signal_count": 5,
+          "signal_count": 6,
           "outcome_count": 0,
-          "pending_count": 5,
+          "pending_count": 6,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有5条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_band_action_v1",
-          "complete": true,
-          "headline": "2026-11-30执行1只，合计196元",
-          "note": "暂停项不补买、不替代扣款；逐只金额见下方执行明细。",
+          "complete": false,
+          "headline": "本期不执行任何操作，1项因条件阻断",
+          "note": "",
           "pending_title": "当前限制与阻断项",
-          "pending_items": []
+          "pending_items": [
+            "估值数据不完整"
+          ]
         }
       },
       "market_env": {
@@ -2318,20 +2315,14 @@
         "template": "沪深300 PE 5年分位 {pct} {cmp} 阈值 {th}% → 四资产ERP {label}态（权益/债券调整，黄金与现金保持战略锚）",
         "template_basis": "四资产ERP {label}态：权益目标与债券派生均扣除黄金目标和现金目标；完整配置见季度档"
       },
-      "next_review": [
-        {
-          "fund_name": "华宝中证有色金属ETF联接A",
-          "action": "减仓",
-          "reason": "高点回撤达强制减仓线，按规则评估减仓"
-        }
-      ],
-      "source_file": "band_daily|2026-11-27|2026-11-27|2026-11-27#R2#live",
+      "next_review": [],
+      "source_file": "band_daily|2026-11-27|2026-11-29|2026-11-27#R2#live",
       "display": {
         "header": {
           "title": "每日档 · 风控监控",
           "base_date": "2026-11-27",
-          "state_label": "可执行",
-          "state_kind": "muted",
+          "state_label": "数据不足",
+          "state_kind": "warn",
           "run_notice": "",
           "legend": "",
           "time_rows": []
@@ -2344,13 +2335,15 @@
             "children": [
               {
                 "type": "text",
-                "text": "2026-11-30执行1只，合计196元",
+                "text": "本期不执行任何操作，1项因条件阻断",
                 "style": "decision-main"
               },
               {
-                "type": "text",
-                "text": "暂停项不补买、不替代扣款；逐只金额见下方执行明细。",
-                "style": "decision-note"
+                "type": "pending",
+                "title": "当前限制与阻断项",
+                "items": [
+                  "估值数据不完整"
+                ]
               }
             ]
           },
@@ -2365,10 +2358,10 @@
                   {
                     "id": "reduce",
                     "title": "每日风控与减仓流程",
-                    "tab_state": "待执行",
-                    "state_label": "待执行",
-                    "tone": "info",
-                    "progress": "4/5 步已完成",
+                    "tab_state": "本轮已结束",
+                    "state_label": "本轮已结束",
+                    "tone": "muted",
+                    "progress": "4/5 步已完成 · 1 步无需执行",
                     "steps": [
                       {
                         "name": "每日风控扫描",
@@ -2392,15 +2385,11 @@
                       },
                       {
                         "name": "本人执行与到账回传",
-                        "status": "current",
-                        "status_label": "当前"
+                        "status": "not_applicable",
+                        "status_label": "无需执行"
                       }
                     ],
-                    "current_detail": {
-                      "label": "当前步骤",
-                      "text": "有有效卖出指令才执行；到账后回传。",
-                      "kind": "current"
-                    },
+                    "current_detail": null,
                     "time_rows": [
                       {
                         "type": "flow_time",
@@ -2610,23 +2599,8 @@
                     "detail": "行业卫星；ERP按当期排名",
                     "rows": [
                       {
-                        "fund_code": "017140",
-                        "fund_name": "03. 华宝中证有色金属ETF联接A",
-                        "role_label": "卫星",
-                        "holding_amount": 280.23,
-                        "reduce": {
-                          "amount": 196.0,
-                          "decision": "减仓",
-                          "display": "减仓196元",
-                          "compact_display": "196",
-                          "tone": "warn",
-                          "reason": "高点回撤达强制减仓线，按规则评估减仓"
-                        },
-                        "detail": "减仓｜高点回撤达强制减仓线，按规则评估减仓"
-                      },
-                      {
                         "fund_code": "012544",
-                        "fund_name": "04. 嘉实中证新能源汽车指数C",
+                        "fund_name": "03. 嘉实中证新能源汽车指数C",
                         "role_label": "卫星",
                         "holding_amount": 1281.71,
                         "reduce": {
@@ -2640,10 +2614,10 @@
                         "detail": "观察｜规模风险：规模预警⚠️"
                       },
                       {
-                        "fund_code": "024328",
-                        "fund_name": "05. 易方达恒生港股通创新药ETF联接A",
+                        "fund_code": "017140",
+                        "fund_name": "04. 华宝中证有色金属ETF联接A",
                         "role_label": "卫星",
-                        "holding_amount": 1888.97,
+                        "holding_amount": 280.23,
                         "reduce": {
                           "amount": 0.0,
                           "decision": "观察",
@@ -2653,6 +2627,21 @@
                           "reason": "高点回撤达审视线，启动专项评估"
                         },
                         "detail": "观察｜高点回撤达审视线，启动专项评估"
+                      },
+                      {
+                        "fund_code": "024328",
+                        "fund_name": "05. 易方达恒生港股通创新药ETF联接A",
+                        "role_label": "卫星",
+                        "holding_amount": 1888.97,
+                        "reduce": {
+                          "amount": 0.0,
+                          "decision": "持有",
+                          "display": "持有·不减仓",
+                          "compact_display": "0",
+                          "tone": "muted",
+                          "reason": "未触发需处理的风控条件"
+                        },
+                        "detail": "持有｜未触发需处理的风控条件"
                       }
                     ]
                   },
@@ -2745,14 +2734,14 @@
                         "role_label": "主动权益",
                         "holding_amount": 848.77,
                         "reduce": {
-                          "amount": 0.0,
-                          "decision": "观察",
-                          "display": "观察·不减仓",
-                          "compact_display": "0",
-                          "tone": "muted",
-                          "reason": "高点回撤达审视线，启动专项评估"
+                          "amount": 594.0,
+                          "decision": "减仓",
+                          "display": "减仓594元",
+                          "compact_display": "594",
+                          "tone": "warn",
+                          "reason": "高点回撤达强制减仓线，按规则评估减仓"
                         },
-                        "detail": "观察｜高点回撤达审视线，启动专项评估"
+                        "detail": "减仓｜高点回撤达强制减仓线，按规则评估减仓"
                       },
                       {
                         "fund_code": "010363",
@@ -2793,9 +2782,9 @@
                   "erp_amount": 20961.5,
                   "monthly_remaining": 1694,
                   "reduce": {
-                    "amount": 196.0,
-                    "display": "196",
-                    "compact_display": "196",
+                    "amount": 594.0,
+                    "display": "594",
+                    "compact_display": "594",
                     "tone": "warn"
                   },
                   "detail": "11只基金；减仓以每日风控判决与实际成交回传为准",
@@ -3640,7 +3629,7 @@
                     "type": "kv",
                     "label": "生成卖出指令",
                     "value": {
-                      "value": "指令金额196元。",
+                      "value": "已形成“不卖出”结论，不生成卖出金额，也不记成交。",
                       "format": "text"
                     },
                     "tone": "",
@@ -3650,44 +3639,11 @@
                     "type": "kv",
                     "label": "本人执行与到账回传",
                     "value": {
-                      "value": "有有效卖出指令才执行；到账后回传。",
+                      "value": "本轮无卖出指令，无需本人执行或回传。",
                       "format": "text"
                     },
                     "tone": "",
                     "note": ""
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "card",
-            "title": "再评估时点",
-            "kind": "",
-            "children": [
-              {
-                "type": "fund_rows",
-                "rows": [
-                  {
-                    "name": "华宝中证有色金属ETF联接A",
-                    "code": "",
-                    "badges": [
-                      {
-                        "text": "减仓",
-                        "kind": "muted"
-                      }
-                    ],
-                    "lines": [
-                      [
-                        {
-                          "value": "高点回撤达强制减仓线，按规则评估减仓",
-                          "format": "text"
-                        }
-                      ]
-                    ],
-                    "detail": "",
-                    "detail_style": "lead",
-                    "amount": null
                   }
                 ]
               }
@@ -3719,15 +3675,15 @@
                           "format": "text"
                         },
                         {
-                          "value": 21.54,
+                          "value": 19.98,
                           "format": "pct"
                         },
                         {
-                          "value": "观察",
+                          "value": "持有",
                           "format": "text"
                         },
                         {
-                          "value": "高点回撤达审视线，启动专项评估",
+                          "value": "未触发需处理的风控条件",
                           "format": "text"
                         }
                       ],
@@ -3737,15 +3693,15 @@
                           "format": "text"
                         },
                         {
-                          "value": 24.64,
+                          "value": 38.22,
                           "format": "pct"
                         },
                         {
-                          "value": "观察",
+                          "value": "减仓",
                           "format": "text"
                         },
                         {
-                          "value": "高点回撤达审视线，启动专项评估",
+                          "value": "高点回撤达强制减仓线，按规则评估减仓",
                           "format": "text"
                         }
                       ],
@@ -3755,7 +3711,7 @@
                           "format": "text"
                         },
                         {
-                          "value": 13.25,
+                          "value": 14.71,
                           "format": "pct"
                         },
                         {
@@ -3773,15 +3729,15 @@
                           "format": "text"
                         },
                         {
-                          "value": 32.04,
+                          "value": 27.96,
                           "format": "pct"
                         },
                         {
-                          "value": "减仓",
+                          "value": "观察",
                           "format": "text"
                         },
                         {
-                          "value": "高点回撤达强制减仓线，按规则评估减仓",
+                          "value": "高点回撤达审视线，启动专项评估",
                           "format": "text"
                         }
                       ],
@@ -3791,7 +3747,7 @@
                           "format": "text"
                         },
                         {
-                          "value": 24.48,
+                          "value": 24.73,
                           "format": "pct"
                         },
                         {
@@ -3809,7 +3765,7 @@
                           "format": "text"
                         },
                         {
-                          "value": 1.92,
+                          "value": 1.99,
                           "format": "pct"
                         },
                         {
@@ -3827,7 +3783,7 @@
                           "format": "text"
                         },
                         {
-                          "value": 0.0,
+                          "value": 2.03,
                           "format": "pct"
                         },
                         {
@@ -3845,7 +3801,7 @@
                           "format": "text"
                         },
                         {
-                          "value": 0.0,
+                          "value": 3.53,
                           "format": "pct"
                         },
                         {
@@ -3915,7 +3871,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T14:31:19",
+        "as_of": "2026-11-29T19:51:28",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -7166,22 +7122,22 @@
               "accuracy": null
             }
           },
-          "pending_count": 5,
+          "pending_count": 6,
           "next_settle_date": "2027-05-20",
-          "signal_count": 5,
+          "signal_count": 6,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；5条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；6条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "backtest": {
-          "signal_count": 5,
+          "signal_count": 6,
           "outcome_count": 0,
-          "pending_count": 5,
+          "pending_count": 6,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有5条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_band_action_v1",
@@ -8330,7 +8286,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T14:31:19",
+        "as_of": "2026-11-29T19:51:28",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -11345,22 +11301,22 @@
               "accuracy": null
             }
           },
-          "pending_count": 5,
+          "pending_count": 6,
           "next_settle_date": "2027-05-20",
-          "signal_count": 5,
+          "signal_count": 6,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；5条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；6条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "backtest": {
-          "signal_count": 5,
+          "signal_count": 6,
           "outcome_count": 0,
-          "pending_count": 5,
+          "pending_count": 6,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有5条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_band_action_v1",
@@ -13033,7 +12989,7 @@
                         "type": "kv",
                         "label": "结算安排",
                         "value": {
-                          "value": "本档只汇总，不执行结算；5条待观察，最早2027-05-20到期；周日执行到期结算",
+                          "value": "本档只汇总，不执行结算；6条待观察，最早2027-05-20到期；周日执行到期结算",
                           "format": "text"
                         },
                         "tone": "",
@@ -14039,7 +13995,7 @@
                       {
                         "type": "parameter_node",
                         "title": "每日｜独立风控",
-                        "state_label": "可执行",
+                        "state_label": "已阻断",
                         "children": [
                           {
                             "type": "text",
@@ -14183,7 +14139,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "可执行",
+                                  "value": "已阻断",
                                   "format": "text"
                                 },
                                 {
@@ -14430,7 +14386,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "可执行",
+                              "value": "已阻断",
                               "format": "text"
                             },
                             {
@@ -14627,7 +14583,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T14:31:19",
+        "as_of": "2026-11-29T19:51:28",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -16311,15 +16267,15 @@
           "status": "已完成规模复核"
         },
         "backtest": {
-          "signal_count": 5,
+          "signal_count": 6,
           "outcome_count": 0,
-          "pending_count": 5,
+          "pending_count": 6,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有5条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_quarter_action_v1",
@@ -16348,7 +16304,7 @@
           "note": "财通景气甄选一年持有C、信澳匠心臻选两年持有已完成评估，下次复核2026-12-20；持有期到期日另按台账锁定日期",
           "pending_title": "系统继续补证（无需你操作）",
           "pending_items": [
-            "系统继续积累5个前向信号的后续收益，样本不足不计算胜率"
+            "系统继续积累6个前向信号的后续收益，样本不足不计算胜率"
           ]
         },
         "rebalance": {
@@ -16930,22 +16886,22 @@
               "accuracy": null
             }
           },
-          "pending_count": 5,
+          "pending_count": 6,
           "next_settle_date": "2027-05-20",
-          "signal_count": 5,
+          "signal_count": 6,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；5条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；6条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "quarter_guide": {
           "engine_contract": "h5_quarter_guide_v1",
           "action": {
             "display_headline": "本季度维持现有配置，你无需操作",
-            "display_note": "5个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
+            "display_note": "6个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
             "details_title": "查看季度行动判断依据",
             "items": [
               {
                 "label": "本季度结论",
-                "text": "受限结论：维持现有配置，不机械置换存量；缺项继续补证；配置方向已确定，但退出证据或前向样本未齐，因此不称为完整复核；受限原因：前向验证5条待结算（最早2027-05-20）"
+                "text": "受限结论：维持现有配置，不机械置换存量；缺项继续补证；配置方向已确定，但退出证据或前向样本未齐，因此不称为完整复核；受限原因：前向验证6条待结算（最早2027-05-20）"
               },
               {
                 "label": "为什么这样判断",
@@ -17126,7 +17082,7 @@
           },
           "review": {
             "title": "规模数据与前向信号：证据积累到哪",
-            "summary": "基金规模复核已完成，没有待补规模数据；已有5条信号，0条已结算；当前5条等待到期",
+            "summary": "基金规模复核已完成，没有待补规模数据；已有6条信号，0条已结算；当前6条等待到期",
             "points": [
               "胜率 = 正确信号数 ÷ 已结算信号总数；当前分母为0，因此不计算胜率，也不据此修改规则",
               "有结果样本达到30个后，才评估信号是否需要修订；最早下次结算2027-05-20"
@@ -17174,7 +17130,7 @@
               },
               {
                 "type": "text",
-                "text": "5个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
+                "text": "6个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
                 "style": "decision-note"
               }
             ]
@@ -18221,7 +18177,7 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "基金规模复核已完成，没有待补规模数据；已有5条信号，0条已结算；当前5条等待到期",
+                        "text": "基金规模复核已完成，没有待补规模数据；已有6条信号，0条已结算；当前6条等待到期",
                         "style": "lead"
                       },
                       {
@@ -18254,7 +18210,7 @@
                             "value": {
                               "value": [
                                 {
-                                  "value": 5,
+                                  "value": 6,
                                   "format": "text"
                                 },
                                 {
@@ -18273,7 +18229,7 @@
                           },
                           {
                             "type": "text",
-                            "text": "已有5条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
+                            "text": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
                             "style": "muted"
                           }
                         ]
@@ -18314,7 +18270,7 @@
                     "type": "kv",
                     "label": "季度回测/前向结算",
                     "value": {
-                      "value": "已有5条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算；胜率 = 正确信号数 ÷ 已结算信号总数；当前分母为0，因此不计算胜率，也不据此修改规则",
+                      "value": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算；胜率 = 正确信号数 ÷ 已结算信号总数；当前分母为0，因此不计算胜率，也不据此修改规则",
                       "format": "text"
                     },
                     "tone": "",
@@ -18549,8 +18505,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-29T14:31:19",
-    "projection_id": "wf_3a17fb9eb252ac9f",
+    "generated_at": "2026-11-29T19:51:29",
+    "projection_id": "wf_8f54b5e6fee7007c",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -18561,6 +18517,7 @@
       "next_action": "2026-11-30按410元计划执行，完成后回传实际扣款。",
       "missing": [
         "本轮无加仓指令",
+        "本轮无减仓指令",
         "本轮无再平衡指令"
       ],
       "steps": [
@@ -18595,14 +18552,14 @@
           "id": "reduce",
           "title": "③ 每日风控与减仓流程",
           "lines": [
-            "待执行｜196元",
+            "本轮已结束｜无需卖出",
             "每日风控 → 四条件/专项评估 → 卖出指令 → 到账回传",
-            "当前：本人执行与到账回传"
+            "本轮已结束"
           ],
           "status": "waiting",
-          "status_label": "待执行｜196元",
+          "status_label": "本轮已结束｜无需卖出",
           "out_label": "下一步",
-          "reason": "按有效卖出指令执行196元并回传到账。"
+          "reason": "继续每日监控；止损观察不等于立即赎回。"
         },
         {
           "id": "rebalance",
@@ -18750,10 +18707,10 @@
         {
           "id": "reduce",
           "title": "③ 每日风控与减仓流程",
-          "state": "待执行｜196元",
+          "state": "本轮已结束｜无需卖出",
           "cadence": "每日风控 → 四条件/专项评估 → 卖出指令 → 到账回传",
-          "current": 5,
-          "next": "按有效卖出指令执行196元并回传到账。",
+          "current": null,
+          "next": "继续每日监控；止损观察不等于立即赎回。",
           "steps": [
             {
               "name": "每日风控扫描",
@@ -18773,19 +18730,19 @@
             {
               "name": "生成卖出指令",
               "status": "done",
-              "detail": "指令金额196元。"
+              "detail": "已形成“不卖出”结论，不生成卖出金额，也不记成交。"
             },
             {
               "name": "本人执行与到账回传",
-              "status": "current",
-              "detail": "有有效卖出指令才执行；到账后回传。"
+              "status": "not_applicable",
+              "detail": "本轮无卖出指令，无需本人执行或回传。"
             }
           ],
           "lines": [
             "等待正式评估",
             "①估值未满足 | ②连续下跌未满足 | ③资金流出未满足 | ④行业见顶满足 → 未形成减仓闭环(①②③自动满足+④AI核查确认缺一不可),不输出减仓指令"
           ],
-          "not_applicable_count": 0,
+          "not_applicable_count": 1,
           "skipped_count": 0,
           "owner_band": "band_daily",
           "related_bands": [
@@ -18950,7 +18907,7 @@
             "note": "财通景气甄选一年持有C、信澳匠心臻选两年持有已完成评估，下次复核2026-12-20；持有期到期日另按台账锁定日期",
             "pending_title": "系统继续补证（无需你操作）",
             "pending_items": [
-              "系统继续积累5个前向信号的后续收益，样本不足不计算胜率"
+              "系统继续积累6个前向信号的后续收益，样本不足不计算胜率"
             ]
           },
           "steps": [
@@ -18972,7 +18929,7 @@
             {
               "name": "季度回测/前向结算",
               "status": "done",
-              "detail": "已有5条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算"
+              "detail": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算"
             },
             {
               "name": "复核证据并形成结论",
@@ -18987,7 +18944,7 @@
           ],
           "lines": [
             "已完成规模复核",
-            "已有5条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
+            "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
             "退出复核基金2只：财通景气甄选一年持有C、信澳匠心臻选两年持有"
           ],
           "not_applicable_count": 0,
@@ -19139,11 +19096,11 @@
         "title": "每日｜独立风控",
         "trigger": "工作日；高层档日合并",
         "state": "blocked",
-        "state_label": "可执行",
+        "state_label": "已阻断",
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-11-27",
-        "review_date": "2026-11-27",
-        "generated_at": "2026-11-29T13:45:26",
+        "review_date": "2026-11-29",
+        "generated_at": "2026-11-29T19:51:19",
         "inputs": [
           {
             "label": "风控数据基准",
@@ -19187,7 +19144,7 @@
           },
           {
             "label": "风控放行状态",
-            "value": "可执行",
+            "value": "已阻断",
             "source": "每日控制链"
           }
         ],
@@ -19281,7 +19238,7 @@
         "target": "execution",
         "label": "风控控制信号",
         "status": "control",
-        "actual": "可执行",
+        "actual": "已阻断",
         "guidance": "风控优先于实际动作。",
         "status_label": "独立控制"
       },
@@ -22237,35 +22194,6 @@
     },
     "groups": [
       {
-        "key": "risk",
-        "title": "需处理预警",
-        "cards": [
-          {
-            "id": "risk-017140",
-            "title": "华宝中证有色金属ETF联接A",
-            "subtitle": "017140",
-            "status": {
-              "text": "减仓",
-              "kind": "warn"
-            },
-            "amount": {
-              "value": 173.32,
-              "format": "number"
-            },
-            "amount_label": "建议减仓份额(份)",
-            "reasons": [
-              "高点回撤达强制减仓线，按规则评估减仓",
-              "仅展示风险复核结论，不自动生成交易",
-              "约合金额196.0元（以执行日净值为准）"
-            ],
-            "detail": "",
-            "tone": "warn",
-            "meta": [],
-            "collapsible": true
-          }
-        ]
-      },
-      {
         "key": "invest",
         "title": "本期定投",
         "cards": [
@@ -22849,47 +22777,6 @@
         "collapsible": true
       },
       {
-        "id": "fund-017140",
-        "title": "华宝中证有色金属ETF联接A",
-        "subtitle": "017140 · 卫星",
-        "status": {
-          "text": "减仓",
-          "kind": "warn"
-        },
-        "amount": {
-          "value": 280.23,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "高点回撤达强制减仓线，按规则评估减仓",
-          "仅展示风险复核结论，不自动生成交易",
-          "约合金额196.0元（以执行日净值为准）",
-          "五维合计43分（估值30/趋势0/资金0/基本面9/情绪4），未达到加仓门槛，本笔不操作"
-        ],
-        "detail": "高点回撤达强制减仓线，按规则评估减仓",
-        "tone": "warn",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -58.77,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -17.34,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true
-      },
-      {
         "id": "fund-160119",
         "title": "南方中证500ETF联接(LOF)A",
         "subtitle": "160119 · 核心",
@@ -23164,6 +23051,44 @@
           }
         ],
         "collapsible": true
+      },
+      {
+        "id": "fund-017140",
+        "title": "华宝中证有色金属ETF联接A",
+        "subtitle": "017140 · 卫星",
+        "status": {
+          "text": "持有",
+          "kind": "muted"
+        },
+        "amount": {
+          "value": 280.23,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "五维合计43分（估值30/趋势0/资金0/基本面9/情绪4），未达到加仓门槛，本笔不操作"
+        ],
+        "detail": "正常定投",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -58.77,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -17.34,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true
       }
     ],
     "groups": [
@@ -23301,8 +23226,8 @@
             "title": "华宝中证有色金属ETF联接A",
             "subtitle": "017140 · 卫星",
             "status": {
-              "text": "减仓",
-              "kind": "warn"
+              "text": "持有",
+              "kind": "muted"
             },
             "amount": {
               "value": 280.23,
@@ -23310,13 +23235,10 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "高点回撤达强制减仓线，按规则评估减仓",
-              "仅展示风险复核结论，不自动生成交易",
-              "约合金额196.0元（以执行日净值为准）",
               "五维合计43分（估值30/趋势0/资金0/基本面9/情绪4），未达到加仓门槛，本笔不操作"
             ],
-            "detail": "高点回撤达强制减仓线，按规则评估减仓",
-            "tone": "warn",
+            "detail": "正常定投",
+            "tone": "muted",
             "meta": [
               {
                 "label": "持仓收益",

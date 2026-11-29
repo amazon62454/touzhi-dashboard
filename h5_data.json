@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:59:30",
+  "generated_at": "2026-11-29T10:04:47",
   "base_date": "2026-11-27",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -359,7 +359,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:59:30",
+        "as_of": "2026-11-29T10:04:47",
         "next_review_date": "2026-11-30",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3435,7 +3435,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:59:30",
+        "as_of": "2026-11-29T10:04:47",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -7856,7 +7856,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:59:30",
+        "as_of": "2026-11-29T10:04:47",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -14060,7 +14060,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:59:30",
+        "as_of": "2026-11-29T10:04:47",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -17982,7 +17982,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-29T09:59:30",
+    "generated_at": "2026-11-29T10:04:47",
     "projection_id": "wf_0c28bb7034fd9ff3",
     "visual": {
       "title": "操作流程总览",
@@ -21646,7 +21646,14 @@
     "ui_action_reason_daily_total": "下周{days}个交易日共{total}元",
     "ui_action_group_invest_weekly": "本周定投",
     "ui_action_amount_invest_weekly": "本周定投金额",
-    "ui_action_reason_daily_per": "每交易日{amount}元"
+    "ui_action_reason_daily_per": "每交易日{amount}元",
+    "ui_action_group_addon": "加仓机会",
+    "ui_addon_status_ready": "本期加仓",
+    "ui_addon_status_channel": "补充加仓机会",
+    "ui_addon_amount": "建议加仓",
+    "ui_addon_amount_channel": "可加仓(需确认)",
+    "ui_addon_reason_score": "五维评分{score}达门槛{threshold}",
+    "ui_addon_reason_channel": "已达结构上限，走补充加仓通道(现金池)，金额需你现场确认"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -21782,6 +21789,34 @@
               "FOF固定周投，从权益预算独立承担",
               "组合角色：养老FOF",
               "计划扣款日：2026-11-30"
+            ],
+            "detail": "",
+            "tone": "info",
+            "meta": [],
+            "collapsible": true
+          }
+        ]
+      },
+      {
+        "key": "addon",
+        "title": "加仓机会",
+        "cards": [
+          {
+            "id": "addon-024328",
+            "title": "易方达恒生港股通创新药ETF联接A",
+            "subtitle": "024328",
+            "status": {
+              "text": "补充加仓机会",
+              "kind": "info"
+            },
+            "amount": {
+              "value": 100.0,
+              "format": "money"
+            },
+            "amount_label": "可加仓(需确认)",
+            "reasons": [
+              "五维评分70.5达门槛70.0",
+              "已达结构上限，走补充加仓通道(现金池)，金额需你现场确认"
             ],
             "detail": "",
             "tone": "info",
@@ -22230,6 +22265,46 @@
         "collapsible": true
       },
       {
+        "id": "fund-024328",
+        "title": "易方达恒生港股通创新药ETF联接A",
+        "subtitle": "024328 · 卫星",
+        "status": {
+          "text": "补充加仓机会",
+          "kind": "info"
+        },
+        "amount": {
+          "value": 1888.97,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "五维评分70.5达门槛70.0",
+          "已达结构上限，走补充加仓通道(现金池)，金额需你现场确认",
+          "五维合计75.5分（估值50/趋势0/资金12.5/基本面9/情绪4），评分与数据闸门通过，再核现金池和频率闸门"
+        ],
+        "detail": "五维评分70.5达门槛70.0",
+        "tone": "info",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -258.01,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -12.02,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true
+      },
+      {
         "id": "fund-010267",
         "title": "兴全安泰积极养老目标五年FOF A",
         "subtitle": "010267 · 养老FOF",
@@ -22350,44 +22425,6 @@
             "label": "持仓收益率",
             "value": {
               "value": -3.81,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true
-      },
-      {
-        "id": "fund-024328",
-        "title": "易方达恒生港股通创新药ETF联接A",
-        "subtitle": "024328 · 卫星",
-        "status": {
-          "text": "持有",
-          "kind": "muted"
-        },
-        "amount": {
-          "value": 1888.97,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "五维合计75.5分（估值50/趋势0/资金12.5/基本面9/情绪4），评分与数据闸门通过，再核现金池和频率闸门"
-        ],
-        "detail": "正常定投",
-        "tone": "muted",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -258.01,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -12.02,
               "format": "pct"
             },
             "tone": "neg"
@@ -22650,8 +22687,8 @@
             "title": "易方达恒生港股通创新药ETF联接A",
             "subtitle": "024328 · 卫星",
             "status": {
-              "text": "持有",
-              "kind": "muted"
+              "text": "补充加仓机会",
+              "kind": "info"
             },
             "amount": {
               "value": 1888.97,
@@ -22659,10 +22696,12 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
+              "五维评分70.5达门槛70.0",
+              "已达结构上限，走补充加仓通道(现金池)，金额需你现场确认",
               "五维合计75.5分（估值50/趋势0/资金12.5/基本面9/情绪4），评分与数据闸门通过，再核现金池和频率闸门"
             ],
-            "detail": "正常定投",
-            "tone": "muted",
+            "detail": "五维评分70.5达门槛70.0",
+            "tone": "info",
             "meta": [
               {
                 "label": "持仓收益",

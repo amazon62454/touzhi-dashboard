@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:49:01",
+  "generated_at": "2026-11-29T09:59:30",
   "base_date": "2026-11-27",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -359,7 +359,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:49:01",
+        "as_of": "2026-11-29T09:59:30",
         "next_review_date": "2026-11-30",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3435,7 +3435,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:49:01",
+        "as_of": "2026-11-29T09:59:30",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -3484,10 +3484,10 @@
             "fund_code": "009290",
             "fund_name": "富国添享一年持有债券A",
             "action": "定投",
-            "reason": "债券低于目标且仍有剩余预算，按日分批",
+            "reason": "债券低于目标且仍有剩余预算，按周定投",
             "params": {
               "role": "debt",
-              "reason_code": "debt_daily_within_target_band"
+              "reason_code": "debt_weekly_within_target_band"
             },
             "planned_execution_date": "2026-11-30",
             "actual_execution_date": "2026-11-30",
@@ -3496,7 +3496,7 @@
             "long_postpone": false,
             "long_postpone_limit": 10,
             "valid_until": "2026-11-30T08:00:00",
-            "amount": 66.0,
+            "amount": 330.0,
             "archive_label": ""
           },
           {
@@ -3603,12 +3603,12 @@
         "valid_until": "2026-11-30T08:00:00",
         "next_review_at": "2026-12-06T03:30:00",
         "result_visible_until": "2026-12-06T03:30:00",
-        "result_effective_from": "2026-11-29T04:30:36",
+        "result_effective_from": "2026-11-29T09:56:09",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-11-27",
-      "generated_at": "2026-11-29T04:30:36",
-      "run_kind": "scheduled_formal",
+      "generated_at": "2026-11-29T09:56:09",
+      "run_kind": "manual_formal",
       "items": [
         {
           "fund_code": "012544",
@@ -3679,7 +3679,7 @@
           "fund_code": "009290",
           "fund_name": "富国添享一年持有债券A",
           "action": "定投",
-          "amount": 66.0,
+          "amount": 330.0,
           "reason": "再平衡功能尚未通过上线验收，本次不生成债券买入、赎回或转投指令；待分配现金只按实际到账展示",
           "params": {
             "rebalance": {
@@ -3900,9 +3900,9 @@
             "fund_count": 1,
             "erp_amount": 990,
             "regular": {
-              "amount": 66.0,
-              "display": "66",
-              "compact_display": "66",
+              "amount": 330.0,
+              "display": "330",
+              "compact_display": "330",
               "tone": "pos"
             },
             "addon": {
@@ -3917,7 +3917,7 @@
               "compact_display": "0",
               "tone": "muted"
             },
-            "detail": "本周新增66元；按大类缺口执行",
+            "detail": "本周新增330元；按大类缺口执行",
             "role": "debt",
             "role_label": "债基",
             "fund_codes": [
@@ -3988,9 +3988,9 @@
           "fund_count": 11,
           "erp_amount": 1800,
           "regular": {
-            "amount": 155.0,
-            "display": "155",
-            "compact_display": "155",
+            "amount": 419.0,
+            "display": "419",
+            "compact_display": "419",
             "tone": "pos"
           },
           "addon": {
@@ -4269,12 +4269,12 @@
             "role_label": "债基",
             "role_order": 50,
             "regular": {
-              "amount": 66.0,
+              "amount": 330.0,
               "decision": "定投",
-              "display": "定投66元",
-              "compact_display": "66",
+              "display": "定投330元",
+              "compact_display": "330",
               "tone": "pos",
-              "reason": "债券低于目标且仍有剩余预算，按日分批"
+              "reason": "债券低于目标且仍有剩余预算，按周定投"
             },
             "addon": {
               "amount": 0.0,
@@ -4293,7 +4293,7 @@
               "reason": ""
             },
             "detail_lines": [
-              "债券低于目标且仍有剩余预算，按日分批"
+              "债券低于目标且仍有剩余预算，按周定投"
             ],
             "serial_no": 8,
             "display_name": "08. 富国添享一年持有债券A"
@@ -4445,7 +4445,7 @@
           "fund_code": "009290",
           "fund_name": "富国添享一年持有债券A",
           "action": "定投",
-          "amount": 66.0,
+          "amount": 330.0,
           "reason": "再平衡功能尚未通过上线验收，本次不生成债券买入、赎回或转投指令；待分配现金只按实际到账展示",
           "params": {
             "rebalance": {
@@ -4579,18 +4579,18 @@
       "allocation": {
         "amounts": {
           "养老FOF": 1166.58,
-          "权益": 5819.799999999999,
           "债券": 12831.18,
+          "黄金": 1143.94,
           "现金": 322.16,
-          "黄金": 1143.94
+          "权益": 5819.799999999999
         },
         "total": 21283.66,
         "weights": {
           "养老FOF": 5.48,
-          "权益": 27.34,
           "债券": 60.29,
+          "黄金": 5.37,
           "现金": 1.51,
-          "黄金": 5.37
+          "权益": 27.34
         }
       },
       "asset_allocation": {
@@ -5165,13 +5165,13 @@
           "009290": {
             "fund_code": "009290",
             "fund_name": "富国添享一年持有债券A",
-            "amount": 66.0,
+            "amount": 330.0,
             "role": "debt",
-            "reason_code": "debt_daily_within_target_band",
+            "reason_code": "debt_weekly_within_target_band",
             "allowed": true,
             "invest_min": 0.0,
             "execution_date": "2026-11-30",
-            "reason": "债券低于目标且仍有剩余预算，按日分批"
+            "reason": "债券低于目标且仍有剩余预算，按周定投"
           },
           "010267": {
             "fund_code": "010267",
@@ -5299,13 +5299,13 @@
             {
               "fund_code": "009290",
               "fund_name": "富国添享一年持有债券A",
-              "amount": 66.0,
+              "amount": 330.0,
               "role": "debt",
-              "reason_code": "debt_daily_within_target_band",
+              "reason_code": "debt_weekly_within_target_band",
               "allowed": true,
               "invest_min": 0.0,
               "execution_date": "2026-11-30",
-              "reason": "债券低于目标且仍有剩余预算，按日分批"
+              "reason": "债券低于目标且仍有剩余预算，按周定投"
             }
           ],
           "cash_retained": [
@@ -5321,7 +5321,7 @@
         "weekly_total": 419.0,
         "cash_retained": 145.67,
         "blockers": [],
-        "scope_note": "普通定投按周期锁与实际扣款核销；再平衡待分配现金另走再平衡现金，不重复占月预算"
+        "scope_note": "普通定投按周期锁与实际扣款核销；再平衡资金单独记账，不重复占月预算"
       },
       "amount_groups": {
         "core": [
@@ -5419,9 +5419,9 @@
           {
             "fund_code": "009290",
             "fund_name": "富国添享一年持有债券A",
-            "amount": 66.0,
+            "amount": 330.0,
             "role": "debt",
-            "reason_code": "debt_daily_within_target_band",
+            "reason_code": "debt_weekly_within_target_band",
             "allowed": true,
             "invest_min": 0.0,
             "execution_date": "2026-11-30"
@@ -5741,7 +5741,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-11-29T04:30:36",
+        "generated_at": "2026-11-29T09:56:09",
         "total_assets": 20961.5,
         "position_count": 10,
         "peak_reduce": {
@@ -5816,7 +5816,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-11-29 04:30"
+              "now": "2026-11-29 09:56"
             }
           }
         },
@@ -6055,7 +6055,7 @@
           ],
           "trade_days": 5,
           "daily_amounts": {
-            "009290": 66.0
+            "009290": 330.0
           },
           "equity_total": 89.0,
           "gold_total": 0,
@@ -6148,7 +6148,7 @@
               "kind": "debt",
               "date": "2026-11-30",
               "period_start": "2026-11-20",
-              "amount": 66.0,
+              "amount": 330.0,
               "fund_name": "富国添享一年持有债券A"
             },
             {
@@ -6713,7 +6713,7 @@
         "action_view": {
           "engine_contract": "h5_band_action_v1",
           "complete": false,
-          "headline": "2026-11-30执行4只，合计155元",
+          "headline": "2026-11-30执行4只，合计419元",
           "note": "暂停项不补买、不替代扣款；逐只金额见下方执行明细。",
           "pending_title": "当前限制与阻断项",
           "pending_items": [
@@ -6757,7 +6757,7 @@
             "children": [
               {
                 "type": "text",
-                "text": "2026-11-30执行4只，合计155元",
+                "text": "2026-11-30执行4只，合计419元",
                 "style": "decision-main"
               },
               {
@@ -7188,19 +7188,19 @@
                     "fund_count": 1,
                     "role_label": "债基",
                     "erp_amount": 990,
-                    "detail": "本周新增66元；按大类缺口执行",
+                    "detail": "本周新增330元；按大类缺口执行",
                     "rows": [
                       {
                         "fund_code": "009290",
                         "fund_name": "08. 富国添享一年持有债券A",
                         "role_label": "债基",
                         "regular": {
-                          "amount": 66.0,
+                          "amount": 330.0,
                           "decision": "定投",
-                          "display": "定投66元",
-                          "compact_display": "66",
+                          "display": "定投330元",
+                          "compact_display": "330",
                           "tone": "pos",
-                          "reason": "债券低于目标且仍有剩余预算，按日分批"
+                          "reason": "债券低于目标且仍有剩余预算，按周定投"
                         },
                         "addon": {
                           "amount": 0.0,
@@ -7218,7 +7218,7 @@
                           "tone": "muted",
                           "reason": ""
                         },
-                        "detail": "债券低于目标且仍有剩余预算，按日分批"
+                        "detail": "债券低于目标且仍有剩余预算，按周定投"
                       }
                     ]
                   },
@@ -7335,9 +7335,9 @@
                   "fund_count": 11,
                   "erp_amount": 1800,
                   "regular": {
-                    "amount": 155.0,
-                    "display": "155",
-                    "compact_display": "155",
+                    "amount": 419.0,
+                    "display": "419",
+                    "compact_display": "419",
                     "tone": "pos"
                   },
                   "addon": {
@@ -7856,7 +7856,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:49:01",
+        "as_of": "2026-11-29T09:59:30",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -14060,7 +14060,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T09:49:01",
+        "as_of": "2026-11-29T09:59:30",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -17982,8 +17982,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-29T09:49:01",
-    "projection_id": "wf_20133bf4095c6379",
+    "generated_at": "2026-11-29T09:59:30",
+    "projection_id": "wf_0c28bb7034fd9ff3",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -18126,7 +18126,7 @@
             "华宝中证有色金属ETF联接A：34元",
             "南方中证500ETF联接(LOF)A：25元",
             "华夏沪深300ETF联接A：0元；核心买入条件未满足，对应额度留现金",
-            "富国添享一年持有债券A：66元",
+            "富国添享一年持有债券A：330元",
             "兴全安泰积极养老目标五年FOF A：30元",
             "国泰黄金ETF联接C：0元；黄金信号未通过或目标不缺，额度留现金"
           ],
@@ -18526,7 +18526,7 @@
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T04:30:36",
+        "generated_at": "2026-11-29T09:56:09",
         "inputs": [
           {
             "label": "周期预算锁",
@@ -18611,7 +18611,7 @@
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T04:30:36",
+        "generated_at": "2026-11-29T09:56:09",
         "inputs": [
           {
             "label": "可执行计划",
@@ -19206,7 +19206,7 @@
         },
         {
           "type": "paragraph",
-          "text": "每笔定投单独登记。定投记录当期估值分位及调整系数；黄金记录波动分位。每周一权益定投按各基金分别建立独立记录行，每日债券定投逐日登记。"
+          "text": "每笔定投单独登记。定投记录当期估值分位及调整系数；黄金记录波动分位。每周一权益定投按各基金分别建立独立记录行，每周债券定投按周登记。"
         },
         {
           "type": "heading",
@@ -20462,7 +20462,7 @@
       ]
     },
     {
-      "title": "第十三章 每日债券定投体系",
+      "title": "第十三章 债券周定投体系",
       "content": [
         {
           "type": "heading",
@@ -20470,11 +20470,11 @@
         },
         {
           "type": "paragraph",
-          "text": "债券新增额度由第八十八条四资产月流量确定并按交易日分批执行。债券实际占比高于当前ERP债券目标＋或处于渐进再平衡期间时停止新增，未投额度留现金，不直接转投权益；低于目标−且风控允许时优先按预算补债。平台按SOP给出的当期固定金额扣款，不二次浮动，不乘估值系数；一年持有期，年化定投额读台账派生金额，作为组合底仓稳定器。"
+          "text": "债券新增额度由第八十八条四资产月流量确定并按周分批执行。债券实际占比高于当前ERP债券目标＋或处于渐进再平衡期间时停止新增，未投额度留现金，不直接转投权益；低于目标−且风控允许时优先按预算补债。平台按SOP给出的当期固定金额扣款，不二次浮动，不乘估值系数；一年持有期，年化定投额读台账派生金额，作为组合底仓稳定器。"
         },
         {
           "type": "heading",
-          "text": "【积累期仓位适配】当前总资产见台账配置清单（组合总资产合计行，SUM公式自动求和）；该债券年投额（交易日数×每日定投额）将导致单只占比超债券类上限（规则参数）；且一年持有期使超限后无法减仓。组合积累期（总资产低于积累期切换线（台账·预算参数））债券类单只上限临时放宽（放宽值见），达线后恢复标准值（见第八十条表格7附注）。"
+          "text": "【积累期仓位适配】当前总资产见台账配置清单（组合总资产合计行，SUM公式自动求和）；该债券年投额（周数×每周定投额）将导致单只占比超债券类上限（规则参数）；且一年持有期使超限后无法减仓。组合积累期（总资产低于积累期切换线（台账·预算参数））债券类单只上限临时放宽（放宽值见），达线后恢复标准值（见第八十条表格7附注）。"
         },
         {
           "type": "heading",
@@ -20490,7 +20490,7 @@
         },
         {
           "type": "paragraph",
-          "text": "止盈三条件同时满足：①累计持仓年化收益率达止盈线（规则参数）；②十年期国债收益率低于止盈线（，数据源：中债国债到期收益率10年，中国债券信息网；阈值纳入季度回测校准）；③持有期满。分两批赎回（批次比例见），间隔见，按先进先出赎回已满所定期限的份额。止盈赎回到账后先进入待分配现金，再按第八十一条四资产缺口分配；是否恢复债券定投只由当前债券目标与实际缺口决定，禁止止盈后机械继续每日定投。"
+          "text": "止盈三条件同时满足：①累计持仓年化收益率达止盈线（规则参数）；②十年期国债收益率低于止盈线（，数据源：中债国债到期收益率10年，中国债券信息网；阈值纳入季度回测校准）；③持有期满。分两批赎回（批次比例见），间隔见，按先进先出赎回已满所定期限的份额。止盈赎回到账后先进入待分配现金，再按第八十一条四资产缺口分配；是否恢复债券定投只由当前债券目标与实际缺口决定，禁止止盈后机械继续每周定投。"
         },
         {
           "type": "heading",
@@ -20501,7 +20501,7 @@
           "items": [
             "**规模监控：基金规模低于规模预警线（规则参数）或连续缩水超预警（口径）：启动特别关注。**",
             "**评级监控：重仓债券评级下调至评级下限及以下（规则参数）：暂停定投并评估是否赎回。**",
-            "**利率监控：收益率曲线严重倒挂（阈值见规则参数）：每日定投降至比例见或暂停。**",
+            "**利率监控：收益率曲线严重倒挂（阈值见规则参数）：每周定投降至比例见或暂停。**",
             "净值监控：连续个交易日复权净值下跌：暂停定投进行原因分析。"
           ]
         }
@@ -21658,12 +21658,12 @@
     },
     "hero": {
       "headline": "本期4只基金需要定投",
-      "note": "普通定投按周期锁与实际扣款核销；再平衡待分配现金另走再平衡现金，不重复占月预算",
+      "note": "普通定投按周期锁与实际扣款核销；再平衡资金单独记账，不重复占月预算",
       "tone": "info",
       "primary": {
         "label": "本期定投合计",
         "value": {
-          "value": 155.0,
+          "value": 419.0,
           "format": "money"
         },
         "tone": "info"
@@ -21751,12 +21751,12 @@
               "kind": "info"
             },
             "amount": {
-              "value": 66.0,
+              "value": 330.0,
               "format": "money"
             },
             "amount_label": "定投金额",
             "reasons": [
-              "债券低于目标且仍有剩余预算，按日分批",
+              "债券低于目标且仍有剩余预算，按周定投",
               "组合角色：债基",
               "计划扣款日：2026-11-30"
             ],
@@ -22201,13 +22201,13 @@
         },
         "amount_label": "当前持有市值",
         "reasons": [
-          "债券低于目标且仍有剩余预算，按日分批",
+          "债券低于目标且仍有剩余预算，按周定投",
           "组合角色：债基",
           "计划扣款日：2026-11-30",
           "本期持有，无新增动作",
           "本档未评分，不按0分处理"
         ],
-        "detail": "债券低于目标且仍有剩余预算，按日分批",
+        "detail": "债券低于目标且仍有剩余预算，按周定投",
         "tone": "info",
         "meta": [
           {
@@ -22909,13 +22909,13 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "债券低于目标且仍有剩余预算，按日分批",
+              "债券低于目标且仍有剩余预算，按周定投",
               "组合角色：债基",
               "计划扣款日：2026-11-30",
               "本期持有，无新增动作",
               "本档未评分，不按0分处理"
             ],
-            "detail": "债券低于目标且仍有剩余预算，按日分批",
+            "detail": "债券低于目标且仍有剩余预算，按周定投",
             "tone": "info",
             "meta": [
               {

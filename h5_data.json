@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:27:32",
+  "generated_at": "2026-11-29T10:55:13",
   "base_date": "2026-11-27",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -117,7 +117,7 @@
         "cost": 32.0,
         "profit": -1.22,
         "profit_rate": -3.81,
-        "status": "核心载体已选定；V2待引擎验证后启用；A类长期养老"
+        "status": "核心载体已启用；A类长期养老"
       }
     ],
     "return_note": "周/月/年收益需历史快照,数据不足时不展示,避免用估值涨跌冒充真实收益。",
@@ -359,7 +359,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:27:31",
+        "as_of": "2026-11-29T10:55:13",
         "next_review_date": "2026-11-30",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3435,7 +3435,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:27:31",
+        "as_of": "2026-11-29T10:55:13",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -3464,6 +3464,25 @@
           {
             "fund_code": "160119",
             "fund_name": "南方中证500ETF联接(LOF)A",
+            "action": "定投",
+            "reason": "按季度锁定的核心比例执行",
+            "params": {
+              "role": "core",
+              "reason_code": "core_locked_ratio"
+            },
+            "planned_execution_date": "2026-11-30",
+            "actual_execution_date": "2026-11-30",
+            "is_postponed": false,
+            "postpone_days": 0,
+            "long_postpone": false,
+            "long_postpone_limit": 10,
+            "valid_until": "2026-11-30T08:00:00",
+            "amount": 25.0,
+            "archive_label": ""
+          },
+          {
+            "fund_code": "000051",
+            "fund_name": "华夏沪深300ETF联接A",
             "action": "定投",
             "reason": "按季度锁定的核心比例执行",
             "params": {
@@ -3557,24 +3576,6 @@
             "blocked_reason": "已达卫星结构上限，新增额度顺延下一名"
           },
           {
-            "fund_code": "000051",
-            "fund_name": "华夏沪深300ETF联接A",
-            "action": "暂停",
-            "reason": "核心买入条件未满足，对应额度留现金",
-            "params": {
-              "role": "core",
-              "reason_code": "core_buy_blocked_cash_retained"
-            },
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
-            "is_postponed": false,
-            "postpone_days": 0,
-            "long_postpone": false,
-            "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T08:00:00",
-            "blocked_reason": "核心买入条件未满足，对应额度留现金"
-          },
-          {
             "fund_code": "004253",
             "fund_name": "国泰黄金ETF联接C",
             "action": "暂停",
@@ -3603,11 +3604,11 @@
         "valid_until": "2026-11-30T08:00:00",
         "next_review_at": "2026-12-06T03:30:00",
         "result_visible_until": "2026-12-06T03:30:00",
-        "result_effective_from": "2026-11-29T10:26:19",
+        "result_effective_from": "2026-11-29T10:52:27",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-11-27",
-      "generated_at": "2026-11-29T10:26:19",
+      "generated_at": "2026-11-29T10:52:27",
       "run_kind": "manual_formal",
       "items": [
         {
@@ -3676,6 +3677,22 @@
           }
         },
         {
+          "fund_code": "000051",
+          "fund_name": "华夏沪深300ETF联接A",
+          "action": "定投",
+          "amount": 25.0,
+          "reason": "core_locked_ratio",
+          "params": {
+            "role": "core",
+            "reason_code": "core_locked_ratio",
+            "valuation_pct": 77.38,
+            "market_value": 0.0,
+            "cost": 0.0,
+            "profit_rate": 0.0,
+            "current_amount": 0.0
+          }
+        },
+        {
           "fund_code": "009290",
           "fund_name": "富国添享一年持有债券A",
           "action": "定投",
@@ -3740,22 +3757,6 @@
           }
         },
         {
-          "fund_code": "000051",
-          "fund_name": "华夏沪深300ETF联接A",
-          "action": "暂停",
-          "amount": 0.0,
-          "reason": "core_buy_blocked_cash_retained",
-          "params": {
-            "role": "core",
-            "reason_code": "core_buy_blocked_cash_retained",
-            "valuation_pct": 77.38,
-            "market_value": 0.0,
-            "cost": 0.0,
-            "profit_rate": 0.0,
-            "current_amount": 0.0
-          }
-        },
-        {
           "fund_code": "004253",
           "fund_name": "国泰黄金ETF联接C",
           "action": "暂停",
@@ -3781,9 +3782,9 @@
             "fund_count": 2,
             "erp_amount": 152,
             "regular": {
-              "amount": 25.0,
-              "display": "25",
-              "compact_display": "25",
+              "amount": 50.0,
+              "display": "50",
+              "compact_display": "50",
               "tone": "pos"
             },
             "addon": {
@@ -3802,8 +3803,8 @@
             "role": "core",
             "role_label": "核心",
             "fund_codes": [
-              "160119",
-              "000051"
+              "000051",
+              "160119"
             ]
           },
           {
@@ -3977,7 +3978,7 @@
               "compact_display": "0",
               "tone": "muted"
             },
-            "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投257元（预算测算，不是现金余额）",
+            "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投182元（预算测算，不是现金余额）",
             "role": "cash",
             "role_label": "现金层",
             "fund_codes": []
@@ -3988,9 +3989,9 @@
           "fund_count": 11,
           "erp_amount": 1800,
           "regular": {
-            "amount": 419.0,
-            "display": "419",
-            "compact_display": "419",
+            "amount": 444.0,
+            "display": "444",
+            "compact_display": "444",
             "tone": "pos"
           },
           "addon": {
@@ -4010,6 +4011,42 @@
         },
         "amount_rule": "金额单位为元；转换不预估，实际以成交回传为准",
         "rows": [
+          {
+            "fund_code": "000051",
+            "fund_name": "华夏沪深300ETF联接A",
+            "role": "core",
+            "role_label": "核心",
+            "role_order": 10,
+            "regular": {
+              "amount": 25.0,
+              "decision": "定投",
+              "display": "定投25元",
+              "compact_display": "25",
+              "tone": "pos",
+              "reason": "按季度锁定的核心比例执行"
+            },
+            "addon": {
+              "amount": 0.0,
+              "decision": "不参与",
+              "display": "加仓0元",
+              "compact_display": "0",
+              "tone": "muted",
+              "reason": "分位77.38%未进真低估区(<30.0%)"
+            },
+            "conversion": {
+              "amount": 0.0,
+              "decision": "不转换",
+              "display": "转换0元",
+              "compact_display": "0",
+              "tone": "muted",
+              "reason": "未达到真低估门槛；评分13.0低于转换线60.0"
+            },
+            "detail_lines": [
+              "按季度锁定的核心比例执行"
+            ],
+            "serial_no": 1,
+            "display_name": "01. 华夏沪深300ETF联接A"
+          },
           {
             "fund_code": "160119",
             "fund_name": "南方中证500ETF联接(LOF)A",
@@ -4043,44 +4080,8 @@
             "detail_lines": [
               "按季度锁定的核心比例执行"
             ],
-            "serial_no": 1,
-            "display_name": "01. 南方中证500ETF联接(LOF)A"
-          },
-          {
-            "fund_code": "000051",
-            "fund_name": "华夏沪深300ETF联接A",
-            "role": "core",
-            "role_label": "核心",
-            "role_order": 10,
-            "regular": {
-              "amount": 0.0,
-              "decision": "暂停",
-              "display": "定投0元",
-              "compact_display": "0",
-              "tone": "muted",
-              "reason": "核心买入条件未满足，对应额度留现金"
-            },
-            "addon": {
-              "amount": 0.0,
-              "decision": "不参与",
-              "display": "加仓0元",
-              "compact_display": "0",
-              "tone": "muted",
-              "reason": "分位77.38%未进真低估区(<30.0%)"
-            },
-            "conversion": {
-              "amount": 0.0,
-              "decision": "不转换",
-              "display": "转换0元",
-              "compact_display": "0",
-              "tone": "muted",
-              "reason": "未达到真低估门槛；评分13.0低于转换线60.0；当前买入条件未通过"
-            },
-            "detail_lines": [
-              "核心买入条件未满足，对应额度留现金"
-            ],
             "serial_no": 2,
-            "display_name": "02. 华夏沪深300ETF联接A"
+            "display_name": "02. 南方中证500ETF联接(LOF)A"
           },
           {
             "fund_code": "017140",
@@ -4442,6 +4443,22 @@
           }
         },
         {
+          "fund_code": "000051",
+          "fund_name": "华夏沪深300ETF联接A",
+          "action": "定投",
+          "amount": 25.0,
+          "reason": "core_locked_ratio",
+          "params": {
+            "role": "core",
+            "reason_code": "core_locked_ratio",
+            "valuation_pct": 77.38,
+            "market_value": 0.0,
+            "cost": 0.0,
+            "profit_rate": 0.0,
+            "current_amount": 0.0
+          }
+        },
+        {
           "fund_code": "009290",
           "fund_name": "富国添享一年持有债券A",
           "action": "定投",
@@ -4578,18 +4595,18 @@
       ],
       "allocation": {
         "amounts": {
-          "黄金": 1143.94,
-          "权益": 5819.799999999999,
-          "债券": 12831.18,
           "现金": 322.16,
+          "权益": 5819.799999999999,
+          "黄金": 1143.94,
+          "债券": 12831.18,
           "养老FOF": 1166.58
         },
         "total": 21283.66,
         "weights": {
-          "黄金": 5.37,
-          "权益": 27.34,
-          "债券": 60.29,
           "现金": 1.51,
+          "权益": 27.34,
+          "黄金": 5.37,
+          "债券": 60.29,
           "养老FOF": 5.48
         }
       },
@@ -4726,10 +4743,8 @@
               "情绪": 4.0
             },
             "missing_dimensions": [],
-            "reasons": [
-              "high_valuation"
-            ],
-            "buy_allowed": false
+            "reasons": [],
+            "buy_allowed": true
           },
           {
             "fund_code": "160119",
@@ -5152,15 +5167,15 @@
           "000051": {
             "fund_code": "000051",
             "fund_name": "华夏沪深300ETF联接A",
-            "amount": 0.0,
+            "amount": 25.0,
             "role": "core",
-            "reason_code": "core_buy_blocked_cash_retained",
-            "allowed": false,
+            "reason_code": "core_locked_ratio",
+            "allowed": true,
             "invest_min": 0.0,
             "execution_date": "2026-11-30",
             "valuation": 76.12,
             "score": 13.0,
-            "reason": "核心买入条件未满足，对应额度留现金"
+            "reason": "按季度锁定的核心比例执行"
           },
           "009290": {
             "fund_code": "009290",
@@ -5214,15 +5229,15 @@
             {
               "fund_code": "000051",
               "fund_name": "华夏沪深300ETF联接A",
-              "amount": 0.0,
+              "amount": 25.0,
               "role": "core",
-              "reason_code": "core_buy_blocked_cash_retained",
-              "allowed": false,
+              "reason_code": "core_locked_ratio",
+              "allowed": true,
               "invest_min": 0.0,
               "execution_date": "2026-11-30",
               "valuation": 76.12,
               "score": 13.0,
-              "reason": "核心买入条件未满足，对应额度留现金"
+              "reason": "按季度锁定的核心比例执行"
             }
           ],
           "satellite": [
@@ -5312,14 +5327,14 @@
             {
               "fund_code": null,
               "fund_name": "现金留存",
-              "amount": 145.67,
+              "amount": 120.67,
               "role": "cash",
               "reason_code": "strategic_cash_and_withheld_budget"
             }
           ]
         },
-        "weekly_total": 419.0,
-        "cash_retained": 145.67,
+        "weekly_total": 444.0,
+        "cash_retained": 120.67,
         "blockers": [],
         "scope_note": "普通定投按周期锁与实际扣款核销；再平衡资金单独记账，不重复占月预算"
       },
@@ -5340,10 +5355,10 @@
           {
             "fund_code": "000051",
             "fund_name": "华夏沪深300ETF联接A",
-            "amount": 0.0,
+            "amount": 25.0,
             "role": "core",
-            "reason_code": "core_buy_blocked_cash_retained",
-            "allowed": false,
+            "reason_code": "core_locked_ratio",
+            "allowed": true,
             "invest_min": 0.0,
             "execution_date": "2026-11-30",
             "valuation": 76.12,
@@ -5431,7 +5446,7 @@
           {
             "fund_code": null,
             "fund_name": "现金留存",
-            "amount": 145.67,
+            "amount": 120.67,
             "role": "cash",
             "reason_code": "strategic_cash_and_withheld_budget"
           }
@@ -5635,10 +5650,9 @@
               "eligible": false,
               "reason_codes": [
                 "valuation_high",
-                "score_below",
-                "buy_blocked"
+                "score_below"
               ],
-              "reason": "未达到真低估门槛；评分13.0低于转换线60.0；当前买入条件未通过",
+              "reason": "未达到真低估门槛；评分13.0低于转换线60.0",
               "evidence": [
                 "总资产占比0.00%/上限15.00%"
               ]
@@ -5741,7 +5755,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-11-29T10:26:19",
+        "generated_at": "2026-11-29T10:52:27",
         "total_assets": 20961.5,
         "position_count": 10,
         "peak_reduce": {
@@ -5816,7 +5830,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-11-29 10:26"
+              "now": "2026-11-29 10:52"
             }
           }
         },
@@ -6055,10 +6069,10 @@
           "daily_amounts": {
             "009290": 330.0
           },
-          "equity_total": 89.0,
+          "equity_total": 114.0,
           "gold_total": 0,
           "debt_total": 330.0,
-          "total": 419.0,
+          "total": 444.0,
           "shortfall": 0.0,
           "status": "预算可覆盖",
           "current_period_start": "2026-11-20",
@@ -6077,9 +6091,9 @@
               "period_start": "2026-11-20",
               "period_end": "2026-12-19",
               "is_current_period": true,
-              "equity_total": 89.0,
+              "equity_total": 114.0,
               "debt_total": 330.0,
-              "total": 419.0,
+              "total": 444.0,
               "debt_days": 5,
               "debit_dates": [
                 "2026-11-30"
@@ -6095,7 +6109,7 @@
               },
               "available": 1694.0,
               "available_source": "本周期剩余",
-              "remaining_after": 1275.0,
+              "remaining_after": 1250.0,
               "shortfall": 0.0,
               "status": "预算可覆盖",
               "full_cycle": {
@@ -6105,11 +6119,11 @@
                 "debt_budget": 990.0,
                 "gold_reserved": 180.0,
                 "cash_reserved": 180.0,
-                "projected_equity": 267.0,
+                "projected_equity": 342.0,
                 "projected_debt": 990.0,
                 "projected_gold": 0,
-                "projected_total": 1437.0,
-                "projected_remaining": 257.0,
+                "projected_total": 1512.0,
+                "projected_remaining": 182.0,
                 "equity_excess": 0.0,
                 "debt_excess": 0.0,
                 "gold_excess": 0.0,
@@ -6140,6 +6154,16 @@
               "valuation": 57.78,
               "score": 21.5,
               "fund_name": "南方中证500ETF联接(LOF)A"
+            },
+            {
+              "fund_code": "000051",
+              "kind": "equity",
+              "date": "2026-11-30",
+              "period_start": "2026-11-20",
+              "amount": 25.0,
+              "valuation": 76.12,
+              "score": 13.0,
+              "fund_name": "华夏沪深300ETF联接A"
             },
             {
               "fund_code": "009290",
@@ -6711,12 +6735,11 @@
         "action_view": {
           "engine_contract": "h5_band_action_v1",
           "complete": false,
-          "headline": "2026-11-30执行4只，合计419元",
+          "headline": "2026-11-30执行5只，合计444元",
           "note": "暂停项不补买、不替代扣款；逐只金额见下方执行明细。",
           "pending_title": "当前限制与阻断项",
           "pending_items": [
             "已达卫星结构上限，新增额度顺延下一名（2只）",
-            "核心买入条件未满足，对应额度留现金",
             "黄金信号未通过或目标不缺，额度留现金",
             "加仓流程：买入条件未通过"
           ]
@@ -6756,7 +6779,7 @@
             "children": [
               {
                 "type": "text",
-                "text": "2026-11-30执行4只，合计419元",
+                "text": "2026-11-30执行5只，合计444元",
                 "style": "decision-main"
               },
               {
@@ -6805,7 +6828,7 @@
                     ],
                     "current_detail": {
                       "label": "当前步骤",
-                      "text": "2026-11-30执行419元；计划不等于成交。",
+                      "text": "2026-11-30执行444元；计划不等于成交。",
                       "kind": "current"
                     },
                     "time_rows": [
@@ -6944,8 +6967,38 @@
                     "detail": "本周额度51元；季度锁比例，不参与行业集中制",
                     "rows": [
                       {
+                        "fund_code": "000051",
+                        "fund_name": "01. 华夏沪深300ETF联接A",
+                        "role_label": "核心",
+                        "regular": {
+                          "amount": 25.0,
+                          "decision": "定投",
+                          "display": "定投25元",
+                          "compact_display": "25",
+                          "tone": "pos",
+                          "reason": "按季度锁定的核心比例执行"
+                        },
+                        "addon": {
+                          "amount": 0.0,
+                          "decision": "不参与",
+                          "display": "加仓0元",
+                          "compact_display": "0",
+                          "tone": "muted",
+                          "reason": "分位77.38%未进真低估区(<30.0%)"
+                        },
+                        "conversion": {
+                          "amount": 0.0,
+                          "decision": "不转换",
+                          "display": "转换0元",
+                          "compact_display": "0",
+                          "tone": "muted",
+                          "reason": "未达到真低估门槛；评分13.0低于转换线60.0"
+                        },
+                        "detail": "按季度锁定的核心比例执行"
+                      },
+                      {
                         "fund_code": "160119",
-                        "fund_name": "01. 南方中证500ETF联接(LOF)A",
+                        "fund_name": "02. 南方中证500ETF联接(LOF)A",
                         "role_label": "核心",
                         "regular": {
                           "amount": 25.0,
@@ -6972,36 +7025,6 @@
                           "reason": "未达到真低估门槛；评分21.5低于转换线60.0"
                         },
                         "detail": "按季度锁定的核心比例执行"
-                      },
-                      {
-                        "fund_code": "000051",
-                        "fund_name": "02. 华夏沪深300ETF联接A",
-                        "role_label": "核心",
-                        "regular": {
-                          "amount": 0.0,
-                          "decision": "暂停",
-                          "display": "定投0元",
-                          "compact_display": "0",
-                          "tone": "muted",
-                          "reason": "核心买入条件未满足，对应额度留现金"
-                        },
-                        "addon": {
-                          "amount": 0.0,
-                          "decision": "不参与",
-                          "display": "加仓0元",
-                          "compact_display": "0",
-                          "tone": "muted",
-                          "reason": "分位77.38%未进真低估区(<30.0%)"
-                        },
-                        "conversion": {
-                          "amount": 0.0,
-                          "decision": "不转换",
-                          "display": "转换0元",
-                          "compact_display": "0",
-                          "tone": "muted",
-                          "reason": "未达到真低估门槛；评分13.0低于转换线60.0；当前买入条件未通过"
-                        },
-                        "detail": "核心买入条件未满足，对应额度留现金"
                       }
                     ]
                   },
@@ -7325,7 +7348,7 @@
                     "fund_count": 0,
                     "role_label": "现金层",
                     "erp_amount": 180,
-                    "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投257元（预算测算，不是现金余额）",
+                    "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投182元（预算测算，不是现金余额）",
                     "rows": []
                   }
                 ],
@@ -7334,9 +7357,9 @@
                   "fund_count": 11,
                   "erp_amount": 1800,
                   "regular": {
-                    "amount": 419.0,
-                    "display": "419",
-                    "compact_display": "419",
+                    "amount": 444.0,
+                    "display": "444",
+                    "compact_display": "444",
                     "tone": "pos"
                   },
                   "addon": {
@@ -7624,7 +7647,7 @@
                     "type": "kv",
                     "label": "评估与风控",
                     "value": {
-                      "value": "2026-11-27数据基准；暂停4只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；华夏沪深300ETF联接A：核心买入条件未满足，对应额度留现金；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金",
+                      "value": "2026-11-27数据基准；暂停3只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金",
                       "format": "text"
                     },
                     "tone": "",
@@ -7634,7 +7657,7 @@
                     "type": "kv",
                     "label": "形成整数买入计划",
                     "value": {
-                      "value": "计划合计419元；金额源已统一向下取整到元。",
+                      "value": "计划合计444元；金额源已统一向下取整到元。",
                       "format": "text"
                     },
                     "tone": "",
@@ -7644,7 +7667,7 @@
                     "type": "kv",
                     "label": "本人真实账户执行",
                     "value": {
-                      "value": "2026-11-30执行419元；计划不等于成交。",
+                      "value": "2026-11-30执行444元；计划不等于成交。",
                       "format": "text"
                     },
                     "tone": "",
@@ -7724,7 +7747,7 @@
                     "type": "kv",
                     "label": "判定转换与目标基金",
                     "value": {
-                      "value": "转换评估：本周不转换；债券未超目标容忍带，本周不转换；候选核验：国泰黄金ETF联接C：商品价格分位或商品五维买入条件未通过；易方达恒生港股通创新药ETF联接A：卫星内部占比超过其上限，仅限制新增，不单独产生卖出；嘉实中证新能源汽车指数C：被动池内部占比超过核心单基金参考上限，仅限制新增；华宝中证有色金属ETF联接A：评分43.0低于转换线60.0；南方中证500ETF联接(LOF)A：未达到真低估门槛；评分21.5低于转换线60.0；华夏沪深300ETF联接A：未达到真低估门槛；评分13.0低于转换线60.0；当前买入条件未通过；去向：1.补现金1475.14元（缺口1806.21元）→现金/货币基金：可执行；2.补黄金0.00元（缺口984.43元）→国泰黄金ETF联接C：无需；3.补权益0.00元（缺口0.00元）→权益候选（核心/卫星按结构顺延）：无需",
+                      "value": "转换评估：本周不转换；债券未超目标容忍带，本周不转换；候选核验：国泰黄金ETF联接C：商品价格分位或商品五维买入条件未通过；易方达恒生港股通创新药ETF联接A：卫星内部占比超过其上限，仅限制新增，不单独产生卖出；嘉实中证新能源汽车指数C：被动池内部占比超过核心单基金参考上限，仅限制新增；华宝中证有色金属ETF联接A：评分43.0低于转换线60.0；南方中证500ETF联接(LOF)A：未达到真低估门槛；评分21.5低于转换线60.0；华夏沪深300ETF联接A：未达到真低估门槛；评分13.0低于转换线60.0；去向：1.补现金1475.14元（缺口1806.21元）→现金/货币基金：可执行；2.补黄金0.00元（缺口984.43元）→国泰黄金ETF联接C：无需；3.补权益0.00元（缺口0.00元）→权益候选（核心/卫星按结构顺延）：无需",
                       "format": "text"
                     },
                     "tone": "",
@@ -7855,7 +7878,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:27:31",
+        "as_of": "2026-11-29T10:55:13",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -13428,7 +13451,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "4",
+                                  "value": "5",
                                   "format": "text"
                                 },
                                 {
@@ -13442,7 +13465,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "419元",
+                                  "value": "444元",
                                   "format": "text"
                                 },
                                 {
@@ -14059,7 +14082,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-29T10:27:31",
+        "as_of": "2026-11-29T10:55:13",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -17981,8 +18004,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-29T10:27:32",
-    "projection_id": "wf_af0d506a7ca34976",
+    "generated_at": "2026-11-29T10:55:13",
+    "projection_id": "wf_8b44146ff501a234",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -17990,7 +18013,7 @@
       "current_step": "execution",
       "current_text": "① 定投流程·本人真实账户执行",
       "completed_formal_bands": 4,
-      "next_action": "2026-11-30按419元计划执行，完成后回传实际扣款。",
+      "next_action": "2026-11-30按444元计划执行，完成后回传实际扣款。",
       "missing": [
         "本轮无加仓指令",
         "本轮无减仓指令",
@@ -18004,12 +18027,12 @@
             "进行中｜等待本人执行",
             "周日评估 → 下周一执行 → 实际扣款回传",
             "当前：本人真实账户执行",
-            "暂停4只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；华夏沪深300ETF联接A：核心买入条件未满足，对应额度留现金；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金"
+            "暂停3只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金"
           ],
           "status": "current",
           "status_label": "进行中｜等待本人执行",
           "out_label": "下一步",
-          "reason": "2026-11-30按419元计划执行，完成后回传实际扣款。"
+          "reason": "2026-11-30按444元计划执行，完成后回传实际扣款。"
         },
         {
           "id": "addon",
@@ -18097,22 +18120,22 @@
           "state": "进行中｜等待本人执行",
           "cadence": "周日评估 → 下周一执行 → 实际扣款回传",
           "current": 3,
-          "next": "2026-11-30按419元计划执行，完成后回传实际扣款。",
+          "next": "2026-11-30按444元计划执行，完成后回传实际扣款。",
           "steps": [
             {
               "name": "评估与风控",
               "status": "done",
-              "detail": "2026-11-27数据基准；暂停4只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；华夏沪深300ETF联接A：核心买入条件未满足，对应额度留现金；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金"
+              "detail": "2026-11-27数据基准；暂停3只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；国泰黄金ETF联接C：黄金信号未通过或目标不缺，额度留现金"
             },
             {
               "name": "形成整数买入计划",
               "status": "done",
-              "detail": "计划合计419元；金额源已统一向下取整到元。"
+              "detail": "计划合计444元；金额源已统一向下取整到元。"
             },
             {
               "name": "本人真实账户执行",
               "status": "current",
-              "detail": "2026-11-30执行419元；计划不等于成交。"
+              "detail": "2026-11-30执行444元；计划不等于成交。"
             },
             {
               "name": "回传并更新台账",
@@ -18125,7 +18148,7 @@
             "嘉实中证新能源汽车指数C：0元；已达卫星结构上限，新增额度顺延下一名",
             "华宝中证有色金属ETF联接A：34元",
             "南方中证500ETF联接(LOF)A：25元",
-            "华夏沪深300ETF联接A：0元；核心买入条件未满足，对应额度留现金",
+            "华夏沪深300ETF联接A：25元",
             "富国添享一年持有债券A：330元",
             "兴全安泰积极养老目标五年FOF A：30元",
             "国泰黄金ETF联接C：0元；黄金信号未通过或目标不缺，额度留现金"
@@ -18241,7 +18264,7 @@
             {
               "name": "判定转换与目标基金",
               "status": "done",
-              "detail": "转换评估：本周不转换；债券未超目标容忍带，本周不转换；候选核验：国泰黄金ETF联接C：商品价格分位或商品五维买入条件未通过；易方达恒生港股通创新药ETF联接A：卫星内部占比超过其上限，仅限制新增，不单独产生卖出；嘉实中证新能源汽车指数C：被动池内部占比超过核心单基金参考上限，仅限制新增；华宝中证有色金属ETF联接A：评分43.0低于转换线60.0；南方中证500ETF联接(LOF)A：未达到真低估门槛；评分21.5低于转换线60.0；华夏沪深300ETF联接A：未达到真低估门槛；评分13.0低于转换线60.0；当前买入条件未通过；去向：1.补现金1475.14元（缺口1806.21元）→现金/货币基金：可执行；2.补黄金0.00元（缺口984.43元）→国泰黄金ETF联接C：无需；3.补权益0.00元（缺口0.00元）→权益候选（核心/卫星按结构顺延）：无需"
+              "detail": "转换评估：本周不转换；债券未超目标容忍带，本周不转换；候选核验：国泰黄金ETF联接C：商品价格分位或商品五维买入条件未通过；易方达恒生港股通创新药ETF联接A：卫星内部占比超过其上限，仅限制新增，不单独产生卖出；嘉实中证新能源汽车指数C：被动池内部占比超过核心单基金参考上限，仅限制新增；华宝中证有色金属ETF联接A：评分43.0低于转换线60.0；南方中证500ETF联接(LOF)A：未达到真低估门槛；评分21.5低于转换线60.0；华夏沪深300ETF联接A：未达到真低估门槛；评分13.0低于转换线60.0；去向：1.补现金1475.14元（缺口1806.21元）→现金/货币基金：可执行；2.补黄金0.00元（缺口984.43元）→国泰黄金ETF联接C：无需；3.补权益0.00元（缺口0.00元）→权益候选（核心/卫星按结构顺延）：无需"
             },
             {
               "name": "本人按平台可转换份额执行",
@@ -18257,7 +18280,7 @@
           "lines": [
             "债比61.93%，目标55.00%，超出目标6.93个百分点／1475.14元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令；实际到账未分配现金0.00元",
             "转换评估：本周不转换；债券未超目标容忍带，本周不转换",
-            "候选核验：国泰黄金ETF联接C：商品价格分位或商品五维买入条件未通过；易方达恒生港股通创新药ETF联接A：卫星内部占比超过其上限，仅限制新增，不单独产生卖出；嘉实中证新能源汽车指数C：被动池内部占比超过核心单基金参考上限，仅限制新增；华宝中证有色金属ETF联接A：评分43.0低于转换线60.0；南方中证500ETF联接(LOF)A：未达到真低估门槛；评分21.5低于转换线60.0；华夏沪深300ETF联接A：未达到真低估门槛；评分13.0低于转换线60.0；当前买入条件未通过",
+            "候选核验：国泰黄金ETF联接C：商品价格分位或商品五维买入条件未通过；易方达恒生港股通创新药ETF联接A：卫星内部占比超过其上限，仅限制新增，不单独产生卖出；嘉实中证新能源汽车指数C：被动池内部占比超过核心单基金参考上限，仅限制新增；华宝中证有色金属ETF联接A：评分43.0低于转换线60.0；南方中证500ETF联接(LOF)A：未达到真低估门槛；评分21.5低于转换线60.0；华夏沪深300ETF联接A：未达到真低估门槛；评分13.0低于转换线60.0",
             "不输出转换份额或预估金额；实际转换金额以理财通成交回传为准",
             "理论超配1475.14元（仅缺口，不是本周执行额）",
             "去向顺序：1.补现金1475.14元（缺口1806.21元）→现金/货币基金：可执行；2.补黄金0.00元（缺口984.43元）→国泰黄金ETF联接C：无需；3.补权益0.00元（缺口0.00元）→权益候选（核心/卫星按结构顺延）：无需"
@@ -18526,7 +18549,7 @@
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T10:26:19",
+        "generated_at": "2026-11-29T10:52:27",
         "inputs": [
           {
             "label": "周期预算锁",
@@ -18552,12 +18575,12 @@
           },
           {
             "label": "可执行基金数",
-            "value": "4",
+            "value": "5",
             "source": "档位正式有效性"
           },
           {
             "label": "计划金额",
-            "value": "419元",
+            "value": "444元",
             "source": "execution_plan"
           },
           {
@@ -18611,7 +18634,7 @@
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-11-27",
         "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T10:26:19",
+        "generated_at": "2026-11-29T10:52:27",
         "inputs": [
           {
             "label": "可执行计划",
@@ -21638,13 +21661,13 @@
       "base_label": "持仓基准 2026-11-27"
     },
     "hero": {
-      "headline": "本期4只基金需要定投",
+      "headline": "本期5只基金需要定投",
       "note": "普通定投按周期锁与实际扣款核销；再平衡资金单独记账，不重复占月预算",
       "tone": "info",
       "primary": {
         "label": "本期定投合计",
         "value": {
-          "value": 419.0,
+          "value": 444.0,
           "format": "money"
         },
         "tone": "info"
@@ -21715,6 +21738,31 @@
               "按季度锁定的核心比例执行",
               "估值分位 57.78%",
               "综合评分 21.5 分",
+              "组合角色：核心",
+              "计划扣款日：2026-11-30"
+            ],
+            "detail": "",
+            "tone": "info",
+            "meta": [],
+            "collapsible": true
+          },
+          {
+            "id": "invest-000051",
+            "title": "华夏沪深300ETF联接A",
+            "subtitle": "000051",
+            "status": {
+              "text": "本期定投",
+              "kind": "info"
+            },
+            "amount": {
+              "value": 25.0,
+              "format": "money"
+            },
+            "amount_label": "定投金额",
+            "reasons": [
+              "按季度锁定的核心比例执行",
+              "估值分位 76.12%",
+              "综合评分 13.0 分",
               "组合角色：核心",
               "计划扣款日：2026-11-30"
             ],

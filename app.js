@@ -416,9 +416,8 @@ const AUTO_REFRESH_MS = 15000;
 let lastGeneratedAt = null;
 
 function h5DataFile() {
-  const meta = document.querySelector('meta[name="h5-data-version"]');
-  const version = (meta && meta.content ? meta.content : '').trim();
-  return version ? `h5_data_${version}.json` : 'h5_data.json';
+  // 2026-11-29 固定加载 h5_data.json（版本化文件曾因发布清理误删致 404；?t= 已绕缓存，无需版本化）
+  return 'h5_data.json';
 }
 
 async function pollForUpdates() {

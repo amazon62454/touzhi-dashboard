@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T03:32:58",
-  "base_date": "2026-11-27",
+  "generated_at": "2026-12-01T06:39:13",
+  "base_date": "2026-11-30",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
     "010363": "信澳匠心臻选两年持有",
@@ -124,8 +124,8 @@
     "display": {
       "header": {
         "title": "现在积累了多少",
-        "base_date": "2026-11-27",
-        "base_label": "持仓基准 2026-11-27"
+        "base_date": "2026-11-30",
+        "base_label": "持仓基准 2026-11-30"
       },
       "children": [
         {
@@ -174,7 +174,7 @@
               "type": "kv",
               "label": "退休目标（动态测算）",
               "value": {
-                "value": 576463,
+                "value": 568415,
                 "format": "money"
               },
               "tone": "info",
@@ -184,7 +184,7 @@
               "type": "kv",
               "label": "在管组合历史年化",
               "value": {
-                "value": 2.31,
+                "value": 2.19,
                 "format": "pct"
               },
               "tone": "pos",
@@ -224,7 +224,7 @@
               "type": "kv",
               "label": "累计投入（当前市值＋未来每月投入）",
               "value": {
-                "value": 449709,
+                "value": 449591,
                 "format": "money"
               },
               "tone": "info",
@@ -234,7 +234,7 @@
               "type": "kv",
               "label": "测算收益",
               "value": {
-                "value": 126754,
+                "value": 118825,
                 "format": "money"
               },
               "tone": "pos",
@@ -262,29 +262,29 @@
   },
   "retirement_projection": {
     "available": true,
-    "as_of_date": "2026-11-29",
+    "as_of_date": "2026-12-01",
     "retire_date": "2046-10-05",
     "years_remaining": 19.8,
-    "annual_rate": 2.31,
+    "annual_rate": 2.19,
     "monthly_budget": 1800.0,
-    "target_amount": 576463,
-    "principal": 449709,
-    "projected_profit": 126754,
+    "target_amount": 568415,
+    "principal": 449591,
+    "projected_profit": 118825,
     "sensitivity": [
       {
-        "annual_rate": 1.31,
-        "target_amount": 516532,
-        "projected_profit": 66823
+        "annual_rate": 1.19,
+        "target_amount": 509741,
+        "projected_profit": 60150
       },
       {
-        "annual_rate": 2.31,
-        "target_amount": 576448,
-        "projected_profit": 126739
+        "annual_rate": 2.19,
+        "target_amount": 568617,
+        "projected_profit": 119026
       },
       {
-        "annual_rate": 3.31,
-        "target_amount": 645514,
-        "projected_profit": 195805
+        "annual_rate": 3.19,
+        "target_amount": 636465,
+        "projected_profit": 186874
       }
     ],
     "covered_fund_count": 7,
@@ -320,7 +320,7 @@
     "coverage_rate": 100.0,
     "missing_funds": [],
     "start_market": 20961.5,
-    "zero_return_principal": 449709
+    "zero_return_principal": 449591
   },
   "funds_page": {
     "period": "11-20~12-19",
@@ -359,8 +359,8 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-30T03:32:58",
-        "next_review_date": "2026-12-01",
+        "as_of": "2026-12-01T06:39:12",
+        "next_review_date": "2026-12-02",
         "source_param": "P142/P206",
         "state": "blocked",
         "headline": "本次不操作：数据不足",
@@ -372,31 +372,31 @@
             "fund_name": "易方达高质量严选三年持有",
             "action": "减仓",
             "reason": "高点回撤达强制减仓线，按规则评估减仓",
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
+            "planned_execution_date": "2026-12-01",
+            "actual_execution_date": "2026-12-01",
             "is_postponed": false,
             "postpone_days": 0,
             "long_postpone": false,
             "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T10:30:00",
+            "valid_until": "2026-12-01T10:30:00",
             "blocked_reason": "估值数据不完整"
           }
         ],
         "expired": [],
-        "planned_execution_date": "2026-11-30",
-        "actual_execution_date": "2026-11-30",
+        "planned_execution_date": "2026-12-01",
+        "actual_execution_date": "2026-12-01",
         "is_postponed": false,
         "postpone_days": 0,
         "long_postpone": false,
         "long_postpone_limit": 10,
-        "valid_until": "2026-11-30T10:30:00",
-        "next_review_at": "2026-12-01T03:30:00",
-        "result_visible_until": "2026-12-01T03:30:00",
-        "result_effective_from": "2026-11-30T03:31:36",
+        "valid_until": "2026-12-01T10:30:00",
+        "next_review_at": "2026-12-02T03:30:00",
+        "result_visible_until": "2026-12-02T03:30:00",
+        "result_effective_from": "2026-12-01T03:37:42",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
-      "base_date": "2026-11-27",
-      "generated_at": "2026-11-30T03:31:36",
+      "base_date": "2026-11-30",
+      "generated_at": "2026-12-01T03:37:42",
       "run_kind": "scheduled_formal",
       "items": [
         {
@@ -474,7 +474,7 @@
             "line": 20.0,
             "halt_dca": true,
             "review_window": 2,
-            "valuation_pct": 71.48,
+            "valuation_pct": 74.77,
             "market_value": 1143.94,
             "cost": 1360.7,
             "profit_rate": -15.93,
@@ -486,7 +486,7 @@
           "fund_name": "嘉实中证新能源汽车指数C",
           "action": "观察",
           "amount": null,
-          "reason": "估值分位排名第1，按对应档位定投",
+          "reason": "估值分位排名第2，按对应档位定投",
           "params": {
             "scale_status": "规模预警⚠️",
             "valuation_pct": 3.5,
@@ -501,11 +501,11 @@
           "fund_name": "易方达恒生港股通创新药ETF联接A",
           "action": "持有",
           "amount": null,
-          "reason": "估值分位排名第2，按对应档位定投",
+          "reason": "估值分位排名第1，按对应档位定投",
           "params": {
             "profit_rate": -12.02,
             "drawdown": 19.98,
-            "valuation_pct": 5.09,
+            "valuation_pct": 3.2159,
             "market_value": 1888.97,
             "cost": 2146.98,
             "current_amount": 65.0
@@ -947,11 +947,11 @@
           "fund_name": "易方达恒生港股通创新药ETF联接A",
           "action": "持有",
           "amount": null,
-          "reason": "估值分位排名第2，按对应档位定投",
+          "reason": "估值分位排名第1，按对应档位定投",
           "params": {
             "profit_rate": -12.02,
             "drawdown": 19.98,
-            "valuation_pct": 5.09,
+            "valuation_pct": 3.2159,
             "market_value": 1888.97,
             "cost": 2146.98,
             "current_amount": 65.0
@@ -1130,24 +1130,24 @@
       ],
       "allocation": {
         "amounts": {
+          "黄金": 1143.94,
+          "现金": 322.16,
           "养老FOF": 1166.58,
           "权益": 5819.799999999999,
-          "债券": 12831.18,
-          "现金": 322.16,
-          "黄金": 1143.94
+          "债券": 12831.18
         },
         "total": 21283.66,
         "weights": {
+          "黄金": 5.37,
+          "现金": 1.51,
           "养老FOF": 5.48,
           "权益": 27.34,
-          "债券": 60.29,
-          "现金": 1.51,
-          "黄金": 5.37
+          "债券": 60.29
         }
       },
       "asset_allocation": {
         "engine_contract": "four_asset_p2",
-        "erp_state": "high",
+        "erp_state": "low",
         "target": {
           "cash": 10.0,
           "debt": 55.0,
@@ -1429,21 +1429,21 @@
         "target": 10.0,
         "actual": 5.374733480989643,
         "gap": 4.625267,
-        "price_percentile": 71.48,
+        "price_percentile": 74.77,
         "score": {
-          "score": 9.0,
+          "score": 19.0,
           "scores": {
             "估值": 0.0,
             "趋势": 0.0,
             "资金": 9.0,
-            "基本面": 0,
-            "情绪": 0.0
+            "基本面": 6,
+            "情绪": 4.0
           },
           "missing": [],
           "threshold": 70.0,
           "eligible": false,
-          "overheated": true,
-          "decision": "情绪过热，本笔不操作"
+          "overheated": false,
+          "decision": "未达到加仓门槛，本笔不操作"
         },
         "buy_allowed": false,
         "missing": [],
@@ -1510,11 +1510,11 @@
       "data_issues": [],
       "five_dimension_scores": {
         "000051": {
-          "score": 27.0,
+          "score": 34.0,
           "scores": {
             "估值": 0.0,
-            "趋势": 9.0,
-            "资金": 9.0,
+            "趋势": 12.5,
+            "资金": 12.5,
             "基本面": 9.0,
             "情绪": 0.0
           },
@@ -1525,27 +1525,12 @@
           "decision": "情绪过热，本笔不操作"
         },
         "004253": {
-          "score": 9.0,
+          "score": 19.0,
           "scores": {
             "估值": 0.0,
             "趋势": 0.0,
             "资金": 9.0,
-            "基本面": 0.0,
-            "情绪": 0.0
-          },
-          "missing": [],
-          "threshold": 70.0,
-          "eligible": false,
-          "overheated": true,
-          "decision": "情绪过热，本笔不操作"
-        },
-        "012544": {
-          "score": 69.0,
-          "scores": {
-            "估值": 50.0,
-            "趋势": 0.0,
-            "资金": 6.0,
-            "基本面": 9.0,
+            "基本面": 6.0,
             "情绪": 4.0
           },
           "missing": [],
@@ -1553,6 +1538,21 @@
           "eligible": false,
           "overheated": false,
           "decision": "未达到加仓门槛，本笔不操作"
+        },
+        "012544": {
+          "score": 65.0,
+          "scores": {
+            "估值": 50.0,
+            "趋势": 0.0,
+            "资金": 6.0,
+            "基本面": 9.0,
+            "情绪": 0.0
+          },
+          "missing": [],
+          "threshold": 70.0,
+          "eligible": false,
+          "overheated": true,
+          "decision": "情绪过热，本笔不操作"
         },
         "017140": {
           "score": 37.0,
@@ -1570,10 +1570,10 @@
           "decision": "未达到加仓门槛，本笔不操作"
         },
         "024328": {
-          "score": 70.5,
+          "score": 84.5,
           "scores": {
-            "估值": 45.0,
-            "趋势": 0.0,
+            "估值": 50.0,
+            "趋势": 9.0,
             "资金": 12.5,
             "基本面": 9.0,
             "情绪": 4.0
@@ -1585,23 +1585,23 @@
           "decision": "评分与数据闸门通过，再核现金池和频率闸门"
         },
         "160119": {
-          "score": 19.0,
+          "score": 18.0,
           "scores": {
             "估值": 0.0,
             "趋势": 0.0,
-            "资金": 6.0,
+            "资金": 9.0,
             "基本面": 9.0,
-            "情绪": 4.0
+            "情绪": 0.0
           },
           "missing": [],
           "threshold": 70.0,
           "eligible": false,
-          "overheated": false,
-          "decision": "未达到加仓门槛，本笔不操作"
+          "overheated": true,
+          "decision": "情绪过热，本笔不操作"
         }
       },
       "guardrails": {
-        "generated_at": "2026-11-30T03:31:36",
+        "generated_at": "2026-12-01T03:37:42",
         "total_assets": 20961.5,
         "position_count": 10,
         "peak_reduce": {
@@ -1737,19 +1737,19 @@
         "execution_timing": {
           "status": "ok",
           "can_change_amount": {
-            "allowed": true,
-            "reason": "未到08:00截止，可改额",
-            "state": "before"
+            "allowed": false,
+            "reason": "非定投日(周一)不可改额",
+            "state": "wrong_weekday"
           },
           "in_dca_place": {
             "inside": false,
             "detail": {
-              "state": "before",
+              "state": "wrong_weekday",
               "key": "dca_place",
-              "weekday_ok": true,
+              "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-11-30 03:31"
+              "now": "2026-12-01 03:37"
             }
           }
         },
@@ -1779,45 +1779,45 @@
             "metrics": [
               {
                 "label": "华夏沪深300ETF联接A",
-                "value": 4.17,
+                "value": 1.26,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "国泰黄金ETF联接C",
-                "value": 2.35,
+                "value": 0.01,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "嘉实中证新能源汽车指数C",
-                "value": 7.11,
+                "value": 2.59,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "华宝中证有色金属ETF联接A",
-                "value": 5.95,
+                "value": 1.48,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "华夏港股通央企红利ETF联接C",
-                "value": -0.08,
+                "value": 0.39,
                 "unit": "%",
-                "tone": "neg"
+                "tone": "pos"
               },
               {
                 "label": "易方达恒生港股通创新药ETF联接A",
-                "value": 5.7,
+                "value": 3.17,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "南方中证500ETF联接(LOF)A",
-                "value": 2.0,
+                "value": 0.0,
                 "unit": "%",
-                "tone": "pos"
+                "tone": "zero"
               },
               {
                 "label": "大跌审视线",
@@ -1916,11 +1916,11 @@
           {
             "name": "极端预案·单日暴跌",
             "status": "🟢",
-            "detail": "沪深300当日4.17%,未触暴跌线",
+            "detail": "沪深300当日1.26%,未触暴跌线",
             "metrics": [
               {
                 "label": "沪深300当日",
-                "value": 4.17,
+                "value": 1.26,
                 "unit": "%",
                 "tone": "pos"
               },
@@ -1937,11 +1937,11 @@
           {
             "name": "持仓估值越档",
             "status": "🔴",
-            "detail": "024328:5.09%→极度低估；012544:3.5%→极度低估；004253:71.48%→高估；000051:77.38%→高估→处置已自动化(高估剔除集中制分配/极度低估入加仓候选),无需手动动作",
+            "detail": "024328:3.2159%→极度低估；012544:3.5%→极度低估；004253:74.77%→高估；000051:77.38%→高估→处置已自动化(高估剔除集中制分配/极度低估入加仓候选),无需手动动作",
             "metrics": [
               {
                 "label": "易方达恒生港股通创新药ETF联接A",
-                "value": 5.09,
+                "value": 3.2159,
                 "unit": "%",
                 "tone": "pos"
               },
@@ -1959,7 +1959,7 @@
               },
               {
                 "label": "国泰黄金ETF联接C",
-                "value": 71.48,
+                "value": 74.77,
                 "unit": "%",
                 "tone": "warn"
               },
@@ -1986,7 +1986,7 @@
             "metrics": [
               {
                 "label": "沪深300当日",
-                "value": 4.17,
+                "value": 1.26,
                 "unit": "%",
                 "tone": "pos"
               },
@@ -2079,8 +2079,8 @@
           },
           {
             "name": "大盘异动",
-            "status": "⚠️",
-            "detail": "沪深300单日大涨4.17%,超异动线4%→触发临时审视(检查持仓受大盘系统性影响)",
+            "status": "🟢",
+            "detail": "沪深300单日1.26%,未超异动线4%",
             "check_id": "market_shock",
             "identity_policy": "shared_market"
           },
@@ -2130,23 +2130,23 @@
           {
             "name": "利率倒挂监控",
             "status": "🟢",
-            "detail": "1年期1.1792%/10年期1.6038%,利差-42bp,未严重倒挂(阈值50bp)",
+            "detail": "1年期1.1771%/10年期1.5887%,利差-41bp,未严重倒挂(阈值50bp)",
             "metrics": [
               {
                 "label": "1年期",
-                "value": 1.1792,
+                "value": 1.1771,
                 "unit": "%",
                 "tone": "info"
               },
               {
                 "label": "10年期",
-                "value": 1.6038,
+                "value": 1.5887,
                 "unit": "%",
                 "tone": "info"
               },
               {
                 "label": "利差",
-                "value": -42,
+                "value": -41,
                 "unit": "bp",
                 "tone": "pos"
               },
@@ -2167,37 +2167,37 @@
             "metrics": [
               {
                 "label": "易方达恒生港股通创新药ETF联接A",
-                "value": 1.4,
+                "value": 1.9,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "嘉实中证新能源汽车指数C",
-                "value": 1.8,
+                "value": 0.0,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "华宝中证有色金属ETF联接A",
-                "value": 12.3,
+                "value": 0.0,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "国泰黄金ETF联接C",
-                "value": 2.4,
+                "value": 3.3,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "华夏沪深300ETF联接A",
-                "value": 5.4,
+                "value": 0.0,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "南方中证500ETF联接(LOF)A",
-                "value": 6.0,
+                "value": 0.0,
                 "unit": "个百分点",
                 "tone": "info"
               },
@@ -2273,22 +2273,22 @@
               "accuracy": null
             }
           },
-          "pending_count": 6,
+          "pending_count": 8,
           "next_settle_date": "2027-05-20",
-          "signal_count": 6,
+          "signal_count": 8,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；6条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；8条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "backtest": {
-          "signal_count": 6,
+          "signal_count": 8,
           "outcome_count": 0,
-          "pending_count": 6,
+          "pending_count": 8,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有8条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_band_action_v1",
@@ -2302,25 +2302,25 @@
         }
       },
       "market_env": {
-        "hs300_pe_pct": 77.38,
-        "erp_state": "high",
+        "hs300_pe_pct": 1.2616,
+        "erp_state": "low",
         "impact": {
-          "label": "高估",
-          "threshold": 70.0,
-          "equity_target": 25.0,
+          "label": "低估",
+          "threshold": 30.0,
+          "equity_target": 57.78,
           "equity_base": 25.0,
           "gold_target": 10.0,
-          "debt_target": 55.0
+          "debt_target": 22.22
         },
         "template": "沪深300 PE 5年分位 {pct} {cmp} 阈值 {th}% → 四资产ERP {label}态（权益/债券调整，黄金与现金保持战略锚）",
         "template_basis": "四资产ERP {label}态：权益目标与债券派生均扣除黄金目标和现金目标；完整配置见季度档"
       },
       "next_review": [],
-      "source_file": "band_daily|2026-11-27|2026-11-30|2026-11-27#R2#live",
+      "source_file": "band_daily|2026-11-30|2026-12-01|2026-11-30#R2#live",
       "display": {
         "header": {
           "title": "每日档 · 风控监控",
-          "base_date": "2026-11-27",
+          "base_date": "2026-11-30",
           "state_label": "数据不足",
           "state_kind": "warn",
           "run_notice": "",
@@ -2395,7 +2395,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-01T03:30:00",
+                          "value": "2026-12-02T03:30:00",
                           "format": "datetime"
                         }
                       }
@@ -2803,13 +2803,13 @@
                         "name": "持仓估值越档",
                         "status": "🔴",
                         "status_kind": "danger",
-                        "detail": "024328:5.09%→极度低估；012544:3.5%→极度低估；004253:71.48%→高估；000051:77.38%→高估→处置已自动化(高估剔除集中制分配/极度低估入加仓候选),无需手动动作",
+                        "detail": "024328:3.2159%→极度低估；012544:3.5%→极度低估；004253:74.77%→高估；000051:77.38%→高估→处置已自动化(高估剔除集中制分配/极度低估入加仓候选),无需手动动作",
                         "metrics": [
                           {
                             "label": "易方达恒生港股通创新药ETF联接A",
                             "value": [
                               {
-                                "value": 5.09,
+                                "value": 3.2159,
                                 "format": "text"
                               },
                               {
@@ -2851,7 +2851,7 @@
                             "label": "国泰黄金ETF联接C",
                             "value": [
                               {
-                                "value": 71.48,
+                                "value": 74.77,
                                 "format": "text"
                               },
                               {
@@ -2892,13 +2892,6 @@
                         ]
                       },
                       {
-                        "name": "大盘异动",
-                        "status": "⚠️",
-                        "status_kind": "warn",
-                        "detail": "沪深300单日大涨4.17%,超异动线4%→触发临时审视(检查持仓受大盘系统性影响)",
-                        "metrics": []
-                      },
-                      {
                         "name": "规模预警",
                         "status": "⚠️",
                         "status_kind": "warn",
@@ -2924,7 +2917,7 @@
                             "label": "华夏沪深300ETF联接A",
                             "value": [
                               {
-                                "value": 4.17,
+                                "value": 1.26,
                                 "format": "text"
                               },
                               {
@@ -2938,7 +2931,7 @@
                             "label": "国泰黄金ETF联接C",
                             "value": [
                               {
-                                "value": 2.35,
+                                "value": 0.01,
                                 "format": "text"
                               },
                               {
@@ -2952,7 +2945,7 @@
                             "label": "嘉实中证新能源汽车指数C",
                             "value": [
                               {
-                                "value": 7.11,
+                                "value": 2.59,
                                 "format": "text"
                               },
                               {
@@ -2966,7 +2959,7 @@
                             "label": "华宝中证有色金属ETF联接A",
                             "value": [
                               {
-                                "value": 5.95,
+                                "value": 1.48,
                                 "format": "text"
                               },
                               {
@@ -2980,7 +2973,7 @@
                             "label": "华夏港股通央企红利ETF联接C",
                             "value": [
                               {
-                                "value": -0.08,
+                                "value": 0.39,
                                 "format": "text"
                               },
                               {
@@ -2988,13 +2981,13 @@
                                 "format": "text"
                               }
                             ],
-                            "tone": "neg"
+                            "tone": "pos"
                           },
                           {
                             "label": "易方达恒生港股通创新药ETF联接A",
                             "value": [
                               {
-                                "value": 5.7,
+                                "value": 3.17,
                                 "format": "text"
                               },
                               {
@@ -3008,7 +3001,7 @@
                             "label": "南方中证500ETF联接(LOF)A",
                             "value": [
                               {
-                                "value": 2.0,
+                                "value": 0.0,
                                 "format": "text"
                               },
                               {
@@ -3016,7 +3009,7 @@
                                 "format": "text"
                               }
                             ],
-                            "tone": "pos"
+                            "tone": "zero"
                           },
                           {
                             "label": "大跌审视线",
@@ -3196,13 +3189,13 @@
                         "name": "极端预案·单日暴跌",
                         "status": "🟢",
                         "status_kind": "ok",
-                        "detail": "沪深300当日4.17%,未触暴跌线",
+                        "detail": "沪深300当日1.26%,未触暴跌线",
                         "metrics": [
                           {
                             "label": "沪深300当日",
                             "value": [
                               {
-                                "value": 4.17,
+                                "value": 1.26,
                                 "format": "text"
                               },
                               {
@@ -3238,7 +3231,7 @@
                             "label": "沪深300当日",
                             "value": [
                               {
-                                "value": 4.17,
+                                "value": 1.26,
                                 "format": "text"
                               },
                               {
@@ -3387,6 +3380,13 @@
                         "metrics": []
                       },
                       {
+                        "name": "大盘异动",
+                        "status": "🟢",
+                        "status_kind": "ok",
+                        "detail": "沪深300单日1.26%,未超异动线4%",
+                        "metrics": []
+                      },
+                      {
                         "name": "连续暴跌预案",
                         "status": "🟢",
                         "status_kind": "ok",
@@ -3426,13 +3426,13 @@
                         "name": "利率倒挂监控",
                         "status": "🟢",
                         "status_kind": "ok",
-                        "detail": "1年期1.1792%/10年期1.6038%,利差-42bp,未严重倒挂(阈值50bp)",
+                        "detail": "1年期1.1771%/10年期1.5887%,利差-41bp,未严重倒挂(阈值50bp)",
                         "metrics": [
                           {
                             "label": "1年期",
                             "value": [
                               {
-                                "value": 1.1792,
+                                "value": 1.1771,
                                 "format": "text"
                               },
                               {
@@ -3446,7 +3446,7 @@
                             "label": "10年期",
                             "value": [
                               {
-                                "value": 1.6038,
+                                "value": 1.5887,
                                 "format": "text"
                               },
                               {
@@ -3460,7 +3460,7 @@
                             "label": "利差",
                             "value": [
                               {
-                                "value": -42,
+                                "value": -41,
                                 "format": "text"
                               },
                               {
@@ -3496,7 +3496,7 @@
                             "label": "易方达恒生港股通创新药ETF联接A",
                             "value": [
                               {
-                                "value": 1.4,
+                                "value": 1.9,
                                 "format": "text"
                               },
                               {
@@ -3510,7 +3510,7 @@
                             "label": "嘉实中证新能源汽车指数C",
                             "value": [
                               {
-                                "value": 1.8,
+                                "value": 0.0,
                                 "format": "text"
                               },
                               {
@@ -3524,7 +3524,7 @@
                             "label": "华宝中证有色金属ETF联接A",
                             "value": [
                               {
-                                "value": 12.3,
+                                "value": 0.0,
                                 "format": "text"
                               },
                               {
@@ -3538,7 +3538,7 @@
                             "label": "国泰黄金ETF联接C",
                             "value": [
                               {
-                                "value": 2.4,
+                                "value": 3.3,
                                 "format": "text"
                               },
                               {
@@ -3552,7 +3552,7 @@
                             "label": "华夏沪深300ETF联接A",
                             "value": [
                               {
-                                "value": 5.4,
+                                "value": 0.0,
                                 "format": "text"
                               },
                               {
@@ -3566,7 +3566,7 @@
                             "label": "南方中证500ETF联接(LOF)A",
                             "value": [
                               {
-                                "value": 6.0,
+                                "value": 0.0,
                                 "format": "text"
                               },
                               {
@@ -3593,7 +3593,7 @@
                         ]
                       }
                     ],
-                    "normal_title": "展开其余 15 项正常/未触发检查"
+                    "normal_title": "展开其余 16 项正常/未触发检查"
                   },
                   {
                     "type": "kv",
@@ -3871,7 +3871,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-30T03:32:58",
+        "as_of": "2026-12-01T06:39:12",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -3887,14 +3887,14 @@
               "role": "core",
               "reason_code": "core_locked_ratio"
             },
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
+            "planned_execution_date": "2026-12-07",
+            "actual_execution_date": "2026-12-07",
             "is_postponed": false,
             "postpone_days": 0,
             "long_postpone": false,
             "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T08:00:00",
-            "amount": 25.0,
+            "valid_until": "2026-12-07T08:00:00",
+            "amount": 42.0,
             "archive_label": ""
           },
           {
@@ -3906,14 +3906,14 @@
               "role": "core",
               "reason_code": "core_locked_ratio"
             },
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
+            "planned_execution_date": "2026-12-07",
+            "actual_execution_date": "2026-12-07",
             "is_postponed": false,
             "postpone_days": 0,
             "long_postpone": false,
             "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T08:00:00",
-            "amount": 25.0,
+            "valid_until": "2026-12-07T08:00:00",
+            "amount": 42.0,
             "archive_label": ""
           },
           {
@@ -3925,13 +3925,13 @@
               "role": "fof",
               "reason_code": "fof_fixed_from_equity_budget"
             },
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
+            "planned_execution_date": "2026-12-07",
+            "actual_execution_date": "2026-12-07",
             "is_postponed": false,
             "postpone_days": 0,
             "long_postpone": false,
             "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T08:00:00",
+            "valid_until": "2026-12-07T08:00:00",
             "amount": 30.0,
             "archive_label": ""
           }
@@ -3946,13 +3946,13 @@
               "role": "satellite",
               "reason_code": "satellite_structure_cap_cascade"
             },
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
+            "planned_execution_date": "2026-12-07",
+            "actual_execution_date": "2026-12-07",
             "is_postponed": false,
             "postpone_days": 0,
             "long_postpone": false,
             "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T08:00:00",
+            "valid_until": "2026-12-07T08:00:00",
             "blocked_reason": "已达卫星结构上限，新增额度顺延下一名"
           },
           {
@@ -3964,13 +3964,13 @@
               "role": "satellite",
               "reason_code": "satellite_structure_cap_cascade"
             },
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
+            "planned_execution_date": "2026-12-07",
+            "actual_execution_date": "2026-12-07",
             "is_postponed": false,
             "postpone_days": 0,
             "long_postpone": false,
             "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T08:00:00",
+            "valid_until": "2026-12-07T08:00:00",
             "blocked_reason": "已达卫星结构上限，新增额度顺延下一名"
           },
           {
@@ -3982,13 +3982,13 @@
               "role": "satellite",
               "reason_code": "halt_dca_reduce_stop"
             },
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
+            "planned_execution_date": "2026-12-07",
+            "actual_execution_date": "2026-12-07",
             "is_postponed": false,
             "postpone_days": 0,
             "long_postpone": false,
             "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T08:00:00",
+            "valid_until": "2026-12-07T08:00:00",
             "blocked_reason": "回撤达强制减仓线，本期暂停定投"
           },
           {
@@ -4000,13 +4000,13 @@
               "role": "gold",
               "reason_code": "halt_dca_reduce_stop"
             },
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
+            "planned_execution_date": "2026-12-07",
+            "actual_execution_date": "2026-12-07",
             "is_postponed": false,
             "postpone_days": 0,
             "long_postpone": false,
             "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T08:00:00",
+            "valid_until": "2026-12-07T08:00:00",
             "blocked_reason": "回撤达强制减仓线，本期暂停定投"
           },
           {
@@ -4018,65 +4018,65 @@
               "role": "debt",
               "reason_code": "debt_over_target_or_no_remaining_budget"
             },
-            "planned_execution_date": "2026-11-30",
-            "actual_execution_date": "2026-11-30",
+            "planned_execution_date": "2026-12-07",
+            "actual_execution_date": "2026-12-07",
             "is_postponed": false,
             "postpone_days": 0,
             "long_postpone": false,
             "long_postpone_limit": 10,
-            "valid_until": "2026-11-30T08:00:00",
+            "valid_until": "2026-12-07T08:00:00",
             "blocked_reason": "债券超配或预算不足，本期不新增"
           }
         ],
         "expired": [],
-        "planned_execution_date": "2026-11-30",
-        "actual_execution_date": "2026-11-30",
+        "planned_execution_date": "2026-12-07",
+        "actual_execution_date": "2026-12-07",
         "is_postponed": false,
         "postpone_days": 0,
         "long_postpone": false,
         "long_postpone_limit": 10,
-        "valid_until": "2026-11-30T08:00:00",
+        "valid_until": "2026-12-07T08:00:00",
         "next_review_at": "2026-12-06T03:30:00",
         "result_visible_until": "2026-12-06T03:30:00",
-        "result_effective_from": "2026-11-29T20:29:11",
+        "result_effective_from": "2026-12-01T06:39:00",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
-      "base_date": "2026-11-27",
-      "generated_at": "2026-11-29T20:29:11",
+      "base_date": "2026-11-30",
+      "generated_at": "2026-12-01T06:39:00",
       "run_kind": "manual_formal",
       "items": [
         {
-          "fund_code": "012544",
-          "fund_name": "嘉实中证新能源汽车指数C",
+          "fund_code": "024328",
+          "fund_name": "易方达恒生港股通创新药ETF联接A",
           "action": "暂停",
           "amount": 0.0,
           "reason": "估值分位排名第1，按对应档位定投",
           "params": {
             "rank": 1,
             "amount": 65.0,
-            "valuation_pct": 3.5,
+            "valuation_pct": 3.2159,
             "valuation_band": "极度低估",
-            "market_value": 1281.71,
-            "cost": 1466.74,
-            "profit_rate": -12.62,
-            "current_amount": 40.0
+            "market_value": 1888.97,
+            "cost": 2146.98,
+            "profit_rate": -12.02,
+            "current_amount": 65.0
           }
         },
         {
-          "fund_code": "024328",
-          "fund_name": "易方达恒生港股通创新药ETF联接A",
+          "fund_code": "012544",
+          "fund_name": "嘉实中证新能源汽车指数C",
           "action": "暂停",
           "amount": 0.0,
           "reason": "估值分位排名第2，按对应档位定投",
           "params": {
             "rank": 2,
             "amount": 40.0,
-            "valuation_pct": 5.09,
+            "valuation_pct": 3.5,
             "valuation_band": "极度低估",
-            "market_value": 1888.97,
-            "cost": 2146.98,
-            "profit_rate": -12.02,
-            "current_amount": 65.0
+            "market_value": 1281.71,
+            "cost": 1466.74,
+            "profit_rate": -12.62,
+            "current_amount": 40.0
           }
         },
         {
@@ -4114,7 +4114,7 @@
           "fund_code": "000051",
           "fund_name": "华夏沪深300ETF联接A",
           "action": "定投",
-          "amount": 25.0,
+          "amount": 42.0,
           "reason": "core_locked_ratio",
           "params": {
             "role": "core",
@@ -4130,7 +4130,7 @@
           "fund_code": "160119",
           "fund_name": "南方中证500ETF联接(LOF)A",
           "action": "定投",
-          "amount": 25.0,
+          "amount": 42.0,
           "reason": "core_locked_ratio",
           "params": {
             "role": "core",
@@ -4151,7 +4151,7 @@
           "params": {
             "role": "gold",
             "reason_code": "halt_dca_reduce_stop",
-            "valuation_pct": 71.48,
+            "valuation_pct": 74.77,
             "market_value": 1143.94,
             "cost": 1360.7,
             "profit_rate": -15.93,
@@ -4214,11 +4214,11 @@
           {
             "label": "核心",
             "fund_count": 2,
-            "erp_amount": 152,
+            "erp_amount": 170,
             "regular": {
-              "amount": 50.0,
-              "display": "50",
-              "compact_display": "50",
+              "amount": 84.0,
+              "display": "84",
+              "compact_display": "84",
               "tone": "pos"
             },
             "addon": {
@@ -4233,7 +4233,7 @@
               "compact_display": "0",
               "tone": "muted"
             },
-            "detail": "本周额度51元；季度锁比例，不参与行业集中制",
+            "detail": "本周额度85元；季度锁比例，不参与行业集中制",
             "role": "core",
             "role_label": "核心",
             "fund_codes": [
@@ -4244,7 +4244,7 @@
           {
             "label": "卫星",
             "fund_count": 3,
-            "erp_amount": 102,
+            "erp_amount": 114,
             "regular": {
               "amount": 0.0,
               "display": "0",
@@ -4263,7 +4263,7 @@
               "compact_display": "0",
               "tone": "muted"
             },
-            "detail": "本周额度34元；按月度排名与结构上限顺延",
+            "detail": "本周额度57元；按月度排名与结构上限顺延",
             "role": "satellite",
             "role_label": "卫星",
             "fund_codes": [
@@ -4275,7 +4275,7 @@
           {
             "label": "养老FOF",
             "fund_count": 1,
-            "erp_amount": 90,
+            "erp_amount": 60,
             "regular": {
               "amount": 30.0,
               "display": "30",
@@ -4323,7 +4323,7 @@
               "compact_display": "0",
               "tone": "muted"
             },
-            "detail": "本周额度60元→执行0元；独立商品通道",
+            "detail": "本周额度90元→执行0元；独立商品通道",
             "role": "gold",
             "role_label": "黄金",
             "fund_codes": [
@@ -4412,7 +4412,7 @@
               "compact_display": "0",
               "tone": "muted"
             },
-            "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投1274元（预算测算，不是现金余额）",
+            "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投1286元（预算测算，不是现金余额）",
             "role": "cash",
             "role_label": "现金层",
             "fund_codes": []
@@ -4423,9 +4423,9 @@
           "fund_count": 11,
           "erp_amount": 1800,
           "regular": {
-            "amount": 80.0,
-            "display": "80",
-            "compact_display": "80",
+            "amount": 114.0,
+            "display": "114",
+            "compact_display": "114",
             "tone": "pos"
           },
           "addon": {
@@ -4452,10 +4452,10 @@
             "role_label": "核心",
             "role_order": 10,
             "regular": {
-              "amount": 25.0,
+              "amount": 42.0,
               "decision": "定投",
-              "display": "定投25元",
-              "compact_display": "25",
+              "display": "定投42元",
+              "compact_display": "42",
               "tone": "pos",
               "reason": "按季度锁定的核心比例执行"
             },
@@ -4488,10 +4488,10 @@
             "role_label": "核心",
             "role_order": 10,
             "regular": {
-              "amount": 25.0,
+              "amount": 42.0,
               "decision": "定投",
-              "display": "定投25元",
-              "compact_display": "25",
+              "display": "定投42元",
+              "compact_display": "42",
               "tone": "pos",
               "reason": "按季度锁定的核心比例执行"
             },
@@ -4533,11 +4533,11 @@
             },
             "addon": {
               "amount": 0.0,
-              "decision": "未达到加仓门槛，本笔不操作",
+              "decision": "情绪过热，本笔不操作",
               "display": "加仓0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "未达到加仓门槛，本笔不操作"
+              "reason": "情绪过热，本笔不操作"
             },
             "conversion": {
               "amount": 0.0,
@@ -4673,7 +4673,7 @@
               "display": "定投0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "情绪过热，本笔不操作"
+              "reason": "未达到加仓门槛，本笔不操作"
             },
             "addon": {
               "amount": 0.0,
@@ -4681,7 +4681,7 @@
               "display": "加仓0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "分位71.48%未进真低估区(<30.0%)"
+              "reason": "分位74.77%未进真低估区(<30.0%)"
             },
             "conversion": {
               "amount": 0.0,
@@ -4692,7 +4692,7 @@
               "reason": "商品价格分位或商品五维买入条件未通过"
             },
             "detail_lines": [
-              "情绪过热，本笔不操作"
+              "未达到加仓门槛，本笔不操作"
             ],
             "serial_no": 7,
             "display_name": "07. 国泰黄金ETF联接C"
@@ -4864,7 +4864,7 @@
           "fund_code": "000051",
           "fund_name": "华夏沪深300ETF联接A",
           "action": "定投",
-          "amount": 25.0,
+          "amount": 42.0,
           "reason": "core_locked_ratio",
           "params": {
             "role": "core",
@@ -4880,7 +4880,7 @@
           "fund_code": "160119",
           "fund_name": "南方中证500ETF联接(LOF)A",
           "action": "定投",
-          "amount": 25.0,
+          "amount": 42.0,
           "reason": "core_locked_ratio",
           "params": {
             "role": "core",
@@ -4965,24 +4965,24 @@
       ],
       "allocation": {
         "amounts": {
-          "黄金": 1143.94,
-          "养老FOF": 1166.58,
           "权益": 5819.799999999999,
+          "养老FOF": 1166.58,
+          "黄金": 1143.94,
           "现金": 322.16,
           "债券": 12831.18
         },
         "total": 21283.66,
         "weights": {
-          "黄金": 5.37,
-          "养老FOF": 5.48,
           "权益": 27.34,
+          "养老FOF": 5.48,
+          "黄金": 5.37,
           "现金": 1.51,
           "债券": 60.29
         }
       },
       "asset_allocation": {
         "engine_contract": "four_asset_p2",
-        "erp_state": "high",
+        "erp_state": "low",
         "target": {
           "cash": 10.0,
           "debt": 55.0,
@@ -5264,21 +5264,21 @@
         "target": 10.0,
         "actual": 5.374733480989643,
         "gap": 4.625267,
-        "price_percentile": 71.48,
+        "price_percentile": 74.77,
         "score": {
-          "score": 9.0,
+          "score": 19.0,
           "scores": {
             "估值": 0.0,
             "趋势": 0.0,
             "资金": 9.0,
-            "基本面": 0,
-            "情绪": 0.0
+            "基本面": 6,
+            "情绪": 4.0
           },
           "missing": [],
           "threshold": 70.0,
           "eligible": false,
-          "overheated": true,
-          "decision": "情绪过热，本笔不操作"
+          "overheated": false,
+          "decision": "未达到加仓门槛，本笔不操作"
         },
         "buy_allowed": false,
         "missing": [],
@@ -5296,16 +5296,16 @@
           "data_issues": [],
           "ordinary": {
             "amount": 0.0,
-            "budget": 60.0,
+            "budget": 90.0,
             "decision": "暂停",
-            "reason": "情绪过热，本笔不操作",
+            "reason": "未达到加仓门槛，本笔不操作",
             "reason_code": "halt_dca_reduce_stop",
             "blocked_by_data": false
           },
           "addon": {
             "amount": 0.0,
             "decision": "不加仓",
-            "reason": "分位71.48%未进真低估区(<30.0%)"
+            "reason": "分位74.77%未进真低估区(<30.0%)"
           },
           "rebalance": {
             "amount": 0.0,
@@ -5362,11 +5362,11 @@
       "execution_plan": {
         "engine_contract": "four_asset_p2",
         "valid": true,
-        "execution_date": "2026-11-30",
+        "execution_date": "2026-12-07",
         "period_start": "2026-11-20",
         "period_end": "2026-12-19",
         "budget_locked": true,
-        "remaining_batches": 3,
+        "remaining_batches": 2,
         "month_budget": {
           "cash": 180.0,
           "debt": 990.0,
@@ -5384,10 +5384,10 @@
           "equity": 344.0,
           "gold": 180.0
         },
-        "fof_remaining_obligation": 90.0,
-        "passive_equity_week": 84.67,
-        "core_week_budget": 50.54,
-        "satellite_week_budget": 34.0,
+        "fof_remaining_obligation": 60.0,
+        "passive_equity_week": 142.0,
+        "core_week_budget": 84.76,
+        "satellite_week_budget": 57.0,
         "satellite_week_unallocated": 0.0,
         "satellite_cap_state": {
           "satellite_cap": 50.0,
@@ -5425,7 +5425,7 @@
           {
             "fund_code": "024328",
             "allocated": 0.0,
-            "remaining": 34.0,
+            "remaining": 57.0,
             "reason": "已达卫星结构上限，新增额度顺延下一名",
             "amount": 0.0,
             "satellite_layer_room": 0.0,
@@ -5442,7 +5442,7 @@
           {
             "fund_code": "012544",
             "allocated": 0.0,
-            "remaining": 34.0,
+            "remaining": 57.0,
             "reason": "已达卫星结构上限，新增额度顺延下一名",
             "amount": 0.0,
             "satellite_layer_room": 887.4899999999998,
@@ -5475,8 +5475,8 @@
             "fund_name": "华宝中证有色金属ETF联接A"
           }
         ],
-        "gold_week_budget": 60.0,
-        "debt_trade_days_remaining": 15,
+        "gold_week_budget": 90.0,
+        "debt_trade_days_remaining": 10,
         "debt_next_week_days": 5,
         "items": {
           "024328": {
@@ -5487,7 +5487,7 @@
             "reason_code": "satellite_structure_cap_cascade",
             "allowed": false,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "valuation": 3.5,
             "score": 75.5,
             "rank": 1,
@@ -5501,7 +5501,7 @@
             "reason_code": "satellite_structure_cap_cascade",
             "allowed": false,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "valuation": 4.49,
             "score": 71.5,
             "rank": 2,
@@ -5515,7 +5515,7 @@
             "reason_code": "halt_dca_reduce_stop",
             "allowed": false,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "valuation": 21.03,
             "score": 43.0,
             "rank": 3,
@@ -5524,12 +5524,12 @@
           "160119": {
             "fund_code": "160119",
             "fund_name": "南方中证500ETF联接(LOF)A",
-            "amount": 25.0,
+            "amount": 42.0,
             "role": "core",
             "reason_code": "core_locked_ratio",
             "allowed": true,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "valuation": 57.78,
             "score": 21.5,
             "reason": "按季度锁定的核心比例执行"
@@ -5537,12 +5537,12 @@
           "000051": {
             "fund_code": "000051",
             "fund_name": "华夏沪深300ETF联接A",
-            "amount": 25.0,
+            "amount": 42.0,
             "role": "core",
             "reason_code": "core_locked_ratio",
             "allowed": true,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "valuation": 76.12,
             "score": 13.0,
             "reason": "按季度锁定的核心比例执行"
@@ -5555,7 +5555,7 @@
             "reason_code": "fof_fixed_from_equity_budget",
             "allowed": true,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "reason": "FOF固定周投，从权益预算独立承担"
           },
           "004253": {
@@ -5566,7 +5566,7 @@
             "reason_code": "halt_dca_reduce_stop",
             "allowed": false,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "reason": "回撤达强制减仓线，本期暂停定投"
           },
           "009290": {
@@ -5577,7 +5577,7 @@
             "reason_code": "debt_over_target_or_no_remaining_budget",
             "allowed": false,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "reason": "债券超配或预算不足，本期不新增"
           }
         },
@@ -5586,12 +5586,12 @@
             {
               "fund_code": "160119",
               "fund_name": "南方中证500ETF联接(LOF)A",
-              "amount": 25.0,
+              "amount": 42.0,
               "role": "core",
               "reason_code": "core_locked_ratio",
               "allowed": true,
               "invest_min": 0.0,
-              "execution_date": "2026-11-30",
+              "execution_date": "2026-12-07",
               "valuation": 57.78,
               "score": 21.5,
               "reason": "按季度锁定的核心比例执行"
@@ -5599,12 +5599,12 @@
             {
               "fund_code": "000051",
               "fund_name": "华夏沪深300ETF联接A",
-              "amount": 25.0,
+              "amount": 42.0,
               "role": "core",
               "reason_code": "core_locked_ratio",
               "allowed": true,
               "invest_min": 0.0,
-              "execution_date": "2026-11-30",
+              "execution_date": "2026-12-07",
               "valuation": 76.12,
               "score": 13.0,
               "reason": "按季度锁定的核心比例执行"
@@ -5619,7 +5619,7 @@
               "reason_code": "satellite_structure_cap_cascade",
               "allowed": false,
               "invest_min": 0.0,
-              "execution_date": "2026-11-30",
+              "execution_date": "2026-12-07",
               "valuation": 3.5,
               "score": 75.5,
               "rank": 1,
@@ -5633,7 +5633,7 @@
               "reason_code": "satellite_structure_cap_cascade",
               "allowed": false,
               "invest_min": 0.0,
-              "execution_date": "2026-11-30",
+              "execution_date": "2026-12-07",
               "valuation": 4.49,
               "score": 71.5,
               "rank": 2,
@@ -5647,7 +5647,7 @@
               "reason_code": "halt_dca_reduce_stop",
               "allowed": false,
               "invest_min": 0.0,
-              "execution_date": "2026-11-30",
+              "execution_date": "2026-12-07",
               "valuation": 21.03,
               "score": 43.0,
               "rank": 3,
@@ -5663,7 +5663,7 @@
               "reason_code": "fof_fixed_from_equity_budget",
               "allowed": true,
               "invest_min": 0.0,
-              "execution_date": "2026-11-30",
+              "execution_date": "2026-12-07",
               "reason": "FOF固定周投，从权益预算独立承担"
             }
           ],
@@ -5676,7 +5676,7 @@
               "reason_code": "halt_dca_reduce_stop",
               "allowed": false,
               "invest_min": 0.0,
-              "execution_date": "2026-11-30",
+              "execution_date": "2026-12-07",
               "reason": "回撤达强制减仓线，本期暂停定投"
             }
           ],
@@ -5689,7 +5689,7 @@
               "reason_code": "debt_over_target_or_no_remaining_budget",
               "allowed": false,
               "invest_min": 0.0,
-              "execution_date": "2026-11-30",
+              "execution_date": "2026-12-07",
               "reason": "债券超配或预算不足，本期不新增"
             }
           ],
@@ -5697,14 +5697,14 @@
             {
               "fund_code": null,
               "fund_name": "现金留存",
-              "amount": 484.67,
+              "amount": 733.0,
               "role": "cash",
               "reason_code": "strategic_cash_and_withheld_budget"
             }
           ]
         },
-        "weekly_total": 80.0,
-        "cash_retained": 484.67,
+        "weekly_total": 114.0,
+        "cash_retained": 733.0,
         "blockers": [],
         "scope_note": "普通定投按周期锁与实际扣款核销；再平衡资金单独记账，不重复占月预算"
       },
@@ -5713,24 +5713,24 @@
           {
             "fund_code": "160119",
             "fund_name": "南方中证500ETF联接(LOF)A",
-            "amount": 25.0,
+            "amount": 42.0,
             "role": "core",
             "reason_code": "core_locked_ratio",
             "allowed": true,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "valuation": 57.78,
             "score": 21.5
           },
           {
             "fund_code": "000051",
             "fund_name": "华夏沪深300ETF联接A",
-            "amount": 25.0,
+            "amount": 42.0,
             "role": "core",
             "reason_code": "core_locked_ratio",
             "allowed": true,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "valuation": 76.12,
             "score": 13.0
           }
@@ -5744,7 +5744,7 @@
             "reason_code": "satellite_structure_cap_cascade",
             "allowed": false,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "valuation": 3.5,
             "score": 75.5,
             "rank": 1
@@ -5757,7 +5757,7 @@
             "reason_code": "satellite_structure_cap_cascade",
             "allowed": false,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "valuation": 4.49,
             "score": 71.5,
             "rank": 2
@@ -5770,7 +5770,7 @@
             "reason_code": "halt_dca_reduce_stop",
             "allowed": false,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30",
+            "execution_date": "2026-12-07",
             "valuation": 21.03,
             "score": 43.0,
             "rank": 3
@@ -5785,7 +5785,7 @@
             "reason_code": "fof_fixed_from_equity_budget",
             "allowed": true,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30"
+            "execution_date": "2026-12-07"
           }
         ],
         "gold": [
@@ -5797,7 +5797,7 @@
             "reason_code": "halt_dca_reduce_stop",
             "allowed": false,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30"
+            "execution_date": "2026-12-07"
           }
         ],
         "debt": [
@@ -5809,14 +5809,14 @@
             "reason_code": "debt_over_target_or_no_remaining_budget",
             "allowed": false,
             "invest_min": 0.0,
-            "execution_date": "2026-11-30"
+            "execution_date": "2026-12-07"
           }
         ],
         "cash_retained": [
           {
             "fund_code": null,
             "fund_name": "现金留存",
-            "amount": 484.67,
+            "amount": 733.0,
             "role": "cash",
             "reason_code": "strategic_cash_and_withheld_budget"
           }
@@ -5874,7 +5874,7 @@
               "gap_amount": 984.43,
               "planned_amount": 0.0,
               "status": "none",
-              "reason": "情绪过热，本笔不操作",
+              "reason": "未达到加仓门槛，本笔不操作",
               "fallback": null
             },
             {
@@ -5931,8 +5931,8 @@
               "fund_name": "国泰黄金ETF联接C",
               "role": "gold",
               "rank": 0,
-              "valuation": 71.48,
-              "score": 9.0,
+              "valuation": 74.77,
+              "score": 19.0,
               "threshold": 70.0,
               "eligible": false,
               "reason_codes": [
@@ -5943,7 +5943,7 @@
               "data_issues": [],
               "evidence": [
                 "黄金占总资产5.37%/目标10.00%",
-                "商品价格分位71.48%/商品评分9.00/线70.0"
+                "商品价格分位74.77%/商品评分19.00/线70.0"
               ]
             },
             {
@@ -6049,11 +6049,11 @@
       "data_issues": [],
       "five_dimension_scores": {
         "000051": {
-          "score": 27.0,
+          "score": 34.0,
           "scores": {
             "估值": 0.0,
-            "趋势": 9.0,
-            "资金": 9.0,
+            "趋势": 12.5,
+            "资金": 12.5,
             "基本面": 9.0,
             "情绪": 0.0
           },
@@ -6064,27 +6064,12 @@
           "decision": "情绪过热，本笔不操作"
         },
         "004253": {
-          "score": 9.0,
+          "score": 19.0,
           "scores": {
             "估值": 0.0,
             "趋势": 0.0,
             "资金": 9.0,
-            "基本面": 0.0,
-            "情绪": 0.0
-          },
-          "missing": [],
-          "threshold": 70.0,
-          "eligible": false,
-          "overheated": true,
-          "decision": "情绪过热，本笔不操作"
-        },
-        "012544": {
-          "score": 69.0,
-          "scores": {
-            "估值": 50.0,
-            "趋势": 0.0,
-            "资金": 6.0,
-            "基本面": 9.0,
+            "基本面": 6.0,
             "情绪": 4.0
           },
           "missing": [],
@@ -6092,6 +6077,21 @@
           "eligible": false,
           "overheated": false,
           "decision": "未达到加仓门槛，本笔不操作"
+        },
+        "012544": {
+          "score": 65.0,
+          "scores": {
+            "估值": 50.0,
+            "趋势": 0.0,
+            "资金": 6.0,
+            "基本面": 9.0,
+            "情绪": 0.0
+          },
+          "missing": [],
+          "threshold": 70.0,
+          "eligible": false,
+          "overheated": true,
+          "decision": "情绪过热，本笔不操作"
         },
         "017140": {
           "score": 37.0,
@@ -6109,10 +6109,10 @@
           "decision": "未达到加仓门槛，本笔不操作"
         },
         "024328": {
-          "score": 70.5,
+          "score": 84.5,
           "scores": {
-            "估值": 45.0,
-            "趋势": 0.0,
+            "估值": 50.0,
+            "趋势": 9.0,
             "资金": 12.5,
             "基本面": 9.0,
             "情绪": 4.0
@@ -6124,23 +6124,23 @@
           "decision": "评分与数据闸门通过，再核现金池和频率闸门"
         },
         "160119": {
-          "score": 19.0,
+          "score": 18.0,
           "scores": {
             "估值": 0.0,
             "趋势": 0.0,
-            "资金": 6.0,
+            "资金": 9.0,
             "基本面": 9.0,
-            "情绪": 4.0
+            "情绪": 0.0
           },
           "missing": [],
           "threshold": 70.0,
           "eligible": false,
-          "overheated": false,
-          "decision": "未达到加仓门槛，本笔不操作"
+          "overheated": true,
+          "decision": "情绪过热，本笔不操作"
         }
       },
       "guardrails": {
-        "generated_at": "2026-11-29T20:29:11",
+        "generated_at": "2026-12-01T06:39:00",
         "total_assets": 20961.5,
         "position_count": 10,
         "peak_reduce": {
@@ -6215,7 +6215,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-11-29 20:29"
+              "now": "2026-12-01 06:39"
             }
           }
         },
@@ -6239,57 +6239,13 @@
       "artifacts": {
         "add_on_reviews": [
           {
-            "fund_code": "012544",
-            "fund_name": "嘉实中证新能源汽车指数C",
-            "valuation": 3.5,
-            "score": 69.0,
-            "scores": {
-              "估值": 50.0,
-              "趋势": 0.0,
-              "资金": 6.0,
-              "基本面": 9,
-              "情绪": 4.0
-            },
-            "missing": [],
-            "threshold": 70.0,
-            "eligible": false,
-            "overheated": false,
-            "decision": "未达到加仓门槛，本笔不操作",
-            "dimensions": {
-              "trend": {
-                "value": -4.28,
-                "date": "2026-11-27",
-                "caliber": "偏离",
-                "source": "AI涨乐"
-              },
-              "flows": {
-                "value": 3.0,
-                "date": "2026-11-27",
-                "caliber": "资金连续",
-                "source": "AI涨乐"
-              },
-              "fundamentals": {
-                "value": 21.31,
-                "date": "2026-11-29",
-                "caliber": "景气",
-                "source": "AI涨乐"
-              },
-              "sentiments": {
-                "value": 77.04918032786885,
-                "date": "2026-11-27",
-                "caliber": "成交额3个月观察窗分位",
-                "source": "本地SQL·东方财富妙想"
-              }
-            }
-          },
-          {
             "fund_code": "024328",
             "fund_name": "易方达恒生港股通创新药ETF联接A",
-            "valuation": 5.09,
-            "score": 70.5,
+            "valuation": 3.2159,
+            "score": 84.5,
             "scores": {
-              "估值": 45.0,
-              "趋势": 0.0,
+              "估值": 50.0,
+              "趋势": 9.0,
               "资金": 12.5,
               "基本面": 9,
               "情绪": 4.0
@@ -6306,26 +6262,70 @@
             "gate": "structure_cap",
             "dimensions": {
               "trend": {
-                "value": -1.23,
-                "date": "2026-11-27",
+                "value": 1.77,
+                "date": "2026-11-30",
                 "caliber": "偏离",
                 "source": "AI涨乐"
               },
               "flows": {
                 "value": 0.0,
+                "date": "2026-11-30",
+                "caliber": "资金连续",
+                "source": "AI涨乐"
+              },
+              "fundamentals": {
+                "value": 20.38,
+                "date": "2026-12-01",
+                "caliber": "景气",
+                "source": "AI涨乐"
+              },
+              "sentiments": {
+                "value": 82.8125,
+                "date": "2026-11-30",
+                "caliber": "成交额3个月观察窗分位",
+                "source": "本地SQL·东方财富妙想"
+              }
+            }
+          },
+          {
+            "fund_code": "012544",
+            "fund_name": "嘉实中证新能源汽车指数C",
+            "valuation": 3.5,
+            "score": 65.0,
+            "scores": {
+              "估值": 50.0,
+              "趋势": 0.0,
+              "资金": 6.0,
+              "基本面": 9,
+              "情绪": 0.0
+            },
+            "missing": [],
+            "threshold": 70.0,
+            "eligible": false,
+            "overheated": true,
+            "decision": "情绪过热，本笔不操作",
+            "dimensions": {
+              "trend": {
+                "value": -1.66,
+                "date": "2026-11-30",
+                "caliber": "偏离",
+                "source": "AI涨乐"
+              },
+              "flows": {
+                "value": 3.0,
                 "date": "2026-11-27",
                 "caliber": "资金连续",
                 "source": "AI涨乐"
               },
               "fundamentals": {
-                "value": 83.6,
-                "date": "2026-11-29",
+                "value": 28.08,
+                "date": "2026-12-01",
                 "caliber": "景气",
                 "source": "AI涨乐"
               },
               "sentiments": {
-                "value": 61.53846153846154,
-                "date": "2026-11-27",
+                "value": 93.33333333333333,
+                "date": "2026-11-30",
                 "caliber": "成交额3个月观察窗分位",
                 "source": "本地SQL·东方财富妙想"
               }
@@ -6389,11 +6389,11 @@
           {
             "fund_code": "004253",
             "fund_name": "国泰黄金ETF联接C",
-            "valuation": 71.48,
+            "valuation": 74.77,
             "score": null,
             "eligible": false,
             "decision": "不参与",
-            "reason": "分位71.48%未进真低估区(<30.0%)",
+            "reason": "分位74.77%未进真低估区(<30.0%)",
             "scores": {},
             "missing": []
           },
@@ -6435,27 +6435,27 @@
         "cash_pool": 502.16,
         "net_addition": {
           "triggered": false,
-          "fund": "嘉实中证新能源汽车指数C",
-          "weight": 6.1,
+          "fund": "易方达恒生港股通创新药ETF联接A",
+          "weight": 9.0,
           "p102": 10.0,
           "fire": false
         },
         "weekly_budget": {
-          "week_start": "2026-11-30",
-          "week_end": "2026-12-06",
+          "week_start": "2026-12-07",
+          "week_end": "2026-12-13",
           "trade_dates": [
-            "2026-11-30",
-            "2026-12-01",
-            "2026-12-02",
-            "2026-12-03",
-            "2026-12-04"
+            "2026-12-07",
+            "2026-12-08",
+            "2026-12-09",
+            "2026-12-10",
+            "2026-12-11"
           ],
           "trade_days": 5,
           "daily_amounts": {},
-          "equity_total": 80.0,
+          "equity_total": 114.0,
           "gold_total": 0,
           "debt_total": 0,
-          "total": 80.0,
+          "total": 114.0,
           "shortfall": 0.0,
           "status": "预算可覆盖",
           "current_period_start": "2026-11-20",
@@ -6474,12 +6474,12 @@
               "period_start": "2026-11-20",
               "period_end": "2026-12-19",
               "is_current_period": true,
-              "equity_total": 80.0,
+              "equity_total": 114.0,
               "debt_total": 0,
-              "total": 80.0,
+              "total": 114.0,
               "debt_days": 0,
               "debit_dates": [
-                "2026-11-30"
+                "2026-12-07"
               ],
               "budget_lock": {
                 "locked": true,
@@ -6492,21 +6492,21 @@
               },
               "available": 1694.0,
               "available_source": "本周期剩余",
-              "remaining_after": 1614.0,
+              "remaining_after": 1580.0,
               "shortfall": 0.0,
               "status": "预算可覆盖",
               "full_cycle": {
-                "trade_days": 15,
-                "investment_weeks": 3,
+                "trade_days": 10,
+                "investment_weeks": 2,
                 "equity_budget": 344.0,
                 "debt_budget": 990.0,
                 "gold_reserved": 180.0,
                 "cash_reserved": 180.0,
-                "projected_equity": 240.0,
+                "projected_equity": 228.0,
                 "projected_debt": 0,
                 "projected_gold": 0,
-                "projected_total": 420.0,
-                "projected_remaining": 1274.0,
+                "projected_total": 408.0,
+                "projected_remaining": 1286.0,
                 "equity_excess": 0.0,
                 "debt_excess": 0.0,
                 "gold_excess": 0.0,
@@ -6520,9 +6520,9 @@
             {
               "fund_code": "160119",
               "kind": "equity",
-              "date": "2026-11-30",
+              "date": "2026-12-07",
               "period_start": "2026-11-20",
-              "amount": 25.0,
+              "amount": 42.0,
               "valuation": 57.78,
               "score": 21.5,
               "fund_name": "南方中证500ETF联接(LOF)A"
@@ -6530,9 +6530,9 @@
             {
               "fund_code": "000051",
               "kind": "equity",
-              "date": "2026-11-30",
+              "date": "2026-12-07",
               "period_start": "2026-11-20",
-              "amount": 25.0,
+              "amount": 42.0,
               "valuation": 76.12,
               "score": 13.0,
               "fund_name": "华夏沪深300ETF联接A"
@@ -6540,7 +6540,7 @@
             {
               "fund_code": "010267",
               "kind": "equity",
-              "date": "2026-11-30",
+              "date": "2026-12-07",
               "period_start": "2026-11-20",
               "amount": 30.0,
               "fund_name": "兴全安泰积极养老目标五年FOF A"
@@ -6567,8 +6567,8 @@
           "equity_need": 160.0,
           "debt_need": 0,
           "need_total": 160.0,
-          "avail": 344.0,
-          "equity_month": 450.0,
+          "avail": 934.0,
+          "equity_month": 1040.0,
           "spent": 106.0,
           "cash_override": false
         },
@@ -6627,45 +6627,45 @@
             "metrics": [
               {
                 "label": "华夏沪深300ETF联接A",
-                "value": 4.17,
+                "value": 1.26,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "国泰黄金ETF联接C",
-                "value": 2.35,
+                "value": 0.01,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "嘉实中证新能源汽车指数C",
-                "value": 7.11,
+                "value": 2.59,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "华宝中证有色金属ETF联接A",
-                "value": 5.95,
+                "value": 1.48,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "华夏港股通央企红利ETF联接C",
-                "value": -0.08,
+                "value": 0.39,
                 "unit": "%",
-                "tone": "neg"
+                "tone": "pos"
               },
               {
                 "label": "易方达恒生港股通创新药ETF联接A",
-                "value": 5.7,
+                "value": 3.17,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "南方中证500ETF联接(LOF)A",
-                "value": 2.0,
+                "value": 0.0,
                 "unit": "%",
-                "tone": "pos"
+                "tone": "zero"
               },
               {
                 "label": "大跌审视线",
@@ -6764,11 +6764,11 @@
           {
             "name": "极端预案·单日暴跌",
             "status": "🟢",
-            "detail": "沪深300当日4.17%,未触暴跌线",
+            "detail": "沪深300当日1.26%,未触暴跌线",
             "metrics": [
               {
                 "label": "沪深300当日",
-                "value": 4.17,
+                "value": 1.26,
                 "unit": "%",
                 "tone": "pos"
               },
@@ -6785,11 +6785,11 @@
           {
             "name": "持仓估值越档",
             "status": "🔴",
-            "detail": "024328:5.09%→极度低估；012544:3.5%→极度低估；004253:71.48%→高估；000051:77.38%→高估→处置已自动化(高估剔除集中制分配/极度低估入加仓候选),无需手动动作",
+            "detail": "024328:3.2159%→极度低估；012544:3.5%→极度低估；004253:74.77%→高估；000051:77.38%→高估→处置已自动化(高估剔除集中制分配/极度低估入加仓候选),无需手动动作",
             "metrics": [
               {
                 "label": "易方达恒生港股通创新药ETF联接A",
-                "value": 5.09,
+                "value": 3.2159,
                 "unit": "%",
                 "tone": "pos"
               },
@@ -6807,7 +6807,7 @@
               },
               {
                 "label": "国泰黄金ETF联接C",
-                "value": 71.48,
+                "value": 74.77,
                 "unit": "%",
                 "tone": "warn"
               },
@@ -6834,7 +6834,7 @@
             "metrics": [
               {
                 "label": "沪深300当日",
-                "value": 4.17,
+                "value": 1.26,
                 "unit": "%",
                 "tone": "pos"
               },
@@ -6927,8 +6927,8 @@
           },
           {
             "name": "大盘异动",
-            "status": "⚠️",
-            "detail": "沪深300单日大涨4.17%,超异动线4%→触发临时审视(检查持仓受大盘系统性影响)",
+            "status": "🟢",
+            "detail": "沪深300单日1.26%,未超异动线4%",
             "check_id": "market_shock",
             "identity_policy": "shared_market"
           },
@@ -6978,23 +6978,23 @@
           {
             "name": "利率倒挂监控",
             "status": "🟢",
-            "detail": "1年期1.1792%/10年期1.6038%,利差-42bp,未严重倒挂(阈值50bp)",
+            "detail": "1年期1.1771%/10年期1.5887%,利差-41bp,未严重倒挂(阈值50bp)",
             "metrics": [
               {
                 "label": "1年期",
-                "value": 1.1792,
+                "value": 1.1771,
                 "unit": "%",
                 "tone": "info"
               },
               {
                 "label": "10年期",
-                "value": 1.6038,
+                "value": 1.5887,
                 "unit": "%",
                 "tone": "info"
               },
               {
                 "label": "利差",
-                "value": -42,
+                "value": -41,
                 "unit": "bp",
                 "tone": "pos"
               },
@@ -7015,37 +7015,37 @@
             "metrics": [
               {
                 "label": "易方达恒生港股通创新药ETF联接A",
-                "value": 1.4,
+                "value": 1.9,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "嘉实中证新能源汽车指数C",
-                "value": 1.8,
+                "value": 0.0,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "华宝中证有色金属ETF联接A",
-                "value": 12.3,
+                "value": 0.0,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "国泰黄金ETF联接C",
-                "value": 2.4,
+                "value": 3.3,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "华夏沪深300ETF联接A",
-                "value": 5.4,
+                "value": 0.0,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "南方中证500ETF联接(LOF)A",
-                "value": 6.0,
+                "value": 0.0,
                 "unit": "个百分点",
                 "tone": "info"
               },
@@ -7079,27 +7079,27 @@
               "accuracy": null
             }
           },
-          "pending_count": 6,
+          "pending_count": 8,
           "next_settle_date": "2027-05-20",
-          "signal_count": 6,
+          "signal_count": 8,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；6条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；8条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "backtest": {
-          "signal_count": 6,
+          "signal_count": 8,
           "outcome_count": 0,
-          "pending_count": 6,
+          "pending_count": 8,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有8条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_band_action_v1",
           "complete": false,
-          "headline": "2026-11-30执行3只，合计80元",
+          "headline": "2026-12-07执行3只，合计114元",
           "note": "暂停项不补买、不替代扣款；逐只金额见下方执行明细。",
           "pending_title": "当前限制与阻断项",
           "pending_items": [
@@ -7111,25 +7111,25 @@
         }
       },
       "market_env": {
-        "hs300_pe_pct": 77.38,
-        "erp_state": "high",
+        "hs300_pe_pct": 1.2616,
+        "erp_state": "low",
         "impact": {
-          "label": "高估",
-          "threshold": 70.0,
-          "equity_target": 25.0,
+          "label": "低估",
+          "threshold": 30.0,
+          "equity_target": 57.78,
           "equity_base": 25.0,
           "gold_target": 10.0,
-          "debt_target": 55.0
+          "debt_target": 22.22
         },
         "template": "沪深300 PE 5年分位 {pct} {cmp} 阈值 {th}% → 四资产ERP {label}态（权益/债券调整，黄金与现金保持战略锚）",
         "template_basis": "四资产ERP {label}态：权益目标与债券派生均扣除黄金目标和现金目标；完整配置见季度档"
       },
       "next_review": [],
-      "source_file": "band_eval|2026-11-27|2026-11-29|2026-11-27#R2#live",
+      "source_file": "band_eval|2026-11-30|2026-12-01|2026-11-30#R2#live",
       "display": {
         "header": {
           "title": "周日档 · 定投评估",
-          "base_date": "2026-11-27",
+          "base_date": "2026-11-30",
           "state_label": "部分可执行",
           "state_kind": "muted",
           "run_notice": "",
@@ -7144,7 +7144,7 @@
             "children": [
               {
                 "type": "text",
-                "text": "2026-11-30执行3只，合计80元",
+                "text": "2026-12-07执行3只，合计114元",
                 "style": "decision-main"
               },
               {
@@ -7193,7 +7193,7 @@
                     ],
                     "current_detail": {
                       "label": "当前步骤",
-                      "text": "2026-11-30执行80元；计划不等于成交。",
+                      "text": "2026-12-07执行114元；计划不等于成交。",
                       "kind": "current"
                     },
                     "time_rows": [
@@ -7328,18 +7328,18 @@
                     "label": "核心",
                     "fund_count": 2,
                     "role_label": "核心",
-                    "erp_amount": 152,
-                    "detail": "本周额度51元；季度锁比例，不参与行业集中制",
+                    "erp_amount": 170,
+                    "detail": "本周额度85元；季度锁比例，不参与行业集中制",
                     "rows": [
                       {
                         "fund_code": "000051",
                         "fund_name": "01. 华夏沪深300ETF联接A",
                         "role_label": "核心",
                         "regular": {
-                          "amount": 25.0,
+                          "amount": 42.0,
                           "decision": "定投",
-                          "display": "定投25元",
-                          "compact_display": "25",
+                          "display": "定投42元",
+                          "compact_display": "42",
                           "tone": "pos",
                           "reason": "按季度锁定的核心比例执行"
                         },
@@ -7366,10 +7366,10 @@
                         "fund_name": "02. 南方中证500ETF联接(LOF)A",
                         "role_label": "核心",
                         "regular": {
-                          "amount": 25.0,
+                          "amount": 42.0,
                           "decision": "定投",
-                          "display": "定投25元",
-                          "compact_display": "25",
+                          "display": "定投42元",
+                          "compact_display": "42",
                           "tone": "pos",
                           "reason": "按季度锁定的核心比例执行"
                         },
@@ -7397,8 +7397,8 @@
                     "label": "卫星",
                     "fund_count": 3,
                     "role_label": "卫星",
-                    "erp_amount": 102,
-                    "detail": "本周额度34元；按月度排名与结构上限顺延",
+                    "erp_amount": 114,
+                    "detail": "本周额度57元；按月度排名与结构上限顺延",
                     "rows": [
                       {
                         "fund_code": "012544",
@@ -7414,11 +7414,11 @@
                         },
                         "addon": {
                           "amount": 0.0,
-                          "decision": "未达到加仓门槛，本笔不操作",
+                          "decision": "情绪过热，本笔不操作",
                           "display": "加仓0元",
                           "compact_display": "0",
                           "tone": "muted",
-                          "reason": "未达到加仓门槛，本笔不操作"
+                          "reason": "情绪过热，本笔不操作"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -7496,7 +7496,7 @@
                     "label": "养老FOF",
                     "fund_count": 1,
                     "role_label": "养老FOF",
-                    "erp_amount": 90,
+                    "erp_amount": 60,
                     "detail": "固定周投30元；从权益ERP独立承担，不进核心卫星比例",
                     "rows": [
                       {
@@ -7536,7 +7536,7 @@
                     "fund_count": 1,
                     "role_label": "黄金",
                     "erp_amount": 180,
-                    "detail": "本周额度60元→执行0元；独立商品通道",
+                    "detail": "本周额度90元→执行0元；独立商品通道",
                     "rows": [
                       {
                         "fund_code": "004253",
@@ -7548,7 +7548,7 @@
                           "display": "定投0元",
                           "compact_display": "0",
                           "tone": "muted",
-                          "reason": "情绪过热，本笔不操作"
+                          "reason": "未达到加仓门槛，本笔不操作"
                         },
                         "addon": {
                           "amount": 0.0,
@@ -7556,7 +7556,7 @@
                           "display": "加仓0元",
                           "compact_display": "0",
                           "tone": "muted",
-                          "reason": "分位71.48%未进真低估区(<30.0%)"
+                          "reason": "分位74.77%未进真低估区(<30.0%)"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -7566,7 +7566,7 @@
                           "tone": "muted",
                           "reason": "商品价格分位或商品五维买入条件未通过"
                         },
-                        "detail": "情绪过热，本笔不操作"
+                        "detail": "未达到加仓门槛，本笔不操作"
                       }
                     ]
                   },
@@ -7713,7 +7713,7 @@
                     "fund_count": 0,
                     "role_label": "现金层",
                     "erp_amount": 180,
-                    "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投1274元（预算测算，不是现金余额）",
+                    "detail": "上期结转322.16元→当月可加仓502.16元；预计全周期未投1286元（预算测算，不是现金余额）",
                     "rows": []
                   }
                 ],
@@ -7722,9 +7722,9 @@
                   "fund_count": 11,
                   "erp_amount": 1800,
                   "regular": {
-                    "amount": 80.0,
-                    "display": "80",
-                    "compact_display": "80",
+                    "amount": 114.0,
+                    "display": "114",
+                    "compact_display": "114",
                     "tone": "pos"
                   },
                   "addon": {
@@ -7816,14 +7816,14 @@
                         "code": "",
                         "badges": [
                           {
-                            "text": "9.0",
+                            "text": "19.0",
                             "kind": "warn"
                           }
                         ],
                         "lines": [
                           [
                             {
-                              "value": "黄金 · 分位71.48% · 评分9.0/线70.0",
+                              "value": "黄金 · 分位74.77% · 评分19.0/线70.0",
                               "format": "text"
                             }
                           ],
@@ -7835,7 +7835,7 @@
                           ],
                           [
                             {
-                              "value": "商品价格分位71.48%/商品评分9.00/线70.0",
+                              "value": "商品价格分位74.77%/商品评分19.00/线70.0",
                               "format": "text"
                             }
                           ]
@@ -8039,7 +8039,7 @@
                     "type": "kv",
                     "label": "评估与风控",
                     "value": {
-                      "value": "2026-11-27数据基准；暂停5只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；华宝中证有色金属ETF联接A：回撤达强制减仓线，本期暂停定投；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；富国添享一年持有债券A：债券超配或预算不足，本期不新增；国泰黄金ETF联接C：回撤达强制减仓线，本期暂停定投",
+                      "value": "2026-11-30数据基准；暂停5只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；华宝中证有色金属ETF联接A：回撤达强制减仓线，本期暂停定投；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；富国添享一年持有债券A：债券超配或预算不足，本期不新增；国泰黄金ETF联接C：回撤达强制减仓线，本期暂停定投",
                       "format": "text"
                     },
                     "tone": "",
@@ -8049,7 +8049,7 @@
                     "type": "kv",
                     "label": "形成整数买入计划",
                     "value": {
-                      "value": "计划合计80元；金额源已统一向下取整到元。",
+                      "value": "计划合计114元；金额源已统一向下取整到元。",
                       "format": "text"
                     },
                     "tone": "",
@@ -8059,7 +8059,7 @@
                     "type": "kv",
                     "label": "本人真实账户执行",
                     "value": {
-                      "value": "2026-11-30执行80元；计划不等于成交。",
+                      "value": "2026-12-07执行114元；计划不等于成交。",
                       "format": "text"
                     },
                     "tone": "",
@@ -8079,7 +8079,7 @@
                     "type": "kv",
                     "label": "评分与低估筛选",
                     "value": {
-                      "value": "已评分2只；易方达恒生港股通创新药ETF联接A评分70.5。月度候选池：数据基准2026-11-20；扫描21个方向,8个进入低估观察;本期无新基金正式纳入,5只待四项复核；净增评估：未触发",
+                      "value": "已评分2只；易方达恒生港股通创新药ETF联接A评分84.5。月度候选池：数据基准2026-11-20；扫描21个方向,8个进入低估观察;本期无新基金正式纳入,5只待四项复核；净增评估：未触发",
                       "format": "text"
                     },
                     "tone": "",
@@ -8275,7 +8275,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-30T03:32:58",
+        "as_of": "2026-12-01T06:39:12",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -9729,38 +9729,6 @@
       },
       "data_issues": [
         {
-          "issue_key": "local_amount_refresh:518880",
-          "source": "东方财富妙想",
-          "target_key": "518880.SH",
-          "metric": "成交额",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-11-29\"]",
-          "actual_coverage_json": "[\"2026-11-27\"]",
-          "missing_coverage_json": "[\"2026-11-29\"]",
-          "last_success_date": "2026-11-27",
-          "error_category": "SourceContractError",
-          "raw_error": "目标标的表格数量不等于1:518880.SH",
-          "human_message": "本地成交额序列增量回补失败：目标标的表格数量不等于1:518880.SH",
-          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-          "status": "open",
-          "attempt_count": 7,
-          "escalation_count": 3,
-          "first_seen_at": "2026-11-24T19:36:47+00:00",
-          "last_attempt_at": "2026-11-29T04:17:04+00:00",
-          "resolved_at": null,
-          "created_at": "2026-11-24T19:36:47+00:00",
-          "updated_at": "2026-11-29T04:17:04+00:00",
-          "expected_coverage": [
-            "2026-11-29"
-          ],
-          "actual_coverage": [
-            "2026-11-27"
-          ],
-          "missing_coverage": [
-            "2026-11-29"
-          ]
-        },
-        {
           "issue_key": "dimension:2026-11-28:024328:sentiments",
           "source": "同基准衍生数据",
           "target_key": "024328",
@@ -9786,38 +9754,6 @@
             "2026-11-28"
           ],
           "actual_coverage": [],
-          "missing_coverage": [
-            "2026-11-28"
-          ]
-        },
-        {
-          "issue_key": "local_amount_refresh:931250",
-          "source": "东方财富妙想",
-          "target_key": "HSSCID.HI",
-          "metric": "成交额",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-11-28\"]",
-          "actual_coverage_json": "[\"2026-11-27\"]",
-          "missing_coverage_json": "[\"2026-11-28\"]",
-          "last_success_date": "2026-11-27",
-          "error_category": "SourceContractError",
-          "raw_error": "目标标的表格数量不等于1:HSSCID.HI",
-          "human_message": "本地成交额序列增量回补失败：目标标的表格数量不等于1:HSSCID.HI",
-          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-          "status": "open",
-          "attempt_count": 6,
-          "escalation_count": 3,
-          "first_seen_at": "2026-11-25T08:46:02+00:00",
-          "last_attempt_at": "2026-11-28T16:28:46+00:00",
-          "resolved_at": null,
-          "created_at": "2026-11-25T08:46:02+00:00",
-          "updated_at": "2026-11-28T16:28:46+00:00",
-          "expected_coverage": [
-            "2026-11-28"
-          ],
-          "actual_coverage": [
-            "2026-11-27"
-          ],
           "missing_coverage": [
             "2026-11-28"
           ]
@@ -9850,6 +9786,70 @@
           "actual_coverage": [],
           "missing_coverage": [
             "2026-11-28"
+          ]
+        },
+        {
+          "issue_key": "local_amount_refresh:931250",
+          "source": "东方财富妙想",
+          "target_key": "HSSCID.HI",
+          "metric": "成交额",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-11-28\"]",
+          "actual_coverage_json": "[\"2026-11-27\"]",
+          "missing_coverage_json": "[\"2026-11-28\"]",
+          "last_success_date": "2026-11-27",
+          "error_category": "SourceContractError",
+          "raw_error": "目标标的表格数量不等于1:HSSCID.HI",
+          "human_message": "本地成交额序列增量回补失败：目标标的表格数量不等于1:HSSCID.HI",
+          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
+          "status": "resolved",
+          "attempt_count": 6,
+          "escalation_count": 3,
+          "first_seen_at": "2026-11-25T08:46:02+00:00",
+          "last_attempt_at": "2026-11-28T16:28:46+00:00",
+          "resolved_at": "2026-11-30T19:34:53+00:00",
+          "created_at": "2026-11-25T08:46:02+00:00",
+          "updated_at": "2026-11-30T19:34:53+00:00",
+          "expected_coverage": [
+            "2026-11-28"
+          ],
+          "actual_coverage": [
+            "2026-11-27"
+          ],
+          "missing_coverage": [
+            "2026-11-28"
+          ]
+        },
+        {
+          "issue_key": "local_amount_refresh:518880",
+          "source": "东方财富妙想",
+          "target_key": "518880.SH",
+          "metric": "成交额",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-11-29\"]",
+          "actual_coverage_json": "[\"2026-11-27\"]",
+          "missing_coverage_json": "[\"2026-11-29\"]",
+          "last_success_date": "2026-11-27",
+          "error_category": "SourceContractError",
+          "raw_error": "目标标的表格数量不等于1:518880.SH",
+          "human_message": "本地成交额序列增量回补失败：目标标的表格数量不等于1:518880.SH",
+          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
+          "status": "resolved",
+          "attempt_count": 7,
+          "escalation_count": 3,
+          "first_seen_at": "2026-11-24T19:36:47+00:00",
+          "last_attempt_at": "2026-11-29T04:17:04+00:00",
+          "resolved_at": "2026-11-30T19:33:00+00:00",
+          "created_at": "2026-11-24T19:36:47+00:00",
+          "updated_at": "2026-11-30T19:33:00+00:00",
+          "expected_coverage": [
+            "2026-11-29"
+          ],
+          "actual_coverage": [
+            "2026-11-27"
+          ],
+          "missing_coverage": [
+            "2026-11-29"
           ]
         }
       ],
@@ -11290,22 +11290,22 @@
               "accuracy": null
             }
           },
-          "pending_count": 6,
+          "pending_count": 8,
           "next_settle_date": "2027-05-20",
-          "signal_count": 6,
+          "signal_count": 8,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；6条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；8条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "backtest": {
-          "signal_count": 6,
+          "signal_count": 8,
           "outcome_count": 0,
-          "pending_count": 6,
+          "pending_count": 8,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有8条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_band_action_v1",
@@ -12978,7 +12978,7 @@
                         "type": "kv",
                         "label": "结算安排",
                         "value": {
-                          "value": "本档只汇总，不执行结算；6条待观察，最早2027-05-20到期；周日执行到期结算",
+                          "value": "本档只汇总，不执行结算；8条待观察，最早2027-05-20到期；周日执行到期结算",
                           "format": "text"
                         },
                         "tone": "",
@@ -12993,23 +12993,23 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "当前4项待处理；系统持续自动补数与升级，不依赖人工识别",
+                        "text": "当前2项待处理；系统持续自动补数与升级，不依赖人工识别",
                         "style": "lead"
                       },
                       {
                         "type": "details",
-                        "summary": "518880.SH · 成交额",
+                        "summary": "024328 · 情绪",
                         "children": [
                           {
                             "type": "text",
-                            "text": "本地成交额序列增量回补失败：目标标的表格数量不等于1:518880.SH",
+                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
                             "style": "warn"
                           },
                           {
                             "type": "kv",
                             "label": "数据来源",
                             "value": {
-                              "value": "东方财富妙想",
+                              "value": "同基准衍生数据",
                               "format": "text"
                             },
                             "tone": "",
@@ -13019,7 +13019,7 @@
                             "type": "kv",
                             "label": "已验收覆盖",
                             "value": {
-                              "value": "1/1个日期",
+                              "value": "0/1个日期",
                               "format": "text"
                             },
                             "tone": "",
@@ -13029,7 +13029,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试7次 · 升级3次",
+                              "value": "尝试1次 · 升级0次",
                               "format": "text"
                             },
                             "tone": "",
@@ -13049,7 +13049,7 @@
                             "type": "kv",
                             "label": "系统下一动作",
                             "value": {
-                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
+                              "value": "下一正式补跑只重取该缺项",
                               "format": "text"
                             },
                             "tone": "",
@@ -13059,7 +13059,7 @@
                       },
                       {
                         "type": "details",
-                        "summary": "024328 · 情绪",
+                        "summary": "024328 · 趋势",
                         "children": [
                           {
                             "type": "text",
@@ -13161,7 +13161,7 @@
                             "type": "kv",
                             "label": "处理状态",
                             "value": {
-                              "value": "待处理",
+                              "value": "今日已解决",
                               "format": "text"
                             },
                             "tone": "",
@@ -13181,18 +13181,18 @@
                       },
                       {
                         "type": "details",
-                        "summary": "024328 · 趋势",
+                        "summary": "518880.SH · 成交额",
                         "children": [
                           {
                             "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+                            "text": "本地成交额序列增量回补失败：目标标的表格数量不等于1:518880.SH",
                             "style": "warn"
                           },
                           {
                             "type": "kv",
                             "label": "数据来源",
                             "value": {
-                              "value": "同基准衍生数据",
+                              "value": "东方财富妙想",
                               "format": "text"
                             },
                             "tone": "",
@@ -13202,7 +13202,7 @@
                             "type": "kv",
                             "label": "已验收覆盖",
                             "value": {
-                              "value": "0/1个日期",
+                              "value": "1/1个日期",
                               "format": "text"
                             },
                             "tone": "",
@@ -13212,7 +13212,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试1次 · 升级0次",
+                              "value": "尝试7次 · 升级3次",
                               "format": "text"
                             },
                             "tone": "",
@@ -13222,7 +13222,7 @@
                             "type": "kv",
                             "label": "处理状态",
                             "value": {
-                              "value": "待处理",
+                              "value": "今日已解决",
                               "format": "text"
                             },
                             "tone": "",
@@ -13232,7 +13232,7 @@
                             "type": "kv",
                             "label": "系统下一动作",
                             "value": {
-                              "value": "下一正式补跑只重取该缺项",
+                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
                               "format": "text"
                             },
                             "tone": "",
@@ -13955,7 +13955,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "80元",
+                                  "value": "114元",
                                   "format": "text"
                                 },
                                 {
@@ -14012,7 +14012,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "2026-11-27",
+                                  "value": "2026-11-30",
                                   "format": "text"
                                 },
                                 {
@@ -14572,7 +14572,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-11-30T03:32:58",
+        "as_of": "2026-12-01T06:39:12",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -16256,15 +16256,15 @@
           "status": "已完成规模复核"
         },
         "backtest": {
-          "signal_count": 6,
+          "signal_count": 8,
           "outcome_count": 0,
-          "pending_count": 6,
+          "pending_count": 8,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有8条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_quarter_action_v1",
@@ -16293,7 +16293,7 @@
           "note": "财通景气甄选一年持有C、信澳匠心臻选两年持有已完成评估，下次复核2026-12-20；持有期到期日另按台账锁定日期",
           "pending_title": "系统继续补证（无需你操作）",
           "pending_items": [
-            "系统继续积累6个前向信号的后续收益，样本不足不计算胜率"
+            "系统继续积累8个前向信号的后续收益，样本不足不计算胜率"
           ]
         },
         "rebalance": {
@@ -16875,22 +16875,22 @@
               "accuracy": null
             }
           },
-          "pending_count": 6,
+          "pending_count": 8,
           "next_settle_date": "2027-05-20",
-          "signal_count": 6,
+          "signal_count": 8,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；6条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；8条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "quarter_guide": {
           "engine_contract": "h5_quarter_guide_v1",
           "action": {
             "display_headline": "本季度维持现有配置，你无需操作",
-            "display_note": "6个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
+            "display_note": "8个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
             "details_title": "查看季度行动判断依据",
             "items": [
               {
                 "label": "本季度结论",
-                "text": "受限结论：维持现有配置，不机械置换存量；缺项继续补证；配置方向已确定，但退出证据或前向样本未齐，因此不称为完整复核；受限原因：前向验证6条待结算（最早2027-05-20）"
+                "text": "受限结论：维持现有配置，不机械置换存量；缺项继续补证；配置方向已确定，但退出证据或前向样本未齐，因此不称为完整复核；受限原因：前向验证8条待结算（最早2027-05-20）"
               },
               {
                 "label": "为什么这样判断",
@@ -17071,7 +17071,7 @@
           },
           "review": {
             "title": "规模数据与前向信号：证据积累到哪",
-            "summary": "基金规模复核已完成，没有待补规模数据；已有6条信号，0条已结算；当前6条等待到期",
+            "summary": "基金规模复核已完成，没有待补规模数据；已有8条信号，0条已结算；当前8条等待到期",
             "points": [
               "胜率 = 正确信号数 ÷ 已结算信号总数；当前分母为0，因此不计算胜率，也不据此修改规则",
               "有结果样本达到30个后，才评估信号是否需要修订；最早下次结算2027-05-20"
@@ -17119,7 +17119,7 @@
               },
               {
                 "type": "text",
-                "text": "6个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
+                "text": "8个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
                 "style": "decision-note"
               }
             ]
@@ -18166,7 +18166,7 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "基金规模复核已完成，没有待补规模数据；已有6条信号，0条已结算；当前6条等待到期",
+                        "text": "基金规模复核已完成，没有待补规模数据；已有8条信号，0条已结算；当前8条等待到期",
                         "style": "lead"
                       },
                       {
@@ -18199,7 +18199,7 @@
                             "value": {
                               "value": [
                                 {
-                                  "value": 6,
+                                  "value": 8,
                                   "format": "text"
                                 },
                                 {
@@ -18218,7 +18218,7 @@
                           },
                           {
                             "type": "text",
-                            "text": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
+                            "text": "已有8条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
                             "style": "muted"
                           }
                         ]
@@ -18259,7 +18259,7 @@
                     "type": "kv",
                     "label": "季度回测/前向结算",
                     "value": {
-                      "value": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算；胜率 = 正确信号数 ÷ 已结算信号总数；当前分母为0，因此不计算胜率，也不据此修改规则",
+                      "value": "已有8条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算；胜率 = 正确信号数 ÷ 已结算信号总数；当前分母为0，因此不计算胜率，也不据此修改规则",
                       "format": "text"
                     },
                     "tone": "",
@@ -18494,8 +18494,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-11-30T03:32:58",
-    "projection_id": "wf_45f2280478933ed0",
+    "generated_at": "2026-12-01T06:39:13",
+    "projection_id": "wf_e776b888988a60e1",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -18503,7 +18503,7 @@
       "current_step": "execution",
       "current_text": "① 定投流程·本人真实账户执行",
       "completed_formal_bands": 4,
-      "next_action": "2026-11-30按80元计划执行，完成后回传实际扣款。",
+      "next_action": "2026-12-07按114元计划执行，完成后回传实际扣款。",
       "missing": [
         "本轮无加仓指令",
         "本轮无减仓指令"
@@ -18521,7 +18521,7 @@
           "status": "current",
           "status_label": "进行中｜等待本人执行",
           "out_label": "下一步",
-          "reason": "2026-11-30按80元计划执行，完成后回传实际扣款。"
+          "reason": "2026-12-07按114元计划执行，完成后回传实际扣款。"
         },
         {
           "id": "addon",
@@ -18609,22 +18609,22 @@
           "state": "进行中｜等待本人执行",
           "cadence": "周日评估 → 下周一执行 → 实际扣款回传",
           "current": 3,
-          "next": "2026-11-30按80元计划执行，完成后回传实际扣款。",
+          "next": "2026-12-07按114元计划执行，完成后回传实际扣款。",
           "steps": [
             {
               "name": "评估与风控",
               "status": "done",
-              "detail": "2026-11-27数据基准；暂停5只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；华宝中证有色金属ETF联接A：回撤达强制减仓线，本期暂停定投；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；富国添享一年持有债券A：债券超配或预算不足，本期不新增；国泰黄金ETF联接C：回撤达强制减仓线，本期暂停定投"
+              "detail": "2026-11-30数据基准；暂停5只——易方达恒生港股通创新药ETF联接A：已达卫星结构上限，新增额度顺延下一名；华宝中证有色金属ETF联接A：回撤达强制减仓线，本期暂停定投；嘉实中证新能源汽车指数C：已达卫星结构上限，新增额度顺延下一名；富国添享一年持有债券A：债券超配或预算不足，本期不新增；国泰黄金ETF联接C：回撤达强制减仓线，本期暂停定投"
             },
             {
               "name": "形成整数买入计划",
               "status": "done",
-              "detail": "计划合计80元；金额源已统一向下取整到元。"
+              "detail": "计划合计114元；金额源已统一向下取整到元。"
             },
             {
               "name": "本人真实账户执行",
               "status": "current",
-              "detail": "2026-11-30执行80元；计划不等于成交。"
+              "detail": "2026-12-07执行114元；计划不等于成交。"
             },
             {
               "name": "回传并更新台账",
@@ -18636,8 +18636,8 @@
             "易方达恒生港股通创新药ETF联接A：0元；已达卫星结构上限，新增额度顺延下一名",
             "嘉实中证新能源汽车指数C：0元；已达卫星结构上限，新增额度顺延下一名",
             "华宝中证有色金属ETF联接A：0元；回撤达强制减仓线，本期暂停定投",
-            "南方中证500ETF联接(LOF)A：25元",
-            "华夏沪深300ETF联接A：25元",
+            "南方中证500ETF联接(LOF)A：42元",
+            "华夏沪深300ETF联接A：42元",
             "兴全安泰积极养老目标五年FOF A：30元",
             "国泰黄金ETF联接C：0元；回撤达强制减仓线，本期暂停定投",
             "富国添享一年持有债券A：0元；债券超配或预算不足，本期不新增"
@@ -18658,7 +18658,7 @@
             {
               "name": "评分与低估筛选",
               "status": "done",
-              "detail": "已评分2只；易方达恒生港股通创新药ETF联接A评分70.5。月度候选池：数据基准2026-11-20；扫描21个方向,8个进入低估观察;本期无新基金正式纳入,5只待四项复核；净增评估：未触发"
+              "detail": "已评分2只；易方达恒生港股通创新药ETF联接A评分84.5。月度候选池：数据基准2026-11-20；扫描21个方向,8个进入低估观察;本期无新基金正式纳入,5只待四项复核；净增评估：未触发"
             },
             {
               "name": "现金池与买入条件",
@@ -18682,8 +18682,8 @@
             }
           ],
           "lines": [
-            "嘉实中证新能源汽车指数C：评分69.0/门槛70.0；未达到加仓门槛，本笔不操作",
-            "易方达恒生港股通创新药ETF联接A：评分70.5/门槛70.0；已达结构上限（卫星/单只/预算），新增额度顺延，本期不新增"
+            "易方达恒生港股通创新药ETF联接A：评分84.5/门槛70.0；已达结构上限（卫星/单只/预算），新增额度顺延，本期不新增",
+            "嘉实中证新能源汽车指数C：评分65.0/门槛70.0；情绪过热，本笔不操作"
           ],
           "not_applicable_count": 0,
           "skipped_count": 3,
@@ -18895,7 +18895,7 @@
             "note": "财通景气甄选一年持有C、信澳匠心臻选两年持有已完成评估，下次复核2026-12-20；持有期到期日另按台账锁定日期",
             "pending_title": "系统继续补证（无需你操作）",
             "pending_items": [
-              "系统继续积累6个前向信号的后续收益，样本不足不计算胜率"
+              "系统继续积累8个前向信号的后续收益，样本不足不计算胜率"
             ]
           },
           "steps": [
@@ -18917,7 +18917,7 @@
             {
               "name": "季度回测/前向结算",
               "status": "done",
-              "detail": "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算"
+              "detail": "已有8条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算"
             },
             {
               "name": "复核证据并形成结论",
@@ -18932,7 +18932,7 @@
           ],
           "lines": [
             "已完成规模复核",
-            "已有6条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
+            "已有8条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
             "退出复核基金2只：财通景气甄选一年持有C、信澳匠心臻选两年持有"
           ],
           "not_applicable_count": 0,
@@ -19036,9 +19036,9 @@
         "state": "blocked",
         "state_label": "部分可执行",
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
-        "base_date": "2026-11-27",
-        "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T20:29:11",
+        "base_date": "2026-11-30",
+        "review_date": "2026-12-01",
+        "generated_at": "2026-12-01T06:39:00",
         "inputs": [
           {
             "label": "周期预算锁",
@@ -19069,7 +19069,7 @@
           },
           {
             "label": "计划金额",
-            "value": "80元",
+            "value": "114元",
             "source": "execution_plan"
           },
           {
@@ -19086,13 +19086,13 @@
         "state": "blocked",
         "state_label": "已阻断",
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
-        "base_date": "2026-11-27",
-        "review_date": "2026-11-30",
-        "generated_at": "2026-11-30T03:31:36",
+        "base_date": "2026-11-30",
+        "review_date": "2026-12-01",
+        "generated_at": "2026-12-01T03:37:42",
         "inputs": [
           {
             "label": "风控数据基准",
-            "value": "2026-11-27",
+            "value": "2026-11-30",
             "source": "独立风控输入"
           },
           {
@@ -19121,9 +19121,9 @@
         "state": "blocked",
         "state_label": "部分可执行",
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
-        "base_date": "2026-11-27",
-        "review_date": "2026-11-29",
-        "generated_at": "2026-11-29T20:29:11",
+        "base_date": "2026-11-30",
+        "review_date": "2026-12-01",
+        "generated_at": "2026-12-01T06:39:00",
         "inputs": [
           {
             "label": "可执行计划",
@@ -22146,8 +22146,8 @@
     "header": {
       "title": "本期该做什么",
       "subtitle": "先看动作，点开卡片看原因",
-      "base_date": "2026-11-27",
-      "base_label": "持仓基准 2026-11-27"
+      "base_date": "2026-11-30",
+      "base_label": "持仓基准 2026-11-30"
     },
     "hero": {
       "headline": "本期3只基金需要定投",
@@ -22156,7 +22156,7 @@
       "primary": {
         "label": "本期定投合计",
         "value": {
-          "value": 80.0,
+          "value": 114.0,
           "format": "money"
         },
         "tone": "info"
@@ -22165,7 +22165,7 @@
         {
           "label": "扣款日",
           "value": {
-            "value": "2026-11-30",
+            "value": "2026-12-07",
             "format": "date"
           },
           "tone": ""
@@ -22220,7 +22220,7 @@
               "kind": "info"
             },
             "amount": {
-              "value": 25.0,
+              "value": 42.0,
               "format": "money"
             },
             "amount_label": "定投金额",
@@ -22229,7 +22229,7 @@
               "估值分位 57.78%",
               "综合评分 21.5 分",
               "组合角色：核心",
-              "计划扣款日：2026-11-30"
+              "计划扣款日：2026-12-07"
             ],
             "detail": "",
             "tone": "info",
@@ -22245,7 +22245,7 @@
               "kind": "info"
             },
             "amount": {
-              "value": 25.0,
+              "value": 42.0,
               "format": "money"
             },
             "amount_label": "定投金额",
@@ -22254,7 +22254,7 @@
               "估值分位 76.12%",
               "综合评分 13.0 分",
               "组合角色：核心",
-              "计划扣款日：2026-11-30"
+              "计划扣款日：2026-12-07"
             ],
             "detail": "",
             "tone": "info",
@@ -22277,7 +22277,7 @@
             "reasons": [
               "FOF固定周投，从权益预算独立承担",
               "组合角色：养老FOF",
-              "计划扣款日：2026-11-30"
+              "计划扣款日：2026-12-07"
             ],
             "detail": "",
             "tone": "info",
@@ -22293,8 +22293,8 @@
     "header": {
       "title": "资产总览",
       "subtitle": "市值收益 · 组合风控 · 资金账本",
-      "base_date": "2026-11-27",
-      "base_label": "持仓基准 2026-11-27"
+      "base_date": "2026-11-30",
+      "base_label": "持仓基准 2026-11-30"
     },
     "children": [
       {
@@ -22537,8 +22537,8 @@
     "header": {
       "title": "养老测算",
       "subtitle": "退休目标与到期收益假设演算",
-      "base_date": "2026-11-27",
-      "base_label": "持仓基准 2026-11-27"
+      "base_date": "2026-11-30",
+      "base_label": "持仓基准 2026-11-30"
     },
     "children": [
       {
@@ -22563,7 +22563,7 @@
           {
             "label": "累计投入（当前市值＋未来每月投入）",
             "value": {
-              "value": 449709,
+              "value": 449591,
               "format": "money"
             },
             "tone": "info"
@@ -22589,14 +22589,14 @@
     "cards": [
       {
         "id": "pension-0",
-        "title": "年化 1.31% → 目标",
+        "title": "年化 1.19% → 目标",
         "subtitle": "",
         "status": {
           "text": "到期预期收益三档",
           "kind": "muted"
         },
         "amount": {
-          "value": 66823.0,
+          "value": 60150.0,
           "format": "money"
         },
         "amount_label": "到期预期收益",
@@ -22607,7 +22607,7 @@
           {
             "label": "到期总资产",
             "value": {
-              "value": 516532,
+              "value": 509741,
               "format": "money"
             },
             "tone": "info"
@@ -22617,14 +22617,14 @@
       },
       {
         "id": "pension-1",
-        "title": "年化 2.31% → 目标",
+        "title": "年化 2.19% → 目标",
         "subtitle": "",
         "status": {
           "text": "到期预期收益三档",
           "kind": "muted"
         },
         "amount": {
-          "value": 126739.0,
+          "value": 119026.0,
           "format": "money"
         },
         "amount_label": "到期预期收益",
@@ -22635,7 +22635,7 @@
           {
             "label": "到期总资产",
             "value": {
-              "value": 576448,
+              "value": 568617,
               "format": "money"
             },
             "tone": "info"
@@ -22645,14 +22645,14 @@
       },
       {
         "id": "pension-2",
-        "title": "年化 3.31% → 目标",
+        "title": "年化 3.19% → 目标",
         "subtitle": "",
         "status": {
           "text": "到期预期收益三档",
           "kind": "muted"
         },
         "amount": {
-          "value": 195805.0,
+          "value": 186874.0,
           "format": "money"
         },
         "amount_label": "到期预期收益",
@@ -22663,7 +22663,7 @@
           {
             "label": "到期总资产",
             "value": {
-              "value": 645514,
+              "value": 636465,
               "format": "money"
             },
             "tone": "info"
@@ -22678,8 +22678,8 @@
     "header": {
       "title": "基金状态",
       "subtitle": "按分类查看持仓与状态",
-      "base_date": "2026-11-27",
-      "base_label": "持仓基准 2026-11-27"
+      "base_date": "2026-11-30",
+      "base_label": "持仓基准 2026-11-30"
     },
     "children": [],
     "cards": [
@@ -22699,7 +22699,7 @@
         "reasons": [
           "FOF固定周投，从权益预算独立承担",
           "组合角色：养老FOF",
-          "计划扣款日：2026-11-30",
+          "计划扣款日：2026-12-07",
           "本期持有，无新增动作",
           "本档未评分，不按0分处理"
         ],
@@ -22743,7 +22743,7 @@
           "估值分位 57.78%",
           "综合评分 21.5 分",
           "组合角色：核心",
-          "计划扣款日：2026-11-30",
+          "计划扣款日：2026-12-07",
           "五维合计21.5分（估值0/趋势0/资金0/基本面9/情绪12.5），未达到加仓门槛，本笔不操作"
         ],
         "detail": "按季度锁定的核心比例执行",
@@ -23102,7 +23102,7 @@
               "估值分位 57.78%",
               "综合评分 21.5 分",
               "组合角色：核心",
-              "计划扣款日：2026-11-30",
+              "计划扣款日：2026-12-07",
               "五维合计21.5分（估值0/趋势0/资金0/基本面9/情绪12.5），未达到加仓门槛，本笔不操作"
             ],
             "detail": "按季度锁定的核心比例执行",
@@ -23483,7 +23483,7 @@
             "reasons": [
               "FOF固定周投，从权益预算独立承担",
               "组合角色：养老FOF",
-              "计划扣款日：2026-11-30",
+              "计划扣款日：2026-12-07",
               "本期持有，无新增动作",
               "本档未评分，不按0分处理"
             ],

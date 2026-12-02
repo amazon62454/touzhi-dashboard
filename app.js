@@ -266,7 +266,7 @@ function renderTimelineInline(tls) {
     const parts = (t.nodes || []).map(n => {
       const amt = n.amount != null ? `${formatCell({ value: n.amount, format: 'money' })}` : '';
       const d = String(n.date || '').slice(5); // MM-DD
-      return `<span class="app-tli-node ${esc(n.tone || '')}">${esc(n.stage || '')}${amt ? ' ' + amt : ''}${d ? ' ' + d : ''}</span>`;
+      return `<span class="app-tli-node ${esc(n.tone || '')}"><span class="app-tli-dot" aria-hidden="true"></span>${esc(n.stage || '')}${amt ? ' ' + amt : ''}${d ? ' ' + d : ''}</span>`;
     }).join('<span class="app-tli-arrow">→</span>');
     return `<div class="app-tli-row"><span class="app-tli-kind">${esc(t.kind || '')}</span>${parts}</div>`;
   }).join('');

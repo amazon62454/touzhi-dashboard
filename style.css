@@ -598,20 +598,27 @@ nav.top a.active::after {
 .app-card-name strong { display: block; color: var(--c-text); font-size: var(--fs-md); font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
 .app-card-name > span { display: block; margin-top: 2px; color: var(--c-text-3); font-size: var(--fs-xs); font-weight: 400; }
 .app-card-title-row > .badge { flex: none; margin-top: 1px; }
-.app-card-value-row { margin-top: var(--sp-2); display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; row-gap: 8px; }
-/* R1003：时间轴 = 金额下方独立浅底流程条（左对齐·圆点节点），视觉聚块不再右飘 */
-.app-tli { flex: 0 0 100%; display: flex; flex-direction: column; gap: 4px;
-  background: rgba(15, 40, 80, 0.035); border-radius: 9px; padding: 7px 11px; }
-.app-tli-row { display: flex; align-items: center; justify-content: flex-start; gap: 4px;
-  font-size: 11.5px; color: var(--c-muted); line-height: 1.6; flex-wrap: wrap; }
-.app-tli-kind { font-weight: 700; color: var(--c-text); margin-right: 3px; }
-.app-tli-node { white-space: nowrap; display: inline-flex; align-items: center; gap: 3px; }
-.app-tli-dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; opacity: 0.6; flex: none; }
-.app-tli-node.info { color: var(--c-info); }
-.app-tli-node.ok { color: var(--c-success); }
-.app-tli-node.warn { color: var(--c-warn); }
-.app-tli-node.muted { color: var(--c-text-3); }
-.app-tli-arrow { color: var(--c-line); margin: 0 1px; opacity: 0.7; }
+.app-card-value-row { margin-top: var(--sp-2); display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+/* R1004：时间轴 = 真横轴（横线连接节点，节点上圆点+阶段，下日期） */
+.app-tli { flex: 0 0 100%; display: flex; flex-direction: column; gap: 6px;
+  background: rgba(15, 40, 80, 0.03); border-radius: 9px; padding: 9px 12px; }
+.app-tli-row { display: flex; align-items: flex-start; gap: 10px; }
+.app-tli-kind { font-weight: 700; color: var(--c-text); font-size: 12px; line-height: 1.2;
+  flex: none; min-width: 2.4em; padding-top: 1px; }
+.app-tli-track { display: flex; align-items: flex-start; flex: 1; }
+.app-tli-step { display: flex; flex-direction: column; align-items: center; gap: 2px; flex: none; position: relative; }
+.app-tli-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c-line); flex: none; margin-top: 1px; }
+.app-tli-dot.ok { background: var(--c-success); }
+.app-tli-dot.info { background: var(--c-info); }
+.app-tli-dot.warn { background: var(--c-warn); }
+.app-tli-dot.muted { background: var(--c-text-3); opacity: .55; }
+.app-tli-stage { font-size: 11.5px; font-weight: 600; white-space: nowrap; color: var(--c-text-2); }
+.app-tli-stage.ok { color: var(--c-success); }
+.app-tli-stage.info { color: var(--c-info); }
+.app-tli-stage.warn { color: var(--c-warn); }
+.app-tli-stage.muted { color: var(--c-text-3); }
+.app-tli-date { font-size: 10.5px; color: var(--c-text-3); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.app-tli-line { flex: 1 1 auto; height: 1.5px; background: var(--c-line); margin: 5px 4px 0; min-width: 14px; align-self: flex-start; }
 .app-card-value-row:empty { display: none; }
 .app-card-amount { font-size: var(--fs-xl); line-height: 1.25; font-weight: 750; color: var(--c-info); font-variant-numeric: tabular-nums; }
 .app-card-amount.pos { color: var(--c-danger); }

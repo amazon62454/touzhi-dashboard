@@ -260,15 +260,16 @@ function renderAppCard(card) {
 }
 
 function renderTimelineInline(tls) {
-  // R1002：金额右侧横向紧凑时间轴（每个动作一行：定投 · 已执行11-30 → 判定12-02 → 复核12-07）
+  // R1004：真正的"轴"——横线连接节点，节点上圆点+阶段名，下方日期
   if (!tls || !tls.length) return '';
   const rows = tls.map(t => {
-    const parts = (t.nodes || []).map(n => {
-      const amt = n.amount != null ? `${formatCell({ value: n.amount, format: 'money' })}` : '';
-      const d = String(n.date || '').slice(5); // MM-DD
-      return `<span class="app-tli-node ${esc(n.tone || '')}"><span class="app-tli-dot" aria-hidden="true"></span>${esc(n.stage || '')}${amt ? ' ' + amt : ''}${d ? ' ' + d : ''}</span>`;
-    }).join('<span class="app-tli-arrow">→</span>');
-    return `<div class="app-tli-row"><span class="app-tli-kind">${esc(t.kind || '')}</span>${parts}</div>`;
+    const steps = (t.nodes || []).map((n, idx) => {
+      const amt = n.amount != null ? formatCell({ value: n.amount, format: 'money' }) : '';
+      const d = String(n.date || '').slice(5);
+      const line = idx < (t.nodes.length - 1) ? '<span class="app-tli-line"></span>' : '';
+      return `<div class="app-tli-step"><span class="app-tli-dot ${esc(n.tone || '')}" aria-hidden="true"></span><span class="app-tli-stage ${esc(n.tone || '')}">${esc(n.stage || '')}${amt ? ' ' + amt : ''}</span><span class="app-tli-date">${d}</span></div>${line}`;
+    }).join('');
+    return `<div class="app-tli-row"><span class="app-tli-kind">${esc(t.kind || '')}</span><div class="app-tli-track">${steps}</div></div>`;
   }).join('');
   return `<div class="app-tli">${rows}</div>`;
 }

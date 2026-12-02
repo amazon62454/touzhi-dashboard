@@ -239,7 +239,9 @@ function renderAppMeta(items) {
 }
 
 function appCardInner(card) {
-  const _stList = (card.actions && card.actions.length) ? card.actions : (card.status && card.status.text ? [card.status] : []);
+  // R999：状态位 = 生命周期当前状态（lifecycle_status），无则回落本档动作/持有
+  const _stList = (card.lifecycle_status && card.lifecycle_status.text) ? [card.lifecycle_status]
+                : ((card.actions && card.actions.length) ? card.actions : (card.status && card.status.text ? [card.status] : []));
   const status = _stList.map(s => badge({ text: s.text, kind: s.kind })).join(' ');
   const amount = card.amount ? `<div class="app-card-amount ${esc((card.amount.tone || card.tone) || '')}">${formatCell(card.amount)}</div>${card.amount_label ? `<div class="app-card-amount-label">${esc(card.amount_label)}</div>` : ''}` : '';
   return `<div class="app-card-title-row"><div class="app-card-name"><strong>${esc(card.title || '')}</strong>${card.subtitle ? `<span>${esc(card.subtitle)}</span>` : ''}</div>${status}</div><div class="app-card-value-row">${amount}</div>`;
@@ -251,7 +253,9 @@ function renderAppCard(card) {
     return `<article class="app-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}">${appCardInner(card)}${body}</article>`;
   }
   const reasons = (card.reasons || []).map(reason => `<li>${esc(reason)}</li>`).join('');
-  return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${body}</div></details>`;
+  // R999：时间轴放进折叠详情内（用户：展开手风琴能看到这只基金动作的生命周期状态）
+  const tl = renderFundTimelines(card.timelines);
+  return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${tl}${body}</div></details>`;
 }
 
 function renderFundTimelines(tls) {
@@ -282,7 +286,7 @@ function renderActionPage(display) {
 function renderFundGroups(groups) {
   const opts = groups.map((g, i) => `<option value="${i}">${esc(g.title)} · ${(g.cards || []).length}${U.ui_fund_count_unit||''}</option>`).join('');
   const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select></div>`;
-  const body = groups.map((g, i) => `<details class="app-action-group fund-group" data-group="${i}" open><summary><h2>${esc(g.title)}<span class="fund-group-count">${(g.cards || []).length}</span></h2></summary><div class="app-card-list">${(g.cards || []).map(c => renderAppCard(c) + renderFundTimelines(c.timelines)).join('')}</div></details>`).join('');
+  const body = groups.map((g, i) => `<details class="app-action-group fund-group" data-group="${i}" open><summary><h2>${esc(g.title)}<span class="fund-group-count">${(g.cards || []).length}</span></h2></summary><div class="app-card-list">${(g.cards || []).map(c => renderAppCard(c)).join('')}</div></details>`).join('');
   return filter + body;
 }
 

@@ -598,9 +598,9 @@ nav.top a.active::after {
 .app-card-name strong { display: block; color: var(--c-text); font-size: var(--fs-md); font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
 .app-card-name > span { display: block; margin-top: 2px; color: var(--c-text-3); font-size: var(--fs-xs); font-weight: 400; }
 .app-card-title-row > .badge { flex: none; margin-top: 1px; }
-.app-card-value-row { margin-top: var(--sp-2); }
+.app-card-value-row { margin-top: var(--sp-2); display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; row-gap: 8px; }
 /* R1003：时间轴 = 金额下方独立浅底流程条（左对齐·圆点节点），视觉聚块不再右飘 */
-.app-tli { margin-top: 8px; display: flex; flex-direction: column; gap: 4px;
+.app-tli { flex: 0 0 100%; display: flex; flex-direction: column; gap: 4px;
   background: rgba(15, 40, 80, 0.035); border-radius: 9px; padding: 7px 11px; }
 .app-tli-row { display: flex; align-items: center; justify-content: flex-start; gap: 4px;
   font-size: 11.5px; color: var(--c-muted); line-height: 1.6; flex-wrap: wrap; }

@@ -640,3 +640,20 @@ nav.top a.active::after {
 .app-checked-k { flex: 0 0 auto; font-weight: 600; color: var(--text, #111); }
 .app-checked-r { flex: 0 0 auto; padding: 1px 6px; border-radius: 4px; background: var(--chip-bg, #f3f4f6); color: var(--text-muted, #6b7280); font-size: var(--fs-xs, 12px); }
 .app-checked-d { flex: 1 1 100%; color: var(--text-muted, #6b7280); line-height: 1.5; }
+
+/* 基金页生命周期横向时间轴（R983） */
+.app-tl { margin: var(--sp-3) 0 var(--sp-4); overflow-x: auto; }
+.app-tl-title { margin: 0 0 var(--sp-2); font-size: var(--fs-sm); color: var(--text-muted, #6b7280); font-weight: 600; }
+.app-tl-track { display: flex; list-style: none; margin: 0; padding: var(--sp-2) 0 var(--sp-1); min-width: max-content; }
+.app-tl-node { position: relative; flex: 0 0 auto; min-width: 68px; padding: 16px var(--sp-2) 0; text-align: center; font-size: var(--fs-xs, 12px); line-height: 1.35; }
+.app-tl-node::before { content: ''; position: absolute; top: 6px; left: 0; right: 0; height: 2px; background: var(--line, #e5e7eb); }
+.app-tl-node:first-child::before { left: 50%; }
+.app-tl-node:last-child::before { right: 50%; }
+.app-tl-dot { position: absolute; top: 2px; left: 50%; transform: translateX(-50%); width: 10px; height: 10px; border-radius: 50%; background: var(--accent, #2563eb); box-shadow: 0 0 0 2px #fff; }
+.app-tl-node[data-kind="减仓"] .app-tl-dot, .app-tl-node[data-kind="清仓"] .app-tl-dot, .app-tl-node[data-kind="赎回"] .app-tl-dot { background: #dc2626; }
+.app-tl-node[data-kind="加仓"] .app-tl-dot { background: #16a34a; }
+.app-tl-node[data-kind="置换"] .app-tl-dot { background: #9333ea; }
+.app-tl-node[data-kind="暂停"] .app-tl-dot { background: #9ca3af; }
+.app-tl-act { display: block; font-weight: 600; color: var(--text, #111); }
+.app-tl-amt { display: block; color: var(--text-muted, #6b7280); }
+.app-tl-date { display: block; color: var(--text-muted, #9ca3af); font-size: 11px; }

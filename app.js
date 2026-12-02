@@ -239,14 +239,17 @@ function renderAppMeta(items) {
 }
 
 function appCardInner(card) {
-  // R999：状态位 = 生命周期当前状态（lifecycle_status），无则回落本档动作/持有
+  // R1005：状态位=单一动作名词；金额+持有市值并入副标题行（用户口径：与基金代码同一行）
   const _stList = (card.lifecycle_status && card.lifecycle_status.text) ? [card.lifecycle_status]
                 : ((card.actions && card.actions.length) ? card.actions : (card.status && card.status.text ? [card.status] : []));
   const status = _stList.map(s => badge({ text: s.text, kind: s.kind })).join(' ');
-  const amount = card.amount ? `<div class="app-card-amount ${esc((card.amount.tone || card.tone) || '')}">${formatCell(card.amount)}</div>${card.amount_label ? `<div class="app-card-amount-label">${esc(card.amount_label)}</div>` : ''}` : '';
-  // R1002：时间轴显示在金额右侧同一排（用户口径：不藏在折叠里，直接看得到）
+  const amtInline = card.amount
+    ? `<span class="app-card-amount-inline ${esc((card.amount.tone || card.tone) || '')}">${formatCell(card.amount)}</span>`
+    : '';
+  const amtLabel = card.amount_label ? `<span class="app-card-amtlabel-inline">${esc(card.amount_label)}</span>` : '';
+  const sub = [card.subtitle ? esc(card.subtitle) : '', amtInline, amtLabel].filter(Boolean).join('<span class="app-card-sub-dot">·</span>');
   const tli = renderTimelineInline(card.timelines);
-  return `<div class="app-card-title-row"><div class="app-card-name"><strong>${esc(card.title || '')}</strong>${card.subtitle ? `<span>${esc(card.subtitle)}</span>` : ''}</div>${status}</div><div class="app-card-value-row">${amount}${tli}</div>`;
+  return `<div class="app-card-title-row"><div class="app-card-name"><strong>${esc(card.title || '')}</strong>${sub ? `<span class="app-card-sub">${sub}</span>` : ''}</div>${status}</div>${tli ? `<div class="app-card-value-row">${tli}</div>` : ''}`;
 }
 
 function renderAppCard(card) {
@@ -260,14 +263,13 @@ function renderAppCard(card) {
 }
 
 function renderTimelineInline(tls) {
-  // R1004：真正的"轴"——横线连接节点，节点上圆点+阶段名，下方日期
+  // R1005：轴线由 CSS ::after 绘制（保证所有节点严格同高对齐）
   if (!tls || !tls.length) return '';
   const rows = tls.map(t => {
-    const steps = (t.nodes || []).map((n, idx) => {
+    const steps = (t.nodes || []).map(n => {
       const amt = n.amount != null ? formatCell({ value: n.amount, format: 'money' }) : '';
       const d = String(n.date || '').slice(5);
-      const line = idx < (t.nodes.length - 1) ? '<span class="app-tli-line"></span>' : '';
-      return `<div class="app-tli-step"><span class="app-tli-dot ${esc(n.tone || '')}" aria-hidden="true"></span><span class="app-tli-stage ${esc(n.tone || '')}">${esc(n.stage || '')}${amt ? ' ' + amt : ''}</span><span class="app-tli-date">${d}</span></div>${line}`;
+      return `<div class="app-tli-step"><span class="app-tli-dot ${esc(n.tone || '')}" aria-hidden="true"></span><span class="app-tli-stage ${esc(n.tone || '')}">${esc(n.stage || '')}${amt ? ' ' + amt : ''}</span><span class="app-tli-date">${d}</span></div>`;
     }).join('');
     return `<div class="app-tli-row"><span class="app-tli-kind">${esc(t.kind || '')}</span><div class="app-tli-track">${steps}</div></div>`;
   }).join('');

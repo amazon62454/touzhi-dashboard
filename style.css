@@ -600,7 +600,7 @@ nav.top a.active::after {
 .app-card-title-row > .badge { flex: none; margin-top: 1px; }
 .app-card-value-row { margin-top: var(--sp-2); display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
 /* R1004：时间轴 = 真横轴（横线连接节点，节点上圆点+阶段，下日期） */
-.app-tli { flex: 0 0 100%; display: flex; flex-direction: column; gap: 6px;
+.app-tli { align-self: stretch; width: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px;
   background: rgba(15, 40, 80, 0.045); border-radius: 9px; padding: 10px 13px; }
 .app-tli-row { display: flex; align-items: flex-start; gap: 10px; }
 .app-tli-kind { font-weight: 700; color: var(--c-text); font-size: 12px; line-height: 1.2;

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:39:18",
+  "generated_at": "2026-12-02T19:42:56",
   "base_date": "2026-12-01",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:39:18",
+        "as_of": "2026-12-02T19:42:55",
         "next_review_date": "2026-12-03",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3595,7 +3595,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:39:18",
+        "as_of": "2026-12-02T19:42:55",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8018,7 +8018,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:39:18",
+        "as_of": "2026-12-02T19:42:55",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -22515,7 +22515,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:39:18",
+        "as_of": "2026-12-02T19:42:55",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -26437,7 +26437,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-02T19:39:18",
+    "generated_at": "2026-12-02T19:42:56",
     "projection_id": "wf_c706e16d87d42f41",
     "visual": {
       "title": "操作流程总览",
@@ -28208,10 +28208,6 @@
         "id": "fund-010267",
         "title": "兴全安泰积极养老目标五年FOF A",
         "subtitle": "010267 · 养老FOF",
-        "status": {
-          "text": "本期定投",
-          "kind": "info"
-        },
         "amount": {
           "value": 1146.4,
           "format": "money"
@@ -28273,7 +28269,7 @@
           }
         ],
         "lifecycle_status": {
-          "text": "定投·待定投",
+          "text": "定投",
           "kind": "info"
         }
       },
@@ -28281,10 +28277,6 @@
         "id": "fund-160119",
         "title": "南方中证500ETF联接(LOF)A",
         "subtitle": "160119 · 核心",
-        "status": {
-          "text": "本期定投",
-          "kind": "info"
-        },
         "amount": {
           "value": 58.47,
           "format": "money"
@@ -28319,8 +28311,45 @@
           }
         ],
         "collapsible": true,
+        "timelines": [
+          {
+            "kind": "定投",
+            "title": "定投",
+            "nodes": [
+              {
+                "date": "2026-12-02",
+                "stage": "判定",
+                "amount": null,
+                "tone": "info",
+                "detail": "",
+                "fixed": true
+              },
+              {
+                "date": "2026-11-30",
+                "stage": "已执行",
+                "amount": null,
+                "tone": "ok",
+                "detail": "",
+                "fixed": true
+              },
+              {
+                "date": "2026-12-07",
+                "stage": "复核",
+                "amount": null,
+                "tone": "muted",
+                "detail": "",
+                "fixed": true
+              }
+            ],
+            "state": "已定投",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-07"
+          }
+        ],
         "lifecycle_status": {
-          "text": "定投·已定投",
+          "text": "定投",
           "kind": "info"
         }
       },
@@ -28328,10 +28357,6 @@
         "id": "fund-000051",
         "title": "华夏沪深300ETF联接A",
         "subtitle": "000051 · 核心",
-        "status": {
-          "text": "本期定投",
-          "kind": "info"
-        },
         "amount": {
           "value": 24.79,
           "format": "money"
@@ -28366,8 +28391,45 @@
           }
         ],
         "collapsible": true,
+        "timelines": [
+          {
+            "kind": "定投",
+            "title": "定投",
+            "nodes": [
+              {
+                "date": "2026-12-02",
+                "stage": "判定",
+                "amount": null,
+                "tone": "info",
+                "detail": "",
+                "fixed": true
+              },
+              {
+                "date": "2026-11-30",
+                "stage": "已执行",
+                "amount": null,
+                "tone": "ok",
+                "detail": "",
+                "fixed": true
+              },
+              {
+                "date": "2026-12-07",
+                "stage": "复核",
+                "amount": null,
+                "tone": "muted",
+                "detail": "",
+                "fixed": true
+              }
+            ],
+            "state": "已定投",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-07"
+          }
+        ],
         "lifecycle_status": {
-          "text": "定投·已定投",
+          "text": "定投",
           "kind": "info"
         }
       },
@@ -28375,10 +28437,6 @@
         "id": "fund-009290",
         "title": "富国添享一年持有债券A",
         "subtitle": "009290 · 债基",
-        "status": {
-          "text": "持有",
-          "kind": "muted"
-        },
         "amount": {
           "value": 12714.05,
           "format": "money"
@@ -28409,8 +28467,37 @@
           }
         ],
         "collapsible": true,
+        "timelines": [
+          {
+            "kind": "暂停",
+            "title": "暂停",
+            "nodes": [
+              {
+                "date": "2026-12-02",
+                "stage": "判定",
+                "amount": null,
+                "tone": "info",
+                "detail": "",
+                "fixed": true
+              },
+              {
+                "date": "2026-12-02",
+                "stage": "运行中",
+                "amount": null,
+                "tone": "muted",
+                "detail": "",
+                "fixed": true
+              }
+            ],
+            "state": "运行中",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-02"
+          }
+        ],
         "lifecycle_status": {
-          "text": "暂停-恢复·运行中",
+          "text": "暂停",
           "kind": "info"
         }
       },
@@ -28418,10 +28505,6 @@
         "id": "fund-024328",
         "title": "易方达恒生港股通创新药ETF联接A",
         "subtitle": "024328 · 卫星",
-        "status": {
-          "text": "持有",
-          "kind": "muted"
-        },
         "amount": {
           "value": 2092.06,
           "format": "money"
@@ -28451,8 +28534,37 @@
           }
         ],
         "collapsible": true,
+        "timelines": [
+          {
+            "kind": "暂停",
+            "title": "暂停",
+            "nodes": [
+              {
+                "date": "2026-12-02",
+                "stage": "判定",
+                "amount": null,
+                "tone": "info",
+                "detail": "",
+                "fixed": true
+              },
+              {
+                "date": "2026-12-02",
+                "stage": "运行中",
+                "amount": null,
+                "tone": "muted",
+                "detail": "",
+                "fixed": true
+              }
+            ],
+            "state": "运行中",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-02"
+          }
+        ],
         "lifecycle_status": {
-          "text": "暂停-恢复·运行中",
+          "text": "暂停",
           "kind": "info"
         }
       },
@@ -28460,10 +28572,6 @@
         "id": "fund-012544",
         "title": "嘉实中证新能源汽车指数C",
         "subtitle": "012544 · 卫星",
-        "status": {
-          "text": "持有",
-          "kind": "muted"
-        },
         "amount": {
           "value": 1381.0,
           "format": "money"
@@ -28493,8 +28601,37 @@
           }
         ],
         "collapsible": true,
+        "timelines": [
+          {
+            "kind": "暂停",
+            "title": "暂停",
+            "nodes": [
+              {
+                "date": "2026-12-02",
+                "stage": "判定",
+                "amount": null,
+                "tone": "info",
+                "detail": "",
+                "fixed": true
+              },
+              {
+                "date": "2026-12-02",
+                "stage": "运行中",
+                "amount": null,
+                "tone": "muted",
+                "detail": "",
+                "fixed": true
+              }
+            ],
+            "state": "运行中",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-02"
+          }
+        ],
         "lifecycle_status": {
-          "text": "暂停-恢复·运行中",
+          "text": "暂停",
           "kind": "info"
         }
       },
@@ -28542,10 +28679,6 @@
         "id": "fund-010340",
         "title": "易方达高质量严选三年持有",
         "subtitle": "010340 · 主动权益",
-        "status": {
-          "text": "退出类",
-          "kind": "muted"
-        },
         "amount": {
           "value": 883.25,
           "format": "money"
@@ -28604,7 +28737,7 @@
           }
         ],
         "lifecycle_status": {
-          "text": "减仓·待触发",
+          "text": "减仓",
           "kind": "info"
         }
       },
@@ -28652,10 +28785,6 @@
         "id": "fund-017140",
         "title": "华宝中证有色金属ETF联接A",
         "subtitle": "017140 · 卫星",
-        "status": {
-          "text": "持有",
-          "kind": "muted"
-        },
         "amount": {
           "value": 307.37,
           "format": "money"
@@ -28685,8 +28814,64 @@
           }
         ],
         "collapsible": true,
+        "timelines": [
+          {
+            "kind": "暂停",
+            "title": "暂停",
+            "nodes": [
+              {
+                "date": "2026-12-02",
+                "stage": "判定",
+                "amount": null,
+                "tone": "info",
+                "detail": "",
+                "fixed": true
+              },
+              {
+                "date": "2026-12-02",
+                "stage": "运行中",
+                "amount": null,
+                "tone": "muted",
+                "detail": "",
+                "fixed": true
+              }
+            ],
+            "state": "运行中",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-02"
+          },
+          {
+            "kind": "定投",
+            "title": "定投",
+            "nodes": [
+              {
+                "date": "2026-11-23",
+                "stage": "已执行",
+                "amount": null,
+                "tone": "ok",
+                "detail": "",
+                "fixed": true
+              },
+              {
+                "date": "2026-12-07",
+                "stage": "复核",
+                "amount": null,
+                "tone": "muted",
+                "detail": "",
+                "fixed": true
+              }
+            ],
+            "state": "已定投",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-07"
+          }
+        ],
         "lifecycle_status": {
-          "text": "定投·已定投／暂停-恢复·运行中",
+          "text": "定投",
           "kind": "info"
         }
       }
@@ -28700,10 +28885,6 @@
             "id": "fund-160119",
             "title": "南方中证500ETF联接(LOF)A",
             "subtitle": "160119 · 核心",
-            "status": {
-              "text": "本期定投",
-              "kind": "info"
-            },
             "amount": {
               "value": 58.47,
               "format": "money"
@@ -28738,8 +28919,45 @@
               }
             ],
             "collapsible": true,
+            "timelines": [
+              {
+                "kind": "定投",
+                "title": "定投",
+                "nodes": [
+                  {
+                    "date": "2026-12-02",
+                    "stage": "判定",
+                    "amount": null,
+                    "tone": "info",
+                    "detail": "",
+                    "fixed": true
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "stage": "已执行",
+                    "amount": null,
+                    "tone": "ok",
+                    "detail": "",
+                    "fixed": true
+                  },
+                  {
+                    "date": "2026-12-07",
+                    "stage": "复核",
+                    "amount": null,
+                    "tone": "muted",
+                    "detail": "",
+                    "fixed": true
+                  }
+                ],
+                "state": "已定投",
+                "blocked": null,
+                "closed": false,
+                "pending": false,
+                "plan_date": "2026-12-07"
+              }
+            ],
             "lifecycle_status": {
-              "text": "定投·已定投",
+              "text": "定投",
               "kind": "info"
             }
           },
@@ -28747,10 +28965,6 @@
             "id": "fund-000051",
             "title": "华夏沪深300ETF联接A",
             "subtitle": "000051 · 核心",
-            "status": {
-              "text": "本期定投",
-              "kind": "info"
-            },
             "amount": {
               "value": 24.79,
               "format": "money"
@@ -28785,8 +28999,45 @@
               }
             ],
             "collapsible": true,
+            "timelines": [
+              {
+                "kind": "定投",
+                "title": "定投",
+                "nodes": [
+                  {
+                    "date": "2026-12-02",
+                    "stage": "判定",
+                    "amount": null,
+                    "tone": "info",
+                    "detail": "",
+                    "fixed": true
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "stage": "已执行",
+                    "amount": null,
+                    "tone": "ok",
+                    "detail": "",
+                    "fixed": true
+                  },
+                  {
+                    "date": "2026-12-07",
+                    "stage": "复核",
+                    "amount": null,
+                    "tone": "muted",
+                    "detail": "",
+                    "fixed": true
+                  }
+                ],
+                "state": "已定投",
+                "blocked": null,
+                "closed": false,
+                "pending": false,
+                "plan_date": "2026-12-07"
+              }
+            ],
             "lifecycle_status": {
-              "text": "定投·已定投",
+              "text": "定投",
               "kind": "info"
             }
           }
@@ -28800,10 +29051,6 @@
             "id": "fund-024328",
             "title": "易方达恒生港股通创新药ETF联接A",
             "subtitle": "024328 · 卫星",
-            "status": {
-              "text": "持有",
-              "kind": "muted"
-            },
             "amount": {
               "value": 2092.06,
               "format": "money"
@@ -28833,8 +29080,37 @@
               }
             ],
             "collapsible": true,
+            "timelines": [
+              {
+                "kind": "暂停",
+                "title": "暂停",
+                "nodes": [
+                  {
+                    "date": "2026-12-02",
+                    "stage": "判定",
+                    "amount": null,
+                    "tone": "info",
+                    "detail": "",
+                    "fixed": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "stage": "运行中",
+                    "amount": null,
+                    "tone": "muted",
+                    "detail": "",
+                    "fixed": true
+                  }
+                ],
+                "state": "运行中",
+                "blocked": null,
+                "closed": false,
+                "pending": false,
+                "plan_date": "2026-12-02"
+              }
+            ],
             "lifecycle_status": {
-              "text": "暂停-恢复·运行中",
+              "text": "暂停",
               "kind": "info"
             }
           },
@@ -28842,10 +29118,6 @@
             "id": "fund-012544",
             "title": "嘉实中证新能源汽车指数C",
             "subtitle": "012544 · 卫星",
-            "status": {
-              "text": "持有",
-              "kind": "muted"
-            },
             "amount": {
               "value": 1381.0,
               "format": "money"
@@ -28875,8 +29147,37 @@
               }
             ],
             "collapsible": true,
+            "timelines": [
+              {
+                "kind": "暂停",
+                "title": "暂停",
+                "nodes": [
+                  {
+                    "date": "2026-12-02",
+                    "stage": "判定",
+                    "amount": null,
+                    "tone": "info",
+                    "detail": "",
+                    "fixed": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "stage": "运行中",
+                    "amount": null,
+                    "tone": "muted",
+                    "detail": "",
+                    "fixed": true
+                  }
+                ],
+                "state": "运行中",
+                "blocked": null,
+                "closed": false,
+                "pending": false,
+                "plan_date": "2026-12-02"
+              }
+            ],
             "lifecycle_status": {
-              "text": "暂停-恢复·运行中",
+              "text": "暂停",
               "kind": "info"
             }
           },
@@ -28884,10 +29185,6 @@
             "id": "fund-017140",
             "title": "华宝中证有色金属ETF联接A",
             "subtitle": "017140 · 卫星",
-            "status": {
-              "text": "持有",
-              "kind": "muted"
-            },
             "amount": {
               "value": 307.37,
               "format": "money"
@@ -28917,8 +29214,64 @@
               }
             ],
             "collapsible": true,
+            "timelines": [
+              {
+                "kind": "暂停",
+                "title": "暂停",
+                "nodes": [
+                  {
+                    "date": "2026-12-02",
+                    "stage": "判定",
+                    "amount": null,
+                    "tone": "info",
+                    "detail": "",
+                    "fixed": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "stage": "运行中",
+                    "amount": null,
+                    "tone": "muted",
+                    "detail": "",
+                    "fixed": true
+                  }
+                ],
+                "state": "运行中",
+                "blocked": null,
+                "closed": false,
+                "pending": false,
+                "plan_date": "2026-12-02"
+              },
+              {
+                "kind": "定投",
+                "title": "定投",
+                "nodes": [
+                  {
+                    "date": "2026-11-23",
+                    "stage": "已执行",
+                    "amount": null,
+                    "tone": "ok",
+                    "detail": "",
+                    "fixed": true
+                  },
+                  {
+                    "date": "2026-12-07",
+                    "stage": "复核",
+                    "amount": null,
+                    "tone": "muted",
+                    "detail": "",
+                    "fixed": true
+                  }
+                ],
+                "state": "已定投",
+                "blocked": null,
+                "closed": false,
+                "pending": false,
+                "plan_date": "2026-12-07"
+              }
+            ],
             "lifecycle_status": {
-              "text": "定投·已定投／暂停-恢复·运行中",
+              "text": "定投",
               "kind": "info"
             }
           }
@@ -28972,10 +29325,6 @@
             "id": "fund-010340",
             "title": "易方达高质量严选三年持有",
             "subtitle": "010340 · 主动权益",
-            "status": {
-              "text": "退出类",
-              "kind": "muted"
-            },
             "amount": {
               "value": 883.25,
               "format": "money"
@@ -29034,7 +29383,7 @@
               }
             ],
             "lifecycle_status": {
-              "text": "减仓·待触发",
+              "text": "减仓",
               "kind": "info"
             }
           },
@@ -29088,10 +29437,6 @@
             "id": "fund-009290",
             "title": "富国添享一年持有债券A",
             "subtitle": "009290 · 债基",
-            "status": {
-              "text": "持有",
-              "kind": "muted"
-            },
             "amount": {
               "value": 12714.05,
               "format": "money"
@@ -29122,8 +29467,37 @@
               }
             ],
             "collapsible": true,
+            "timelines": [
+              {
+                "kind": "暂停",
+                "title": "暂停",
+                "nodes": [
+                  {
+                    "date": "2026-12-02",
+                    "stage": "判定",
+                    "amount": null,
+                    "tone": "info",
+                    "detail": "",
+                    "fixed": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "stage": "运行中",
+                    "amount": null,
+                    "tone": "muted",
+                    "detail": "",
+                    "fixed": true
+                  }
+                ],
+                "state": "运行中",
+                "blocked": null,
+                "closed": false,
+                "pending": false,
+                "plan_date": "2026-12-02"
+              }
+            ],
             "lifecycle_status": {
-              "text": "暂停-恢复·运行中",
+              "text": "暂停",
               "kind": "info"
             }
           }
@@ -29182,10 +29556,6 @@
             "id": "fund-010267",
             "title": "兴全安泰积极养老目标五年FOF A",
             "subtitle": "010267 · 养老FOF",
-            "status": {
-              "text": "本期定投",
-              "kind": "info"
-            },
             "amount": {
               "value": 1146.4,
               "format": "money"
@@ -29247,7 +29617,7 @@
               }
             ],
             "lifecycle_status": {
-              "text": "定投·待定投",
+              "text": "定投",
               "kind": "info"
             }
           }

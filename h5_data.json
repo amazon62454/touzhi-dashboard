@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:42:56",
+  "generated_at": "2026-12-02T19:46:48",
   "base_date": "2026-12-01",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:42:55",
+        "as_of": "2026-12-02T19:46:48",
         "next_review_date": "2026-12-03",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3595,7 +3595,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:42:55",
+        "as_of": "2026-12-02T19:46:48",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8018,7 +8018,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:42:55",
+        "as_of": "2026-12-02T19:46:48",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -22515,7 +22515,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:42:55",
+        "as_of": "2026-12-02T19:46:48",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -26437,7 +26437,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-02T19:42:56",
+    "generated_at": "2026-12-02T19:46:48",
     "projection_id": "wf_c706e16d87d42f41",
     "visual": {
       "title": "操作流程总览",
@@ -28317,28 +28317,25 @@
             "title": "定投",
             "nodes": [
               {
-                "date": "2026-12-02",
-                "stage": "判定",
-                "amount": null,
-                "tone": "info",
-                "detail": "",
-                "fixed": true
-              },
-              {
                 "date": "2026-11-30",
                 "stage": "已执行",
                 "amount": null,
                 "tone": "ok",
-                "detail": "",
-                "fixed": true
+                "detail": ""
+              },
+              {
+                "date": "2026-12-02",
+                "stage": "判定",
+                "amount": null,
+                "tone": "info",
+                "detail": ""
               },
               {
                 "date": "2026-12-07",
                 "stage": "复核",
                 "amount": null,
                 "tone": "muted",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               }
             ],
             "state": "已定投",
@@ -28397,28 +28394,25 @@
             "title": "定投",
             "nodes": [
               {
-                "date": "2026-12-02",
-                "stage": "判定",
-                "amount": null,
-                "tone": "info",
-                "detail": "",
-                "fixed": true
-              },
-              {
                 "date": "2026-11-30",
                 "stage": "已执行",
                 "amount": null,
                 "tone": "ok",
-                "detail": "",
-                "fixed": true
+                "detail": ""
+              },
+              {
+                "date": "2026-12-02",
+                "stage": "判定",
+                "amount": null,
+                "tone": "info",
+                "detail": ""
               },
               {
                 "date": "2026-12-07",
                 "stage": "复核",
                 "amount": null,
                 "tone": "muted",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               }
             ],
             "state": "已定投",
@@ -28477,16 +28471,14 @@
                 "stage": "判定",
                 "amount": null,
                 "tone": "info",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               },
               {
                 "date": "2026-12-02",
                 "stage": "运行中",
                 "amount": null,
                 "tone": "muted",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               }
             ],
             "state": "运行中",
@@ -28544,16 +28536,14 @@
                 "stage": "判定",
                 "amount": null,
                 "tone": "info",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               },
               {
                 "date": "2026-12-02",
                 "stage": "运行中",
                 "amount": null,
                 "tone": "muted",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               }
             ],
             "state": "运行中",
@@ -28611,16 +28601,14 @@
                 "stage": "判定",
                 "amount": null,
                 "tone": "info",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               },
               {
                 "date": "2026-12-02",
                 "stage": "运行中",
                 "amount": null,
                 "tone": "muted",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               }
             ],
             "state": "运行中",
@@ -28824,16 +28812,14 @@
                 "stage": "判定",
                 "amount": null,
                 "tone": "info",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               },
               {
                 "date": "2026-12-02",
                 "stage": "运行中",
                 "amount": null,
                 "tone": "muted",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               }
             ],
             "state": "运行中",
@@ -28851,16 +28837,14 @@
                 "stage": "已执行",
                 "amount": null,
                 "tone": "ok",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               },
               {
                 "date": "2026-12-07",
                 "stage": "复核",
                 "amount": null,
                 "tone": "muted",
-                "detail": "",
-                "fixed": true
+                "detail": ""
               }
             ],
             "state": "已定投",
@@ -28925,28 +28909,25 @@
                 "title": "定投",
                 "nodes": [
                   {
-                    "date": "2026-12-02",
-                    "stage": "判定",
-                    "amount": null,
-                    "tone": "info",
-                    "detail": "",
-                    "fixed": true
-                  },
-                  {
                     "date": "2026-11-30",
                     "stage": "已执行",
                     "amount": null,
                     "tone": "ok",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "stage": "判定",
+                    "amount": null,
+                    "tone": "info",
+                    "detail": ""
                   },
                   {
                     "date": "2026-12-07",
                     "stage": "复核",
                     "amount": null,
                     "tone": "muted",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   }
                 ],
                 "state": "已定投",
@@ -29005,28 +28986,25 @@
                 "title": "定投",
                 "nodes": [
                   {
-                    "date": "2026-12-02",
-                    "stage": "判定",
-                    "amount": null,
-                    "tone": "info",
-                    "detail": "",
-                    "fixed": true
-                  },
-                  {
                     "date": "2026-11-30",
                     "stage": "已执行",
                     "amount": null,
                     "tone": "ok",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "stage": "判定",
+                    "amount": null,
+                    "tone": "info",
+                    "detail": ""
                   },
                   {
                     "date": "2026-12-07",
                     "stage": "复核",
                     "amount": null,
                     "tone": "muted",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   }
                 ],
                 "state": "已定投",
@@ -29090,16 +29068,14 @@
                     "stage": "判定",
                     "amount": null,
                     "tone": "info",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   },
                   {
                     "date": "2026-12-02",
                     "stage": "运行中",
                     "amount": null,
                     "tone": "muted",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   }
                 ],
                 "state": "运行中",
@@ -29157,16 +29133,14 @@
                     "stage": "判定",
                     "amount": null,
                     "tone": "info",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   },
                   {
                     "date": "2026-12-02",
                     "stage": "运行中",
                     "amount": null,
                     "tone": "muted",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   }
                 ],
                 "state": "运行中",
@@ -29224,16 +29198,14 @@
                     "stage": "判定",
                     "amount": null,
                     "tone": "info",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   },
                   {
                     "date": "2026-12-02",
                     "stage": "运行中",
                     "amount": null,
                     "tone": "muted",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   }
                 ],
                 "state": "运行中",
@@ -29251,16 +29223,14 @@
                     "stage": "已执行",
                     "amount": null,
                     "tone": "ok",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   },
                   {
                     "date": "2026-12-07",
                     "stage": "复核",
                     "amount": null,
                     "tone": "muted",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   }
                 ],
                 "state": "已定投",
@@ -29477,16 +29447,14 @@
                     "stage": "判定",
                     "amount": null,
                     "tone": "info",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   },
                   {
                     "date": "2026-12-02",
                     "stage": "运行中",
                     "amount": null,
                     "tone": "muted",
-                    "detail": "",
-                    "fixed": true
+                    "detail": ""
                   }
                 ],
                 "state": "运行中",

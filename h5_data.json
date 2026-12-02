@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:34:50",
+  "generated_at": "2026-12-02T19:39:18",
   "base_date": "2026-12-01",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:34:49",
+        "as_of": "2026-12-02T19:39:18",
         "next_review_date": "2026-12-03",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3595,7 +3595,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:34:49",
+        "as_of": "2026-12-02T19:39:18",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8018,7 +8018,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:34:50",
+        "as_of": "2026-12-02T19:39:18",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -22515,7 +22515,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:34:50",
+        "as_of": "2026-12-02T19:39:18",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -26437,7 +26437,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-02T19:34:50",
+    "generated_at": "2026-12-02T19:39:18",
     "projection_id": "wf_c706e16d87d42f41",
     "visual": {
       "title": "操作流程总览",
@@ -27709,7 +27709,8 @@
     "ui_lc_stage_closed": "闭环",
     "ui_lc_hint_wait_upload": "计划日已过但未收到回传，请截图确认",
     "ui_lc_hint_pending_exec": "待执行，执行后请回传截图",
-    "ui_lc_stage_not_selected": "未入选"
+    "ui_lc_stage_not_selected": "未入选",
+    "ui_fund_state_holding": "持有"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -28168,10 +28169,6 @@
         "id": "fund-004253",
         "title": "国泰黄金ETF联接C",
         "subtitle": "004253 · 黄金",
-        "status": {
-          "text": "暂停定投",
-          "kind": "muted"
-        },
         "amount": {
           "value": 1177.19,
           "format": "money"
@@ -28203,7 +28200,7 @@
         ],
         "collapsible": true,
         "lifecycle_status": {
-          "text": "正常定投",
+          "text": "持有",
           "kind": "muted"
         }
       },
@@ -28505,10 +28502,6 @@
         "id": "fund-017491",
         "title": "财通景气甄选一年持有C",
         "subtitle": "017491 · 主动权益",
-        "status": {
-          "text": "退出类",
-          "kind": "muted"
-        },
         "amount": {
           "value": 1022.71,
           "format": "money"
@@ -28541,7 +28534,7 @@
         ],
         "collapsible": true,
         "lifecycle_status": {
-          "text": "正常定投",
+          "text": "持有",
           "kind": "muted"
         }
       },
@@ -28619,10 +28612,6 @@
         "id": "fund-010363",
         "title": "信澳匠心臻选两年持有",
         "subtitle": "010363 · 主动权益",
-        "status": {
-          "text": "退出类",
-          "kind": "muted"
-        },
         "amount": {
           "value": 752.3,
           "format": "money"
@@ -28655,7 +28644,7 @@
         ],
         "collapsible": true,
         "lifecycle_status": {
-          "text": "正常定投",
+          "text": "持有",
           "kind": "muted"
         }
       },
@@ -28943,10 +28932,6 @@
             "id": "fund-017491",
             "title": "财通景气甄选一年持有C",
             "subtitle": "017491 · 主动权益",
-            "status": {
-              "text": "退出类",
-              "kind": "muted"
-            },
             "amount": {
               "value": 1022.71,
               "format": "money"
@@ -28979,7 +28964,7 @@
             ],
             "collapsible": true,
             "lifecycle_status": {
-              "text": "正常定投",
+              "text": "持有",
               "kind": "muted"
             }
           },
@@ -29057,10 +29042,6 @@
             "id": "fund-010363",
             "title": "信澳匠心臻选两年持有",
             "subtitle": "010363 · 主动权益",
-            "status": {
-              "text": "退出类",
-              "kind": "muted"
-            },
             "amount": {
               "value": 752.3,
               "format": "money"
@@ -29093,7 +29074,7 @@
             ],
             "collapsible": true,
             "lifecycle_status": {
-              "text": "正常定投",
+              "text": "持有",
               "kind": "muted"
             }
           }
@@ -29156,10 +29137,6 @@
             "id": "fund-004253",
             "title": "国泰黄金ETF联接C",
             "subtitle": "004253 · 黄金",
-            "status": {
-              "text": "暂停定投",
-              "kind": "muted"
-            },
             "amount": {
               "value": 1177.19,
               "format": "money"
@@ -29191,7 +29168,7 @@
             ],
             "collapsible": true,
             "lifecycle_status": {
-              "text": "正常定投",
+              "text": "持有",
               "kind": "muted"
             }
           }

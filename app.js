@@ -254,13 +254,17 @@ function renderAppCard(card) {
   return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${body}</div></details>`;
 }
 
-function renderFundTimeline(tl) {
-  if (!tl || !(tl.nodes || []).length) return '';
-  const nodes = tl.nodes.map((n, i) => {
-    const amt = n.amount != null ? `<span class="app-tl-amt">${formatCell({ value: n.amount, format: 'money' })}</span>` : '';
-    return `<li class="app-tl-node" data-kind="${esc(n.action || '')}"><span class="app-tl-dot" aria-hidden="true"></span><span class="app-tl-act">${esc(n.action || '')}</span>${amt}<span class="app-tl-date">${esc((n.date || '').slice(5))}</span></li>`;
+function renderFundTimelines(tls) {
+  if (!tls || !tls.length) return '';
+  const rows = tls.map(t => {
+    const nodes = (t.nodes || []).map(n => {
+      const amt = n.amount != null ? `<span class="app-tl-amt">${formatCell({ value: n.amount, format: 'money' })}</span>` : '';
+      return `<li class="app-tl-node ${esc(n.tone || '')}"><span class="app-tl-dot" aria-hidden="true"></span><span class="app-tl-stage">${esc(n.stage || '')}</span>${amt}<span class="app-tl-date">${esc((n.date || '').slice(5))}</span></li>`;
+    }).join('');
+    const flag = t.blocked ? `<span class="app-tl-flag warn">${esc(t.blocked)}</span>` : '';
+    return `<div class="app-tl-row"><span class="app-tl-kind">${esc(t.title || '')}</span><ol class="app-tl-track">${nodes}</ol>${flag}</div>`;
   }).join('');
-  return `<div class="app-tl"><h2 class="app-tl-title">${esc(tl.title || '')}</h2><ol class="app-tl-track">${nodes}</ol></div>`;
+  return `<div class="app-tl"><h2 class="app-tl-title">${esc(U.ui_fund_timeline_multi || '动作生命周期')}</h2>${rows}</div>`;
 }
 
 function renderActionPage(display) {
@@ -278,7 +282,7 @@ function renderActionPage(display) {
 function renderFundGroups(groups) {
   const opts = groups.map((g, i) => `<option value="${i}">${esc(g.title)} · ${(g.cards || []).length}${U.ui_fund_count_unit||''}</option>`).join('');
   const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select></div>`;
-  const body = groups.map((g, i) => `<details class="app-action-group fund-group" data-group="${i}" open><summary><h2>${esc(g.title)}<span class="fund-group-count">${(g.cards || []).length}</span></h2></summary><div class="app-card-list">${(g.cards || []).map(c => renderAppCard(c) + renderFundTimeline(c.timeline)).join('')}</div></details>`).join('');
+  const body = groups.map((g, i) => `<details class="app-action-group fund-group" data-group="${i}" open><summary><h2>${esc(g.title)}<span class="fund-group-count">${(g.cards || []).length}</span></h2></summary><div class="app-card-list">${(g.cards || []).map(c => renderAppCard(c) + renderFundTimelines(c.timelines)).join('')}</div></details>`).join('');
   return filter + body;
 }
 

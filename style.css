@@ -598,7 +598,17 @@ nav.top a.active::after {
 .app-card-name strong { display: block; color: var(--c-text); font-size: var(--fs-md); font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
 .app-card-name > span { display: block; margin-top: 2px; color: var(--c-text-3); font-size: var(--fs-xs); font-weight: 400; }
 .app-card-title-row > .badge { flex: none; margin-top: 1px; }
-.app-card-value-row { margin-top: var(--sp-2); }
+.app-card-value-row { margin-top: var(--sp-2); display: flex; align-items: flex-end; justify-content: space-between; gap: var(--sp-3); flex-wrap: wrap; }
+/* R1002：金额右侧横向时间轴（紧凑） */
+.app-tli { margin-left: auto; text-align: right; display: flex; flex-direction: column; gap: 2px; }
+.app-tli-row { display: flex; align-items: center; justify-content: flex-end; gap: 3px; font-size: var(--fs-xs); color: var(--c-muted); line-height: 1.5; flex-wrap: wrap; }
+.app-tli-kind { font-weight: 650; color: var(--c-text); margin-right: 2px; }
+.app-tli-node { white-space: nowrap; }
+.app-tli-node.info { color: var(--c-info); }
+.app-tli-node.ok { color: var(--c-success); }
+.app-tli-node.warn { color: var(--c-warn); }
+.app-tli-node.muted { color: var(--c-muted); }
+.app-tli-arrow { color: var(--c-line); margin: 0 1px; }
 .app-card-value-row:empty { display: none; }
 .app-card-amount { font-size: var(--fs-xl); line-height: 1.25; font-weight: 750; color: var(--c-info); font-variant-numeric: tabular-nums; }
 .app-card-amount.pos { color: var(--c-danger); }

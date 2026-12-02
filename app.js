@@ -244,7 +244,9 @@ function appCardInner(card) {
                 : ((card.actions && card.actions.length) ? card.actions : (card.status && card.status.text ? [card.status] : []));
   const status = _stList.map(s => badge({ text: s.text, kind: s.kind })).join(' ');
   const amount = card.amount ? `<div class="app-card-amount ${esc((card.amount.tone || card.tone) || '')}">${formatCell(card.amount)}</div>${card.amount_label ? `<div class="app-card-amount-label">${esc(card.amount_label)}</div>` : ''}` : '';
-  return `<div class="app-card-title-row"><div class="app-card-name"><strong>${esc(card.title || '')}</strong>${card.subtitle ? `<span>${esc(card.subtitle)}</span>` : ''}</div>${status}</div><div class="app-card-value-row">${amount}</div>`;
+  // R1002：时间轴显示在金额右侧同一排（用户口径：不藏在折叠里，直接看得到）
+  const tli = renderTimelineInline(card.timelines);
+  return `<div class="app-card-title-row"><div class="app-card-name"><strong>${esc(card.title || '')}</strong>${card.subtitle ? `<span>${esc(card.subtitle)}</span>` : ''}</div>${status}</div><div class="app-card-value-row">${amount}${tli}</div>`;
 }
 
 function renderAppCard(card) {
@@ -253,9 +255,22 @@ function renderAppCard(card) {
     return `<article class="app-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}">${appCardInner(card)}${body}</article>`;
   }
   const reasons = (card.reasons || []).map(reason => `<li>${esc(reason)}</li>`).join('');
-  // R999：时间轴放进折叠详情内（用户：展开手风琴能看到这只基金动作的生命周期状态）
-  const tl = renderFundTimelines(card.timelines);
-  return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${tl}${body}</div></details>`;
+  // R1002：时间轴已移到金额右侧（appCardInner 内），折叠里不再重复
+  return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${body}</div></details>`;
+}
+
+function renderTimelineInline(tls) {
+  // R1002：金额右侧横向紧凑时间轴（每个动作一行：定投 · 已执行11-30 → 判定12-02 → 复核12-07）
+  if (!tls || !tls.length) return '';
+  const rows = tls.map(t => {
+    const parts = (t.nodes || []).map(n => {
+      const amt = n.amount != null ? `${formatCell({ value: n.amount, format: 'money' })}` : '';
+      const d = String(n.date || '').slice(5); // MM-DD
+      return `<span class="app-tli-node ${esc(n.tone || '')}">${esc(n.stage || '')}${amt ? ' ' + amt : ''}${d ? ' ' + d : ''}</span>`;
+    }).join('<span class="app-tli-arrow">→</span>');
+    return `<div class="app-tli-row"><span class="app-tli-kind">${esc(t.kind || '')}</span>${parts}</div>`;
+  }).join('');
+  return `<div class="app-tli">${rows}</div>`;
 }
 
 function renderFundTimelines(tls) {

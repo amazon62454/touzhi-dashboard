@@ -608,7 +608,7 @@ nav.top a.active::after {
 .app-card-amount-inline.warn { color: var(--c-warn); }
 .app-card-amtlabel-inline { font-size: 11px; color: var(--c-text-3); font-weight: 400; }
 /* R1004：时间轴 = 真横轴（横线连接节点，节点上圆点+阶段，下日期） */
-.app-tli { align-self: stretch; width: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px;
+.app-tli { --tli-dot-size: 8px; align-self: stretch; width: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px;
   background: rgba(15, 40, 80, 0.045); border-radius: 9px; padding: 10px 13px; }
 .app-tli-row { display: flex; align-items: flex-start; gap: 10px; }
 .app-tli-kind { font-weight: 700; color: var(--c-text); font-size: 12px; line-height: 1.2;
@@ -616,11 +616,11 @@ nav.top a.active::after {
 .app-tli-track { display: flex; align-items: flex-start; flex: 1; }
 .app-tli-step { display: flex; flex-direction: column; align-items: center; gap: 2px; flex: 1 1 0; position: relative; min-width: 0; }
 /* 连线：从本节点圆点中心延伸到下一节点圆点中心（伪元素，保证所有节点同高） */
-.app-tli-step::after { content: ''; position: absolute; top: 4px; left: 50%; width: 100%; height: 2px;
+.app-tli-step::after { content: ''; position: absolute; top: calc(var(--tli-dot-size) / 2 - 1px); left: 50%; width: 100%; height: 2px;
   background: rgba(100, 116, 139, 0.32); border-radius: 1px; z-index: 0; }
 .app-tli-step:last-child::after { display: none; }
 .app-tli-dot { position: relative; z-index: 1; }
-.app-tli-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c-line); flex: none; margin-top: 1px; }
+.app-tli-dot { width: var(--tli-dot-size); height: var(--tli-dot-size); border-radius: 50%; background: var(--c-line); flex: none; margin-top: 1px; }
 .app-tli-dot.ok { background: var(--c-success); }
 .app-tli-dot.info { background: var(--c-info); }
 .app-tli-dot.warn { background: var(--c-warn); }

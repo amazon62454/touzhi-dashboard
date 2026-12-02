@@ -631,3 +631,12 @@ nav.top a.active::after {
   .app-meta-grid { gap: var(--sp-2); }
   .app-meta-item { padding: var(--sp-2); }
 }
+
+/* 本期已检查（无动作项）——R982 用户反馈"看不到加仓/再平衡结论" */
+.app-checked-group summary h2 { color: var(--text-muted, #6b7280); font-weight: 600; }
+.app-checked-list { list-style: none; margin: 0; padding: 0; }
+.app-checked-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-2); padding: var(--sp-2) 0; border-top: 1px solid var(--line, #eee); font-size: var(--fs-sm); }
+.app-checked-list li:first-child { border-top: 0; }
+.app-checked-k { flex: 0 0 auto; font-weight: 600; color: var(--text, #111); }
+.app-checked-r { flex: 0 0 auto; padding: 1px 6px; border-radius: 4px; background: var(--chip-bg, #f3f4f6); color: var(--text-muted, #6b7280); font-size: var(--fs-xs, 12px); }
+.app-checked-d { flex: 1 1 100%; color: var(--text-muted, #6b7280); line-height: 1.5; }

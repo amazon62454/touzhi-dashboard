@@ -260,7 +260,10 @@ function renderActionPage(display) {
   const primary = hero.primary ? `<div class="app-summary-primary"><span>${esc(hero.primary.label || '')}</span><strong class="${esc(hero.primary.tone || '')}">${formatCell(hero.primary.value)}</strong></div>` : '';
   const summary = `<section class="card app-summary ${esc(hero.tone || '')}"><div class="app-summary-headline">${esc(hero.headline || '')}</div>${hero.note ? `<p>${esc(hero.note)}</p>` : ''}${primary}${renderAppMeta(hero.meta)}</section>`;
   const groups = (display.groups || []).map(group => `<details class="app-action-group" open><summary><h2>${esc(group.title || '')}</h2></summary><div class="app-card-list">${(group.cards || []).map(renderAppCard).join('')}</div></details>`).join('');
-  return renderAppHeader(display.header || {}) + summary + groups + renderNode(display.empty);
+  const checkedNode = (display.checked && (display.checked.items || []).length)
+    ? `<details class="app-action-group app-checked-group"><summary><h2>${esc(display.checked.title || '')}</h2><span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-list"><ul class="app-checked-list">${display.checked.items.map(it => `<li><span class="app-checked-k">${esc(it.label || '')}</span><span class="app-checked-r">${esc(it.result || '')}</span><span class="app-checked-d">${esc(it.detail || '')}</span></li>`).join('')}</ul></div></details>`
+    : '';
+  return renderAppHeader(display.header || {}) + summary + groups + checkedNode + renderNode(display.empty);
 }
 
 function renderFundGroups(groups) {

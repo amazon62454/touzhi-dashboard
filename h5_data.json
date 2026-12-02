@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:08:45",
+  "generated_at": "2026-12-02T17:28:46",
   "base_date": "2026-12-01",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:08:45",
+        "as_of": "2026-12-02T17:28:46",
         "next_review_date": "2026-12-03",
         "source_param": "P142/P206",
         "state": "expired",
@@ -2215,22 +2215,22 @@
               "accuracy": null
             }
           },
-          "pending_count": 9,
+          "pending_count": 10,
           "next_settle_date": "2027-05-20",
-          "signal_count": 9,
+          "signal_count": 10,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；9条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；10条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "backtest": {
-          "signal_count": 9,
+          "signal_count": 10,
           "outcome_count": 0,
-          "pending_count": 9,
+          "pending_count": 10,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有9条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有10条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_band_action_v1",
@@ -2290,38 +2290,42 @@
                   {
                     "id": "reduce",
                     "title": "每日风控与减仓流程",
-                    "tab_state": "本轮已结束",
-                    "state_label": "本轮已结束",
-                    "tone": "muted",
-                    "progress": "4/5 步已完成 · 1 步无需执行",
+                    "tab_state": "等待正式评估",
+                    "state_label": "等待正式评估",
+                    "tone": "info",
+                    "progress": "0/5 步已完成",
                     "steps": [
                       {
                         "name": "每日风控扫描",
-                        "status": "done",
-                        "status_label": "已完成"
+                        "status": "current",
+                        "status_label": "当前"
                       },
                       {
                         "name": "常规减仓四条件",
-                        "status": "done",
-                        "status_label": "已完成"
+                        "status": "pending",
+                        "status_label": "等待上一步"
                       },
                       {
                         "name": "事件/黑天鹅/止损止盈专项",
-                        "status": "done",
-                        "status_label": "已完成"
+                        "status": "pending",
+                        "status_label": "等待上一步"
                       },
                       {
                         "name": "生成卖出指令",
-                        "status": "done",
-                        "status_label": "已完成"
+                        "status": "pending",
+                        "status_label": "等待上一步"
                       },
                       {
                         "name": "本人执行与到账回传",
-                        "status": "not_applicable",
-                        "status_label": "无需执行"
+                        "status": "pending",
+                        "status_label": "等待上一步"
                       }
                     ],
-                    "current_detail": null,
+                    "current_detail": {
+                      "label": "当前步骤",
+                      "text": "完成19项基金风控判定。",
+                      "kind": "current"
+                    },
                     "time_rows": [
                       {
                         "type": "flow_time",
@@ -3591,7 +3595,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:08:45",
+        "as_of": "2026-12-02T17:28:46",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -6823,22 +6827,22 @@
               "accuracy": null
             }
           },
-          "pending_count": 9,
+          "pending_count": 10,
           "next_settle_date": "2027-05-20",
-          "signal_count": 9,
+          "signal_count": 10,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；9条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；10条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "backtest": {
-          "signal_count": 9,
+          "signal_count": 10,
           "outcome_count": 0,
-          "pending_count": 9,
+          "pending_count": 10,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有9条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有10条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_band_action_v1",
@@ -8014,7 +8018,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:08:45",
+        "as_of": "2026-12-02T17:28:46",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -9482,13 +9486,13 @@
           "human_message": "本地成交额序列增量回补失败：妙想当日配额已耗尽，使用本地缓存，下一配额周期再补数",
           "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
           "status": "escalated",
-          "attempt_count": 109,
-          "escalation_count": 104,
+          "attempt_count": 127,
+          "escalation_count": 122,
           "first_seen_at": "2026-11-25T08:46:59+00:00",
-          "last_attempt_at": "2026-12-02T08:56:56+00:00",
+          "last_attempt_at": "2026-12-02T09:19:42+00:00",
           "resolved_at": null,
           "created_at": "2026-11-25T08:46:59+00:00",
-          "updated_at": "2026-12-02T08:56:56+00:00",
+          "updated_at": "2026-12-02T09:19:42+00:00",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -9521,13 +9525,13 @@
           "human_message": "本地成交额序列增量回补失败：妙想当日配额已耗尽，使用本地缓存，下一配额周期再补数",
           "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
           "status": "escalated",
-          "attempt_count": 112,
-          "escalation_count": 106,
+          "attempt_count": 130,
+          "escalation_count": 124,
           "first_seen_at": "2026-11-25T08:46:02+00:00",
-          "last_attempt_at": "2026-12-02T08:56:55+00:00",
+          "last_attempt_at": "2026-12-02T09:19:41+00:00",
           "resolved_at": null,
           "created_at": "2026-11-25T08:46:02+00:00",
-          "updated_at": "2026-12-02T08:56:55+00:00",
+          "updated_at": "2026-12-02T09:19:41+00:00",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -9560,13 +9564,13 @@
           "human_message": "本地成交额序列增量回补失败：妙想当日配额已耗尽，使用本地缓存，下一配额周期再补数",
           "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
           "status": "escalated",
-          "attempt_count": 106,
-          "escalation_count": 103,
+          "attempt_count": 124,
+          "escalation_count": 121,
           "first_seen_at": "2026-12-02T00:33:11+00:00",
-          "last_attempt_at": "2026-12-02T08:56:53+00:00",
+          "last_attempt_at": "2026-12-02T09:19:39+00:00",
           "resolved_at": null,
           "created_at": "2026-12-02T00:33:11+00:00",
-          "updated_at": "2026-12-02T08:56:53+00:00",
+          "updated_at": "2026-12-02T09:19:39+00:00",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10199,7 +10203,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:24:00",
-          "updated_at": "2026-12-02T16:56:56",
+          "updated_at": "2026-12-02T17:19:42",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10232,7 +10236,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:24:00",
-          "updated_at": "2026-12-02T16:56:56",
+          "updated_at": "2026-12-02T17:19:42",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10265,7 +10269,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:24:03",
-          "updated_at": "2026-12-02T16:56:56",
+          "updated_at": "2026-12-02T17:19:42",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10298,7 +10302,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:52",
-          "updated_at": "2026-12-02T16:56:55",
+          "updated_at": "2026-12-02T17:19:41",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10331,7 +10335,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:55",
-          "updated_at": "2026-12-02T16:56:55",
+          "updated_at": "2026-12-02T17:19:41",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10364,7 +10368,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:56",
-          "updated_at": "2026-12-02T16:56:55",
+          "updated_at": "2026-12-02T17:19:41",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10397,7 +10401,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:59",
-          "updated_at": "2026-12-02T16:56:55",
+          "updated_at": "2026-12-02T17:19:41",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10430,7 +10434,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:49",
-          "updated_at": "2026-12-02T16:56:54",
+          "updated_at": "2026-12-02T17:19:40",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10463,7 +10467,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:49",
-          "updated_at": "2026-12-02T16:56:54",
+          "updated_at": "2026-12-02T17:19:40",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10496,7 +10500,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:52",
-          "updated_at": "2026-12-02T16:56:54",
+          "updated_at": "2026-12-02T17:19:40",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10529,7 +10533,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:41",
-          "updated_at": "2026-12-02T16:56:53",
+          "updated_at": "2026-12-02T17:19:39",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10562,7 +10566,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:42",
-          "updated_at": "2026-12-02T16:56:53",
+          "updated_at": "2026-12-02T17:19:39",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10595,7 +10599,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:45",
-          "updated_at": "2026-12-02T16:56:53",
+          "updated_at": "2026-12-02T17:19:39",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10628,7 +10632,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T16:40:47",
-          "updated_at": "2026-12-02T16:56:53",
+          "updated_at": "2026-12-02T17:19:39",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10661,7 +10665,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T16:40:47",
-          "updated_at": "2026-12-02T16:56:53",
+          "updated_at": "2026-12-02T17:19:39",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -13983,22 +13987,22 @@
               "accuracy": null
             }
           },
-          "pending_count": 9,
+          "pending_count": 10,
           "next_settle_date": "2027-05-20",
-          "signal_count": 9,
+          "signal_count": 10,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；9条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；10条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "backtest": {
-          "signal_count": 9,
+          "signal_count": 10,
           "outcome_count": 0,
-          "pending_count": 9,
+          "pending_count": 10,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有9条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有10条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_band_action_v1",
@@ -15671,7 +15675,7 @@
                         "type": "kv",
                         "label": "结算安排",
                         "value": {
-                          "value": "本档只汇总，不执行结算；9条待观察，最早2027-05-20到期；周日执行到期结算",
+                          "value": "本档只汇总，不执行结算；10条待观察，最早2027-05-20到期；周日执行到期结算",
                           "format": "text"
                         },
                         "tone": "",
@@ -15722,7 +15726,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试109次 · 升级104次",
+                              "value": "尝试127次 · 升级122次",
                               "format": "text"
                             },
                             "tone": "",
@@ -15783,7 +15787,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试112次 · 升级106次",
+                              "value": "尝试130次 · 升级124次",
                               "format": "text"
                             },
                             "tone": "",
@@ -15844,7 +15848,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试106次 · 升级103次",
+                              "value": "尝试124次 · 升级121次",
                               "format": "text"
                             },
                             "tone": "",
@@ -21923,7 +21927,7 @@
                       {
                         "type": "parameter_node",
                         "title": "每日｜独立风控",
-                        "state_label": "已失效",
+                        "state_label": "正式评估缺数未完成",
                         "children": [
                           {
                             "type": "text",
@@ -22067,7 +22071,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "已失效",
+                                  "value": "正式评估缺数未完成",
                                   "format": "text"
                                 },
                                 {
@@ -22314,7 +22318,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "已失效",
+                              "value": "正式评估缺数未完成",
                               "format": "text"
                             },
                             {
@@ -22511,7 +22515,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:08:45",
+        "as_of": "2026-12-02T17:28:46",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -24195,15 +24199,15 @@
           "status": "已完成规模复核"
         },
         "backtest": {
-          "signal_count": 9,
+          "signal_count": 10,
           "outcome_count": 0,
-          "pending_count": 9,
+          "pending_count": 10,
           "correct_count": 0,
           "accuracy": null,
           "next_settle_date": "2027-05-20",
           "revision_sample_required": 30,
           "revision_accuracy_threshold": 60.0,
-          "status": "已有9条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
+          "status": "已有10条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率"
         },
         "action_view": {
           "engine_contract": "h5_quarter_action_v1",
@@ -24232,7 +24236,7 @@
           "note": "财通景气甄选一年持有C、信澳匠心臻选两年持有已完成评估，下次复核2026-12-20；持有期到期日另按台账锁定日期",
           "pending_title": "系统继续补证（无需你操作）",
           "pending_items": [
-            "系统继续积累9个前向信号的后续收益，样本不足不计算胜率"
+            "系统继续积累10个前向信号的后续收益，样本不足不计算胜率"
           ]
         },
         "rebalance": {
@@ -24814,22 +24818,22 @@
               "accuracy": null
             }
           },
-          "pending_count": 9,
+          "pending_count": 10,
           "next_settle_date": "2027-05-20",
-          "signal_count": 9,
+          "signal_count": 10,
           "outcome_count": 0,
-          "status": "本档只汇总，不执行结算；9条待观察，最早2027-05-20到期；周日执行到期结算"
+          "status": "本档只汇总，不执行结算；10条待观察，最早2027-05-20到期；周日执行到期结算"
         },
         "quarter_guide": {
           "engine_contract": "h5_quarter_guide_v1",
           "action": {
             "display_headline": "本季度维持现有配置，你无需操作",
-            "display_note": "9个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
+            "display_note": "10个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
             "details_title": "查看季度行动判断依据",
             "items": [
               {
                 "label": "本季度结论",
-                "text": "受限结论：维持现有配置，不机械置换存量；缺项继续补证；配置方向已确定，但退出证据或前向样本未齐，因此不称为完整复核；受限原因：前向验证9条待结算（最早2027-05-20）"
+                "text": "受限结论：维持现有配置，不机械置换存量；缺项继续补证；配置方向已确定，但退出证据或前向样本未齐，因此不称为完整复核；受限原因：前向验证10条待结算（最早2027-05-20）"
               },
               {
                 "label": "为什么这样判断",
@@ -25010,7 +25014,7 @@
           },
           "review": {
             "title": "规模数据与前向信号：证据积累到哪",
-            "summary": "基金规模复核已完成，没有待补规模数据；已有9条信号，0条已结算；当前9条等待到期",
+            "summary": "基金规模复核已完成，没有待补规模数据；已有10条信号，0条已结算；当前10条等待到期",
             "points": [
               "胜率 = 正确信号数 ÷ 已结算信号总数；当前分母为0，因此不计算胜率，也不据此修改规则",
               "有结果样本达到30个后，才评估信号是否需要修订；最早下次结算2027-05-20"
@@ -25058,7 +25062,7 @@
               },
               {
                 "type": "text",
-                "text": "9个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
+                "text": "10个前向信号待到期验证（最早2027-05-20结算）；已结算0条，规则修订需30条，暂不计算胜率",
                 "style": "decision-note"
               }
             ]
@@ -26105,7 +26109,7 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "基金规模复核已完成，没有待补规模数据；已有9条信号，0条已结算；当前9条等待到期",
+                        "text": "基金规模复核已完成，没有待补规模数据；已有10条信号，0条已结算；当前10条等待到期",
                         "style": "lead"
                       },
                       {
@@ -26138,7 +26142,7 @@
                             "value": {
                               "value": [
                                 {
-                                  "value": 9,
+                                  "value": 10,
                                   "format": "text"
                                 },
                                 {
@@ -26157,7 +26161,7 @@
                           },
                           {
                             "type": "text",
-                            "text": "已有9条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
+                            "text": "已有10条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
                             "style": "muted"
                           }
                         ]
@@ -26198,7 +26202,7 @@
                     "type": "kv",
                     "label": "季度回测/前向结算",
                     "value": {
-                      "value": "已有9条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算；胜率 = 正确信号数 ÷ 已结算信号总数；当前分母为0，因此不计算胜率，也不据此修改规则",
+                      "value": "已有10条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算；胜率 = 正确信号数 ÷ 已结算信号总数；当前分母为0，因此不计算胜率，也不据此修改规则",
                       "format": "text"
                     },
                     "tone": "",
@@ -26433,15 +26437,15 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-02T17:08:45",
-    "projection_id": "wf_eaebca3b06bc11e0",
+    "generated_at": "2026-12-02T17:28:46",
+    "projection_id": "wf_c706e16d87d42f41",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
       "action_branches": [],
       "current_step": "execution",
       "current_text": "① 定投流程·本人真实账户执行",
-      "completed_formal_bands": 2,
+      "completed_formal_bands": 1,
       "next_action": "2026-12-07按90元计划执行，完成后回传实际扣款。",
       "missing": [
         "本轮无加仓指令",
@@ -26480,12 +26484,12 @@
           "id": "reduce",
           "title": "③ 每日风控与减仓流程",
           "lines": [
-            "本轮已结束｜无需卖出",
+            "等待正式评估",
             "每日风控 → 四条件/专项评估 → 卖出指令 → 到账回传",
-            "本轮已结束"
+            "当前：每日风控扫描"
           ],
           "status": "waiting",
-          "status_label": "本轮已结束｜无需卖出",
+          "status_label": "等待正式评估",
           "out_label": "下一步",
           "reason": "继续每日监控；止损观察不等于立即赎回。"
         },
@@ -26635,34 +26639,34 @@
         {
           "id": "reduce",
           "title": "③ 每日风控与减仓流程",
-          "state": "本轮已结束｜无需卖出",
+          "state": "等待正式评估",
           "cadence": "每日风控 → 四条件/专项评估 → 卖出指令 → 到账回传",
-          "current": null,
+          "current": 1,
           "next": "继续每日监控；止损观察不等于立即赎回。",
           "steps": [
             {
               "name": "每日风控扫描",
-              "status": "done",
+              "status": "current",
               "detail": "完成19项基金风控判定。"
             },
             {
               "name": "常规减仓四条件",
-              "status": "done",
+              "status": "pending",
               "detail": "四条件与专项评估已完成：债基止盈复核1只；退出复核基金2只（季度退出复核）；明细见下方“判断依据”，本步不重复展开。"
             },
             {
               "name": "事件/黑天鹅/止损止盈专项",
-              "status": "done",
+              "status": "pending",
               "detail": "已扫描重大事件/黑天鹅、单日暴跌、单只止损、权益高估止盈；触发时按对应专项评估，不直接砍仓。"
             },
             {
               "name": "生成卖出指令",
-              "status": "done",
+              "status": "pending",
               "detail": "已形成“不卖出”结论，不生成卖出金额，也不记成交。"
             },
             {
               "name": "本人执行与到账回传",
-              "status": "not_applicable",
+              "status": "pending",
               "detail": "本轮无卖出指令，无需本人执行或回传。"
             }
           ],
@@ -26670,7 +26674,7 @@
             "等待正式评估",
             "①估值未满足 | ②连续下跌未满足 | ③资金流出未满足 | ④行业见顶满足 → 未形成减仓闭环(①②③自动满足+④AI核查确认缺一不可),不输出减仓指令"
           ],
-          "not_applicable_count": 1,
+          "not_applicable_count": 0,
           "skipped_count": 0,
           "owner_band": "band_daily",
           "related_bands": [
@@ -26835,7 +26839,7 @@
             "note": "财通景气甄选一年持有C、信澳匠心臻选两年持有已完成评估，下次复核2026-12-20；持有期到期日另按台账锁定日期",
             "pending_title": "系统继续补证（无需你操作）",
             "pending_items": [
-              "系统继续积累9个前向信号的后续收益，样本不足不计算胜率"
+              "系统继续积累10个前向信号的后续收益，样本不足不计算胜率"
             ]
           },
           "steps": [
@@ -26857,7 +26861,7 @@
             {
               "name": "季度回测/前向结算",
               "status": "done",
-              "detail": "已有9条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算"
+              "detail": "已有10条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率；前向信号待结算"
             },
             {
               "name": "复核证据并形成结论",
@@ -26872,7 +26876,7 @@
           ],
           "lines": [
             "已完成规模复核",
-            "已有9条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
+            "已有10条信号待观察，最早2027-05-20到期；取得到期净值后结算，有结果样本后计算胜率",
             "退出复核基金2只：财通景气甄选一年持有C、信澳匠心臻选两年持有"
           ],
           "not_applicable_count": 0,
@@ -27024,7 +27028,7 @@
         "title": "每日｜独立风控",
         "trigger": "工作日；高层档日合并",
         "state": "blocked",
-        "state_label": "已失效",
+        "state_label": "正式评估缺数未完成",
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-12-01",
         "review_date": "2026-12-02",
@@ -27072,7 +27076,7 @@
           },
           {
             "label": "风控放行状态",
-            "value": "已失效",
+            "value": "正式评估缺数未完成",
             "source": "每日控制链"
           }
         ],
@@ -27166,7 +27170,7 @@
         "target": "execution",
         "label": "风控控制信号",
         "status": "control",
-        "actual": "已失效",
+        "actual": "正式评估缺数未完成",
         "guidance": "风控优先于实际动作。",
         "status_label": "独立控制"
       },
@@ -27663,7 +27667,12 @@
     "ui_action_group_addon": "加仓机会",
     "ui_addon_status_ready": "本期加仓",
     "ui_addon_amount": "建议加仓",
-    "ui_addon_reason_score": "五维评分{score}达门槛{threshold}"
+    "ui_addon_reason_score": "五维评分{score}达门槛{threshold}",
+    "ui_action_checked_title": "本期已检查（无动作项）",
+    "ui_checked_none": "无",
+    "ui_checked_skip": "无需",
+    "ui_checked_reduce_none": "无触发高点回撤或止损减仓",
+    "ui_checked_addon_none": "本期无加仓机会"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -27785,6 +27794,29 @@
         ]
       }
     ],
+    "checked": {
+      "title": "本期已检查（无动作项）",
+      "items": [
+        {
+          "key": "addon",
+          "label": "加仓机会",
+          "result": "无",
+          "detail": "易方达恒生港股通创新药ETF联接A：情绪过热，本笔不操作；嘉实中证新能源汽车指数C：未达到加仓门槛，本笔不操作；财通景气甄选一年持有C：不参与"
+        },
+        {
+          "key": "reduce",
+          "label": "需处理预警",
+          "result": "无",
+          "detail": "无触发高点回撤或止损减仓"
+        },
+        {
+          "key": "rebalance",
+          "label": "债基再平衡",
+          "result": "无需",
+          "detail": "债比59.24%，目标55.00%，超出目标4.24个百分点／935.67元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令"
+        }
+      ]
+    },
     "empty": null
   },
   "asset_display": {

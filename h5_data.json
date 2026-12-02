@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:22:41",
+  "generated_at": "2026-12-02T19:29:40",
   "base_date": "2026-12-01",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:22:41",
+        "as_of": "2026-12-02T19:29:40",
         "next_review_date": "2026-12-03",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3595,7 +3595,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:22:41",
+        "as_of": "2026-12-02T19:29:40",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8018,7 +8018,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:22:41",
+        "as_of": "2026-12-02T19:29:40",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -22515,7 +22515,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T19:22:41",
+        "as_of": "2026-12-02T19:29:40",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -26437,7 +26437,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-02T19:22:41",
+    "generated_at": "2026-12-02T19:29:40",
     "projection_id": "wf_c706e16d87d42f41",
     "visual": {
       "title": "操作流程总览",
@@ -28250,21 +28250,7 @@
             "title": "定投",
             "nodes": [
               {
-                "date": "2026-12-03",
-                "stage": "判定",
-                "amount": 30.0,
-                "tone": "info",
-                "detail": "待执行，执行后请回传截图"
-              },
-              {
-                "date": "2026-12-03",
-                "stage": "待执行",
-                "amount": null,
-                "tone": "muted",
-                "detail": ""
-              },
-              {
-                "date": "2026-12-07",
+                "date": "2026-12-02",
                 "stage": "判定",
                 "amount": 30.0,
                 "tone": "info",
@@ -28571,21 +28557,7 @@
             "title": "减仓",
             "nodes": [
               {
-                "date": "2026-12-03",
-                "stage": "判定",
-                "amount": 618.0,
-                "tone": "info",
-                "detail": "待执行，执行后请回传截图"
-              },
-              {
-                "date": "2026-12-03",
-                "stage": "待执行",
-                "amount": null,
-                "tone": "muted",
-                "detail": ""
-              },
-              {
-                "date": "2026-12-07",
+                "date": "2026-12-02",
                 "stage": "判定",
                 "amount": 618.0,
                 "tone": "info",
@@ -28987,21 +28959,7 @@
                 "title": "减仓",
                 "nodes": [
                   {
-                    "date": "2026-12-03",
-                    "stage": "判定",
-                    "amount": 618.0,
-                    "tone": "info",
-                    "detail": "待执行，执行后请回传截图"
-                  },
-                  {
-                    "date": "2026-12-03",
-                    "stage": "待执行",
-                    "amount": null,
-                    "tone": "muted",
-                    "detail": ""
-                  },
-                  {
-                    "date": "2026-12-07",
+                    "date": "2026-12-02",
                     "stage": "判定",
                     "amount": 618.0,
                     "tone": "info",
@@ -29206,21 +29164,7 @@
                 "title": "定投",
                 "nodes": [
                   {
-                    "date": "2026-12-03",
-                    "stage": "判定",
-                    "amount": 30.0,
-                    "tone": "info",
-                    "detail": "待执行，执行后请回传截图"
-                  },
-                  {
-                    "date": "2026-12-03",
-                    "stage": "待执行",
-                    "amount": null,
-                    "tone": "muted",
-                    "detail": ""
-                  },
-                  {
-                    "date": "2026-12-07",
+                    "date": "2026-12-02",
                     "stage": "判定",
                     "amount": 30.0,
                     "tone": "info",

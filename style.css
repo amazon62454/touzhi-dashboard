@@ -601,11 +601,11 @@ nav.top a.active::after {
 .app-card-value-row { margin-top: var(--sp-2); display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
 /* R1004：时间轴 = 真横轴（横线连接节点，节点上圆点+阶段，下日期） */
 .app-tli { flex: 0 0 100%; display: flex; flex-direction: column; gap: 6px;
-  background: rgba(15, 40, 80, 0.03); border-radius: 9px; padding: 9px 12px; }
+  background: rgba(15, 40, 80, 0.045); border-radius: 9px; padding: 10px 13px; }
 .app-tli-row { display: flex; align-items: flex-start; gap: 10px; }
 .app-tli-kind { font-weight: 700; color: var(--c-text); font-size: 12px; line-height: 1.2;
   flex: none; min-width: 2.4em; padding-top: 1px; }
-.app-tli-track { display: flex; align-items: flex-start; flex: 1; }
+.app-tli-track { display: flex; align-items: flex-start; flex: 1; justify-content: space-between; }
 .app-tli-step { display: flex; flex-direction: column; align-items: center; gap: 2px; flex: none; position: relative; }
 .app-tli-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c-line); flex: none; margin-top: 1px; }
 .app-tli-dot.ok { background: var(--c-success); }
@@ -618,7 +618,7 @@ nav.top a.active::after {
 .app-tli-stage.warn { color: var(--c-warn); }
 .app-tli-stage.muted { color: var(--c-text-3); }
 .app-tli-date { font-size: 10.5px; color: var(--c-text-3); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.app-tli-line { flex: 1 1 auto; height: 1.5px; background: var(--c-line); margin: 5px 4px 0; min-width: 14px; align-self: flex-start; }
+.app-tli-line { flex: 1 1 auto; height: 2px; background: rgba(100, 116, 139, 0.32); border-radius: 1px; margin: 4px 3px 0; min-width: 18px; align-self: flex-start; }
 .app-card-value-row:empty { display: none; }
 .app-card-amount { font-size: var(--fs-xl); line-height: 1.25; font-weight: 750; color: var(--c-info); font-variant-numeric: tabular-nums; }
 .app-card-amount.pos { color: var(--c-danger); }

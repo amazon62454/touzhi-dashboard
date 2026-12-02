@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:53:09",
+  "generated_at": "2026-12-02T18:03:37",
   "base_date": "2026-12-01",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:53:09",
+        "as_of": "2026-12-02T18:03:36",
         "next_review_date": "2026-12-03",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3595,7 +3595,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:53:09",
+        "as_of": "2026-12-02T18:03:36",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8018,7 +8018,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:53:09",
+        "as_of": "2026-12-02T18:03:36",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -9472,9 +9472,9 @@
       },
       "data_issues": [
         {
-          "issue_key": "local_amount_refresh:000905",
+          "issue_key": "local_amount_refresh:931250",
           "source": "东方财富妙想",
-          "target_key": "000905.SH",
+          "target_key": "HSSCID.HI",
           "metric": "成交额",
           "period_type": "DAY",
           "expected_coverage_json": "[\"2026-12-02\"]",
@@ -9486,13 +9486,13 @@
           "human_message": "本地成交额序列增量回补失败：妙想当日配额已耗尽，使用本地缓存，下一配额周期再补数",
           "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
           "status": "escalated",
-          "attempt_count": 130,
-          "escalation_count": 125,
-          "first_seen_at": "2026-11-25T08:46:59+00:00",
-          "last_attempt_at": "2026-12-02T09:43:56+00:00",
+          "attempt_count": 136,
+          "escalation_count": 130,
+          "first_seen_at": "2026-11-25T08:46:02+00:00",
+          "last_attempt_at": "2026-12-02T10:00:22+00:00",
           "resolved_at": null,
-          "created_at": "2026-11-25T08:46:59+00:00",
-          "updated_at": "2026-12-02T09:43:56+00:00",
+          "created_at": "2026-11-25T08:46:02+00:00",
+          "updated_at": "2026-12-02T10:00:22+00:00",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -9511,9 +9511,9 @@
           ]
         },
         {
-          "issue_key": "local_amount_refresh:931250",
+          "issue_key": "local_amount_refresh:000905",
           "source": "东方财富妙想",
-          "target_key": "HSSCID.HI",
+          "target_key": "000905.SH",
           "metric": "成交额",
           "period_type": "DAY",
           "expected_coverage_json": "[\"2026-12-02\"]",
@@ -9526,12 +9526,12 @@
           "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
           "status": "escalated",
           "attempt_count": 133,
-          "escalation_count": 127,
-          "first_seen_at": "2026-11-25T08:46:02+00:00",
-          "last_attempt_at": "2026-12-02T09:43:55+00:00",
+          "escalation_count": 128,
+          "first_seen_at": "2026-11-25T08:46:59+00:00",
+          "last_attempt_at": "2026-12-02T10:00:22+00:00",
           "resolved_at": null,
-          "created_at": "2026-11-25T08:46:02+00:00",
-          "updated_at": "2026-12-02T09:43:55+00:00",
+          "created_at": "2026-11-25T08:46:59+00:00",
+          "updated_at": "2026-12-02T10:00:22+00:00",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -9564,13 +9564,13 @@
           "human_message": "本地成交额序列增量回补失败：妙想当日配额已耗尽，使用本地缓存，下一配额周期再补数",
           "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
           "status": "escalated",
-          "attempt_count": 127,
-          "escalation_count": 124,
+          "attempt_count": 130,
+          "escalation_count": 127,
           "first_seen_at": "2026-12-02T00:33:11+00:00",
-          "last_attempt_at": "2026-12-02T09:43:53+00:00",
+          "last_attempt_at": "2026-12-02T10:00:19+00:00",
           "resolved_at": null,
           "created_at": "2026-12-02T00:33:11+00:00",
-          "updated_at": "2026-12-02T09:43:53+00:00",
+          "updated_at": "2026-12-02T10:00:19+00:00",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10183,72 +10183,6 @@
           ]
         },
         {
-          "issue_key": "metric:情绪:160119:2026-12-02",
-          "source": "取数全链",
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": "全部源失败(4次尝试) 最近: [('东财公开K线', 'None'), ('AI涨乐', 'None'), ('妙想', 'test_skip')]",
-          "next_action": null,
-          "status": "open",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-12-02T10:24:03",
-          "last_attempt_at": null,
-          "resolved_at": null,
-          "created_at": "2026-12-02T10:24:03",
-          "updated_at": "2026-12-02T17:43:56",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": []
-        },
-        {
-          "issue_key": "metric:主力5日净流入:024328:2026-12-02",
-          "source": "取数全链",
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": "全部源失败(3次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
-          "next_action": null,
-          "status": "open",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-12-02T10:23:56",
-          "last_attempt_at": null,
-          "resolved_at": null,
-          "created_at": "2026-12-02T10:23:56",
-          "updated_at": "2026-12-02T17:43:55",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": []
-        },
-        {
           "issue_key": "metric:情绪:024328:2026-12-02",
           "source": "取数全链",
           "target_key": null,
@@ -10269,7 +10203,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:59",
-          "updated_at": "2026-12-02T17:43:55",
+          "updated_at": "2026-12-02T18:00:22",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10302,7 +10236,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:24:00",
-          "updated_at": "2026-12-02T17:43:55",
+          "updated_at": "2026-12-02T18:00:22",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10335,7 +10269,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:24:00",
-          "updated_at": "2026-12-02T17:43:55",
+          "updated_at": "2026-12-02T18:00:22",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10348,7 +10282,7 @@
           "missing_coverage": []
         },
         {
-          "issue_key": "metric:趋势:017140:2026-12-02",
+          "issue_key": "metric:情绪:160119:2026-12-02",
           "source": "取数全链",
           "target_key": null,
           "metric": null,
@@ -10359,16 +10293,16 @@
           "last_success_date": null,
           "error_category": null,
           "raw_error": null,
-          "human_message": "全部源失败(4次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
+          "human_message": "全部源失败(4次尝试) 最近: [('东财公开K线', 'None'), ('AI涨乐', 'None'), ('妙想', 'test_skip')]",
           "next_action": null,
           "status": "open",
           "attempt_count": null,
           "escalation_count": null,
-          "first_seen_at": "2026-12-02T10:23:52",
+          "first_seen_at": "2026-12-02T10:24:03",
           "last_attempt_at": null,
           "resolved_at": null,
-          "created_at": "2026-12-02T10:23:52",
-          "updated_at": "2026-12-02T17:43:54",
+          "created_at": "2026-12-02T10:24:03",
+          "updated_at": "2026-12-02T18:00:22",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10401,7 +10335,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:52",
-          "updated_at": "2026-12-02T17:43:54",
+          "updated_at": "2026-12-02T18:00:21",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10434,7 +10368,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:55",
-          "updated_at": "2026-12-02T17:43:54",
+          "updated_at": "2026-12-02T18:00:21",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10447,7 +10381,7 @@
           "missing_coverage": []
         },
         {
-          "issue_key": "metric:情绪:000051:2026-12-02",
+          "issue_key": "metric:主力5日净流入:024328:2026-12-02",
           "source": "取数全链",
           "target_key": null,
           "metric": null,
@@ -10458,16 +10392,16 @@
           "last_success_date": null,
           "error_category": null,
           "raw_error": null,
-          "human_message": "全部源失败(4次尝试) 最近: [('东财公开K线', 'None'), ('AI涨乐', 'None'), ('妙想', 'test_skip')]",
+          "human_message": "全部源失败(3次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
           "next_action": null,
           "status": "open",
           "attempt_count": null,
           "escalation_count": null,
-          "first_seen_at": "2026-12-02T10:23:45",
+          "first_seen_at": "2026-12-02T10:23:56",
           "last_attempt_at": null,
           "resolved_at": null,
-          "created_at": "2026-12-02T10:23:45",
-          "updated_at": "2026-12-02T17:43:53",
+          "created_at": "2026-12-02T10:23:56",
+          "updated_at": "2026-12-02T18:00:21",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10500,7 +10434,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:49",
-          "updated_at": "2026-12-02T17:43:53",
+          "updated_at": "2026-12-02T18:00:20",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10533,7 +10467,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:49",
-          "updated_at": "2026-12-02T17:43:53",
+          "updated_at": "2026-12-02T18:00:20",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10546,7 +10480,7 @@
           "missing_coverage": []
         },
         {
-          "issue_key": "metric:趋势:518880:2026-12-02",
+          "issue_key": "metric:趋势:017140:2026-12-02",
           "source": "取数全链",
           "target_key": null,
           "metric": null,
@@ -10557,49 +10491,16 @@
           "last_success_date": null,
           "error_category": null,
           "raw_error": null,
-          "human_message": "全部源失败(1次尝试) 最近: [('问财', 'test_skip')]",
+          "human_message": "全部源失败(4次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
           "next_action": null,
           "status": "open",
           "attempt_count": null,
           "escalation_count": null,
-          "first_seen_at": "2026-12-02T16:40:47",
+          "first_seen_at": "2026-12-02T10:23:52",
           "last_attempt_at": null,
           "resolved_at": null,
-          "created_at": "2026-12-02T16:40:47",
-          "updated_at": "2026-12-02T17:43:53",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": []
-        },
-        {
-          "issue_key": "metric:主力5日净流入:518880:2026-12-02",
-          "source": "取数全链",
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": "全部源失败(1次尝试) 最近: [('问财', 'test_skip')]",
-          "next_action": null,
-          "status": "open",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-12-02T16:40:47",
-          "last_attempt_at": null,
-          "resolved_at": null,
-          "created_at": "2026-12-02T16:40:47",
-          "updated_at": "2026-12-02T17:43:53",
+          "created_at": "2026-12-02T10:23:52",
+          "updated_at": "2026-12-02T18:00:20",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10632,7 +10533,7 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:41",
-          "updated_at": "2026-12-02T17:43:52",
+          "updated_at": "2026-12-02T18:00:19",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -10665,7 +10566,106 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": "2026-12-02T10:23:42",
-          "updated_at": "2026-12-02T17:43:52",
+          "updated_at": "2026-12-02T18:00:19",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": []
+        },
+        {
+          "issue_key": "metric:情绪:000051:2026-12-02",
+          "source": "取数全链",
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": "全部源失败(4次尝试) 最近: [('东财公开K线', 'None'), ('AI涨乐', 'None'), ('妙想', 'test_skip')]",
+          "next_action": null,
+          "status": "open",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-02T10:23:45",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": "2026-12-02T10:23:45",
+          "updated_at": "2026-12-02T18:00:19",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": []
+        },
+        {
+          "issue_key": "metric:趋势:518880:2026-12-02",
+          "source": "取数全链",
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": "全部源失败(1次尝试) 最近: [('问财', 'test_skip')]",
+          "next_action": null,
+          "status": "open",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-02T16:40:47",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": "2026-12-02T16:40:47",
+          "updated_at": "2026-12-02T18:00:19",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": []
+        },
+        {
+          "issue_key": "metric:主力5日净流入:518880:2026-12-02",
+          "source": "取数全链",
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": "全部源失败(1次尝试) 最近: [('问财', 'test_skip')]",
+          "next_action": null,
+          "status": "open",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-02T16:40:47",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": "2026-12-02T16:40:47",
+          "updated_at": "2026-12-02T18:00:19",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -15695,67 +15695,6 @@
                       },
                       {
                         "type": "details",
-                        "summary": "000905.SH · 成交额",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "本地成交额序列增量回补失败：妙想当日配额已耗尽，使用本地缓存，下一配额周期再补数",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "东方财富妙想",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "1/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试130次 · 升级125次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
                         "summary": "HSSCID.HI · 成交额",
                         "children": [
                           {
@@ -15787,7 +15726,68 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试133次 · 升级127次",
+                              "value": "尝试136次 · 升级130次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "000905.SH · 成交额",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "本地成交额序列增量回补失败：妙想当日配额已耗尽，使用本地缓存，下一配额周期再补数",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "东方财富妙想",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "1/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试133次 · 升级128次",
                               "format": "text"
                             },
                             "tone": "",
@@ -15848,7 +15848,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试127次 · 升级124次",
+                              "value": "尝试130次 · 升级127次",
                               "format": "text"
                             },
                             "tone": "",
@@ -16919,6 +16919,67 @@
                         "children": [
                           {
                             "type": "text",
+                            "text": "全部源失败(4次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "取数全链",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试None次 · 升级None次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
                             "text": "全部源失败(3次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
                             "style": "warn"
                           },
@@ -17041,67 +17102,6 @@
                         "children": [
                           {
                             "type": "text",
-                            "text": "全部源失败(4次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "取数全链",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试None次 · 升级None次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "待处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
                             "text": "全部源失败(3次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
                             "style": "warn"
                           },
@@ -17286,6 +17286,250 @@
                           {
                             "type": "text",
                             "text": "全部源失败(4次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "取数全链",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试None次 · 升级None次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "全部源失败(3次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "取数全链",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试None次 · 升级None次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "全部源失败(4次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "取数全链",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试None次 · 升级None次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "全部源失败(4次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "取数全链",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试None次 · 升级None次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "全部源失败(3次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
                             "style": "warn"
                           },
                           {
@@ -17407,128 +17651,6 @@
                         "children": [
                           {
                             "type": "text",
-                            "text": "全部源失败(4次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "取数全链",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试None次 · 升级None次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "待处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "全部源失败(3次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "取数全链",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试None次 · 升级None次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "待处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
                             "text": "全部源失败(1次尝试) 最近: [('问财', 'test_skip')]",
                             "style": "warn"
                           },
@@ -17591,128 +17713,6 @@
                           {
                             "type": "text",
                             "text": "全部源失败(1次尝试) 最近: [('问财', 'test_skip')]",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "取数全链",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试None次 · 升级None次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "待处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "全部源失败(4次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "取数全链",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试None次 · 升级None次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "待处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "全部源失败(3次尝试) 最近: [('AI涨乐', 'None'), ('国信金太阳', 'None'), ('妙想', 'test_skip')]",
                             "style": "warn"
                           },
                           {
@@ -22515,7 +22515,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:53:09",
+        "as_of": "2026-12-02T18:03:36",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -26437,7 +26437,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-02T17:53:09",
+    "generated_at": "2026-12-02T18:03:37",
     "projection_id": "wf_c706e16d87d42f41",
     "visual": {
       "title": "操作流程总览",
@@ -27696,7 +27696,8 @@
     "ui_tl_stage_closed": "已确认",
     "ui_tl_stage_blocked": "阻塞",
     "ui_fund_timeline_multi": "动作生命周期",
-    "ui_tl_stage_missed": "未成交"
+    "ui_tl_stage_missed": "未成交",
+    "ui_tl_stage_cancelled": "已取消"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -28253,6 +28254,14 @@
                 "detail": ""
               },
               {
+                "date": "2026-12-02",
+                "stage": "计划",
+                "amount": 30.0,
+                "tone": "info",
+                "decide": "2026-12-02",
+                "detail": ""
+              },
+              {
                 "date": "2026-12-07",
                 "stage": "计划",
                 "amount": 30.0,
@@ -28627,7 +28636,7 @@
               {
                 "date": "2026-12-02",
                 "stage": "阻塞",
-                "amount": null,
+                "amount": 618.0,
                 "tone": "warn",
                 "decide": "2026-12-01",
                 "detail": "估值数据不完整"
@@ -28724,22 +28733,22 @@
             "nodes": [
               {
                 "date": "2026-11-27",
-                "stage": "未成交",
+                "stage": "已取消",
                 "amount": null,
-                "tone": "warn",
+                "tone": "muted",
                 "decide": "2026-11-26",
-                "detail": ""
+                "detail": "用户2026-12-02确认不执行（裁决记录）"
               },
               {
                 "date": "2026-11-30",
-                "stage": "未成交",
+                "stage": "已取消",
                 "amount": 196.0,
-                "tone": "warn",
+                "tone": "muted",
                 "decide": "2026-11-27",
-                "detail": ""
+                "detail": "用户2026-12-02确认不执行（裁决记录）"
               }
             ],
-            "blocked": null,
+            "blocked": "用户2026-12-02确认不执行（裁决记录）",
             "closed": false,
             "pending": false,
             "plan_date": "2026-11-30"
@@ -29000,22 +29009,22 @@
                 "nodes": [
                   {
                     "date": "2026-11-27",
-                    "stage": "未成交",
+                    "stage": "已取消",
                     "amount": null,
-                    "tone": "warn",
+                    "tone": "muted",
                     "decide": "2026-11-26",
-                    "detail": ""
+                    "detail": "用户2026-12-02确认不执行（裁决记录）"
                   },
                   {
                     "date": "2026-11-30",
-                    "stage": "未成交",
+                    "stage": "已取消",
                     "amount": 196.0,
-                    "tone": "warn",
+                    "tone": "muted",
                     "decide": "2026-11-27",
-                    "detail": ""
+                    "detail": "用户2026-12-02确认不执行（裁决记录）"
                   }
                 ],
-                "blocked": null,
+                "blocked": "用户2026-12-02确认不执行（裁决记录）",
                 "closed": false,
                 "pending": false,
                 "plan_date": "2026-11-30"
@@ -29130,7 +29139,7 @@
                   {
                     "date": "2026-12-02",
                     "stage": "阻塞",
-                    "amount": null,
+                    "amount": 618.0,
                     "tone": "warn",
                     "decide": "2026-12-01",
                     "detail": "估值数据不完整"
@@ -29359,6 +29368,14 @@
                     "amount": 30.0,
                     "tone": "ok",
                     "decide": "2026-11-27",
+                    "detail": ""
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "stage": "计划",
+                    "amount": 30.0,
+                    "tone": "info",
+                    "decide": "2026-12-02",
                     "detail": ""
                   },
                   {

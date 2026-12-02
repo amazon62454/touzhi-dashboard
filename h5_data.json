@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:03:37",
+  "generated_at": "2026-12-02T18:39:09",
   "base_date": "2026-12-01",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T18:03:36",
+        "as_of": "2026-12-02T18:39:09",
         "next_review_date": "2026-12-03",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3595,7 +3595,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T18:03:36",
+        "as_of": "2026-12-02T18:39:09",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8018,7 +8018,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T18:03:36",
+        "as_of": "2026-12-02T18:39:09",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -22515,7 +22515,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T18:03:36",
+        "as_of": "2026-12-02T18:39:09",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -26437,7 +26437,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-02T18:03:37",
+    "generated_at": "2026-12-02T18:39:09",
     "projection_id": "wf_c706e16d87d42f41",
     "visual": {
       "title": "操作流程总览",
@@ -27697,7 +27697,19 @@
     "ui_tl_stage_blocked": "阻塞",
     "ui_fund_timeline_multi": "动作生命周期",
     "ui_tl_stage_missed": "未成交",
-    "ui_tl_stage_cancelled": "已取消"
+    "ui_tl_stage_cancelled": "已取消",
+    "ui_lc_stage_score": "评分",
+    "ui_lc_stage_decide": "判定",
+    "ui_lc_stage_pending": "待执行",
+    "ui_lc_stage_done": "已执行",
+    "ui_lc_stage_recorded": "已入账",
+    "ui_lc_stage_cancelled": "已取消",
+    "ui_lc_stage_missed": "未回传",
+    "ui_lc_stage_review": "复核",
+    "ui_lc_stage_closed": "闭环",
+    "ui_lc_hint_wait_upload": "计划日已过但未收到回传，请截图确认",
+    "ui_lc_hint_pending_exec": "待执行，执行后请回传截图",
+    "ui_lc_stage_not_selected": "未入选"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -28239,37 +28251,41 @@
             "nodes": [
               {
                 "date": "2026-11-23",
-                "stage": "成交",
+                "stage": "未入选",
                 "amount": 30.0,
-                "tone": "ok",
-                "decide": "2026-11-20",
+                "tone": "muted",
                 "detail": ""
               },
               {
                 "date": "2026-11-30",
-                "stage": "成交",
+                "stage": "已执行",
                 "amount": 30.0,
                 "tone": "ok",
-                "decide": "2026-11-27",
                 "detail": ""
               },
               {
-                "date": "2026-12-02",
-                "stage": "计划",
-                "amount": 30.0,
-                "tone": "info",
-                "decide": "2026-12-02",
+                "date": "2026-11-30",
+                "stage": "已入账",
+                "amount": null,
+                "tone": "ok",
                 "detail": ""
               },
               {
                 "date": "2026-12-07",
-                "stage": "计划",
+                "stage": "判定",
                 "amount": 30.0,
                 "tone": "info",
-                "decide": "2026-11-30",
+                "detail": "待执行，执行后请回传截图"
+              },
+              {
+                "date": "2026-12-07",
+                "stage": "待执行",
+                "amount": null,
+                "tone": "muted",
                 "detail": ""
               }
             ],
+            "state": "待定投",
             "blocked": null,
             "closed": false,
             "pending": true,
@@ -28325,30 +28341,50 @@
             "title": "定投",
             "nodes": [
               {
+                "date": "2026-12-02",
+                "stage": "评分",
+                "amount": 9.0,
+                "tone": "info",
+                "detail": "五维合计9分（估值0／基本面9）",
+                "fixed": true
+              },
+              {
                 "date": "2026-11-23",
-                "stage": "成交",
+                "stage": "未入选",
                 "amount": 32.0,
-                "tone": "ok",
-                "decide": "2026-11-20",
+                "tone": "muted",
                 "detail": ""
               },
               {
                 "date": "2026-11-30",
-                "stage": "成交",
+                "stage": "已执行",
                 "amount": 25.0,
                 "tone": "ok",
-                "decide": "2026-11-27",
+                "detail": ""
+              },
+              {
+                "date": "2026-11-30",
+                "stage": "已入账",
+                "amount": null,
+                "tone": "ok",
                 "detail": ""
               },
               {
                 "date": "2026-12-07",
-                "stage": "计划",
+                "stage": "判定",
                 "amount": 42.0,
                 "tone": "info",
-                "decide": "2026-11-30",
+                "detail": "待执行，执行后请回传截图"
+              },
+              {
+                "date": "2026-12-07",
+                "stage": "待执行",
+                "amount": null,
+                "tone": "muted",
                 "detail": ""
               }
             ],
+            "state": "待定投",
             "blocked": null,
             "closed": false,
             "pending": true,
@@ -28436,27 +28472,7 @@
             "tone": "neg"
           }
         ],
-        "collapsible": true,
-        "timelines": [
-          {
-            "kind": "赎回",
-            "title": "赎回",
-            "nodes": [
-              {
-                "date": "2026-12-01",
-                "stage": "成交",
-                "amount": 152.37,
-                "tone": "ok",
-                "decide": "",
-                "detail": ""
-              }
-            ],
-            "blocked": null,
-            "closed": true,
-            "pending": false,
-            "plan_date": "2026-12-01"
-          }
-        ]
+        "collapsible": true
       },
       {
         "id": "fund-024328",
@@ -28619,33 +28635,52 @@
             "nodes": [
               {
                 "date": "2026-11-30",
-                "stage": "阻塞",
+                "stage": "未回传",
                 "amount": null,
                 "tone": "warn",
-                "decide": "2026-11-27",
-                "detail": "估值数据不完整"
+                "detail": "计划日已过但未收到回传，请截图确认"
               },
               {
                 "date": "2026-12-01",
-                "stage": "阻塞",
+                "stage": "未回传",
                 "amount": null,
                 "tone": "warn",
-                "decide": "2026-11-30",
+                "detail": "计划日已过但未收到回传，请截图确认"
+              },
+              {
+                "date": "2026-12-02",
+                "stage": "判定",
+                "amount": null,
+                "tone": "info",
                 "detail": "估值数据不完整"
               },
               {
                 "date": "2026-12-02",
-                "stage": "阻塞",
+                "stage": "待执行",
+                "amount": null,
+                "tone": "muted",
+                "detail": ""
+              },
+              {
+                "date": "2026-12-07",
+                "stage": "判定",
                 "amount": 618.0,
-                "tone": "warn",
-                "decide": "2026-12-01",
-                "detail": "估值数据不完整"
+                "tone": "info",
+                "detail": "待执行，执行后请回传截图"
+              },
+              {
+                "date": "2026-12-07",
+                "stage": "待执行",
+                "amount": null,
+                "tone": "muted",
+                "detail": ""
               }
             ],
-            "blocked": "估值数据不完整",
+            "state": "待触发",
+            "blocked": "计划日已过但未收到回传，请截图确认",
             "closed": false,
-            "pending": false,
-            "plan_date": "2026-12-02"
+            "pending": true,
+            "plan_date": "2026-12-07"
           }
         ]
       },
@@ -28732,11 +28767,18 @@
             "title": "减仓",
             "nodes": [
               {
+                "date": "2026-12-02",
+                "stage": "评分",
+                "amount": 28.0,
+                "tone": "info",
+                "detail": "五维合计28分（估值15／基本面9／情绪4）",
+                "fixed": true
+              },
+              {
                 "date": "2026-11-27",
                 "stage": "已取消",
                 "amount": null,
                 "tone": "muted",
-                "decide": "2026-11-26",
                 "detail": "用户2026-12-02确认不执行（裁决记录）"
               },
               {
@@ -28744,11 +28786,11 @@
                 "stage": "已取消",
                 "amount": 196.0,
                 "tone": "muted",
-                "decide": "2026-11-27",
                 "detail": "用户2026-12-02确认不执行（裁决记录）"
               }
             ],
-            "blocked": "用户2026-12-02确认不执行（裁决记录）",
+            "state": "",
+            "blocked": null,
             "closed": false,
             "pending": false,
             "plan_date": "2026-11-30"
@@ -28809,30 +28851,50 @@
                 "title": "定投",
                 "nodes": [
                   {
+                    "date": "2026-12-02",
+                    "stage": "评分",
+                    "amount": 9.0,
+                    "tone": "info",
+                    "detail": "五维合计9分（估值0／基本面9）",
+                    "fixed": true
+                  },
+                  {
                     "date": "2026-11-23",
-                    "stage": "成交",
+                    "stage": "未入选",
                     "amount": 32.0,
-                    "tone": "ok",
-                    "decide": "2026-11-20",
+                    "tone": "muted",
                     "detail": ""
                   },
                   {
                     "date": "2026-11-30",
-                    "stage": "成交",
+                    "stage": "已执行",
                     "amount": 25.0,
                     "tone": "ok",
-                    "decide": "2026-11-27",
+                    "detail": ""
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "stage": "已入账",
+                    "amount": null,
+                    "tone": "ok",
                     "detail": ""
                   },
                   {
                     "date": "2026-12-07",
-                    "stage": "计划",
+                    "stage": "判定",
                     "amount": 42.0,
                     "tone": "info",
-                    "decide": "2026-11-30",
+                    "detail": "待执行，执行后请回传截图"
+                  },
+                  {
+                    "date": "2026-12-07",
+                    "stage": "待执行",
+                    "amount": null,
+                    "tone": "muted",
                     "detail": ""
                   }
                 ],
+                "state": "待定投",
                 "blocked": null,
                 "closed": false,
                 "pending": true,
@@ -29008,11 +29070,18 @@
                 "title": "减仓",
                 "nodes": [
                   {
+                    "date": "2026-12-02",
+                    "stage": "评分",
+                    "amount": 28.0,
+                    "tone": "info",
+                    "detail": "五维合计28分（估值15／基本面9／情绪4）",
+                    "fixed": true
+                  },
+                  {
                     "date": "2026-11-27",
                     "stage": "已取消",
                     "amount": null,
                     "tone": "muted",
-                    "decide": "2026-11-26",
                     "detail": "用户2026-12-02确认不执行（裁决记录）"
                   },
                   {
@@ -29020,11 +29089,11 @@
                     "stage": "已取消",
                     "amount": 196.0,
                     "tone": "muted",
-                    "decide": "2026-11-27",
                     "detail": "用户2026-12-02确认不执行（裁决记录）"
                   }
                 ],
-                "blocked": "用户2026-12-02确认不执行（裁决记录）",
+                "state": "",
+                "blocked": null,
                 "closed": false,
                 "pending": false,
                 "plan_date": "2026-11-30"
@@ -29122,33 +29191,52 @@
                 "nodes": [
                   {
                     "date": "2026-11-30",
-                    "stage": "阻塞",
+                    "stage": "未回传",
                     "amount": null,
                     "tone": "warn",
-                    "decide": "2026-11-27",
-                    "detail": "估值数据不完整"
+                    "detail": "计划日已过但未收到回传，请截图确认"
                   },
                   {
                     "date": "2026-12-01",
-                    "stage": "阻塞",
+                    "stage": "未回传",
                     "amount": null,
                     "tone": "warn",
-                    "decide": "2026-11-30",
+                    "detail": "计划日已过但未收到回传，请截图确认"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "stage": "判定",
+                    "amount": null,
+                    "tone": "info",
                     "detail": "估值数据不完整"
                   },
                   {
                     "date": "2026-12-02",
-                    "stage": "阻塞",
+                    "stage": "待执行",
+                    "amount": null,
+                    "tone": "muted",
+                    "detail": ""
+                  },
+                  {
+                    "date": "2026-12-07",
+                    "stage": "判定",
                     "amount": 618.0,
-                    "tone": "warn",
-                    "decide": "2026-12-01",
-                    "detail": "估值数据不完整"
+                    "tone": "info",
+                    "detail": "待执行，执行后请回传截图"
+                  },
+                  {
+                    "date": "2026-12-07",
+                    "stage": "待执行",
+                    "amount": null,
+                    "tone": "muted",
+                    "detail": ""
                   }
                 ],
-                "blocked": "估值数据不完整",
+                "state": "待触发",
+                "blocked": "计划日已过但未收到回传，请截图确认",
                 "closed": false,
-                "pending": false,
-                "plan_date": "2026-12-02"
+                "pending": true,
+                "plan_date": "2026-12-07"
               }
             ]
           },
@@ -29235,27 +29323,7 @@
                 "tone": "neg"
               }
             ],
-            "collapsible": true,
-            "timelines": [
-              {
-                "kind": "赎回",
-                "title": "赎回",
-                "nodes": [
-                  {
-                    "date": "2026-12-01",
-                    "stage": "成交",
-                    "amount": 152.37,
-                    "tone": "ok",
-                    "decide": "",
-                    "detail": ""
-                  }
-                ],
-                "blocked": null,
-                "closed": true,
-                "pending": false,
-                "plan_date": "2026-12-01"
-              }
-            ]
+            "collapsible": true
           }
         ]
       },
@@ -29356,37 +29424,41 @@
                 "nodes": [
                   {
                     "date": "2026-11-23",
-                    "stage": "成交",
+                    "stage": "未入选",
                     "amount": 30.0,
-                    "tone": "ok",
-                    "decide": "2026-11-20",
+                    "tone": "muted",
                     "detail": ""
                   },
                   {
                     "date": "2026-11-30",
-                    "stage": "成交",
+                    "stage": "已执行",
                     "amount": 30.0,
                     "tone": "ok",
-                    "decide": "2026-11-27",
                     "detail": ""
                   },
                   {
-                    "date": "2026-12-02",
-                    "stage": "计划",
-                    "amount": 30.0,
-                    "tone": "info",
-                    "decide": "2026-12-02",
+                    "date": "2026-11-30",
+                    "stage": "已入账",
+                    "amount": null,
+                    "tone": "ok",
                     "detail": ""
                   },
                   {
                     "date": "2026-12-07",
-                    "stage": "计划",
+                    "stage": "判定",
                     "amount": 30.0,
                     "tone": "info",
-                    "decide": "2026-11-30",
+                    "detail": "待执行，执行后请回传截图"
+                  },
+                  {
+                    "date": "2026-12-07",
+                    "stage": "待执行",
+                    "amount": null,
+                    "tone": "muted",
                     "detail": ""
                   }
                 ],
+                "state": "待定投",
                 "blocked": null,
                 "closed": false,
                 "pending": true,

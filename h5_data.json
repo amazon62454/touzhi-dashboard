@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:49:01",
+  "generated_at": "2026-12-02T17:53:09",
   "base_date": "2026-12-01",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:49:01",
+        "as_of": "2026-12-02T17:53:09",
         "next_review_date": "2026-12-03",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3595,7 +3595,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:49:01",
+        "as_of": "2026-12-02T17:53:09",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8018,7 +8018,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:49:01",
+        "as_of": "2026-12-02T17:53:09",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -22515,7 +22515,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-02T17:49:01",
+        "as_of": "2026-12-02T17:53:09",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -26437,7 +26437,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-02T17:49:01",
+    "generated_at": "2026-12-02T17:53:09",
     "projection_id": "wf_c706e16d87d42f41",
     "visual": {
       "title": "操作流程总览",
@@ -28188,43 +28188,7 @@
             "tone": "neg"
           }
         ],
-        "collapsible": true,
-        "timelines": [
-          {
-            "kind": "暂停",
-            "title": "暂停",
-            "nodes": [
-              {
-                "date": "2026-11-23",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-20",
-                "detail": "黄金信号未通过或目标不缺，额度留现金"
-              },
-              {
-                "date": "2026-11-30",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-27",
-                "detail": "黄金信号未通过或目标不缺，额度留现金"
-              },
-              {
-                "date": "2026-12-07",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-30",
-                "detail": "回撤达强制减仓线，本期暂停定投"
-              }
-            ],
-            "blocked": "黄金信号未通过或目标不缺，额度留现金",
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-12-07"
-          }
-        ]
+        "collapsible": true
       },
       {
         "id": "fund-010267",
@@ -28424,61 +28388,7 @@
             "tone": "neg"
           }
         ],
-        "collapsible": true,
-        "timelines": [
-          {
-            "kind": "暂停",
-            "title": "暂停",
-            "nodes": [
-              {
-                "date": "2026-11-23",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-20",
-                "detail": "核心买入条件未满足，对应额度留现金"
-              },
-              {
-                "date": "2026-11-30",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-27",
-                "detail": "核心买入条件未满足，对应额度留现金"
-              }
-            ],
-            "blocked": "核心买入条件未满足，对应额度留现金",
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-11-30"
-          },
-          {
-            "kind": "定投",
-            "title": "定投",
-            "nodes": [
-              {
-                "date": "2026-11-30",
-                "stage": "成交",
-                "amount": 25.0,
-                "tone": "ok",
-                "decide": "2026-11-27",
-                "detail": ""
-              },
-              {
-                "date": "2026-12-07",
-                "stage": "计划",
-                "amount": 42.0,
-                "tone": "info",
-                "decide": "2026-11-30",
-                "detail": ""
-              }
-            ],
-            "blocked": null,
-            "closed": false,
-            "pending": true,
-            "plan_date": "2026-12-07"
-          }
-        ]
+        "collapsible": true
       },
       {
         "id": "fund-009290",
@@ -28519,58 +28429,6 @@
         ],
         "collapsible": true,
         "timelines": [
-          {
-            "kind": "暂停",
-            "title": "暂停",
-            "nodes": [
-              {
-                "date": "2026-11-23",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-20",
-                "detail": "债券超配或预算不足，本期不新增"
-              },
-              {
-                "date": "2026-11-30",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-27",
-                "detail": "债券超配或预算不足，本期不新增"
-              },
-              {
-                "date": "2026-12-07",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-30",
-                "detail": "债券超配或预算不足，本期不新增"
-              }
-            ],
-            "blocked": "债券超配或预算不足，本期不新增",
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-12-07"
-          },
-          {
-            "kind": "定投",
-            "title": "定投",
-            "nodes": [
-              {
-                "date": "2026-11-30",
-                "stage": "未成交",
-                "amount": 330.0,
-                "tone": "warn",
-                "decide": "2026-11-27",
-                "detail": ""
-              }
-            ],
-            "blocked": null,
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-11-30"
-          },
           {
             "kind": "赎回",
             "title": "赎回",
@@ -28627,43 +28485,7 @@
             "tone": "neg"
           }
         ],
-        "collapsible": true,
-        "timelines": [
-          {
-            "kind": "暂停",
-            "title": "暂停",
-            "nodes": [
-              {
-                "date": "2026-11-23",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-20",
-                "detail": "已达卫星结构上限，新增额度顺延下一名"
-              },
-              {
-                "date": "2026-11-30",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-27",
-                "detail": "已达卫星结构上限，新增额度顺延下一名"
-              },
-              {
-                "date": "2026-12-07",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-30",
-                "detail": "已达卫星结构上限，新增额度顺延下一名"
-              }
-            ],
-            "blocked": "已达卫星结构上限，新增额度顺延下一名",
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-12-07"
-          }
-        ]
+        "collapsible": true
       },
       {
         "id": "fund-012544",
@@ -28701,43 +28523,7 @@
             "tone": "neg"
           }
         ],
-        "collapsible": true,
-        "timelines": [
-          {
-            "kind": "暂停",
-            "title": "暂停",
-            "nodes": [
-              {
-                "date": "2026-11-23",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-20",
-                "detail": "已达卫星结构上限，新增额度顺延下一名"
-              },
-              {
-                "date": "2026-11-30",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-27",
-                "detail": "已达卫星结构上限，新增额度顺延下一名"
-              },
-              {
-                "date": "2026-12-07",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-30",
-                "detail": "已达卫星结构上限，新增额度顺延下一名"
-              }
-            ],
-            "blocked": "已达卫星结构上限，新增额度顺延下一名",
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-12-07"
-          }
-        ]
+        "collapsible": true
       },
       {
         "id": "fund-017491",
@@ -28933,58 +28719,6 @@
         "collapsible": true,
         "timelines": [
           {
-            "kind": "暂停",
-            "title": "暂停",
-            "nodes": [
-              {
-                "date": "2026-11-30",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-27",
-                "detail": "回撤达强制减仓线，本期暂停定投"
-              },
-              {
-                "date": "2026-12-07",
-                "stage": "阻塞",
-                "amount": null,
-                "tone": "warn",
-                "decide": "2026-11-30",
-                "detail": "回撤达强制减仓线，本期暂停定投"
-              }
-            ],
-            "blocked": "回撤达强制减仓线，本期暂停定投",
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-12-07"
-          },
-          {
-            "kind": "定投",
-            "title": "定投",
-            "nodes": [
-              {
-                "date": "2026-11-23",
-                "stage": "成交",
-                "amount": 44.0,
-                "tone": "ok",
-                "decide": "2026-11-20",
-                "detail": ""
-              },
-              {
-                "date": "2026-11-30",
-                "stage": "未成交",
-                "amount": 34.0,
-                "tone": "warn",
-                "decide": "2026-11-27",
-                "detail": ""
-              }
-            ],
-            "blocked": null,
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-11-30"
-          },
-          {
             "kind": "减仓",
             "title": "减仓",
             "nodes": [
@@ -29138,61 +28872,7 @@
                 "tone": "neg"
               }
             ],
-            "collapsible": true,
-            "timelines": [
-              {
-                "kind": "暂停",
-                "title": "暂停",
-                "nodes": [
-                  {
-                    "date": "2026-11-23",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-20",
-                    "detail": "核心买入条件未满足，对应额度留现金"
-                  },
-                  {
-                    "date": "2026-11-30",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-27",
-                    "detail": "核心买入条件未满足，对应额度留现金"
-                  }
-                ],
-                "blocked": "核心买入条件未满足，对应额度留现金",
-                "closed": false,
-                "pending": false,
-                "plan_date": "2026-11-30"
-              },
-              {
-                "kind": "定投",
-                "title": "定投",
-                "nodes": [
-                  {
-                    "date": "2026-11-30",
-                    "stage": "成交",
-                    "amount": 25.0,
-                    "tone": "ok",
-                    "decide": "2026-11-27",
-                    "detail": ""
-                  },
-                  {
-                    "date": "2026-12-07",
-                    "stage": "计划",
-                    "amount": 42.0,
-                    "tone": "info",
-                    "decide": "2026-11-30",
-                    "detail": ""
-                  }
-                ],
-                "blocked": null,
-                "closed": false,
-                "pending": true,
-                "plan_date": "2026-12-07"
-              }
-            ]
+            "collapsible": true
           }
         ]
       },
@@ -29236,43 +28916,7 @@
                 "tone": "neg"
               }
             ],
-            "collapsible": true,
-            "timelines": [
-              {
-                "kind": "暂停",
-                "title": "暂停",
-                "nodes": [
-                  {
-                    "date": "2026-11-23",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-20",
-                    "detail": "已达卫星结构上限，新增额度顺延下一名"
-                  },
-                  {
-                    "date": "2026-11-30",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-27",
-                    "detail": "已达卫星结构上限，新增额度顺延下一名"
-                  },
-                  {
-                    "date": "2026-12-07",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-30",
-                    "detail": "已达卫星结构上限，新增额度顺延下一名"
-                  }
-                ],
-                "blocked": "已达卫星结构上限，新增额度顺延下一名",
-                "closed": false,
-                "pending": false,
-                "plan_date": "2026-12-07"
-              }
-            ]
+            "collapsible": true
           },
           {
             "id": "fund-012544",
@@ -29310,43 +28954,7 @@
                 "tone": "neg"
               }
             ],
-            "collapsible": true,
-            "timelines": [
-              {
-                "kind": "暂停",
-                "title": "暂停",
-                "nodes": [
-                  {
-                    "date": "2026-11-23",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-20",
-                    "detail": "已达卫星结构上限，新增额度顺延下一名"
-                  },
-                  {
-                    "date": "2026-11-30",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-27",
-                    "detail": "已达卫星结构上限，新增额度顺延下一名"
-                  },
-                  {
-                    "date": "2026-12-07",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-30",
-                    "detail": "已达卫星结构上限，新增额度顺延下一名"
-                  }
-                ],
-                "blocked": "已达卫星结构上限，新增额度顺延下一名",
-                "closed": false,
-                "pending": false,
-                "plan_date": "2026-12-07"
-              }
-            ]
+            "collapsible": true
           },
           {
             "id": "fund-017140",
@@ -29386,58 +28994,6 @@
             ],
             "collapsible": true,
             "timelines": [
-              {
-                "kind": "暂停",
-                "title": "暂停",
-                "nodes": [
-                  {
-                    "date": "2026-11-30",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-27",
-                    "detail": "回撤达强制减仓线，本期暂停定投"
-                  },
-                  {
-                    "date": "2026-12-07",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-30",
-                    "detail": "回撤达强制减仓线，本期暂停定投"
-                  }
-                ],
-                "blocked": "回撤达强制减仓线，本期暂停定投",
-                "closed": false,
-                "pending": false,
-                "plan_date": "2026-12-07"
-              },
-              {
-                "kind": "定投",
-                "title": "定投",
-                "nodes": [
-                  {
-                    "date": "2026-11-23",
-                    "stage": "成交",
-                    "amount": 44.0,
-                    "tone": "ok",
-                    "decide": "2026-11-20",
-                    "detail": ""
-                  },
-                  {
-                    "date": "2026-11-30",
-                    "stage": "未成交",
-                    "amount": 34.0,
-                    "tone": "warn",
-                    "decide": "2026-11-27",
-                    "detail": ""
-                  }
-                ],
-                "blocked": null,
-                "closed": false,
-                "pending": false,
-                "plan_date": "2026-11-30"
-              },
               {
                 "kind": "减仓",
                 "title": "减仓",
@@ -29673,58 +29229,6 @@
             "collapsible": true,
             "timelines": [
               {
-                "kind": "暂停",
-                "title": "暂停",
-                "nodes": [
-                  {
-                    "date": "2026-11-23",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-20",
-                    "detail": "债券超配或预算不足，本期不新增"
-                  },
-                  {
-                    "date": "2026-11-30",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-27",
-                    "detail": "债券超配或预算不足，本期不新增"
-                  },
-                  {
-                    "date": "2026-12-07",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-30",
-                    "detail": "债券超配或预算不足，本期不新增"
-                  }
-                ],
-                "blocked": "债券超配或预算不足，本期不新增",
-                "closed": false,
-                "pending": false,
-                "plan_date": "2026-12-07"
-              },
-              {
-                "kind": "定投",
-                "title": "定投",
-                "nodes": [
-                  {
-                    "date": "2026-11-30",
-                    "stage": "未成交",
-                    "amount": 330.0,
-                    "tone": "warn",
-                    "decide": "2026-11-27",
-                    "detail": ""
-                  }
-                ],
-                "blocked": null,
-                "closed": false,
-                "pending": false,
-                "plan_date": "2026-11-30"
-              },
-              {
                 "kind": "赎回",
                 "title": "赎回",
                 "nodes": [
@@ -29787,43 +29291,7 @@
                 "tone": "neg"
               }
             ],
-            "collapsible": true,
-            "timelines": [
-              {
-                "kind": "暂停",
-                "title": "暂停",
-                "nodes": [
-                  {
-                    "date": "2026-11-23",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-20",
-                    "detail": "黄金信号未通过或目标不缺，额度留现金"
-                  },
-                  {
-                    "date": "2026-11-30",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-27",
-                    "detail": "黄金信号未通过或目标不缺，额度留现金"
-                  },
-                  {
-                    "date": "2026-12-07",
-                    "stage": "阻塞",
-                    "amount": null,
-                    "tone": "warn",
-                    "decide": "2026-11-30",
-                    "detail": "回撤达强制减仓线，本期暂停定投"
-                  }
-                ],
-                "blocked": "黄金信号未通过或目标不缺，额度留现金",
-                "closed": false,
-                "pending": false,
-                "plan_date": "2026-12-07"
-              }
-            ]
+            "collapsible": true
           }
         ]
       },

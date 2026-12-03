@@ -283,7 +283,8 @@ function renderTimelineInline(tls) {
       // 阶段文字不再挂 info/muted 色调，避免旧样式缓存把“评分/判定”染蓝、把“待执行”染灰。
       return `<div class="app-tli-step"><span class="app-tli-dot ${esc(n.tone || '')}" aria-hidden="true"></span><span class="app-tli-stage">${esc(n.stage || '')}${amt ? ' ' + amt : ''}</span><span class="app-tli-date">${d}</span></div>`;
     }).join('');
-    return `<div class="app-tli-row"><span class="app-tli-kind">${esc(t.kind || '')}</span><div class="app-tli-track">${steps}</div></div>`;
+    const kindText = `${esc(t.kind || '')}${t.band_label ? ' · ' + esc(t.band_label) : ''}${t.band_time ? ' ' + esc(t.band_time) : ''}`;
+    return `<div class="app-tli-row"><span class="app-tli-kind">${kindText}</span><div class="app-tli-track">${steps}</div></div>`;
   }).join('');
   return `<div class="app-tli">${rows}</div>`;
 }
@@ -297,7 +298,8 @@ function renderFundTimelines(tls) {
       return `<li class="app-tl-node ${esc(n.tone || '')}"><span class="app-tl-dot" aria-hidden="true"></span><span class="app-tl-stage">${esc(n.stage || '')}</span>${amt}<span class="app-tl-date">${esc(timelineDate(n.date))}</span></li>`;
     }).join('');
     const flag = t.blocked ? `<span class="app-tl-flag warn">${esc(t.blocked)}</span>` : '';
-    return `<div class="app-tl-row"><span class="app-tl-kind">${esc(t.title || '')}</span><ol class="app-tl-track">${nodes}</ol>${flag}</div>`;
+    const kindText = `${esc(t.title || '')}${t.band_label ? ' · ' + esc(t.band_label) : ''}${t.band_time ? ' ' + esc(t.band_time) : ''}`;
+    return `<div class="app-tl-row"><span class="app-tl-kind">${kindText}</span><ol class="app-tl-track">${nodes}</ol>${flag}</div>`;
   }).join('');
   return `<div class="app-tl"><h2 class="app-tl-title">${esc(U.ui_fund_timeline_multi || '动作生命周期')}</h2>${rows}</div>`;
 }

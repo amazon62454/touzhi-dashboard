@@ -280,7 +280,8 @@ function renderTimelineInline(tls) {
       const _val = n.value != null ? n.value : n.amount;
       const amt = _val != null ? formatCell({ value: _val, format: n.format || 'money' }) : '';
       const d = timelineDate(n.date);
-      return `<div class="app-tli-step"><span class="app-tli-dot ${esc(n.tone || '')}" aria-hidden="true"></span><span class="app-tli-stage ${esc(n.tone || '')}">${esc(n.stage || '')}${amt ? ' ' + amt : ''}</span><span class="app-tli-date">${d}</span></div>`;
+      // 阶段文字不再挂 info/muted 色调，避免旧样式缓存把“评分/判定”染蓝、把“待执行”染灰。
+      return `<div class="app-tli-step"><span class="app-tli-dot ${esc(n.tone || '')}" aria-hidden="true"></span><span class="app-tli-stage">${esc(n.stage || '')}${amt ? ' ' + amt : ''}</span><span class="app-tli-date">${d}</span></div>`;
     }).join('');
     return `<div class="app-tli-row"><span class="app-tli-kind">${esc(t.kind || '')}</span><div class="app-tli-track">${steps}</div></div>`;
   }).join('');

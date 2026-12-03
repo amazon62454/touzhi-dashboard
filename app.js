@@ -254,7 +254,10 @@ function appCardInner(card) {
     ? `<span class="app-card-amount-inline ${esc((card.amount.tone || card.tone) || '')}">${formatCell(card.amount)}</span>`
     : '';
   const amtLabel = card.amount_label ? `<span class="app-card-amtlabel-inline">${esc(card.amount_label)}</span>` : '';
-  const sub = [card.subtitle ? esc(card.subtitle) : '', amtInline, amtLabel].filter(Boolean).join('<span class="app-card-sub-dot">·</span>');
+  const _subParts = card.amount_first
+    ? [amtInline, amtLabel, card.subtitle ? esc(card.subtitle) : '']
+    : [card.subtitle ? esc(card.subtitle) : '', amtInline, amtLabel];
+  const sub = _subParts.filter(Boolean).join('<span class="app-card-sub-dot">·</span>');
   const tli = renderTimelineInline(card.timelines);
   return `<div class="app-card-title-row"><div class="app-card-name"><strong>${esc(card.title || '')}</strong>${sub ? `<span class="app-card-sub">${sub}</span>` : ''}</div>${status}</div>${tli ? `<div class="app-card-value-row">${tli}</div>` : ''}`;
 }

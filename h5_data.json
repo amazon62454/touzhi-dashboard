@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:54:15",
+  "generated_at": "2026-12-03T09:56:29",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:54:14",
+        "as_of": "2026-12-03T09:56:29",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "blocked",
@@ -4031,7 +4031,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:54:14",
+        "as_of": "2026-12-03T09:56:29",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8662,7 +8662,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:54:15",
+        "as_of": "2026-12-03T09:56:29",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -24845,7 +24845,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:54:15",
+        "as_of": "2026-12-03T09:56:29",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -28901,7 +28901,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T09:54:15",
+    "generated_at": "2026-12-03T09:56:29",
     "projection_id": "wf_d5ab56c5134d0d71",
     "visual": {
       "title": "操作流程总览",
@@ -30181,7 +30181,8 @@
     "ui_ledger_cash_breakdown": "现金池构成",
     "ui_ledger_cash_breakdown_fmt": "结转 {balance} + 赎回待分配 {pending}",
     "ui_pension_actual": "按真实年化测算",
-    "ui_pension_profit_actual": "测算收益"
+    "ui_pension_profit_actual": "测算收益",
+    "ui_pension_actual_rate": "真实年化 {rate}% → 测算收益"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -30670,6 +30671,22 @@
               "format": "money"
             },
             "tone": "info"
+          },
+          {
+            "label": "真实年化 2.16% → 测算收益",
+            "value": {
+              "value": 117404.0,
+              "format": "money"
+            },
+            "tone": "pos"
+          },
+          {
+            "label": "测算总资产",
+            "value": {
+              "value": 567522,
+              "format": "money"
+            },
+            "tone": "info"
           }
         ]
       },
@@ -30689,36 +30706,7 @@
         "style": "muted"
       }
     ],
-    "cards": [
-      {
-        "id": "pension-actual",
-        "title": "真实年化 2.16%",
-        "subtitle": "",
-        "status": {
-          "text": "按真实年化测算",
-          "kind": "muted"
-        },
-        "amount": {
-          "value": 117404.0,
-          "format": "money"
-        },
-        "amount_label": "测算收益",
-        "reasons": [],
-        "detail": "",
-        "tone": "pos",
-        "meta": [
-          {
-            "label": "测算总资产",
-            "value": {
-              "value": 567522,
-              "format": "money"
-            },
-            "tone": "info"
-          }
-        ],
-        "collapsible": false
-      }
-    ],
+    "cards": [],
     "empty": null
   },
   "fund_display": {

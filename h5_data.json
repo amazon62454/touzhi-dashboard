@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:34:15",
+  "generated_at": "2026-12-03T09:37:24",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -245,8 +245,8 @@
   "funds_page": {
     "period": "11-20~12-19",
     "injection": 1800.0,
-    "spent": 338.37,
-    "remaining": 1461.63,
+    "spent": 186.0,
+    "remaining": 1614.0,
     "cash_pool": 474.53000000000003,
     "channels": [
       {
@@ -259,7 +259,7 @@
       },
       {
         "name": "现金池结余加仓",
-        "value": "152.37"
+        "value": "0.0"
       },
       {
         "name": "减仓",
@@ -281,7 +281,7 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:34:14",
+        "as_of": "2026-12-03T09:37:24",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "blocked",
@@ -3942,7 +3942,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:34:14",
+        "as_of": "2026-12-03T09:37:24",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8369,7 +8369,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:34:14",
+        "as_of": "2026-12-03T09:37:24",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -15452,7 +15452,7 @@
                         "type": "kv",
                         "label": "现金池结余加仓",
                         "value": {
-                          "value": "152.37",
+                          "value": "0.0",
                           "format": "money"
                         },
                         "tone": "info",
@@ -24552,7 +24552,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:34:14",
+        "as_of": "2026-12-03T09:37:24",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -28608,7 +28608,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T09:34:14",
+    "generated_at": "2026-12-03T09:37:24",
     "projection_id": "wf_16ef40b94476a975",
     "visual": {
       "title": "操作流程总览",
@@ -30276,7 +30276,7 @@
             "type": "kv",
             "label": "本期已投",
             "value": {
-              "value": 338.37,
+              "value": 186.0,
               "format": "money"
             },
             "tone": "info",
@@ -30286,7 +30286,7 @@
             "type": "kv",
             "label": "本期剩余",
             "value": {
-              "value": 1461.63,
+              "value": 1614.0,
               "format": "money"
             },
             "tone": "info",

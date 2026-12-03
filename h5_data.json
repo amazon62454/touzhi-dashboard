@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:46:24",
+  "generated_at": "2026-12-03T12:59:31",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:46:24",
+        "as_of": "2026-12-03T12:59:31",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3774,7 +3774,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:46:24",
+        "as_of": "2026-12-03T12:59:31",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -3941,45 +3941,45 @@
         "valid_until": "2026-12-07T08:00:00",
         "next_review_at": "2026-12-06T03:30:00",
         "result_visible_until": "2026-12-06T03:30:00",
-        "result_effective_from": "2026-12-03T12:07:01",
+        "result_effective_from": "2026-12-03T12:56:39",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-12-02",
-      "generated_at": "2026-12-03T12:07:01",
-      "run_kind": "manual_formal",
+      "generated_at": "2026-12-03T12:56:39",
+      "run_kind": "scheduled_formal",
       "items": [
         {
-          "fund_code": "024328",
-          "fund_name": "易方达恒生港股通创新药ETF联接A",
+          "fund_code": "012544",
+          "fund_name": "嘉实中证新能源汽车指数C",
           "action": "暂停",
           "amount": 0.0,
           "reason": "估值分位排名第1，按对应档位定投",
           "params": {
             "rank": 1,
             "amount": 65.0,
-            "valuation_pct": 3.2159,
+            "valuation_pct": 3.39,
             "valuation_band": "极度低估",
-            "market_value": 2102.13,
-            "cost": 2146.98,
-            "profit_rate": -2.09,
-            "current_amount": 65.0
+            "market_value": 1366.0,
+            "cost": 1466.74,
+            "profit_rate": -6.87,
+            "current_amount": 40.0
           }
         },
         {
-          "fund_code": "012544",
-          "fund_name": "嘉实中证新能源汽车指数C",
+          "fund_code": "024328",
+          "fund_name": "易方达恒生港股通创新药ETF联接A",
           "action": "暂停",
           "amount": 0.0,
           "reason": "估值分位排名第2，按对应档位定投",
           "params": {
             "rank": 2,
             "amount": 40.0,
-            "valuation_pct": 5.08,
+            "valuation_pct": 5.8,
             "valuation_band": "极度低估",
-            "market_value": 1366.0,
-            "cost": 1466.74,
-            "profit_rate": -6.87,
-            "current_amount": 40.0
+            "market_value": 2102.13,
+            "cost": 2146.98,
+            "profit_rate": -2.09,
+            "current_amount": 65.0
           }
         },
         {
@@ -3991,7 +3991,7 @@
           "params": {
             "rank": 3,
             "amount": 25.0,
-            "valuation_pct": 37.05,
+            "valuation_pct": 35.0,
             "valuation_band": "合理",
             "market_value": 306.28,
             "cost": 339.0,
@@ -4022,7 +4022,7 @@
           "params": {
             "role": "core",
             "reason_code": "core_locked_ratio",
-            "valuation_pct": 77.64,
+            "valuation_pct": 77.26,
             "market_value": 24.76,
             "cost": 25.0,
             "profit_rate": -0.96,
@@ -4038,7 +4038,7 @@
           "params": {
             "role": "core",
             "reason_code": "core_locked_ratio",
-            "valuation_pct": 65.05,
+            "valuation_pct": 66.29,
             "market_value": 59.12,
             "cost": 57.0,
             "profit_rate": 3.72,
@@ -4500,7 +4500,7 @@
               "display": "加仓0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "分位77.64%未进真低估区(<30.0%)"
+              "reason": "分位77.26%未进真低估区(<30.0%)"
             },
             "conversion": {
               "amount": 0.0,
@@ -4536,7 +4536,7 @@
               "display": "加仓0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "分位65.05%未进真低估区(<30.0%)"
+              "reason": "分位66.29%未进真低估区(<30.0%)"
             },
             "conversion": {
               "amount": 0.0,
@@ -4608,7 +4608,7 @@
               "display": "加仓0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "分位37.05%未进真低估区(<30.0%)"
+              "reason": "分位35.0%未进真低估区(<30.0%)"
             },
             "conversion": {
               "amount": 0.0,
@@ -4903,7 +4903,7 @@
           "params": {
             "role": "core",
             "reason_code": "core_locked_ratio",
-            "valuation_pct": 77.64,
+            "valuation_pct": 77.26,
             "market_value": 24.76,
             "cost": 25.0,
             "profit_rate": -0.96,
@@ -4919,7 +4919,7 @@
           "params": {
             "role": "core",
             "reason_code": "core_locked_ratio",
-            "valuation_pct": 65.05,
+            "valuation_pct": 66.29,
             "market_value": 59.12,
             "cost": 57.0,
             "profit_rate": 3.72,
@@ -4981,7 +4981,7 @@
             },
             {
               "label": "估值分位",
-              "value": 77.64,
+              "value": 77.26,
               "unit": "%",
               "tone": "info"
             }
@@ -4999,19 +4999,19 @@
       ],
       "allocation": {
         "amounts": {
-          "债券": 12725.31,
-          "权益": 6567.42,
           "养老FOF": 1146.4,
           "黄金": 1168.0,
-          "现金": 474.53000000000003
+          "现金": 474.53000000000003,
+          "权益": 6567.42,
+          "债券": 12725.31
         },
         "total": 22081.66,
         "weights": {
-          "债券": 57.63,
-          "权益": 29.74,
           "养老FOF": 5.19,
           "黄金": 5.29,
-          "现金": 2.15
+          "现金": 2.15,
+          "权益": 29.74,
+          "债券": 57.63
         }
       },
       "asset_allocation": {
@@ -6161,9 +6161,9 @@
           "decision": "未达到加仓门槛，本笔不操作"
         },
         "012544": {
-          "score": 58.0,
+          "score": 63.0,
           "scores": {
-            "估值": 45.0,
+            "估值": 50.0,
             "趋势": 0.0,
             "资金": 0.0,
             "基本面": 9.0,
@@ -6191,9 +6191,9 @@
           "decision": "未达到加仓门槛，本笔不操作"
         },
         "024328": {
-          "score": 88.0,
+          "score": 83.0,
           "scores": {
-            "估值": 50.0,
+            "估值": 45.0,
             "趋势": 12.5,
             "资金": 12.5,
             "基本面": 9.0,
@@ -6222,7 +6222,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-12-03T12:07:01",
+        "generated_at": "2026-12-03T12:56:39",
         "total_assets": 21607.13,
         "position_count": 11,
         "peak_reduce": {
@@ -6298,7 +6298,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-12-03 12:07"
+              "now": "2026-12-03 12:56"
             }
           }
         },
@@ -6322,12 +6322,56 @@
       "artifacts": {
         "add_on_reviews": [
           {
-            "fund_code": "024328",
-            "fund_name": "易方达恒生港股通创新药ETF联接A",
-            "valuation": 3.2159,
-            "score": 88.0,
+            "fund_code": "012544",
+            "fund_name": "嘉实中证新能源汽车指数C",
+            "valuation": 3.39,
+            "score": 63.0,
             "scores": {
               "估值": 50.0,
+              "趋势": 0.0,
+              "资金": 0.0,
+              "基本面": 9,
+              "情绪": 4.0
+            },
+            "missing": [],
+            "threshold": 70.0,
+            "eligible": false,
+            "overheated": false,
+            "decision": "未达到加仓门槛，本笔不操作",
+            "dimensions": {
+              "trend": {
+                "value": -2.39,
+                "date": "2026-12-02",
+                "caliber": "偏离",
+                "source": "AI涨乐"
+              },
+              "flows": {
+                "value": 5.0,
+                "date": "2026-12-02",
+                "caliber": "资金连续",
+                "source": "AI涨乐"
+              },
+              "fundamentals": {
+                "value": 28.08,
+                "date": "2026-12-02",
+                "caliber": "景气",
+                "source": "AI涨乐"
+              },
+              "sentiments": {
+                "value": 76.66666666666667,
+                "date": "2026-12-02",
+                "caliber": "成交额3个月观察窗分位",
+                "source": "本地SQL·东方财富妙想"
+              }
+            }
+          },
+          {
+            "fund_code": "024328",
+            "fund_name": "易方达恒生港股通创新药ETF联接A",
+            "valuation": 5.8,
+            "score": 83.0,
+            "scores": {
+              "估值": 45.0,
               "趋势": 12.5,
               "资金": 12.5,
               "基本面": 9,
@@ -6364,50 +6408,6 @@
               },
               "sentiments": {
                 "value": 39.0625,
-                "date": "2026-12-02",
-                "caliber": "成交额3个月观察窗分位",
-                "source": "本地SQL·东方财富妙想"
-              }
-            }
-          },
-          {
-            "fund_code": "012544",
-            "fund_name": "嘉实中证新能源汽车指数C",
-            "valuation": 5.08,
-            "score": 58.0,
-            "scores": {
-              "估值": 45.0,
-              "趋势": 0.0,
-              "资金": 0.0,
-              "基本面": 9,
-              "情绪": 4.0
-            },
-            "missing": [],
-            "threshold": 70.0,
-            "eligible": false,
-            "overheated": false,
-            "decision": "未达到加仓门槛，本笔不操作",
-            "dimensions": {
-              "trend": {
-                "value": -2.39,
-                "date": "2026-12-02",
-                "caliber": "偏离",
-                "source": "AI涨乐"
-              },
-              "flows": {
-                "value": 5.0,
-                "date": "2026-12-02",
-                "caliber": "资金连续",
-                "source": "AI涨乐"
-              },
-              "fundamentals": {
-                "value": 28.08,
-                "date": "2026-12-02",
-                "caliber": "景气",
-                "source": "AI涨乐"
-              },
-              "sentiments": {
-                "value": 76.66666666666667,
                 "date": "2026-12-02",
                 "caliber": "成交额3个月观察窗分位",
                 "source": "本地SQL·东方财富妙想"
@@ -6461,11 +6461,11 @@
           {
             "fund_code": "017140",
             "fund_name": "华宝中证有色金属ETF联接A",
-            "valuation": 37.05,
+            "valuation": 35.0,
             "score": null,
             "eligible": false,
             "decision": "不参与",
-            "reason": "分位37.05%未进真低估区(<30.0%)",
+            "reason": "分位35.0%未进真低估区(<30.0%)",
             "scores": {},
             "missing": []
           },
@@ -6494,22 +6494,22 @@
           {
             "fund_code": "000051",
             "fund_name": "华夏沪深300ETF联接A",
-            "valuation": 77.64,
+            "valuation": 77.26,
             "score": null,
             "eligible": false,
             "decision": "不参与",
-            "reason": "分位77.64%未进真低估区(<30.0%)",
+            "reason": "分位77.26%未进真低估区(<30.0%)",
             "scores": {},
             "missing": []
           },
           {
             "fund_code": "160119",
             "fund_name": "南方中证500ETF联接(LOF)A",
-            "valuation": 65.05,
+            "valuation": 66.29,
             "score": null,
             "eligible": false,
             "decision": "不参与",
-            "reason": "分位65.05%未进真低估区(<30.0%)",
+            "reason": "分位66.29%未进真低估区(<30.0%)",
             "scores": {},
             "missing": []
           }
@@ -6518,8 +6518,8 @@
         "cash_pool": 654.53,
         "net_addition": {
           "triggered": false,
-          "fund": "易方达恒生港股通创新药ETF联接A",
-          "weight": 9.7,
+          "fund": "嘉实中证新能源汽车指数C",
+          "weight": 6.3,
           "p102": 10.0,
           "fire": false
         },
@@ -6873,23 +6873,23 @@
           {
             "name": "持仓估值越档",
             "status": "🔴",
-            "detail": "024328:3.2159%→极度低估；012544:5.08%→极度低估；004253:74.77%→高估；000051:77.64%→高估→处置已自动化(高估剔除集中制分配/极度低估入加仓候选),无需手动动作",
+            "detail": "024328:5.8%→极度低估；012544:3.39%→极度低估；004253:74.77%→高估；000051:77.26%→高估→处置已自动化(高估剔除集中制分配/极度低估入加仓候选),无需手动动作",
             "metrics": [
               {
                 "label": "易方达恒生港股通创新药ETF联接A",
-                "value": 3.2159,
+                "value": 5.8,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "嘉实中证新能源汽车指数C",
-                "value": 5.08,
+                "value": 3.39,
                 "unit": "%",
                 "tone": "pos"
               },
               {
                 "label": "华宝中证有色金属ETF联接A",
-                "value": 37.05,
+                "value": 35.0,
                 "unit": "%",
                 "tone": "info"
               },
@@ -6901,13 +6901,13 @@
               },
               {
                 "label": "华夏沪深300ETF联接A",
-                "value": 77.64,
+                "value": 77.26,
                 "unit": "%",
                 "tone": "warn"
               },
               {
                 "label": "南方中证500ETF联接(LOF)A",
-                "value": 65.05,
+                "value": 66.29,
                 "unit": "%",
                 "tone": "info"
               }
@@ -6991,7 +6991,7 @@
               },
               {
                 "label": "估值分位",
-                "value": 77.64,
+                "value": 77.26,
                 "unit": "%",
                 "tone": "info"
               }
@@ -7129,19 +7129,19 @@
             "metrics": [
               {
                 "label": "易方达恒生港股通创新药ETF联接A",
-                "value": 0.0,
+                "value": 2.6,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "嘉实中证新能源汽车指数C",
-                "value": 0.0,
+                "value": 1.7,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "华宝中证有色金属ETF联接A",
-                "value": 0.0,
+                "value": 2.0,
                 "unit": "个百分点",
                 "tone": "info"
               },
@@ -7153,13 +7153,13 @@
               },
               {
                 "label": "华夏沪深300ETF联接A",
-                "value": 0.0,
+                "value": 0.4,
                 "unit": "个百分点",
                 "tone": "info"
               },
               {
                 "label": "南方中证500ETF联接(LOF)A",
-                "value": 0.0,
+                "value": 1.2,
                 "unit": "个百分点",
                 "tone": "info"
               },
@@ -7463,7 +7463,7 @@
                           "display": "加仓0元",
                           "compact_display": "0",
                           "tone": "muted",
-                          "reason": "分位77.64%未进真低估区(<30.0%)"
+                          "reason": "分位77.26%未进真低估区(<30.0%)"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -7493,7 +7493,7 @@
                           "display": "加仓0元",
                           "compact_display": "0",
                           "tone": "muted",
-                          "reason": "分位65.05%未进真低估区(<30.0%)"
+                          "reason": "分位66.29%未进真低估区(<30.0%)"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -7562,7 +7562,7 @@
                           "display": "加仓0元",
                           "compact_display": "0",
                           "tone": "muted",
-                          "reason": "分位37.05%未进真低估区(<30.0%)"
+                          "reason": "分位35.0%未进真低估区(<30.0%)"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -8193,7 +8193,7 @@
                     "type": "kv",
                     "label": "评分与低估筛选",
                     "value": {
-                      "value": "已评分2只；易方达恒生港股通创新药ETF联接A评分88.0。月度候选池：数据基准2026-11-20；扫描21个方向,8个进入低估观察;本期无新基金正式纳入,5只待四项复核；净增评估：未触发",
+                      "value": "已评分2只；易方达恒生港股通创新药ETF联接A评分83.0。月度候选池：数据基准2026-11-20；扫描21个方向,8个进入低估观察;本期无新基金正式纳入,5只待四项复核；净增评估：未触发",
                       "format": "text"
                     },
                     "tone": "",
@@ -8384,7 +8384,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:46:24",
+        "as_of": "2026-12-03T12:59:31",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -9916,6 +9916,72 @@
           ]
         },
         {
+          "issue_key": "metric:近5年估值分位:004253:2026-12-03",
+          "source": "取数全链",
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": "empty",
+          "raw_error": "[{\"ts\": \"2026-12-03T12:57:41\", \"source\": \"问财\", \"seq\": 7, \"round_seq\": 1, \"ok\": false, \"category\": \"unsupported\", \"reason\": \"capability_none:源能力表无此项\", \"duration_ms\": null}, {\"ts\": \"2026-12-03T12:57:41\", \"source\": \"东财公开K线\", \"seq\": 8, \"round_seq\": 2, \"ok\": false, \"category\": \"unsupported\", \"reason\": \"capability_none:源能力表无此项\", \"duration_ms\": null}, {\"ts\": \"2026-12-03T12:57:41\", \"source\": \"妙想\", \"seq\": 9, \"round_seq\": 3, \"ok\": false, \"category\": \"empty\", \"reason\": \"适配器返回None(无数据)\", \"duration_ms\": 0}]",
+          "human_message": "全部源失败(本轮3次/当日累计9次/3轮) 链: 1.问财[源不支持] 2.东财公开K线[源不支持] 3.妙想[无数据]",
+          "next_action": null,
+          "status": "open",
+          "attempt_count": 9,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-03T08:32:02",
+          "last_attempt_at": "2026-12-03T12:57:41",
+          "resolved_at": null,
+          "created_at": "2026-12-03T08:32:02",
+          "updated_at": "2026-12-03T12:57:41",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": []
+        },
+        {
+          "issue_key": "metric:市盈率PE-TTM近5年分位:000300.SH:2026-12-03",
+          "source": "取数全链",
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": "all_skipped",
+          "raw_error": "[{\"ts\": \"2026-12-03T12:57:41\", \"source\": \"问财\", \"seq\": 21, \"round_seq\": 1, \"ok\": false, \"category\": \"unsupported\", \"reason\": \"capability_none:源能力表无此项\", \"duration_ms\": null}]",
+          "human_message": "全部源失败(本轮1次/当日累计21次/8轮) 链: 1.问财[源不支持]",
+          "next_action": null,
+          "status": "open",
+          "attempt_count": 21,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-03T08:53:38",
+          "last_attempt_at": "2026-12-03T12:57:41",
+          "resolved_at": null,
+          "created_at": "2026-12-03T08:53:38",
+          "updated_at": "2026-12-03T12:57:41",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": []
+        },
+        {
           "issue_key": "metric:近5年估值分位:024328:2026-12-03",
           "source": "取数全链",
           "target_key": null,
@@ -10048,39 +10114,6 @@
           "missing_coverage": []
         },
         {
-          "issue_key": "metric:市盈率PE-TTM近5年分位:000300.SH:2026-12-03",
-          "source": "取数全链",
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": "all_skipped",
-          "raw_error": "[{\"ts\": \"2026-12-03T12:07:01\", \"source\": \"问财\", \"seq\": 18, \"round_seq\": 1, \"ok\": false, \"category\": \"unsupported\", \"reason\": \"capability_none:源能力表无此项\", \"duration_ms\": null}]",
-          "human_message": "全部源失败(本轮1次/当日累计18次/5轮) 链: 1.问财[源不支持]",
-          "next_action": null,
-          "status": "open",
-          "attempt_count": 18,
-          "escalation_count": null,
-          "first_seen_at": "2026-12-03T08:53:38",
-          "last_attempt_at": "2026-12-03T12:07:01",
-          "resolved_at": null,
-          "created_at": "2026-12-03T08:53:38",
-          "updated_at": "2026-12-03T12:07:01",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": []
-        },
-        {
           "issue_key": "metric:近5年估值分位:000051:2026-12-03",
           "source": "取数全链",
           "target_key": null,
@@ -10102,39 +10135,6 @@
           "resolved_at": null,
           "created_at": "2026-12-03T08:32:13",
           "updated_at": "2026-12-03T12:06:48",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": []
-        },
-        {
-          "issue_key": "metric:近5年估值分位:004253:2026-12-03",
-          "source": "取数全链",
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": "empty",
-          "raw_error": "[{\"ts\": \"2026-12-03T12:06:37\", \"source\": \"问财\", \"seq\": 10, \"round_seq\": 1, \"ok\": false, \"category\": \"unsupported\", \"reason\": \"capability_none:源能力表无此项\", \"duration_ms\": null}, {\"ts\": \"2026-12-03T12:06:37\", \"source\": \"东财公开K线\", \"seq\": 11, \"round_seq\": 2, \"ok\": false, \"category\": \"unsupported\", \"reason\": \"capability_none:源能力表无此项\", \"duration_ms\": null}, {\"ts\": \"2026-12-03T12:06:37\", \"source\": \"妙想\", \"seq\": 12, \"round_seq\": 3, \"ok\": false, \"category\": \"empty\", \"reason\": \"适配器返回None(无数据)\", \"duration_ms\": 0}]",
-          "human_message": "全部源失败(本轮3次/当日累计12次/4轮) 链: 1.问财[源不支持] 2.东财公开K线[源不支持] 3.妙想[无数据]",
-          "next_action": null,
-          "status": "open",
-          "attempt_count": 12,
-          "escalation_count": null,
-          "first_seen_at": "2026-12-03T08:32:02",
-          "last_attempt_at": "2026-12-03T12:06:37",
-          "resolved_at": null,
-          "created_at": "2026-12-03T08:32:02",
-          "updated_at": "2026-12-03T12:06:37",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -16761,6 +16761,148 @@
                         "children": [
                           {
                             "type": "text",
+                            "text": "全部源失败(本轮3次/当日累计9次/3轮) 链: 1.问财[源不支持] 2.东财公开K线[源不支持] 3.妙想[无数据]",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "取数全链",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "无数据",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试9次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "全部源失败(本轮1次/当日累计21次/8轮) 链: 1.问财[源不支持]",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "取数全链",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "全部跳过",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试21次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
                             "text": "全部源失败(本轮2次/当日累计2次/1轮) 链: 1.妙想[无数据] 2.问财[源不支持]",
                             "style": "warn"
                           },
@@ -17045,77 +17187,6 @@
                         "children": [
                           {
                             "type": "text",
-                            "text": "全部源失败(本轮1次/当日累计18次/5轮) 链: 1.问财[源不支持]",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "取数全链",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "全部跳过",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试18次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "待处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
                             "text": "全部源失败(本轮3次/当日累计11次/4轮) 链: 1.问财[源不支持] 2.妙想[无数据] 3.AI涨乐[数据日期不符]",
                             "style": "warn"
                           },
@@ -17154,77 +17225,6 @@
                             "label": "自动处理轨迹",
                             "value": {
                               "value": "尝试11次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "待处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "全部源失败(本轮3次/当日累计12次/4轮) 链: 1.问财[源不支持] 2.东财公开K线[源不支持] 3.妙想[无数据]",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "取数全链",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "无数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试12次 · 升级0次",
                               "format": "text"
                             },
                             "tone": "",
@@ -25613,7 +25613,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:46:24",
+        "as_of": "2026-12-03T12:59:31",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -29669,8 +29669,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T12:46:24",
-    "projection_id": "wf_8a64a3b897cf5de7",
+    "generated_at": "2026-12-03T12:59:31",
+    "projection_id": "wf_c7ffe8c48f712341",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -29834,7 +29834,7 @@
             {
               "name": "评分与低估筛选",
               "status": "done",
-              "detail": "已评分2只；易方达恒生港股通创新药ETF联接A评分88.0。月度候选池：数据基准2026-11-20；扫描21个方向,8个进入低估观察;本期无新基金正式纳入,5只待四项复核；净增评估：未触发"
+              "detail": "已评分2只；易方达恒生港股通创新药ETF联接A评分83.0。月度候选池：数据基准2026-11-20；扫描21个方向,8个进入低估观察;本期无新基金正式纳入,5只待四项复核；净增评估：未触发"
             },
             {
               "name": "现金池与买入条件",
@@ -29858,8 +29858,8 @@
             }
           ],
           "lines": [
-            "易方达恒生港股通创新药ETF联接A：评分88.0/门槛70.0；已达结构上限，新增额度顺延，本期不新增",
-            "嘉实中证新能源汽车指数C：评分58.0/门槛70.0；未达到加仓门槛，本笔不操作"
+            "嘉实中证新能源汽车指数C：评分63.0/门槛70.0；未达到加仓门槛，本笔不操作",
+            "易方达恒生港股通创新药ETF联接A：评分83.0/门槛70.0；已达结构上限，新增额度顺延，本期不新增"
           ],
           "not_applicable_count": 0,
           "skipped_count": 3,
@@ -30216,7 +30216,7 @@
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-12-02",
         "review_date": "2026-12-03",
-        "generated_at": "2026-12-03T12:07:01",
+        "generated_at": "2026-12-03T12:56:39",
         "inputs": [
           {
             "label": "周期预算锁",
@@ -30301,7 +30301,7 @@
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-12-02",
         "review_date": "2026-12-03",
-        "generated_at": "2026-12-03T12:07:01",
+        "generated_at": "2026-12-03T12:56:39",
         "inputs": [
           {
             "label": "可执行计划",
@@ -30951,7 +30951,10 @@
     "ui_pension_actual": "按真实年化测算",
     "ui_pension_profit_actual": "测算收益",
     "ui_pension_actual_rate": "真实年化 {rate}% → 测算收益",
-    "ui_unit_score": "分"
+    "ui_unit_score": "分",
+    "ui_fund_lock_stage": "持有期锁定",
+    "ui_fund_lock_detail": "持有期锁定至{date}，暂不可减仓",
+    "ui_fund_lock_redeem": "可赎回"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -31122,7 +31125,7 @@
           "key": "addon",
           "label": "加仓机会",
           "result": "无",
-          "detail": "易方达恒生港股通创新药ETF联接A：已达结构上限，新增额度顺延，本期不新增；嘉实中证新能源汽车指数C：未达到加仓门槛，本笔不操作；财通景气甄选一年持有C：不参与"
+          "detail": "嘉实中证新能源汽车指数C：未达到加仓门槛，本笔不操作；易方达恒生港股通创新药ETF联接A：已达结构上限，新增额度顺延，本期不新增；财通景气甄选一年持有C：不参与"
         },
         {
           "key": "swap",
@@ -31888,7 +31891,7 @@
               }
             ],
             "state": "暂停",
-            "blocked": "已达卫星结构上限，新增额度顺延下一名",
+            "blocked": "估值分位排名第2，按对应档位定投｜satellite_structure_cap_cascade",
             "closed": false,
             "pending": false,
             "plan_date": "2026-12-07"
@@ -31954,7 +31957,7 @@
               }
             ],
             "state": "暂停",
-            "blocked": "已达卫星结构上限，新增额度顺延下一名",
+            "blocked": "估值分位排名第1，按对应档位定投｜satellite_structure_cap_cascade",
             "closed": false,
             "pending": false,
             "plan_date": "2026-12-07"
@@ -32041,33 +32044,33 @@
         "collapsible": true,
         "timelines": [
           {
-            "kind": "减仓",
-            "title": "减仓",
+            "kind": "持有",
+            "title": "持有",
             "nodes": [
               {
                 "date": "2026-12-02",
-                "stage": "判定",
-                "amount": 618.0,
-                "tone": "info",
-                "detail": "待执行，执行后请回传截图"
-              },
-              {
-                "date": "2026-12-07",
-                "stage": "待执行",
+                "stage": "持有期锁定",
                 "amount": null,
                 "tone": "muted",
+                "detail": "持有期锁定至2029-04-17，暂不可减仓"
+              },
+              {
+                "date": "2029-04-17",
+                "stage": "可赎回",
+                "amount": null,
+                "tone": "info",
                 "detail": ""
               }
             ],
-            "state": "待触发",
+            "state": "持有",
             "blocked": null,
             "closed": false,
-            "pending": true,
-            "plan_date": "2026-12-07"
+            "pending": false,
+            "plan_date": "2029-04-17"
           }
         ],
         "lifecycle_status": {
-          "text": "减仓",
+          "text": "持有",
           "kind": "info"
         }
       },
@@ -32121,10 +32124,9 @@
         },
         "amount_label": "当前持有市值",
         "reasons": [
-          "五维合计28分（估值15/趋势0/资金0/基本面9/情绪4），未达到加仓门槛，本笔不操作",
-          "回撤达强制减仓线，本期暂停定投"
+          "五维合计28分（估值15/趋势0/资金0/基本面9/情绪4），未达到加仓门槛，本笔不操作"
         ],
-        "detail": "回撤达强制减仓线，本期暂停定投",
+        "detail": "正常定投",
         "tone": "muted",
         "meta": [
           {
@@ -32147,33 +32149,35 @@
         "collapsible": true,
         "timelines": [
           {
-            "kind": "暂停",
-            "title": "暂停",
+            "kind": "减仓",
+            "title": "减仓",
             "nodes": [
               {
                 "date": "2026-12-02",
-                "stage": "判定",
-                "amount": null,
+                "stage": "评分",
+                "value": 28.0,
+                "format": "score",
                 "tone": "info",
-                "detail": "回撤达强制减仓线，本期暂停定投"
+                "detail": "五维合计28分（估值15／趋势0／资金0／基本面9／情绪4）",
+                "fixed": true
               },
               {
-                "date": "2026-12-07",
-                "stage": "暂停新增",
-                "amount": null,
+                "date": "2026-11-30",
+                "stage": "已取消",
+                "amount": 196.0,
                 "tone": "muted",
-                "detail": ""
+                "detail": "用户2026-12-02确认不执行（裁决记录）"
               }
             ],
-            "state": "暂停",
-            "blocked": "回撤达强制减仓线，本期暂停定投",
+            "state": "",
+            "blocked": null,
             "closed": false,
             "pending": false,
-            "plan_date": "2026-12-07"
+            "plan_date": "2026-11-30"
           }
         ],
         "lifecycle_status": {
-          "text": "暂停",
+          "text": "定投",
           "kind": "info"
         }
       }
@@ -32346,6 +32350,73 @@
         "title": "卫星",
         "cards": [
           {
+            "id": "fund-017140",
+            "title": "华宝中证有色金属ETF联接A",
+            "subtitle": "017140 · 卫星",
+            "amount": {
+              "value": 306.28,
+              "format": "money"
+            },
+            "amount_label": "当前持有市值",
+            "reasons": [
+              "五维合计28分（估值15/趋势0/资金0/基本面9/情绪4），未达到加仓门槛，本笔不操作"
+            ],
+            "detail": "正常定投",
+            "tone": "muted",
+            "meta": [
+              {
+                "label": "持仓收益",
+                "value": {
+                  "value": -32.72,
+                  "format": "money"
+                },
+                "tone": "neg"
+              },
+              {
+                "label": "持仓收益率",
+                "value": {
+                  "value": -9.65,
+                  "format": "pct"
+                },
+                "tone": "neg"
+              }
+            ],
+            "collapsible": true,
+            "timelines": [
+              {
+                "kind": "减仓",
+                "title": "减仓",
+                "nodes": [
+                  {
+                    "date": "2026-12-02",
+                    "stage": "评分",
+                    "value": 28.0,
+                    "format": "score",
+                    "tone": "info",
+                    "detail": "五维合计28分（估值15／趋势0／资金0／基本面9／情绪4）",
+                    "fixed": true
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "stage": "已取消",
+                    "amount": 196.0,
+                    "tone": "muted",
+                    "detail": "用户2026-12-02确认不执行（裁决记录）"
+                  }
+                ],
+                "state": "",
+                "blocked": null,
+                "closed": false,
+                "pending": false,
+                "plan_date": "2026-11-30"
+              }
+            ],
+            "lifecycle_status": {
+              "text": "定投",
+              "kind": "info"
+            }
+          },
+          {
             "id": "fund-024328",
             "title": "易方达恒生港股通创新药ETF联接A",
             "subtitle": "024328 · 卫星",
@@ -32400,7 +32471,7 @@
                   }
                 ],
                 "state": "暂停",
-                "blocked": "已达卫星结构上限，新增额度顺延下一名",
+                "blocked": "估值分位排名第2，按对应档位定投｜satellite_structure_cap_cascade",
                 "closed": false,
                 "pending": false,
                 "plan_date": "2026-12-07"
@@ -32466,73 +32537,7 @@
                   }
                 ],
                 "state": "暂停",
-                "blocked": "已达卫星结构上限，新增额度顺延下一名",
-                "closed": false,
-                "pending": false,
-                "plan_date": "2026-12-07"
-              }
-            ],
-            "lifecycle_status": {
-              "text": "暂停",
-              "kind": "info"
-            }
-          },
-          {
-            "id": "fund-017140",
-            "title": "华宝中证有色金属ETF联接A",
-            "subtitle": "017140 · 卫星",
-            "amount": {
-              "value": 306.28,
-              "format": "money"
-            },
-            "amount_label": "当前持有市值",
-            "reasons": [
-              "五维合计28分（估值15/趋势0/资金0/基本面9/情绪4），未达到加仓门槛，本笔不操作",
-              "回撤达强制减仓线，本期暂停定投"
-            ],
-            "detail": "回撤达强制减仓线，本期暂停定投",
-            "tone": "muted",
-            "meta": [
-              {
-                "label": "持仓收益",
-                "value": {
-                  "value": -32.72,
-                  "format": "money"
-                },
-                "tone": "neg"
-              },
-              {
-                "label": "持仓收益率",
-                "value": {
-                  "value": -9.65,
-                  "format": "pct"
-                },
-                "tone": "neg"
-              }
-            ],
-            "collapsible": true,
-            "timelines": [
-              {
-                "kind": "暂停",
-                "title": "暂停",
-                "nodes": [
-                  {
-                    "date": "2026-12-02",
-                    "stage": "判定",
-                    "amount": null,
-                    "tone": "info",
-                    "detail": "回撤达强制减仓线，本期暂停定投"
-                  },
-                  {
-                    "date": "2026-12-07",
-                    "stage": "暂停新增",
-                    "amount": null,
-                    "tone": "muted",
-                    "detail": ""
-                  }
-                ],
-                "state": "暂停",
-                "blocked": "回撤达强制减仓线，本期暂停定投",
+                "blocked": "估值分位排名第1，按对应档位定投｜satellite_structure_cap_cascade",
                 "closed": false,
                 "pending": false,
                 "plan_date": "2026-12-07"
@@ -32625,33 +32630,33 @@
             "collapsible": true,
             "timelines": [
               {
-                "kind": "减仓",
-                "title": "减仓",
+                "kind": "持有",
+                "title": "持有",
                 "nodes": [
                   {
                     "date": "2026-12-02",
-                    "stage": "判定",
-                    "amount": 618.0,
-                    "tone": "info",
-                    "detail": "待执行，执行后请回传截图"
-                  },
-                  {
-                    "date": "2026-12-07",
-                    "stage": "待执行",
+                    "stage": "持有期锁定",
                     "amount": null,
                     "tone": "muted",
+                    "detail": "持有期锁定至2029-04-17，暂不可减仓"
+                  },
+                  {
+                    "date": "2029-04-17",
+                    "stage": "可赎回",
+                    "amount": null,
+                    "tone": "info",
                     "detail": ""
                   }
                 ],
-                "state": "待触发",
+                "state": "持有",
                 "blocked": null,
                 "closed": false,
-                "pending": true,
-                "plan_date": "2026-12-07"
+                "pending": false,
+                "plan_date": "2029-04-17"
               }
             ],
             "lifecycle_status": {
-              "text": "减仓",
+              "text": "持有",
               "kind": "info"
             }
           },

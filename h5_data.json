@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:36:09",
+  "generated_at": "2026-12-03T12:46:24",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:36:08",
+        "as_of": "2026-12-03T12:46:24",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3774,7 +3774,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:36:08",
+        "as_of": "2026-12-03T12:46:24",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8384,7 +8384,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:36:08",
+        "as_of": "2026-12-03T12:46:24",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -25613,7 +25613,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:36:08",
+        "as_of": "2026-12-03T12:46:24",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -29669,7 +29669,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T12:36:09",
+    "generated_at": "2026-12-03T12:46:24",
     "projection_id": "wf_8a64a3b897cf5de7",
     "visual": {
       "title": "操作流程总览",
@@ -31651,14 +31651,14 @@
             "title": "定投",
             "nodes": [
               {
-                "date": "2026-12-02",
+                "date": "2026-12-03",
                 "stage": "判定",
                 "amount": 30.0,
                 "tone": "info",
                 "detail": "待执行，执行后请回传截图"
               },
               {
-                "date": "2026-12-07",
+                "date": "2026-12-04",
                 "stage": "待执行",
                 "amount": null,
                 "tone": "muted",
@@ -31669,7 +31669,7 @@
             "blocked": null,
             "closed": false,
             "pending": true,
-            "plan_date": "2026-12-07"
+            "plan_date": "2026-12-04"
           }
         ],
         "lifecycle_status": {
@@ -31800,24 +31800,22 @@
             "title": "定投",
             "nodes": [
               {
+                "date": "2026-11-30",
+                "stage": "已执行",
+                "amount": null,
+                "tone": "ok",
+                "detail": ""
+              },
+              {
                 "date": "2026-12-02",
-                "stage": "评分",
-                "value": 25.5,
-                "format": "score",
-                "tone": "info",
-                "detail": "五维合计25.5分（估值0／趋势9／资金0／基本面12.5／情绪4）",
-                "fixed": true
-              },
-              {
-                "date": "2026-12-03",
                 "stage": "判定",
-                "amount": 30.0,
+                "amount": null,
                 "tone": "info",
-                "detail": "待执行，执行后请回传截图"
+                "detail": ""
               },
               {
-                "date": "2026-12-04",
-                "stage": "待执行",
+                "date": "2026-12-07",
+                "stage": "复核",
                 "amount": null,
                 "tone": "muted",
                 "detail": ""
@@ -31826,8 +31824,8 @@
             "state": "待定投",
             "blocked": null,
             "closed": false,
-            "pending": true,
-            "plan_date": "2026-12-04"
+            "pending": false,
+            "plan_date": "2026-12-07"
           }
         ],
         "lifecycle_status": {
@@ -32308,24 +32306,22 @@
                 "title": "定投",
                 "nodes": [
                   {
+                    "date": "2026-11-30",
+                    "stage": "已执行",
+                    "amount": null,
+                    "tone": "ok",
+                    "detail": ""
+                  },
+                  {
                     "date": "2026-12-02",
-                    "stage": "评分",
-                    "value": 25.5,
-                    "format": "score",
-                    "tone": "info",
-                    "detail": "五维合计25.5分（估值0／趋势9／资金0／基本面12.5／情绪4）",
-                    "fixed": true
-                  },
-                  {
-                    "date": "2026-12-03",
                     "stage": "判定",
-                    "amount": 30.0,
+                    "amount": null,
                     "tone": "info",
-                    "detail": "待执行，执行后请回传截图"
+                    "detail": ""
                   },
                   {
-                    "date": "2026-12-04",
-                    "stage": "待执行",
+                    "date": "2026-12-07",
+                    "stage": "复核",
                     "amount": null,
                     "tone": "muted",
                     "detail": ""
@@ -32334,8 +32330,8 @@
                 "state": "待定投",
                 "blocked": null,
                 "closed": false,
-                "pending": true,
-                "plan_date": "2026-12-04"
+                "pending": false,
+                "plan_date": "2026-12-07"
               }
             ],
             "lifecycle_status": {
@@ -32894,14 +32890,14 @@
                 "title": "定投",
                 "nodes": [
                   {
-                    "date": "2026-12-02",
+                    "date": "2026-12-03",
                     "stage": "判定",
                     "amount": 30.0,
                     "tone": "info",
                     "detail": "待执行，执行后请回传截图"
                   },
                   {
-                    "date": "2026-12-07",
+                    "date": "2026-12-04",
                     "stage": "待执行",
                     "amount": null,
                     "tone": "muted",
@@ -32912,7 +32908,7 @@
                 "blocked": null,
                 "closed": false,
                 "pending": true,
-                "plan_date": "2026-12-07"
+                "plan_date": "2026-12-04"
               }
             ],
             "lifecycle_status": {

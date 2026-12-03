@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:56:29",
+  "generated_at": "2026-12-03T10:01:57",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:56:29",
+        "as_of": "2026-12-03T10:01:57",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "blocked",
@@ -4031,7 +4031,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:56:29",
+        "as_of": "2026-12-03T10:01:57",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8662,7 +8662,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:56:29",
+        "as_of": "2026-12-03T10:01:57",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -24845,7 +24845,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:56:29",
+        "as_of": "2026-12-03T10:01:57",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -28901,7 +28901,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T09:56:29",
+    "generated_at": "2026-12-03T10:01:57",
     "projection_id": "wf_d5ab56c5134d0d71",
     "visual": {
       "title": "操作流程总览",
@@ -30657,10 +30657,10 @@
             "tone": "info"
           },
           {
-            "label": "距退休",
+            "label": "测算总资产",
             "value": {
-              "value": "19.8年",
-              "format": "text"
+              "value": 567522,
+              "format": "money"
             },
             "tone": "info"
           },
@@ -30679,14 +30679,6 @@
               "format": "money"
             },
             "tone": "pos"
-          },
-          {
-            "label": "测算总资产",
-            "value": {
-              "value": 567522,
-              "format": "money"
-            },
-            "tone": "info"
           }
         ]
       },
@@ -30698,11 +30690,6 @@
       {
         "type": "text",
         "text": "按在管基金成立以来年化加权测算；历史年化不代表未来收益。",
-        "style": "muted"
-      },
-      {
-        "type": "text",
-        "text": "按历史年化测算，不代表未来收益",
         "style": "muted"
       }
     ],

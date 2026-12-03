@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:43:38",
+  "generated_at": "2026-12-03T09:44:38",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:43:38",
+        "as_of": "2026-12-03T09:44:37",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "blocked",
@@ -314,11 +314,11 @@
         "valid_until": "2026-12-03T10:30:00",
         "next_review_at": "2026-12-04T03:30:00",
         "result_visible_until": "2026-12-04T03:30:00",
-        "result_effective_from": "2026-12-03T09:43:25",
+        "result_effective_from": "2026-12-03T09:44:31",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-12-02",
-      "generated_at": "2026-12-03T09:43:25",
+      "generated_at": "2026-12-03T09:44:31",
       "run_kind": "scheduled_formal",
       "items": [
         {
@@ -1052,19 +1052,19 @@
       ],
       "allocation": {
         "amounts": {
+          "权益": 6567.42,
           "养老FOF": 1146.4,
           "债券": 12725.31,
-          "权益": 6567.42,
-          "黄金": 1168.0,
-          "现金": 322.16
+          "现金": 474.53000000000003,
+          "黄金": 1168.0
         },
-        "total": 21929.29,
+        "total": 22081.66,
         "weights": {
-          "养老FOF": 5.23,
-          "债券": 58.03,
-          "权益": 29.95,
-          "黄金": 5.33,
-          "现金": 1.47
+          "权益": 29.74,
+          "养老FOF": 5.19,
+          "债券": 57.63,
+          "现金": 2.15,
+          "黄金": 5.29
         }
       },
       "asset_allocation": {
@@ -1590,7 +1590,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-12-03T09:43:25",
+        "generated_at": "2026-12-03T09:44:31",
         "total_assets": 21607.13,
         "position_count": 11,
         "peak_reduce": {
@@ -1739,7 +1739,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-12-03 09:43"
+              "now": "2026-12-03 09:44"
             }
           }
         },
@@ -3942,7 +3942,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:43:38",
+        "as_of": "2026-12-03T09:44:37",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8369,7 +8369,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:43:38",
+        "as_of": "2026-12-03T09:44:37",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -24552,7 +24552,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:43:38",
+        "as_of": "2026-12-03T09:44:37",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -28608,7 +28608,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T09:43:38",
+    "generated_at": "2026-12-03T09:44:38",
     "projection_id": "wf_16ef40b94476a975",
     "visual": {
       "title": "操作流程总览",
@@ -29205,7 +29205,7 @@
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-12-02",
         "review_date": "2026-12-03",
-        "generated_at": "2026-12-03T09:43:25",
+        "generated_at": "2026-12-03T09:44:31",
         "inputs": [
           {
             "label": "风控数据基准",

@@ -16,13 +16,11 @@ const money = v => !has(v) || !Number.isFinite(Number(v)) ? '—' : `${Number(v)
 const pct = v => !has(v) || !Number.isFinite(Number(v)) ? '—' : `${Number(v).toFixed(2)}%`;
 const dateText = v => has(v) ? String(v) : (U.ui_date_unrecorded || '');
 const dateTimeText = v => has(v) ? String(v).replace('T', ' ').replace(/(\d{2}:\d{2}):\d{2}$/, '$1') : '';
-// 时间轴日期：跨年日期必须带年份（如 2029-04-17），否则 04-17 会被误读成本年。
+// 时间轴日期统一带年份：避免 04-17 被误读成本年，也避免同一轴上年份口径不一致。
 const timelineDate = v => {
   const s = String(v || '');
   if (!s) return '';
-  const baseYear = String((D && D.base_date) || '').slice(0, 4);
-  if (s.length >= 10 && baseYear && s.slice(0, 4) !== baseYear) return s.slice(0, 10);
-  return s.slice(5, 10) || s;
+  return s.length >= 10 ? s.slice(0, 10) : s;
 };
 
 // 显示值是引擎投影中的格式化指令，不含任何业务判定。

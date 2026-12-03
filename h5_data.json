@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:49:18",
+  "generated_at": "2026-12-03T09:51:55",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:49:18",
+        "as_of": "2026-12-03T09:51:54",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "blocked",
@@ -4031,7 +4031,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:49:18",
+        "as_of": "2026-12-03T09:51:55",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8662,7 +8662,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:49:18",
+        "as_of": "2026-12-03T09:51:55",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -24845,7 +24845,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:49:18",
+        "as_of": "2026-12-03T09:51:55",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -28901,7 +28901,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T09:49:18",
+    "generated_at": "2026-12-03T09:51:55",
     "projection_id": "wf_d5ab56c5134d0d71",
     "visual": {
       "title": "操作流程总览",
@@ -30179,7 +30179,8 @@
     "ui_fund_state_holding": "持有",
     "ui_data_issue_reason": "失败原因",
     "ui_ledger_cash_breakdown": "现金池构成",
-    "ui_ledger_cash_breakdown_fmt": "结转 {balance} + 赎回待分配 {pending}"
+    "ui_ledger_cash_breakdown_fmt": "结转 {balance} + 赎回待分配 {pending}",
+    "ui_pension_actual": "按真实年化测算"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -30689,43 +30690,15 @@
     ],
     "cards": [
       {
-        "id": "pension-0",
-        "title": "年化 1.16% → 目标",
-        "subtitle": "",
-        "status": {
-          "text": "到期预期收益三档",
-          "kind": "muted"
-        },
-        "amount": {
-          "value": 58643.0,
-          "format": "money"
-        },
-        "amount_label": "到期预期收益",
-        "reasons": [],
-        "detail": "",
-        "tone": "pos",
-        "meta": [
-          {
-            "label": "到期总资产",
-            "value": {
-              "value": 508761,
-              "format": "money"
-            },
-            "tone": "info"
-          }
-        ],
-        "collapsible": false
-      },
-      {
-        "id": "pension-1",
+        "id": "pension-actual",
         "title": "年化 2.16% → 目标",
         "subtitle": "",
         "status": {
-          "text": "到期预期收益三档",
+          "text": "按真实年化测算",
           "kind": "muted"
         },
         "amount": {
-          "value": 117414.0,
+          "value": 117404.0,
           "format": "money"
         },
         "amount_label": "到期预期收益",
@@ -30736,35 +30709,7 @@
           {
             "label": "到期总资产",
             "value": {
-              "value": 567532,
-              "format": "money"
-            },
-            "tone": "info"
-          }
-        ],
-        "collapsible": false
-      },
-      {
-        "id": "pension-2",
-        "title": "年化 3.16% → 目标",
-        "subtitle": "",
-        "status": {
-          "text": "到期预期收益三档",
-          "kind": "muted"
-        },
-        "amount": {
-          "value": 185146.0,
-          "format": "money"
-        },
-        "amount_label": "到期预期收益",
-        "reasons": [],
-        "detail": "",
-        "tone": "pos",
-        "meta": [
-          {
-            "label": "到期总资产",
-            "value": {
-              "value": 635264,
+              "value": 567522,
               "format": "money"
             },
             "tone": "info"

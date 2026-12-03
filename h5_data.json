@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:29:21",
+  "generated_at": "2026-12-03T12:36:09",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:29:21",
+        "as_of": "2026-12-03T12:36:08",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3774,7 +3774,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:29:21",
+        "as_of": "2026-12-03T12:36:08",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8384,7 +8384,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:29:21",
+        "as_of": "2026-12-03T12:36:08",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -25613,7 +25613,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T12:29:21",
+        "as_of": "2026-12-03T12:36:08",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -29669,7 +29669,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T12:29:21",
+    "generated_at": "2026-12-03T12:36:09",
     "projection_id": "wf_8a64a3b897cf5de7",
     "visual": {
       "title": "操作流程总览",
@@ -31486,7 +31486,8 @@
         "reasons": [
           "债比59.19%，目标55.00%，超出目标4.19个百分点／924.32元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
           "本期持有，无新增动作",
-          "本档未评分，不按0分处理"
+          "本档未评分，不按0分处理",
+          "债券超配或预算不足，本期不新增"
         ],
         "detail": "债比59.19%，目标55.00%，超出目标4.19个百分点／924.32元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
         "tone": "muted",
@@ -31511,33 +31512,33 @@
         "collapsible": true,
         "timelines": [
           {
-            "kind": "定投",
-            "title": "定投",
+            "kind": "暂停",
+            "title": "暂停",
             "nodes": [
               {
                 "date": "2026-12-02",
                 "stage": "判定",
                 "amount": null,
                 "tone": "info",
-                "detail": ""
+                "detail": "债券超配或预算不足，本期不新增"
               },
               {
-                "date": "2026-12-02",
-                "stage": "运行中",
+                "date": "2026-12-07",
+                "stage": "暂停新增",
                 "amount": null,
                 "tone": "muted",
                 "detail": ""
               }
             ],
-            "state": "运行中",
-            "blocked": null,
+            "state": "暂停",
+            "blocked": "债券超配或预算不足，本期不新增",
             "closed": false,
             "pending": false,
-            "plan_date": "2026-12-02"
+            "plan_date": "2026-12-07"
           }
         ],
         "lifecycle_status": {
-          "text": "定投",
+          "text": "暂停",
           "kind": "info"
         }
       },
@@ -31575,9 +31576,36 @@
           }
         ],
         "collapsible": true,
+        "timelines": [
+          {
+            "kind": "暂停",
+            "title": "暂停",
+            "nodes": [
+              {
+                "date": "2026-12-02",
+                "stage": "判定",
+                "amount": null,
+                "tone": "info",
+                "detail": "回撤达强制减仓线，本期暂停定投"
+              },
+              {
+                "date": "2026-12-07",
+                "stage": "暂停新增",
+                "amount": null,
+                "tone": "muted",
+                "detail": ""
+              }
+            ],
+            "state": "暂停",
+            "blocked": "回撤达强制减仓线，本期暂停定投",
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-07"
+          }
+        ],
         "lifecycle_status": {
-          "text": "持有",
-          "kind": "muted"
+          "text": "暂停",
+          "kind": "info"
         }
       },
       {
@@ -31854,7 +31882,7 @@
                 "detail": "已达卫星结构上限，新增额度顺延下一名"
               },
               {
-                "date": "2026-12-03",
+                "date": "2026-12-07",
                 "stage": "暂停新增",
                 "amount": null,
                 "tone": "muted",
@@ -31862,10 +31890,10 @@
               }
             ],
             "state": "暂停",
-            "blocked": "估值分位排名第1，按对应档位定投｜satellite_not_selected_or_blocked",
+            "blocked": "已达卫星结构上限，新增额度顺延下一名",
             "closed": false,
             "pending": false,
-            "plan_date": "2026-12-03"
+            "plan_date": "2026-12-07"
           }
         ],
         "lifecycle_status": {
@@ -31920,7 +31948,7 @@
                 "detail": "已达卫星结构上限，新增额度顺延下一名"
               },
               {
-                "date": "2026-12-03",
+                "date": "2026-12-07",
                 "stage": "暂停新增",
                 "amount": null,
                 "tone": "muted",
@@ -31928,10 +31956,10 @@
               }
             ],
             "state": "暂停",
-            "blocked": "估值分位排名第2，按对应档位定投｜satellite_not_selected_or_blocked",
+            "blocked": "已达卫星结构上限，新增额度顺延下一名",
             "closed": false,
             "pending": false,
-            "plan_date": "2026-12-03"
+            "plan_date": "2026-12-07"
           }
         ],
         "lifecycle_status": {
@@ -32132,7 +32160,7 @@
                 "detail": "回撤达强制减仓线，本期暂停定投"
               },
               {
-                "date": "2026-12-03",
+                "date": "2026-12-07",
                 "stage": "暂停新增",
                 "amount": null,
                 "tone": "muted",
@@ -32140,10 +32168,10 @@
               }
             ],
             "state": "暂停",
-            "blocked": "估值分位排名第3，按对应档位定投｜satellite_not_selected_or_blocked",
+            "blocked": "回撤达强制减仓线，本期暂停定投",
             "closed": false,
             "pending": false,
-            "plan_date": "2026-12-03"
+            "plan_date": "2026-12-07"
           }
         ],
         "lifecycle_status": {
@@ -32368,7 +32396,7 @@
                     "detail": "已达卫星结构上限，新增额度顺延下一名"
                   },
                   {
-                    "date": "2026-12-03",
+                    "date": "2026-12-07",
                     "stage": "暂停新增",
                     "amount": null,
                     "tone": "muted",
@@ -32376,10 +32404,10 @@
                   }
                 ],
                 "state": "暂停",
-                "blocked": "估值分位排名第1，按对应档位定投｜satellite_not_selected_or_blocked",
+                "blocked": "已达卫星结构上限，新增额度顺延下一名",
                 "closed": false,
                 "pending": false,
-                "plan_date": "2026-12-03"
+                "plan_date": "2026-12-07"
               }
             ],
             "lifecycle_status": {
@@ -32434,7 +32462,7 @@
                     "detail": "已达卫星结构上限，新增额度顺延下一名"
                   },
                   {
-                    "date": "2026-12-03",
+                    "date": "2026-12-07",
                     "stage": "暂停新增",
                     "amount": null,
                     "tone": "muted",
@@ -32442,10 +32470,10 @@
                   }
                 ],
                 "state": "暂停",
-                "blocked": "估值分位排名第2，按对应档位定投｜satellite_not_selected_or_blocked",
+                "blocked": "已达卫星结构上限，新增额度顺延下一名",
                 "closed": false,
                 "pending": false,
-                "plan_date": "2026-12-03"
+                "plan_date": "2026-12-07"
               }
             ],
             "lifecycle_status": {
@@ -32500,7 +32528,7 @@
                     "detail": "回撤达强制减仓线，本期暂停定投"
                   },
                   {
-                    "date": "2026-12-03",
+                    "date": "2026-12-07",
                     "stage": "暂停新增",
                     "amount": null,
                     "tone": "muted",
@@ -32508,10 +32536,10 @@
                   }
                 ],
                 "state": "暂停",
-                "blocked": "估值分位排名第3，按对应档位定投｜satellite_not_selected_or_blocked",
+                "blocked": "回撤达强制减仓线，本期暂停定投",
                 "closed": false,
                 "pending": false,
-                "plan_date": "2026-12-03"
+                "plan_date": "2026-12-07"
               }
             ],
             "lifecycle_status": {
@@ -32689,7 +32717,8 @@
             "reasons": [
               "债比59.19%，目标55.00%，超出目标4.19个百分点／924.32元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
               "本期持有，无新增动作",
-              "本档未评分，不按0分处理"
+              "本档未评分，不按0分处理",
+              "债券超配或预算不足，本期不新增"
             ],
             "detail": "债比59.19%，目标55.00%，超出目标4.19个百分点／924.32元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
             "tone": "muted",
@@ -32714,33 +32743,33 @@
             "collapsible": true,
             "timelines": [
               {
-                "kind": "定投",
-                "title": "定投",
+                "kind": "暂停",
+                "title": "暂停",
                 "nodes": [
                   {
                     "date": "2026-12-02",
                     "stage": "判定",
                     "amount": null,
                     "tone": "info",
-                    "detail": ""
+                    "detail": "债券超配或预算不足，本期不新增"
                   },
                   {
-                    "date": "2026-12-02",
-                    "stage": "运行中",
+                    "date": "2026-12-07",
+                    "stage": "暂停新增",
                     "amount": null,
                     "tone": "muted",
                     "detail": ""
                   }
                 ],
-                "state": "运行中",
-                "blocked": null,
+                "state": "暂停",
+                "blocked": "债券超配或预算不足，本期不新增",
                 "closed": false,
                 "pending": false,
-                "plan_date": "2026-12-02"
+                "plan_date": "2026-12-07"
               }
             ],
             "lifecycle_status": {
-              "text": "定投",
+              "text": "暂停",
               "kind": "info"
             }
           }
@@ -32784,9 +32813,36 @@
               }
             ],
             "collapsible": true,
+            "timelines": [
+              {
+                "kind": "暂停",
+                "title": "暂停",
+                "nodes": [
+                  {
+                    "date": "2026-12-02",
+                    "stage": "判定",
+                    "amount": null,
+                    "tone": "info",
+                    "detail": "回撤达强制减仓线，本期暂停定投"
+                  },
+                  {
+                    "date": "2026-12-07",
+                    "stage": "暂停新增",
+                    "amount": null,
+                    "tone": "muted",
+                    "detail": ""
+                  }
+                ],
+                "state": "暂停",
+                "blocked": "回撤达强制减仓线，本期暂停定投",
+                "closed": false,
+                "pending": false,
+                "plan_date": "2026-12-07"
+              }
+            ],
             "lifecycle_status": {
-              "text": "持有",
-              "kind": "muted"
+              "text": "暂停",
+              "kind": "info"
             }
           }
         ]

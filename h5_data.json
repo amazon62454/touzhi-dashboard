@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:27:24",
+  "generated_at": "2026-12-03T14:54:57",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T14:27:24",
+        "as_of": "2026-12-03T14:54:57",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3774,7 +3774,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T14:27:24",
+        "as_of": "2026-12-03T14:54:57",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8384,7 +8384,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T14:27:24",
+        "as_of": "2026-12-03T14:54:57",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -25613,7 +25613,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T14:27:24",
+        "as_of": "2026-12-03T14:54:57",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -29669,7 +29669,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T14:27:24",
+    "generated_at": "2026-12-03T14:54:57",
     "projection_id": "wf_c7ffe8c48f712341",
     "visual": {
       "title": "操作流程总览",
@@ -31662,9 +31662,10 @@
           {
             "kind": "定投",
             "title": "定投",
+            "band": "band_eval",
             "nodes": [
               {
-                "date": "2026-12-03",
+                "date": "2026-12-02",
                 "stage": "判定",
                 "amount": 30.0,
                 "tone": "info",
@@ -31733,6 +31734,7 @@
           {
             "kind": "定投",
             "title": "定投",
+            "band": "band_eval",
             "nodes": [
               {
                 "date": "2026-12-02",
@@ -31744,7 +31746,7 @@
                 "fixed": true
               },
               {
-                "date": "2026-12-03",
+                "date": "2026-12-02",
                 "stage": "判定",
                 "amount": 30.0,
                 "tone": "info",
@@ -31813,6 +31815,7 @@
           {
             "kind": "定投",
             "title": "定投",
+            "band": "band_eval",
             "nodes": [
               {
                 "date": "2026-12-02",
@@ -31824,7 +31827,7 @@
                 "fixed": true
               },
               {
-                "date": "2026-12-03",
+                "date": "2026-12-02",
                 "stage": "判定",
                 "amount": 30.0,
                 "tone": "info",
@@ -32249,6 +32252,7 @@
               {
                 "kind": "定投",
                 "title": "定投",
+                "band": "band_eval",
                 "nodes": [
                   {
                     "date": "2026-12-02",
@@ -32260,7 +32264,7 @@
                     "fixed": true
                   },
                   {
-                    "date": "2026-12-03",
+                    "date": "2026-12-02",
                     "stage": "判定",
                     "amount": 30.0,
                     "tone": "info",
@@ -32329,6 +32333,7 @@
               {
                 "kind": "定投",
                 "title": "定投",
+                "band": "band_eval",
                 "nodes": [
                   {
                     "date": "2026-12-02",
@@ -32340,7 +32345,7 @@
                     "fixed": true
                   },
                   {
-                    "date": "2026-12-03",
+                    "date": "2026-12-02",
                     "stage": "判定",
                     "amount": 30.0,
                     "tone": "info",
@@ -32924,9 +32929,10 @@
               {
                 "kind": "定投",
                 "title": "定投",
+                "band": "band_eval",
                 "nodes": [
                   {
-                    "date": "2026-12-03",
+                    "date": "2026-12-02",
                     "stage": "判定",
                     "amount": 30.0,
                     "tone": "info",

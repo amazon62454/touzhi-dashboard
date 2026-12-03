@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:38:16",
+  "generated_at": "2026-12-03T09:43:38",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:38:15",
+        "as_of": "2026-12-03T09:43:38",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "blocked",
@@ -314,12 +314,12 @@
         "valid_until": "2026-12-03T10:30:00",
         "next_review_at": "2026-12-04T03:30:00",
         "result_visible_until": "2026-12-04T03:30:00",
-        "result_effective_from": "2026-12-03T08:53:38",
+        "result_effective_from": "2026-12-03T09:43:25",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-12-02",
-      "generated_at": "2026-12-03T08:53:38",
-      "run_kind": "manual_formal",
+      "generated_at": "2026-12-03T09:43:25",
+      "run_kind": "scheduled_formal",
       "items": [
         {
           "fund_code": "010363",
@@ -1052,19 +1052,19 @@
       ],
       "allocation": {
         "amounts": {
-          "现金": 322.16,
-          "债券": 12725.31,
-          "黄金": 1168.0,
           "养老FOF": 1146.4,
-          "权益": 6567.42
+          "债券": 12725.31,
+          "权益": 6567.42,
+          "黄金": 1168.0,
+          "现金": 322.16
         },
         "total": 21929.29,
         "weights": {
-          "现金": 1.47,
-          "债券": 58.03,
-          "黄金": 5.33,
           "养老FOF": 5.23,
-          "权益": 29.95
+          "债券": 58.03,
+          "权益": 29.95,
+          "黄金": 5.33,
+          "现金": 1.47
         }
       },
       "asset_allocation": {
@@ -1441,10 +1441,10 @@
         "blocking_reason": ""
       },
       "risk_budget": {
-        "current_drawdown_pct": -1.1,
-        "cost_basis_pct": -5.56,
+        "current_drawdown_pct": -0.4,
+        "cost_basis_pct": -4.9,
         "peak_value": 22180.99,
-        "current_value": 21929.29,
+        "current_value": 22081.66,
         "p20": 15.0,
         "p21": 20.0,
         "p22": 25.0,
@@ -1477,7 +1477,7 @@
         "action_text": "",
         "data_missing": false,
         "refill_mode_key": "batch",
-        "refill_mode_text": "渐进回补（30/30/40 %）",
+        "refill_mode_text": "渐进回补（分档执行）",
         "refill_annual_text": "年度档：年度评审释放防守现金（模拟对照，未改现行SOP）",
         "refill_status_key": "no_base",
         "refill_status_text": "无已执行减仓，回补不启动",
@@ -1590,7 +1590,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-12-03T08:53:38",
+        "generated_at": "2026-12-03T09:43:25",
         "total_assets": 21607.13,
         "position_count": 11,
         "peak_reduce": {
@@ -1739,7 +1739,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-12-03 08:53"
+              "now": "2026-12-03 09:43"
             }
           }
         },
@@ -1822,11 +1822,11 @@
           {
             "name": "组合回撤红线",
             "status": "🟢",
-            "detail": "当前回撤-1.1%,未触回撤红线(15.0%);回撤解除需回升至高点95%以上 | 无已执行减仓，回补不启动",
+            "detail": "当前回撤-0.4%,未触回撤红线(15.0%);回撤解除需回升至高点95%以上 | 无已执行减仓，回补不启动",
             "metrics": [
               {
                 "label": "当前回撤",
-                "value": -1.1,
+                "value": -0.4,
                 "unit": "%",
                 "tone": "neg"
               },
@@ -1856,7 +1856,7 @@
               },
               {
                 "label": "当前总资产",
-                "value": 21929.29,
+                "value": 22081.66,
                 "unit": "元",
                 "tone": "info"
               }
@@ -2437,7 +2437,7 @@
                 "label": "组合回撤（峰值口径）",
                 "value": {
                   "value": {
-                    "value": -1.1,
+                    "value": -0.4,
                     "format": "pct"
                   },
                   "format": "text"
@@ -2450,7 +2450,7 @@
                 "label": "成本浮亏",
                 "value": {
                   "value": {
-                    "value": -5.56,
+                    "value": -4.9,
                     "format": "pct"
                   },
                   "format": "text"
@@ -2472,7 +2472,7 @@
                 "type": "kv",
                 "label": "距下一级红线",
                 "value": {
-                  "value": "还差 13.9 个点",
+                  "value": "还差 14.6 个点",
                   "format": "text"
                 },
                 "tone": "muted",
@@ -2546,7 +2546,7 @@
                 "label": "当前市值",
                 "value": {
                   "value": {
-                    "value": 21929.29,
+                    "value": 22081.66,
                     "format": "money"
                   },
                   "format": "text"
@@ -3180,13 +3180,13 @@
                         "name": "组合回撤红线",
                         "status": "🟢",
                         "status_kind": "ok",
-                        "detail": "当前回撤-1.1%,未触回撤红线(15.0%);回撤解除需回升至高点95%以上 | 无已执行减仓，回补不启动",
+                        "detail": "当前回撤-0.4%,未触回撤红线(15.0%);回撤解除需回升至高点95%以上 | 无已执行减仓，回补不启动",
                         "metrics": [
                           {
                             "label": "当前回撤",
                             "value": [
                               {
-                                "value": -1.1,
+                                "value": -0.4,
                                 "format": "text"
                               },
                               {
@@ -3249,7 +3249,7 @@
                           {
                             "label": "当前总资产",
                             "value": {
-                              "value": 21929.29,
+                              "value": 22081.66,
                               "format": "money"
                             },
                             "tone": "info"
@@ -3942,7 +3942,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:38:15",
+        "as_of": "2026-12-03T09:43:38",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8369,7 +8369,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:38:15",
+        "as_of": "2026-12-03T09:43:38",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -24552,7 +24552,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:38:15",
+        "as_of": "2026-12-03T09:43:38",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -28608,7 +28608,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T09:38:16",
+    "generated_at": "2026-12-03T09:43:38",
     "projection_id": "wf_16ef40b94476a975",
     "visual": {
       "title": "操作流程总览",
@@ -29205,7 +29205,7 @@
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-12-02",
         "review_date": "2026-12-03",
-        "generated_at": "2026-12-03T08:53:38",
+        "generated_at": "2026-12-03T09:43:25",
         "inputs": [
           {
             "label": "风控数据基准",
@@ -30130,7 +30130,7 @@
             "label": "组合回撤（峰值口径）",
             "value": {
               "value": {
-                "value": -1.1,
+                "value": -0.4,
                 "format": "pct"
               },
               "format": "text"
@@ -30143,7 +30143,7 @@
             "label": "成本浮亏",
             "value": {
               "value": {
-                "value": -5.56,
+                "value": -4.9,
                 "format": "pct"
               },
               "format": "text"
@@ -30165,7 +30165,7 @@
             "type": "kv",
             "label": "距下一级红线",
             "value": {
-              "value": "还差 13.9 个点",
+              "value": "还差 14.6 个点",
               "format": "text"
             },
             "tone": "muted",
@@ -30239,7 +30239,7 @@
             "label": "当前市值",
             "value": {
               "value": {
-                "value": 21929.29,
+                "value": 22081.66,
                 "format": "money"
               },
               "format": "text"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:03:05",
+  "generated_at": "2026-12-03T09:24:41",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:03:05",
+        "as_of": "2026-12-03T09:24:40",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "blocked",
@@ -3942,7 +3942,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:03:05",
+        "as_of": "2026-12-03T09:24:40",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8369,7 +8369,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:03:05",
+        "as_of": "2026-12-03T09:24:40",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -24552,7 +24552,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:03:05",
+        "as_of": "2026-12-03T09:24:40",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -28608,7 +28608,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T09:03:05",
+    "generated_at": "2026-12-03T09:24:41",
     "projection_id": "wf_16ef40b94476a975",
     "visual": {
       "title": "操作流程总览",
@@ -30639,8 +30639,8 @@
         "collapsible": true,
         "timelines": [
           {
-            "kind": "暂停",
-            "title": "暂停",
+            "kind": "定投",
+            "title": "定投",
             "nodes": [
               {
                 "date": "2026-12-02",
@@ -30665,7 +30665,7 @@
           }
         ],
         "lifecycle_status": {
-          "text": "暂停",
+          "text": "定投",
           "kind": "info"
         }
       },
@@ -30704,8 +30704,8 @@
         "collapsible": true,
         "timelines": [
           {
-            "kind": "暂停",
-            "title": "暂停",
+            "kind": "定投",
+            "title": "定投",
             "nodes": [
               {
                 "date": "2026-12-02",
@@ -30730,7 +30730,7 @@
           }
         ],
         "lifecycle_status": {
-          "text": "暂停",
+          "text": "定投",
           "kind": "info"
         }
       },
@@ -30769,8 +30769,8 @@
         "collapsible": true,
         "timelines": [
           {
-            "kind": "暂停",
-            "title": "暂停",
+            "kind": "定投",
+            "title": "定投",
             "nodes": [
               {
                 "date": "2026-12-02",
@@ -30795,7 +30795,7 @@
           }
         ],
         "lifecycle_status": {
-          "text": "暂停",
+          "text": "定投",
           "kind": "info"
         }
       },
@@ -30984,25 +30984,25 @@
             "title": "定投",
             "nodes": [
               {
-                "date": "2026-11-23",
-                "stage": "已执行",
+                "date": "2026-12-02",
+                "stage": "判定",
                 "amount": null,
-                "tone": "ok",
+                "tone": "info",
                 "detail": ""
               },
               {
-                "date": "2026-12-07",
-                "stage": "复核",
+                "date": "2026-12-02",
+                "stage": "运行中",
                 "amount": null,
                 "tone": "muted",
                 "detail": ""
               }
             ],
-            "state": "已定投",
+            "state": "运行中",
             "blocked": null,
             "closed": false,
             "pending": false,
-            "plan_date": "2026-12-07"
+            "plan_date": "2026-12-02"
           }
         ],
         "lifecycle_status": {
@@ -31213,8 +31213,8 @@
             "collapsible": true,
             "timelines": [
               {
-                "kind": "暂停",
-                "title": "暂停",
+                "kind": "定投",
+                "title": "定投",
                 "nodes": [
                   {
                     "date": "2026-12-02",
@@ -31239,7 +31239,7 @@
               }
             ],
             "lifecycle_status": {
-              "text": "暂停",
+              "text": "定投",
               "kind": "info"
             }
           },
@@ -31278,8 +31278,8 @@
             "collapsible": true,
             "timelines": [
               {
-                "kind": "暂停",
-                "title": "暂停",
+                "kind": "定投",
+                "title": "定投",
                 "nodes": [
                   {
                     "date": "2026-12-02",
@@ -31304,7 +31304,7 @@
               }
             ],
             "lifecycle_status": {
-              "text": "暂停",
+              "text": "定投",
               "kind": "info"
             }
           },
@@ -31347,25 +31347,25 @@
                 "title": "定投",
                 "nodes": [
                   {
-                    "date": "2026-11-23",
-                    "stage": "已执行",
+                    "date": "2026-12-02",
+                    "stage": "判定",
                     "amount": null,
-                    "tone": "ok",
+                    "tone": "info",
                     "detail": ""
                   },
                   {
-                    "date": "2026-12-07",
-                    "stage": "复核",
+                    "date": "2026-12-02",
+                    "stage": "运行中",
                     "amount": null,
                     "tone": "muted",
                     "detail": ""
                   }
                 ],
-                "state": "已定投",
+                "state": "运行中",
                 "blocked": null,
                 "closed": false,
                 "pending": false,
-                "plan_date": "2026-12-07"
+                "plan_date": "2026-12-02"
               }
             ],
             "lifecycle_status": {
@@ -31567,8 +31567,8 @@
             "collapsible": true,
             "timelines": [
               {
-                "kind": "暂停",
-                "title": "暂停",
+                "kind": "定投",
+                "title": "定投",
                 "nodes": [
                   {
                     "date": "2026-12-02",
@@ -31593,7 +31593,7 @@
               }
             ],
             "lifecycle_status": {
-              "text": "暂停",
+              "text": "定投",
               "kind": "info"
             }
           }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:14:09",
+  "generated_at": "2026-12-03T13:34:16",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T13:14:09",
+        "as_of": "2026-12-03T13:34:16",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3774,7 +3774,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T13:14:09",
+        "as_of": "2026-12-03T13:34:16",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8384,7 +8384,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T13:14:09",
+        "as_of": "2026-12-03T13:34:16",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -25613,7 +25613,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T13:14:09",
+        "as_of": "2026-12-03T13:34:16",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -29669,7 +29669,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T13:14:09",
+    "generated_at": "2026-12-03T13:34:16",
     "projection_id": "wf_c7ffe8c48f712341",
     "visual": {
       "title": "操作流程总览",
@@ -30954,7 +30954,8 @@
     "ui_unit_score": "分",
     "ui_fund_lock_stage": "持有期锁定",
     "ui_fund_lock_detail": "持有期锁定至{date}，暂不可减仓",
-    "ui_fund_lock_redeem": "可赎回"
+    "ui_fund_lock_redeem": "可赎回",
+    "ui_fund_lock_kind": "持有期"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -32046,8 +32047,8 @@
         "collapsible": true,
         "timelines": [
           {
-            "kind": "持有",
-            "title": "持有",
+            "kind": "持有期",
+            "title": "持有期",
             "nodes": [
               {
                 "date": "2026-12-02",
@@ -32648,8 +32649,8 @@
             "collapsible": true,
             "timelines": [
               {
-                "kind": "持有",
-                "title": "持有",
+                "kind": "持有期",
+                "title": "持有期",
                 "nodes": [
                   {
                     "date": "2026-12-02",

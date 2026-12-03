@@ -16,6 +16,14 @@ const money = v => !has(v) || !Number.isFinite(Number(v)) ? '—' : `${Number(v)
 const pct = v => !has(v) || !Number.isFinite(Number(v)) ? '—' : `${Number(v).toFixed(2)}%`;
 const dateText = v => has(v) ? String(v) : (U.ui_date_unrecorded || '');
 const dateTimeText = v => has(v) ? String(v).replace('T', ' ').replace(/(\d{2}:\d{2}):\d{2}$/, '$1') : '';
+// 时间轴日期：跨年日期必须带年份（如 2029-04-17），否则 04-17 会被误读成本年。
+const timelineDate = v => {
+  const s = String(v || '');
+  if (!s) return '';
+  const baseYear = String((D && D.base_date) || '').slice(0, 4);
+  if (s.length >= 10 && baseYear && s.slice(0, 4) !== baseYear) return s.slice(0, 10);
+  return s.slice(5, 10) || s;
+};
 
 // 显示值是引擎投影中的格式化指令，不含任何业务判定。
 function formatCell(cell) {
@@ -270,7 +278,7 @@ function renderTimelineInline(tls) {
     const steps = (t.nodes || []).map(n => {
       const _val = n.value != null ? n.value : n.amount;
       const amt = _val != null ? formatCell({ value: _val, format: n.format || 'money' }) : '';
-      const d = String(n.date || '').slice(5);
+      const d = timelineDate(n.date);
       return `<div class="app-tli-step"><span class="app-tli-dot ${esc(n.tone || '')}" aria-hidden="true"></span><span class="app-tli-stage ${esc(n.tone || '')}">${esc(n.stage || '')}${amt ? ' ' + amt : ''}</span><span class="app-tli-date">${d}</span></div>`;
     }).join('');
     return `<div class="app-tli-row"><span class="app-tli-kind">${esc(t.kind || '')}</span><div class="app-tli-track">${steps}</div></div>`;
@@ -284,7 +292,7 @@ function renderFundTimelines(tls) {
     const nodes = (t.nodes || []).map(n => {
       const _val = n.value != null ? n.value : n.amount;
       const amt = _val != null ? `<span class="app-tl-amt">${formatCell({ value: _val, format: n.format || 'money' })}</span>` : '';
-      return `<li class="app-tl-node ${esc(n.tone || '')}"><span class="app-tl-dot" aria-hidden="true"></span><span class="app-tl-stage">${esc(n.stage || '')}</span>${amt}<span class="app-tl-date">${esc((n.date || '').slice(5))}</span></li>`;
+      return `<li class="app-tl-node ${esc(n.tone || '')}"><span class="app-tl-dot" aria-hidden="true"></span><span class="app-tl-stage">${esc(n.stage || '')}</span>${amt}<span class="app-tl-date">${esc(timelineDate(n.date))}</span></li>`;
     }).join('');
     const flag = t.blocked ? `<span class="app-tl-flag warn">${esc(t.blocked)}</span>` : '';
     return `<div class="app-tl-row"><span class="app-tl-kind">${esc(t.title || '')}</span><ol class="app-tl-track">${nodes}</ol>${flag}</div>`;

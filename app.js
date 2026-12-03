@@ -30,6 +30,7 @@ function formatCell(cell) {
   switch (cell.format) {
     case 'money': return money(value);
     case 'pct': return pct(value);
+    case 'score': return `${esc(value)}${esc(U.ui_unit_score || '分')}`;
     case 'date': return esc(dateText(value));
     case 'datetime': return esc(dateTimeText(value));
     case 'period': {
@@ -267,7 +268,8 @@ function renderTimelineInline(tls) {
   if (!tls || !tls.length) return '';
   const rows = tls.map(t => {
     const steps = (t.nodes || []).map(n => {
-      const amt = n.amount != null ? formatCell({ value: n.amount, format: 'money' }) : '';
+      const _val = n.value != null ? n.value : n.amount;
+      const amt = _val != null ? formatCell({ value: _val, format: n.format || 'money' }) : '';
       const d = String(n.date || '').slice(5);
       return `<div class="app-tli-step"><span class="app-tli-dot ${esc(n.tone || '')}" aria-hidden="true"></span><span class="app-tli-stage ${esc(n.tone || '')}">${esc(n.stage || '')}${amt ? ' ' + amt : ''}</span><span class="app-tli-date">${d}</span></div>`;
     }).join('');
@@ -280,7 +282,8 @@ function renderFundTimelines(tls) {
   if (!tls || !tls.length) return '';
   const rows = tls.map(t => {
     const nodes = (t.nodes || []).map(n => {
-      const amt = n.amount != null ? `<span class="app-tl-amt">${formatCell({ value: n.amount, format: 'money' })}</span>` : '';
+      const _val = n.value != null ? n.value : n.amount;
+      const amt = _val != null ? `<span class="app-tl-amt">${formatCell({ value: _val, format: n.format || 'money' })}</span>` : '';
       return `<li class="app-tl-node ${esc(n.tone || '')}"><span class="app-tl-dot" aria-hidden="true"></span><span class="app-tl-stage">${esc(n.stage || '')}</span>${amt}<span class="app-tl-date">${esc((n.date || '').slice(5))}</span></li>`;
     }).join('');
     const flag = t.blocked ? `<span class="app-tl-flag warn">${esc(t.blocked)}</span>` : '';

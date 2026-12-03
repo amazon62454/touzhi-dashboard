@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:37:24",
+  "generated_at": "2026-12-03T09:38:16",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -281,7 +281,7 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:37:24",
+        "as_of": "2026-12-03T09:38:15",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "blocked",
@@ -3942,7 +3942,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:37:24",
+        "as_of": "2026-12-03T09:38:15",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8369,7 +8369,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:37:24",
+        "as_of": "2026-12-03T09:38:15",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -24552,7 +24552,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:37:24",
+        "as_of": "2026-12-03T09:38:15",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -28608,7 +28608,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T09:37:24",
+    "generated_at": "2026-12-03T09:38:16",
     "projection_id": "wf_16ef40b94476a975",
     "visual": {
       "title": "操作流程总览",
@@ -29819,7 +29819,7 @@
     "ui_ledger_spent": "本期已投",
     "ui_ledger_remain": "本期剩余",
     "ui_ledger_cash": "现金池",
-    "ui_ledger_closed": "上期（{old}）已封账 → 转入 {new}，现金池 {cash} 元",
+    "ui_ledger_closed": "上期（{old}）已封账 → 转入 {new}，结转现金池 {cash} 元",
     "ui_risk_level_ok": "安全区（未触红线）",
     "ui_lbl_risk_current_level": "当前红线级别",
     "ui_lbl_risk_gap": "距下一级红线",
@@ -29884,7 +29884,9 @@
     "ui_lc_hint_pending_exec": "待执行，执行后请回传截图",
     "ui_lc_stage_not_selected": "未入选",
     "ui_fund_state_holding": "持有",
-    "ui_data_issue_reason": "失败原因"
+    "ui_data_issue_reason": "失败原因",
+    "ui_ledger_cash_breakdown": "现金池构成",
+    "ui_ledger_cash_breakdown_fmt": "结转 {balance} + 赎回待分配 {pending}"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -30303,8 +30305,18 @@
             "note": ""
           },
           {
+            "type": "kv",
+            "label": "现金池构成",
+            "value": {
+              "value": "结转 322.16 + 赎回待分配 152.37",
+              "format": "text"
+            },
+            "tone": "muted",
+            "note": ""
+          },
+          {
             "type": "text",
-            "text": "上期（10-20~11-19）已封账 → 转入 11-20~12-19，现金池 322.16 元",
+            "text": "上期（10-20~11-19）已封账 → 转入 11-20~12-19，结转现金池 322.16 元",
             "style": "muted"
           }
         ]

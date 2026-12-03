@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:52:30",
+  "generated_at": "2026-12-03T09:54:15",
   "base_date": "2026-12-02",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次不操作：数据不足",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:52:30",
+        "as_of": "2026-12-03T09:54:14",
         "next_review_date": "2026-12-04",
         "source_param": "P142/P206",
         "state": "blocked",
@@ -4031,7 +4031,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:52:30",
+        "as_of": "2026-12-03T09:54:14",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8662,7 +8662,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:52:30",
+        "as_of": "2026-12-03T09:54:15",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -24845,7 +24845,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-03T09:52:30",
+        "as_of": "2026-12-03T09:54:15",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -28901,7 +28901,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-03T09:52:30",
+    "generated_at": "2026-12-03T09:54:15",
     "projection_id": "wf_d5ab56c5134d0d71",
     "visual": {
       "title": "操作流程总览",
@@ -30019,7 +30019,7 @@
     "ui_risk_budget_over_budget": "超预算",
     "ui_risk_budget_emergency": "极端防御",
     "ui_retirement_sensitivity": "年化敏感性对照（仅假设演算）",
-    "ui_retirement_sens_label": "年化 {rate}% → 目标",
+    "ui_retirement_sens_label": "真实年化 {rate}%",
     "ui_time_legend": "时间说明：数据基准日＝本次结果所用数据的截止日；结果展示至＝下次评估发布后自动替换。",
     "ui_label_action_execution_date": "动作执行日（已过）",
     "ui_candidate_scale": "规模",
@@ -30101,11 +30101,11 @@
     "ui_assets_title": "资产总览",
     "ui_assets_subtitle": "市值收益 · 组合风控 · 资金账本",
     "ui_pension_title": "养老测算",
-    "ui_pension_subtitle": "退休目标与到期收益假设演算",
+    "ui_pension_subtitle": "按真实年化测算",
     "ui_pension_sensitivity": "到期预期收益三档",
     "ui_pension_profit": "到期预期收益",
-    "ui_pension_target": "到期总资产",
-    "ui_pension_disclaimer": "仅为假设演算，不构成收益承诺",
+    "ui_pension_target": "测算总资产",
+    "ui_pension_disclaimer": "按历史年化测算，不代表未来收益",
     "ui_h2_fund_ledger": "本月资金账本",
     "ui_ledger_period": "本期周期",
     "ui_ledger_budget": "本期预算",
@@ -30181,7 +30181,7 @@
     "ui_ledger_cash_breakdown": "现金池构成",
     "ui_ledger_cash_breakdown_fmt": "结转 {balance} + 赎回待分配 {pending}",
     "ui_pension_actual": "按真实年化测算",
-    "ui_pension_profit_actual": "到期收益（真实年化）"
+    "ui_pension_profit_actual": "测算收益"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -30639,7 +30639,7 @@
   "pension_display": {
     "header": {
       "title": "养老测算",
-      "subtitle": "退休目标与到期收益假设演算",
+      "subtitle": "按真实年化测算",
       "base_date": "2026-12-02",
       "base_label": "持仓基准 2026-12-02"
     },
@@ -30685,14 +30685,14 @@
       },
       {
         "type": "text",
-        "text": "仅为假设演算，不构成收益承诺",
+        "text": "按历史年化测算，不代表未来收益",
         "style": "muted"
       }
     ],
     "cards": [
       {
         "id": "pension-actual",
-        "title": "年化 2.16% → 目标",
+        "title": "真实年化 2.16%",
         "subtitle": "",
         "status": {
           "text": "按真实年化测算",
@@ -30702,13 +30702,13 @@
           "value": 117404.0,
           "format": "money"
         },
-        "amount_label": "到期收益（真实年化）",
+        "amount_label": "测算收益",
         "reasons": [],
         "detail": "",
         "tone": "pos",
         "meta": [
           {
-            "label": "到期总资产",
+            "label": "测算总资产",
             "value": {
               "value": 567522,
               "format": "money"

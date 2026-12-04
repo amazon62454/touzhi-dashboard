@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:35:44",
+  "generated_at": "2026-12-04T18:46:31",
   "base_date": "2026-12-03",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T18:35:44",
+        "as_of": "2026-12-04T18:46:30",
         "next_review_date": "2026-12-07",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3752,7 +3752,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T18:35:44",
+        "as_of": "2026-12-04T18:46:30",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8362,7 +8362,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T18:35:44",
+        "as_of": "2026-12-04T18:46:30",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -28507,7 +28507,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T18:35:44",
+        "as_of": "2026-12-04T18:46:30",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -32568,7 +32568,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-04T18:35:44",
+    "generated_at": "2026-12-04T18:46:31",
     "projection_id": "wf_f16c1893e26af200",
     "visual": {
       "title": "操作流程总览",
@@ -35911,6 +35911,142 @@
               "text": "定投",
               "kind": "info"
             }
+          }
+        ]
+      },
+      {
+        "key": "candidate",
+        "title": "候选池",
+        "cards": [
+          {
+            "id": "cand-005693",
+            "title": "广发中证军工ETF联接C",
+            "subtitle": "005693 · 候选池",
+            "status": {
+              "text": "观察",
+              "kind": "muted"
+            },
+            "amount": null,
+            "amount_label": null,
+            "reasons": [
+              "趋势待补、未高估、趋势未破、资金未撤离、置换不成立",
+              "候选池待复核，暂不纳入",
+              "生命周期：待评审（复核25次；本周评审；未通过下次复核2026-12-20）"
+            ],
+            "detail": "候选池待复核，暂不纳入",
+            "tone": "muted",
+            "meta": [
+              {
+                "label": "生命周期",
+                "value": "待评审（复核25次；本周评审；未通过下次复核2026-12-20）"
+              }
+            ],
+            "collapsible": true,
+            "amount_first": false
+          },
+          {
+            "id": "cand-007077",
+            "title": "汇添富中证医药ETF联接C",
+            "subtitle": "007077 · 候选池",
+            "status": {
+              "text": "观察",
+              "kind": "muted"
+            },
+            "amount": null,
+            "amount_label": null,
+            "reasons": [
+              "趋势待补、情绪待补、未高估、趋势未破、资金未撤离、四维未全优、置换不成立",
+              "候选池待复核，暂不纳入",
+              "生命周期：待评审（复核22次；本周评审；未通过下次复核2026-12-20）"
+            ],
+            "detail": "候选池待复核，暂不纳入",
+            "tone": "muted",
+            "meta": [
+              {
+                "label": "生命周期",
+                "value": "待评审（复核22次；本周评审；未通过下次复核2026-12-20）"
+              }
+            ],
+            "collapsible": true,
+            "amount_first": false
+          },
+          {
+            "id": "cand-007300",
+            "title": "国联安中证全指半导体ETF联接A(007300/C:007301)",
+            "subtitle": "007300 · 候选池",
+            "status": {
+              "text": "观察",
+              "kind": "muted"
+            },
+            "amount": null,
+            "amount_label": null,
+            "reasons": [
+              "趋势待补、未高估、趋势未破、资金未撤离、置换不成立",
+              "候选池待复核，暂不纳入",
+              "生命周期：待评审（复核6次；本周评审；未通过下次复核2026-12-20）"
+            ],
+            "detail": "候选池待复核，暂不纳入",
+            "tone": "muted",
+            "meta": [
+              {
+                "label": "生命周期",
+                "value": "待评审（复核6次；本周评审；未通过下次复核2026-12-20）"
+              }
+            ],
+            "collapsible": true,
+            "amount_first": false
+          },
+          {
+            "id": "cand-009881",
+            "title": "广发中证医疗ETF联接C(7.8亿)",
+            "subtitle": "009881 · 候选池",
+            "status": {
+              "text": "观察",
+              "kind": "muted"
+            },
+            "amount": null,
+            "amount_label": null,
+            "reasons": [
+              "趋势待补、未高估、趋势未破、资金未撤离、置换不成立",
+              "候选池待复核，暂不纳入",
+              "生命周期：待评审（复核25次；本周评审；未通过下次复核2026-12-20）"
+            ],
+            "detail": "候选池待复核，暂不纳入",
+            "tone": "muted",
+            "meta": [
+              {
+                "label": "生命周期",
+                "value": "待评审（复核25次；本周评审；未通过下次复核2026-12-20）"
+              }
+            ],
+            "collapsible": true,
+            "amount_first": false
+          },
+          {
+            "id": "cand-110026",
+            "title": "易方达创业板ETF联接A(53.1亿,A类限频≥30日)",
+            "subtitle": "110026 · 候选池",
+            "status": {
+              "text": "观察",
+              "kind": "muted"
+            },
+            "amount": null,
+            "amount_label": null,
+            "reasons": [
+              "趋势待补、未高估、趋势未破、资金未撤离、置换不成立",
+              "候选池待复核，暂不纳入",
+              "生命周期：待评审（复核25次；本周评审；未通过下次复核2026-12-20）"
+            ],
+            "detail": "候选池待复核，暂不纳入",
+            "tone": "muted",
+            "meta": [
+              {
+                "label": "生命周期",
+                "value": "待评审（复核25次；本周评审；未通过下次复核2026-12-20）"
+              }
+            ],
+            "collapsible": true,
+            "amount_first": false
           }
         ]
       }

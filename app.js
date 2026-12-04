@@ -163,6 +163,7 @@ function renderQuarterCandidateTable(node) {
       <div class="candidate-meta">
         ${meta(U.ui_candidate_scale, row.scale)}
         ${meta(U.ui_candidate_fee, row.fee)}
+        ${meta(U.ui_candidate_lifecycle || '生命周期', row.lifecycle)}
         ${meta(U.ui_candidate_next, row.next_review)}
       </div>
       <div class="candidate-status">${badge({ text: row.status || '—', kind: statusKind })}</div>

@@ -367,11 +367,6 @@ function renderPage(pageId) {
   const el = $(pageId);
   if (!el) return;
   try {
-    if (pageId === 'page-rules') {
-      el.innerHTML = renderRules();
-      bindRuleSearch();
-      return;
-    }
     if (pageId === 'page-action') {
       el.innerHTML = renderActionPage(D.action_display);
       return;
@@ -389,12 +384,6 @@ function renderPage(pageId) {
       el.innerHTML = renderAppSimplePage(D.pension_display);
       return;
     }
-    const band = pageId.replace(/^page-/, '');
-    const view = (D.bands || {})[band] || {};
-    const display = view.display;
-    el.innerHTML = display
-      ? renderBandHeader(display.header || {}) + renderChildren(display.sections) + renderNode(display.empty)
-      : `<div class="empty">${esc(U.ui_action_contract_missing || '')}</div>`;
   } catch (error) {
     el.innerHTML = `<div class="card"><div class="empty"><div class="empty-title">${esc(U.ui_render_error || '')}</div>${esc(error.message)}</div></div>`;
   }
@@ -412,7 +401,7 @@ function renderNav() {
 }
 
 function showPage(pageId) {
-  const valid = NAV.some(item => item.id === pageId) || pageId === 'page-rules';
+  const valid = NAV.some(item => item.id === pageId);
   const target = valid ? pageId : 'page-action';
   document.querySelectorAll('.page').forEach(page => page.classList.toggle('active', page.id === target));
   document.querySelectorAll('#nav a').forEach(link => link.classList.toggle('active', link.dataset.page === target));

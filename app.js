@@ -284,7 +284,8 @@ function renderTimelineInline(tls) {
       // 时间轴只表达进度/状态；具体执行日放在轴头“执行日”，不挂在每个节点上。
       return `<div class="app-tli-step"><span class="app-tli-dot ${esc(n.tone || '')}" aria-hidden="true"></span><span class="app-tli-stage">${esc(n.stage || '')}${amt ? ' ' + amt : ''}</span></div>`;
     }).join('');
-    const kindText = `${esc(t.kind || '')}${t.band_label ? ' · ' + esc(t.band_label) : ''}${t.band_time ? ' ' + esc(t.band_time) : ''}${t.plan_date ? ' · 执行日 ' + timelineDate(t.plan_date) : ''}`;
+    const dateLabel = (t.kind || t.title) === '定投' ? '评估日 ' : '执行日 ';
+    const kindText = `${esc(t.kind || '')}${t.band_label ? ' · ' + esc(t.band_label) : ''}${t.band_time ? ' ' + esc(t.band_time) : ''}${t.plan_date ? ' · ' + dateLabel + timelineDate(t.plan_date) : ''}`;
     return `<div class="app-tli-row"><span class="app-tli-kind">${kindText}</span><div class="app-tli-track">${steps}</div></div>`;
   }).join('');
   return `<div class="app-tli">${rows}</div>`;
@@ -299,7 +300,8 @@ function renderFundTimelines(tls) {
       return `<li class="app-tl-node ${esc(n.tone || '')}"><span class="app-tl-dot" aria-hidden="true"></span><span class="app-tl-stage">${esc(n.stage || '')}</span>${amt}</li>`;
     }).join('');
     const flag = t.blocked ? `<span class="app-tl-flag warn">${esc(t.blocked)}</span>` : '';
-    const kindText = `${esc(t.title || '')}${t.band_label ? ' · ' + esc(t.band_label) : ''}${t.band_time ? ' ' + esc(t.band_time) : ''}${t.plan_date ? ' · 执行日 ' + timelineDate(t.plan_date) : ''}`;
+    const dateLabel = (t.kind || t.title) === '定投' ? '评估日 ' : '执行日 ';
+    const kindText = `${esc(t.title || '')}${t.band_label ? ' · ' + esc(t.band_label) : ''}${t.band_time ? ' ' + esc(t.band_time) : ''}${t.plan_date ? ' · ' + dateLabel + timelineDate(t.plan_date) : ''}`;
     return `<div class="app-tl-row"><span class="app-tl-kind">${kindText}</span><ol class="app-tl-track">${nodes}</ol>${flag}</div>`;
   }).join('');
   return `<div class="app-tl"><h2 class="app-tl-title">${esc(U.ui_fund_timeline_multi || '动作生命周期')}</h2>${rows}</div>`;

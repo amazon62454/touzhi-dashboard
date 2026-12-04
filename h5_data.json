@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:06:44",
+  "generated_at": "2026-12-04T23:11:10",
   "base_date": "2026-12-03",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T23:06:44",
+        "as_of": "2026-12-04T23:11:10",
         "next_review_date": "2026-12-07",
         "source_param": "P142/P206",
         "state": "expired",
@@ -386,8 +386,8 @@
         "long_postpone": false,
         "long_postpone_limit": 10,
         "valid_until": "2026-12-04T10:30:00",
-        "next_review_at": "2026-12-07T03:30:00",
-        "result_visible_until": "2026-12-07T03:30:00",
+        "next_review_at": "2026-12-07T03:10:00",
+        "result_visible_until": "2026-12-07T03:10:00",
         "result_effective_from": "2026-12-04T08:39:43",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
@@ -2437,7 +2437,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-07T03:30:00",
+                          "value": "2026-12-07T03:10:00",
                           "format": "datetime"
                         }
                       }
@@ -3752,7 +3752,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T23:06:44",
+        "as_of": "2026-12-04T23:11:10",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -3917,8 +3917,8 @@
         "long_postpone": false,
         "long_postpone_limit": 10,
         "valid_until": "2026-12-07T08:00:00",
-        "next_review_at": "2026-12-06T03:30:00",
-        "result_visible_until": "2026-12-06T03:30:00",
+        "next_review_at": "2026-12-06T03:10:00",
+        "result_visible_until": "2026-12-06T03:10:00",
         "result_effective_from": "2026-12-03T12:56:39",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
@@ -7293,7 +7293,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-06T03:30:00",
+                          "value": "2026-12-06T03:10:00",
                           "format": "datetime"
                         }
                       }
@@ -7343,7 +7343,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-06T03:30:00",
+                          "value": "2026-12-06T03:10:00",
                           "format": "datetime"
                         }
                       }
@@ -7388,7 +7388,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-06T03:30:00",
+                          "value": "2026-12-06T03:10:00",
                           "format": "datetime"
                         }
                       }
@@ -8362,7 +8362,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T23:06:44",
+        "as_of": "2026-12-04T23:11:10",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -8371,8 +8371,8 @@
         "actions": [],
         "blocked": [],
         "expired": [],
-        "next_review_at": "2026-12-20T03:30:00",
-        "result_visible_until": "2026-12-20T03:30:00",
+        "next_review_at": "2026-12-20T03:10:00",
+        "result_visible_until": "2026-12-20T03:10:00",
         "result_effective_from": "2026-11-26T20:28:26",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
@@ -15906,7 +15906,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-20T03:30:00",
+                          "value": "2026-12-20T03:10:00",
                           "format": "datetime"
                         }
                       }
@@ -15952,7 +15952,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-20T03:30:00",
+                          "value": "2026-12-20T03:10:00",
                           "format": "datetime"
                         }
                       }
@@ -28507,7 +28507,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T23:06:44",
+        "as_of": "2026-12-04T23:11:10",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -28516,8 +28516,8 @@
         "actions": [],
         "blocked": [],
         "expired": [],
-        "next_review_at": "2026-12-20T03:30:00",
-        "result_visible_until": "2026-12-20T03:30:00",
+        "next_review_at": "2026-12-20T03:10:00",
+        "result_visible_until": "2026-12-20T03:10:00",
         "result_effective_from": "2026-11-26T20:26:24",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
@@ -31143,7 +31143,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-20T03:30:00",
+                          "value": "2026-12-20T03:10:00",
                           "format": "datetime"
                         }
                       }
@@ -32568,7 +32568,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-04T23:06:44",
+    "generated_at": "2026-12-04T23:11:10",
     "projection_id": "wf_f16c1893e26af200",
     "visual": {
       "title": "操作流程总览",
@@ -33890,7 +33890,7 @@
         {
           "label": "下次正式评估",
           "value": {
-            "value": "2026-12-06T03:30:00",
+            "value": "2026-12-06T03:10:00",
             "format": "datetime"
           },
           "tone": ""

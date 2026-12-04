@@ -576,6 +576,7 @@ nav.top a.active::after {
 .fund-filter select { width: 100%; min-height: var(--tap); padding: 0 var(--sp-3); border: 1px solid var(--c-border); border-radius: var(--radius-s); background: var(--c-surface); color: var(--c-text); font-size: var(--fs-base); }
 .fund-group summary h2 { display: flex; align-items: center; gap: var(--sp-2); }
 .fund-group-count { display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: var(--radius-full); background: var(--c-primary-weak); color: var(--c-primary); font-size: var(--fs-xs); font-weight: 600; }
+.fund-group-empty { margin: var(--sp-2) 0; color: var(--c-muted); font-size: var(--fs-sm); }
 .app-card-list { display: grid; gap: var(--sp-3); }
 .app-card {
   position: relative; min-width: 0; margin: 0; padding: var(--sp-4);

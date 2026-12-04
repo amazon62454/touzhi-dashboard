@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:04:04",
+  "generated_at": "2026-12-04T22:23:51",
   "base_date": "2026-12-03",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T22:04:04",
+        "as_of": "2026-12-04T22:23:51",
         "next_review_date": "2026-12-07",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3752,7 +3752,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T22:04:04",
+        "as_of": "2026-12-04T22:23:51",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8362,7 +8362,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T22:04:04",
+        "as_of": "2026-12-04T22:23:51",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -28507,7 +28507,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-04T22:04:04",
+        "as_of": "2026-12-04T22:23:51",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -32568,7 +32568,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-04T22:04:04",
+    "generated_at": "2026-12-04T22:23:51",
     "projection_id": "wf_f16c1893e26af200",
     "visual": {
       "title": "操作流程总览",
@@ -35917,206 +35917,8 @@
       {
         "key": "candidate",
         "title": "候选池",
-        "cards": [
-          {
-            "id": "cand-005693",
-            "title": "广发中证军工ETF联接C",
-            "subtitle": "005693 · 候选池",
-            "status": {
-              "text": "观察",
-              "kind": "muted"
-            },
-            "amount": null,
-            "amount_label": null,
-            "reasons": [
-              "资料/市场条件未齐：与(017140 华宝中证有色金属ETF联接A)比较：趋势、原持仓未高估、原持仓趋势未破、原持仓资金未撤离、置换方案不成立",
-              "生命周期：待评审（复核26次；本周评审；未通过下次复核2026-12-20）"
-            ],
-            "detail": "",
-            "tone": "muted",
-            "meta": [
-              {
-                "label": "规模",
-                "value": "≈29.07亿(2026-06-30，A/C合并)"
-              },
-              {
-                "label": "费率",
-                "value": "运作0.8/赎回1.5/申购0"
-              },
-              {
-                "label": "下一步",
-                "value": "下周复审"
-              }
-            ],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "cand-007077",
-            "title": "汇添富中证医药ETF联接C",
-            "subtitle": "007077 · 候选池",
-            "status": {
-              "text": "观察",
-              "kind": "muted"
-            },
-            "amount": null,
-            "amount_label": null,
-            "reasons": [
-              "资料/市场条件未齐：与(017140 华宝中证有色金属ETF联接A)比较：趋势、情绪、原持仓未高估、原持仓趋势未破、原持仓资金未撤离、四维比较未全优、置换方案不成立",
-              "生命周期：待评审（复核23次；本周评审；未通过下次复核2026-12-20）"
-            ],
-            "detail": "",
-            "tone": "muted",
-            "meta": [
-              {
-                "label": "规模",
-                "value": "≈2.13亿(2026-06-30，A/C合并)"
-              },
-              {
-                "label": "费率",
-                "value": "运作1/赎回1.5/申购0"
-              },
-              {
-                "label": "下一步",
-                "value": "下周复审"
-              }
-            ],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "cand-007300",
-            "title": "国联安中证全指半导体ETF联接A(007300/C:007301)",
-            "subtitle": "007300 · 候选池",
-            "status": {
-              "text": "观察",
-              "kind": "muted"
-            },
-            "amount": null,
-            "amount_label": null,
-            "reasons": [
-              "资料/市场条件未齐：与(017140 华宝中证有色金属ETF联接A)比较：趋势、原持仓未高估、原持仓趋势未破、原持仓资金未撤离、置换方案不成立",
-              "生命周期：待评审（复核7次；本周评审；未通过下次复核2026-12-20）"
-            ],
-            "detail": "",
-            "tone": "muted",
-            "meta": [
-              {
-                "label": "规模",
-                "value": "≈20.07亿(2026-06-30基金资产净值)"
-              },
-              {
-                "label": "费率",
-                "value": "运作0.6/赎回1.5/申购0.8"
-              },
-              {
-                "label": "下一步",
-                "value": "下周复审"
-              }
-            ],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "cand-009881",
-            "title": "广发中证医疗ETF联接C(7.8亿)",
-            "subtitle": "009881 · 候选池",
-            "status": {
-              "text": "观察",
-              "kind": "muted"
-            },
-            "amount": null,
-            "amount_label": null,
-            "reasons": [
-              "资料/市场条件未齐：与(017140 华宝中证有色金属ETF联接A)比较：趋势、原持仓未高估、原持仓趋势未破、原持仓资金未撤离、置换方案不成立",
-              "生命周期：待评审（复核26次；本周评审；未通过下次复核2026-12-20）"
-            ],
-            "detail": "",
-            "tone": "muted",
-            "meta": [
-              {
-                "label": "规模",
-                "value": "≈14.66亿(2026-06-30，A/C合并)"
-              },
-              {
-                "label": "费率",
-                "value": "运作0.85/赎回1.5/申购0"
-              },
-              {
-                "label": "下一步",
-                "value": "下周复审"
-              }
-            ],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "cand-011613",
-            "title": "华夏科创50ETF联接C",
-            "subtitle": "011613 · 候选池",
-            "status": {
-              "text": "观察",
-              "kind": "muted"
-            },
-            "amount": null,
-            "amount_label": null,
-            "reasons": [
-              "资料/市场条件未齐：与(017140 华宝中证有色金属ETF联接A)比较：趋势、情绪、原持仓未高估、原持仓资金未撤离、置换方案不成立",
-              "生命周期：待评审（复核16次；本周评审；未通过下次复核2026-12-20）"
-            ],
-            "detail": "",
-            "tone": "muted",
-            "meta": [
-              {
-                "label": "规模",
-                "value": "≈63.80亿(2026-06-30基金资产净值)"
-              },
-              {
-                "label": "费率",
-                "value": "运作0.45/赎回1.5/申购0"
-              },
-              {
-                "label": "下一步",
-                "value": "下周复审"
-              }
-            ],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "cand-110026",
-            "title": "易方达创业板ETF联接A(53.1亿,A类限频≥30日)",
-            "subtitle": "110026 · 候选池",
-            "status": {
-              "text": "观察",
-              "kind": "muted"
-            },
-            "amount": null,
-            "amount_label": null,
-            "reasons": [
-              "资料/市场条件未齐：与(017140 华宝中证有色金属ETF联接A)比较：趋势、原持仓未高估、原持仓趋势未破、原持仓资金未撤离、置换方案不成立",
-              "生命周期：待评审（复核26次；本周评审；未通过下次复核2026-12-20）"
-            ],
-            "detail": "",
-            "tone": "muted",
-            "meta": [
-              {
-                "label": "规模",
-                "value": "≈104.86亿(2026-06-30，A/C合并)"
-              },
-              {
-                "label": "费率",
-                "value": "运作0"
-              },
-              {
-                "label": "下一步",
-                "value": "下周复审"
-              }
-            ],
-            "collapsible": true,
-            "amount_first": false
-          }
-        ]
+        "cards": [],
+        "empty": "本期无可纳入候选"
       }
     ],
     "empty": null

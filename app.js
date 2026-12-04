@@ -320,7 +320,11 @@ function renderActionPage(display) {
 function renderFundGroups(groups) {
   const opts = groups.map((g, i) => `<option value="${i}">${esc(g.title)} · ${(g.cards || []).length}${U.ui_fund_count_unit||''}</option>`).join('');
   const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select></div>`;
-  const body = groups.map((g, i) => `<details class="app-action-group fund-group" data-group="${i}" open><summary><h2>${esc(g.title)}<span class="fund-group-count">${(g.cards || []).length}</span></h2></summary><div class="app-card-list">${(g.cards || []).map(c => renderAppCard(c)).join('')}</div></details>`).join('');
+  const body = groups.map((g, i) => {
+    const cards = (g.cards || []).map(c => renderAppCard(c)).join('');
+    const empty = g.empty ? `<p class="fund-group-empty">${esc(g.empty)}</p>` : '';
+    return `<details class="app-action-group fund-group" data-group="${i}" open><summary><h2>${esc(g.title)}<span class="fund-group-count">${(g.cards || []).length}</span></h2></summary><div class="app-card-list">${cards}${empty}</div></details>`;
+  }).join('');
   return filter + body;
 }
 

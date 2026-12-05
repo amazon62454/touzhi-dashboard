@@ -561,9 +561,9 @@ nav.top a.active::after {
 .app-page-heading h1 { font-size: var(--fs-xl); line-height: 1.35; }
 .app-page-heading p { margin: var(--sp-1) 0 0; color: var(--c-text-2); font-size: var(--fs-base); }
 .app-page-heading > span { flex: none; color: var(--c-text-3); font-size: var(--fs-xs); }
-.app-summary { border-left: 4px solid var(--c-primary); }
-.app-summary.warn { border-left-color: var(--c-warn); }
-.app-summary.muted { border-left-color: var(--c-border-strong); }
+.app-summary { border-left: none; border: 1px solid rgba(37,99,235,.16); border-radius: 16px; box-shadow: 0 1px 2px rgba(16,24,40,.04); }
+.app-summary.warn { border-color: rgba(217,119,6,.28); }
+.app-summary.muted { border-color: rgba(16,24,40,.08); }
 .app-summary-headline { color: var(--c-text); font-size: var(--fs-lg); font-weight: 700; line-height: 1.45; }
 .app-summary > p { margin: var(--sp-2) 0 0; color: var(--c-text-2); font-size: var(--fs-base); }
 .app-summary-primary { display: flex; align-items: baseline; justify-content: space-between; gap: var(--sp-3); margin-top: var(--sp-4); padding-top: var(--sp-3); border-top: 1px dashed var(--c-border); }

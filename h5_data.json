@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:05:10",
+  "generated_at": "2026-12-05T19:07:49",
   "base_date": "2026-12-04",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T19:05:10",
+        "as_of": "2026-12-05T19:07:49",
         "next_review_date": "2026-12-07",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3762,14 +3762,14 @@
     "band_eval": {
       "band": "band_eval",
       "title": "周日档 · 定投评估",
-      "summary": "部分操作可执行，其余受规则/结构限制",
+      "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T19:05:10",
+        "as_of": "2026-12-05T19:07:49",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
-        "headline": "部分操作可执行，其余受规则/结构限制",
+        "headline": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
         "data_complete": true,
         "actions": [
           {
@@ -7257,7 +7257,7 @@
         "header": {
           "title": "周日档 · 定投评估",
           "base_date": "2026-12-04",
-          "state_label": "部分可执行",
+          "state_label": "已完成·部分受限",
           "state_kind": "muted",
           "run_notice": "",
           "legend": "",
@@ -8397,7 +8397,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T19:05:10",
+        "as_of": "2026-12-05T19:07:49",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -28033,7 +28033,7 @@
                       {
                         "type": "parameter_node",
                         "title": "周日｜分批执行计划",
-                        "state_label": "部分可执行",
+                        "state_label": "已完成·部分受限",
                         "children": [
                           {
                             "type": "text",
@@ -28162,7 +28162,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "部分可执行",
+                                  "value": "已完成·部分受限",
                                   "format": "text"
                                 },
                                 {
@@ -28279,7 +28279,7 @@
                       {
                         "type": "parameter_node",
                         "title": "你本人执行｜真实账户",
-                        "state_label": "部分可执行",
+                        "state_label": "已完成·部分受限",
                         "children": [
                           {
                             "type": "text",
@@ -28307,7 +28307,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "部分可执行",
+                                  "value": "已完成·部分受限",
                                   "format": "text"
                                 },
                                 {
@@ -28586,7 +28586,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "部分可执行",
+                              "value": "已完成·部分受限",
                               "format": "text"
                             },
                             {
@@ -28765,7 +28765,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T19:05:10",
+        "as_of": "2026-12-05T19:07:49",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -32827,7 +32827,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-05T19:05:10",
+    "generated_at": "2026-12-05T19:07:49",
     "projection_id": "wf_e81a088f845f134c",
     "visual": {
       "title": "操作流程总览",
@@ -33371,7 +33371,7 @@
         "title": "周日｜分批执行计划",
         "trigger": "每周日，月度之后",
         "state": "blocked",
-        "state_label": "部分可执行",
+        "state_label": "已完成·部分受限",
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-12-04",
         "review_date": "2026-12-05",
@@ -33411,7 +33411,7 @@
           },
           {
             "label": "计划状态",
-            "value": "部分可执行",
+            "value": "已完成·部分受限",
             "source": "档位正式有效性"
           }
         ]
@@ -33456,7 +33456,7 @@
         "title": "你本人执行｜真实账户",
         "trigger": "按有效报告操作",
         "state": "blocked",
-        "state_label": "部分可执行",
+        "state_label": "已完成·部分受限",
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-12-04",
         "review_date": "2026-12-05",
@@ -33464,7 +33464,7 @@
         "inputs": [
           {
             "label": "可执行计划",
-            "value": "部分可执行",
+            "value": "已完成·部分受限",
             "source": "周日报告"
           },
           {
@@ -33572,7 +33572,7 @@
         "target": "execution",
         "label": "有效执行报告",
         "status": "manual",
-        "actual": "部分可执行",
+        "actual": "已完成·部分受限",
         "guidance": "用户按有效报告在真实账户执行。",
         "status_label": "人工执行"
       },
@@ -33690,7 +33690,7 @@
     "ui_data_awaiting": "等待正式评估",
     "ui_data_status_desc": "只显示当前有效结论",
     "ui_state_active": "可执行",
-    "ui_state_partial": "部分可执行",
+    "ui_state_partial": "已完成·部分受限",
     "ui_state_blocked": "数据不足",
     "ui_state_no_action": "无需操作",
     "ui_state_expired": "本期动作已失效",
@@ -33837,7 +33837,7 @@
     "ui_chain_state_expired": "已失效",
     "ui_chain_state_no_action": "无需操作",
     "ui_chain_state_observation": "观察",
-    "ui_chain_state_partial": "部分可执行",
+    "ui_chain_state_partial": "已完成·部分受限",
     "ui_chain_state_test": "测试",
     "ui_chain_state_valid": "有效",
     "ui_chain_inputs": "输入",

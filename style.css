@@ -602,7 +602,7 @@ nav.top a.active::after {
 .app-card-value-row { margin-top: var(--sp-2); display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
 /* R1005：金额+持有市值并入副标题行（与基金代码同一行） */
 .app-card-sub { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-.app-card-sub-dot { color: var(--c-line); margin: 0; }
+.app-card-sub-dot { color: var(--c-line); margin: 0 3px; }
 .app-card-amount-inline { font-size: 17px; font-weight: 750; color: var(--c-info); font-variant-numeric: tabular-nums; line-height: 1.35; }
 .app-card-amount-inline.pos { color: var(--c-danger); }
 .app-card-amount-inline.neg { color: var(--c-success); }

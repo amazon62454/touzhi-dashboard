@@ -189,8 +189,17 @@ function renderNode(node) {
       return `<div class="empty">${node.title ? `<div class="empty-title">${esc(node.title)}</div>` : ''}${esc(node.note || '')}</div>`;
     case 'text':
       return `<p class="${esc(node.style || 'muted')}">${esc(node.text || '')}</p>`;
-    case 'kv':
-      return `<div class="money-row"><span>${esc(node.label)}${node.note ? `<small> ${esc(node.note)}</small>` : ''}</span><strong class="num ${esc(node.tone || '')}">${formatCell(node.value)}</strong></div>`;
+    case 'kv': {
+      // 语义色修正：文本型"正面状态"(安全区/预算内/无需减仓)用绿，不用 A股"涨红"；
+      // 数值 0 用中性灰（如回撤 0.00% 不该标红）。
+      let tone = node.tone || '';
+      const pick = v => (v && typeof v === 'object' && 'value' in v) ? pick(v.value) : v;
+      const raw = pick(node.value);
+      const isNum = typeof raw === 'number';
+      if (isNum && raw === 0) tone = 'zero';
+      else if (!isNum && tone === 'pos') tone = 'ok';
+      return `<div class="money-row"><span>${esc(node.label)}${node.note ? `<small> ${esc(node.note)}</small>` : ''}</span><strong class="num ${esc(tone)}">${formatCell(node.value)}</strong></div>`;
+    }
     case 'metrics':
       return `<div class="metric-grid">${(node.items || []).map(item => `<div class="metric ${esc(item.tone || '')}"><div class="metric-label">${esc(item.label)}</div><div class="metric-value ${esc(item.tone || '')}">${formatCell(item.value)}</div></div>`).join('')}</div>`;
     case 'table': {

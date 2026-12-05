@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:44:46",
+  "generated_at": "2026-12-05T12:31:43",
   "base_date": "2026-12-03",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T11:44:46",
+        "as_of": "2026-12-05T12:31:43",
         "next_review_date": "2026-12-07",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3752,7 +3752,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T11:44:46",
+        "as_of": "2026-12-05T12:31:43",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8362,7 +8362,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T11:44:46",
+        "as_of": "2026-12-05T12:31:43",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -28297,7 +28297,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T11:44:46",
+        "as_of": "2026-12-05T12:31:43",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -32358,7 +32358,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-05T11:44:46",
+    "generated_at": "2026-12-05T12:31:43",
     "projection_id": "wf_5eedacbd85c0e6d2",
     "visual": {
       "title": "操作流程总览",
@@ -33591,7 +33591,7 @@
     "ui_addon_status_ready": "本期加仓",
     "ui_addon_amount": "建议加仓",
     "ui_addon_reason_score": "五维评分{score}达门槛{threshold}",
-    "ui_action_checked_title": "本期已检查（无动作项）",
+    "ui_action_checked_title": "其余检查项 · 本期不用动",
     "ui_checked_none": "无",
     "ui_checked_skip": "无需",
     "ui_checked_reduce_none": "无触发高点回撤或止损减仓",
@@ -33646,7 +33646,13 @@
     "ui_fund_lock_redeem": "可赎回",
     "ui_fund_lock_kind": "持有期",
     "ui_lc_stage_halted": "暂停新增",
-    "ui_candidate_lifecycle": "生命周期"
+    "ui_candidate_lifecycle": "生命周期",
+    "ui_trigger_addon": "评分达门槛才加",
+    "ui_trigger_reduce": "触及回撤红线才减仓",
+    "ui_trigger_swap": "候选达四维+四确认闭环才置换",
+    "ui_trigger_refill": "有已执行减仓后才回补",
+    "ui_trigger_netadd": "占比超预警线才净增",
+    "ui_trigger_rebalance": "超出债券容忍带才转换"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -33814,37 +33820,42 @@
       }
     ],
     "checked": {
-      "title": "本期已检查（无动作项）",
+      "title": "其余检查项 · 本期不用动",
       "items": [
         {
           "key": "addon",
           "label": "加仓机会",
           "result": "无",
-          "detail": "嘉实中证新能源汽车指数C：未达到加仓门槛，本笔不操作；易方达恒生港股通创新药ETF联接A：已达结构上限，新增额度顺延，本期不新增；财通景气甄选一年持有C：不参与"
+          "detail": "嘉实中证新能源汽车指数C：未达到加仓门槛，本笔不操作；易方达恒生港股通创新药ETF联接A：已达结构上限，新增额度顺延，本期不新增；财通景气甄选一年持有C：不参与",
+          "trigger": "评分达门槛才加"
         },
         {
           "key": "swap",
           "label": "置换",
           "result": "无",
-          "detail": "无候选达四维+四确认闭环"
+          "detail": "无候选达四维+四确认闭环",
+          "trigger": "候选达四维+四确认闭环才置换"
         },
         {
           "key": "refill",
           "label": "回补",
           "result": "无",
-          "detail": "无已执行减仓，回补不启动"
+          "detail": "无已执行减仓，回补不启动",
+          "trigger": "有已执行减仓后才回补"
         },
         {
           "key": "netadd",
           "label": "净增",
           "result": "无",
-          "detail": "净增未触发（占比未达预警线或火力未溢出）"
+          "detail": "净增未触发（占比未达预警线或火力未溢出）",
+          "trigger": "占比超预警线才净增"
         },
         {
           "key": "rebalance",
           "label": "债基再平衡",
           "result": "无需",
-          "detail": "债比59.19%，目标55.00%，超出目标4.19个百分点／924.32元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令"
+          "detail": "债比59.19%，目标55.00%，超出目标4.19个百分点／924.32元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
+          "trigger": "超出债券容忍带才转换"
         }
       ]
     },

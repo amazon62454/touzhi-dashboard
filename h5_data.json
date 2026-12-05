@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:04:48",
+  "generated_at": "2026-12-05T13:14:43",
   "base_date": "2026-12-03",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T13:04:47",
+        "as_of": "2026-12-05T13:14:42",
         "next_review_date": "2026-12-07",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3752,7 +3752,7 @@
       "summary": "部分操作可执行，其余受规则/结构限制",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T13:04:47",
+        "as_of": "2026-12-05T13:14:42",
         "next_review_date": "2026-12-06",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8362,7 +8362,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T13:04:47",
+        "as_of": "2026-12-05T13:14:42",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -28297,7 +28297,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-05T13:04:47",
+        "as_of": "2026-12-05T13:14:42",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -32358,7 +32358,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-05T13:04:48",
+    "generated_at": "2026-12-05T13:14:43",
     "projection_id": "wf_5eedacbd85c0e6d2",
     "visual": {
       "title": "操作流程总览",
@@ -33655,7 +33655,9 @@
     "ui_trigger_rebalance": "超出债券容忍带才转换",
     "ui_ledger_cash_target": "现金池占目标",
     "ui_ledger_cash_target_fmt": "现金池占现金层目标 {pct}%（目标 {target_pct}% · {target_amt} 元）",
-    "ui_ledger_remain_note": "本期剩余留在预算池内滚动，封账日未用完部分转入现金池"
+    "ui_ledger_remain_note": "本期剩余留在预算池内滚动，封账日未用完部分转入现金池",
+    "ui_ledger_cash_guard_over": "现金池占比 {pct}%，已连续 {n}/{need} 期超 {trigger}%；满期后月预算下调至 {next} 元",
+    "ui_ledger_cash_guard_tier": "现金池超配中：预算档位 {tier}/{max}，建议月预算 {suggested} 元；占比低于 {recover}% 连续 {need} 期回升"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",

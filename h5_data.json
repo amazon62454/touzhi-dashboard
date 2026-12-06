@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:47:14",
+  "generated_at": "2026-12-06T10:50:09",
   "base_date": "2026-12-04",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T10:47:14",
+        "as_of": "2026-12-06T10:50:09",
         "next_review_date": "2026-12-07",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4242,7 +4242,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T10:47:14",
+        "as_of": "2026-12-06T10:50:09",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8876,7 +8876,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T10:47:14",
+        "as_of": "2026-12-06T10:50:09",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -29769,7 +29769,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T10:47:14",
+        "as_of": "2026-12-06T10:50:09",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -33831,7 +33831,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-06T10:47:14",
+    "generated_at": "2026-12-06T10:50:09",
     "projection_id": "wf_4180d8a272934c04",
     "visual": {
       "title": "操作流程总览",
@@ -35587,18 +35587,8 @@
           },
           {
             "type": "text",
-            "text": "本期剩余留在预算池内滚动，封账日未用完部分转入现金池",
+            "text": "本期剩余留在资金池内，各层按规则从池出账，未用完即低估期弹药",
             "style": "muted"
-          },
-          {
-            "type": "kv",
-            "label": "现金池",
-            "value": {
-              "value": 474.53000000000003,
-              "format": "money"
-            },
-            "tone": "info",
-            "note": ""
           },
           {
             "type": "text",
@@ -35612,17 +35602,7 @@
           },
           {
             "type": "text",
-            "text": "现金池占现金层目标 2.2%（目标 10% · 2,198 元）",
-            "style": "muted"
-          },
-          {
-            "type": "text",
-            "text": "构成：结转 322.16 + 赎回待分配 152.37 元",
-            "style": "muted"
-          },
-          {
-            "type": "text",
-            "text": "上期（10-20~11-19）已封账 → 转入 11-20~12-19，结转现金池 322.16 元",
+            "text": "上期（10-20~11-19）已封账，结余 322.16 元已计入资金池期初",
             "style": "muted"
           }
         ]

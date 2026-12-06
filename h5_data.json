@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:11:59",
+  "generated_at": "2026-12-06T09:13:57",
   "base_date": "2026-12-04",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T03:11:58",
+        "as_of": "2026-12-06T09:13:57",
         "next_review_date": "2026-12-07",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4242,7 +4242,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T03:11:58",
+        "as_of": "2026-12-06T09:13:57",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8860,7 +8860,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T03:11:58",
+        "as_of": "2026-12-06T09:13:57",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -10314,6 +10314,40 @@
       },
       "data_issues": [
         {
+          "issue_key": "band_daily:review_missing:stop_reviews:010363",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "escalated",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-03T05:10:04",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": null,
+          "updated_at": "2026-12-06T05:10:05",
+          "band": "band_daily",
+          "gap_type": "review_missing",
+          "fund_code": "010363",
+          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"010363\", \"fund_name\": \"信澳匠心臻选两年持有\", \"missing\": [\"long_performance:基准指数季度不足:中证中小盘700指数\"], \"status\": \"pending\"}",
+          "owner": "小艺",
+          "occurrences": 3,
+          "last_seen_at": "2026-12-06T05:10:05",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "信澳匠心臻选两年持有"
+        },
+        {
           "issue_key": "local_amount_refresh:931250",
           "source": "东方财富妙想",
           "target_key": "HSSCID.HI",
@@ -10696,7 +10730,7 @@
           ]
         },
         {
-          "issue_key": "band_daily:review_missing:stop_reviews:010363",
+          "issue_key": "band_daily:review_missing:stop_reviews:017491",
           "source": null,
           "target_key": null,
           "metric": null,
@@ -10716,18 +10750,18 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-04T05:10:04",
+          "updated_at": "2026-12-06T05:10:05",
           "band": "band_daily",
           "gap_type": "review_missing",
-          "fund_code": "010363",
-          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"010363\", \"fund_name\": \"信澳匠心臻选两年持有\", \"missing\": [\"long_performance:基准指数季度不足:中证中小盘700指数\"], \"status\": \"pending\"}",
+          "fund_code": "017491",
+          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"017491\", \"fund_name\": \"财通景气甄选一年持有C\", \"missing\": [\"long_performance:基准指数季度不足:中证港股通综合指数(人民币)\"], \"status\": \"pending\"}",
           "owner": "小艺",
           "occurrences": 2,
-          "last_seen_at": "2026-12-04T05:10:04",
+          "last_seen_at": "2026-12-06T05:10:05",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
-          "fund_name": "信澳匠心臻选两年持有"
+          "fund_name": "财通景气甄选一年持有C"
         },
         {
           "issue_key": "band_eval:review_missing:stop_reviews:010363",
@@ -10750,18 +10784,154 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-04T05:10:04",
+          "updated_at": "2026-12-06T05:10:05",
           "band": "band_eval",
           "gap_type": "review_missing",
           "fund_code": "010363",
           "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"010363\", \"fund_name\": \"信澳匠心臻选两年持有\", \"missing\": [\"long_performance:基准指数季度不足:中证中小盘700指数\"], \"status\": \"pending\"}",
           "owner": "小艺",
-          "occurrences": 1,
-          "last_seen_at": "2026-12-04T05:10:04",
+          "occurrences": 2,
+          "last_seen_at": "2026-12-06T05:10:05",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
           "fund_name": "信澳匠心臻选两年持有"
+        },
+        {
+          "issue_key": "band_eval:review_missing:stop_reviews:017491",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "open",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-06T05:10:05",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": null,
+          "updated_at": "2026-12-06T05:10:05",
+          "band": "band_eval",
+          "gap_type": "review_missing",
+          "fund_code": "017491",
+          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"017491\", \"fund_name\": \"财通景气甄选一年持有C\", \"missing\": [\"long_performance:基准指数季度不足:中证港股通综合指数(人民币)\"], \"status\": \"pending\"}",
+          "owner": "小艺",
+          "occurrences": 1,
+          "last_seen_at": "2026-12-06T05:10:05",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "财通景气甄选一年持有C"
+        },
+        {
+          "issue_key": "band_eval:review_missing:add_on_reviews:012544",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "open",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-06T05:10:05",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": null,
+          "updated_at": "2026-12-06T05:10:05",
+          "band": "band_eval",
+          "gap_type": "review_missing",
+          "fund_code": "012544",
+          "detail": "{\"kind\": \"add_on_reviews\", \"fund_code\": \"012544\", \"fund_name\": \"嘉实中证新能源汽车指数C\", \"missing\": [\"基本面\"], \"status\": null}",
+          "owner": "小艺",
+          "occurrences": 1,
+          "last_seen_at": "2026-12-06T05:10:05",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "嘉实中证新能源汽车指数C"
+        },
+        {
+          "issue_key": "band_eval:review_missing:add_on_reviews:024328",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "open",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-06T05:10:05",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": null,
+          "updated_at": "2026-12-06T05:10:05",
+          "band": "band_eval",
+          "gap_type": "review_missing",
+          "fund_code": "024328",
+          "detail": "{\"kind\": \"add_on_reviews\", \"fund_code\": \"024328\", \"fund_name\": \"易方达恒生港股通创新药ETF联接A\", \"missing\": [\"基本面\"], \"status\": null}",
+          "owner": "小艺",
+          "occurrences": 1,
+          "last_seen_at": "2026-12-06T05:10:05",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "易方达恒生港股通创新药ETF联接A"
+        },
+        {
+          "issue_key": "band_eval:review_missing:add_on_reviews:017140",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "open",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-06T05:10:05",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": null,
+          "updated_at": "2026-12-06T05:10:05",
+          "band": "band_eval",
+          "gap_type": "review_missing",
+          "fund_code": "017140",
+          "detail": "{\"kind\": \"add_on_reviews\", \"fund_code\": \"017140\", \"fund_name\": \"华宝中证有色金属ETF联接A\", \"missing\": [\"基本面\"], \"status\": null}",
+          "owner": "小艺",
+          "occurrences": 1,
+          "last_seen_at": "2026-12-06T05:10:05",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "华宝中证有色金属ETF联接A"
         },
         {
           "issue_key": "metric:市盈率PE-TTM近5年分位:000300:2026-12-02",
@@ -18095,8 +18265,79 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "当前138项待处理；系统持续自动补数与升级，不依赖人工识别",
+                        "text": "当前143项待处理；系统持续自动补数与升级，不依赖人工识别",
                         "style": "lead"
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
                       },
                       {
                         "type": "details",
@@ -18801,6 +19042,290 @@
                             "label": "系统下一动作",
                             "value": {
                               "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
                               "format": "text"
                             },
                             "tone": "",
@@ -29228,7 +29753,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T03:11:58",
+        "as_of": "2026-12-06T09:13:57",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -33290,7 +33815,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-06T03:11:59",
+    "generated_at": "2026-12-06T09:13:57",
     "projection_id": "wf_b7616d158dad4e91",
     "visual": {
       "title": "操作流程总览",

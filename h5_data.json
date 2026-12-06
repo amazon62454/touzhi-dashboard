@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:59:31",
+  "generated_at": "2026-12-06T11:04:54",
   "base_date": "2026-12-04",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T10:59:31",
+        "as_of": "2026-12-06T11:04:54",
         "next_review_date": "2026-12-07",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4242,7 +4242,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T10:59:31",
+        "as_of": "2026-12-06T11:04:54",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P206",
         "state": "partial",
@@ -8876,7 +8876,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T10:59:31",
+        "as_of": "2026-12-06T11:04:54",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -29769,7 +29769,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-06T10:59:31",
+        "as_of": "2026-12-06T11:04:54",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -33831,7 +33831,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-06T10:59:31",
+    "generated_at": "2026-12-06T11:04:54",
     "projection_id": "wf_4180d8a272934c04",
     "visual": {
       "title": "操作流程总览",
@@ -35542,19 +35542,91 @@
       },
       {
         "type": "card",
-        "title": "本月资金账本",
+        "title": "资产总览",
         "kind": "",
         "children": [
           {
-            "type": "text",
-            "text": "【整体】总资产 23,437 元 = 基金持仓 21,501 + 资金池 1,936（资金池占 8.3%）",
-            "style": "info"
+            "type": "kv",
+            "label": "总资产",
+            "value": {
+              "value": 23436.739999999998,
+              "format": "money"
+            },
+            "tone": "info",
+            "note": ""
+          },
+          {
+            "type": "kv",
+            "label": "基金持仓",
+            "value": {
+              "value": 21500.579999999998,
+              "format": "money"
+            },
+            "tone": "muted",
+            "note": ""
+          },
+          {
+            "type": "kv",
+            "label": "资金池（未投现金）",
+            "value": {
+              "value": 1936.16,
+              "format": "money"
+            },
+            "tone": "muted",
+            "note": ""
           },
           {
             "type": "text",
-            "text": "【本期】以下为本周期资金进出",
+            "text": "四资产结构（实际占比 / 目标占比）",
             "style": "muted"
           },
+          {
+            "type": "kv",
+            "label": "权益（含FOF）",
+            "value": {
+              "value": 7604.27,
+              "format": "money"
+            },
+            "tone": "warn",
+            "note": "32.4% / 目标 25% · 超 7.4 点"
+          },
+          {
+            "type": "kv",
+            "label": "债券",
+            "value": {
+              "value": 12714.05,
+              "format": "money"
+            },
+            "tone": "",
+            "note": "54.2% / 目标 55% · 低 0.8 点"
+          },
+          {
+            "type": "kv",
+            "label": "黄金",
+            "value": {
+              "value": 1182.26,
+              "format": "money"
+            },
+            "tone": "warn",
+            "note": "5% / 目标 10% · 低 5 点"
+          },
+          {
+            "type": "kv",
+            "label": "现金（资金池）",
+            "value": {
+              "value": 1936.16,
+              "format": "money"
+            },
+            "tone": "",
+            "note": "8.3% / 目标 10% · 低 1.7 点"
+          }
+        ]
+      },
+      {
+        "type": "card",
+        "title": "本月资金账本",
+        "kind": "",
+        "children": [
           {
             "type": "kv",
             "label": "本期周期",
@@ -35602,17 +35674,7 @@
           },
           {
             "type": "text",
-            "text": "资金池余额 1,936 元（20号入池、各层从池出账）",
-            "style": "info"
-          },
-          {
-            "type": "text",
-            "text": "资金池构成：现金层 180 元（四资产现金10%层，原“现金池”即此层）+ 未分配待投 1,756 元",
-            "style": "muted"
-          },
-          {
-            "type": "text",
-            "text": "四资产实际/目标：权益 32.4%/25% · 债券 54.2%/55% · 黄金 5%/10% · 现金 8.3%/10%",
+            "text": "资金池 1,936 元 = 现金层 180（四资产现金10%层，原“现金池”即此层）+ 未分配待投 1,756",
             "style": "muted"
           },
           {

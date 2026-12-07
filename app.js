@@ -282,13 +282,14 @@ function appCardInner(card) {
 
 function renderAppCard(card) {
   const ha = card.has_action ? '1' : '0';
+  const ak = esc(card.action_key || '');
   const body = `${card.detail ? `<p class="app-card-detail">${esc(card.detail)}</p>` : ''}${renderAppMeta(card.meta)}`;
   if (!card.collapsible) {
-    return `<article class="app-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}">${appCardInner(card)}${body}</article>`;
+    return `<article class="app-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}" data-action-key="${ak}">${appCardInner(card)}${body}</article>`;
   }
   const reasons = (card.reasons || []).map(reason => `<li>${esc(reason)}</li>`).join('');
   // R1002：时间轴已移到金额右侧（appCardInner 内），折叠里不再重复
-  return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${body}</div></details>`;
+  return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}" data-action-key="${ak}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${body}</div></details>`;
 }
 
 function renderTimelineInline(tls) {
@@ -339,8 +340,14 @@ function renderActionPage(display) {
 
 function renderFundGroups(groups) {
   const opts = groups.map((g, i) => `<option value="${i}">${esc(g.title)} · ${(g.cards || []).length}${U.ui_fund_count_unit||''}</option>`).join('');
-  // 2026-12-08 用户：分类筛选旁加「有无动作」筛选
-  const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select><select id="fund-action-filter"><option value="all">${esc(U.ui_fund_action_all||'全部动作')}</option><option value="has">${esc(U.ui_fund_action_has||'有动作')}</option><option value="none">${esc(U.ui_fund_action_none||'无动作')}</option></select></div>`;
+  // 2026-12-08 用户：分类筛选旁加动作筛选（按具体动作类型细化：定投/暂停/加仓/减仓…，按当前数据实际出现动态生成）
+  const actCount = {};
+  groups.forEach(g => (g.cards || []).forEach(c => {
+    const k = c.action_key || '';
+    if (k) actCount[k] = (actCount[k] || 0) + 1;
+  }));
+  const actOpts = Object.keys(actCount).map(k => `<option value="${esc(k)}">${esc(k)} ${actCount[k]}${U.ui_fund_count_unit||''}</option>`).join('');
+  const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select><select id="fund-action-filter"><option value="all">${esc(U.ui_fund_action_all||'全部动作')}</option>${actOpts}</select></div>`;
   const body = groups.map((g, i) => {
     const cards = (g.cards || []).map(c => renderAppCard(c)).join('');
     const empty = g.empty ? `<p class="fund-group-empty">${esc(g.empty)}</p>` : '';
@@ -359,9 +366,9 @@ function bindFundFilter() {
     document.querySelectorAll('.fund-group').forEach(sec => {
       const groupOk = (v === 'all' || sec.dataset.group === v);
       let visible = 0;
-      sec.querySelectorAll('[data-has-action]').forEach(card => {
-        const ha = card.getAttribute('data-has-action');
-        const cardOk = (a === 'all' || (a === 'has' && ha === '1') || (a === 'none' && ha === '0'));
+      sec.querySelectorAll('[data-action-key]').forEach(card => {
+        const ak = card.getAttribute('data-action-key');
+        const cardOk = (a === 'all' || ak === a);
         card.style.display = cardOk ? '' : 'none';
         if (cardOk) visible++;
       });

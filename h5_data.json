@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:15:36",
+  "generated_at": "2026-12-08T07:18:22",
   "base_date": "2026-12-07",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T07:15:36",
+        "as_of": "2026-12-08T07:18:22",
         "next_review_date": "2026-12-09",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4341,7 +4341,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T07:15:36",
+        "as_of": "2026-12-08T07:18:22",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8027,7 +8027,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T07:15:36",
+        "as_of": "2026-12-08T07:18:22",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -30828,7 +30828,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T07:15:36",
+        "as_of": "2026-12-08T07:18:22",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -34890,7 +34890,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-08T07:15:36",
+    "generated_at": "2026-12-08T07:18:22",
     "projection_id": "wf_0bfd124d044aed2a",
     "visual": {
       "title": "操作流程总览",
@@ -36743,6 +36743,7 @@
           "text": "暂停",
           "kind": "info"
         },
+        "action_key": "暂停",
         "has_action": true
       },
       {
@@ -36814,6 +36815,7 @@
           "text": "暂停",
           "kind": "info"
         },
+        "action_key": "暂停",
         "has_action": true
       },
       {
@@ -36885,6 +36887,7 @@
           "text": "暂停",
           "kind": "info"
         },
+        "action_key": "暂停",
         "has_action": true
       },
       {
@@ -36956,6 +36959,7 @@
           "text": "暂停",
           "kind": "info"
         },
+        "action_key": "暂停",
         "has_action": true
       },
       {
@@ -37029,6 +37033,7 @@
           "text": "定投",
           "kind": "info"
         },
+        "action_key": "定投",
         "has_action": true
       },
       {
@@ -37071,6 +37076,7 @@
           "text": "持有",
           "kind": "muted"
         },
+        "action_key": "持有",
         "has_action": false
       },
       {
@@ -37142,6 +37148,7 @@
           "text": "持有",
           "kind": "info"
         },
+        "action_key": "持有",
         "has_action": false
       },
       {
@@ -37184,6 +37191,7 @@
           "text": "持有",
           "kind": "muted"
         },
+        "action_key": "持有",
         "has_action": false
       },
       {
@@ -37225,6 +37233,7 @@
           "text": "定投",
           "kind": "info"
         },
+        "action_key": "定投",
         "has_action": true
       },
       {
@@ -37297,6 +37306,7 @@
           "text": "定投",
           "kind": "info"
         },
+        "action_key": "定投",
         "has_action": true
       },
       {
@@ -37369,6 +37379,7 @@
           "text": "定投",
           "kind": "info"
         },
+        "action_key": "定投",
         "has_action": true
       }
     ],
@@ -37447,6 +37458,7 @@
               "text": "定投",
               "kind": "info"
             },
+            "action_key": "定投",
             "has_action": true
           },
           {
@@ -37519,6 +37531,7 @@
               "text": "定投",
               "kind": "info"
             },
+            "action_key": "定投",
             "has_action": true
           }
         ]
@@ -37566,6 +37579,7 @@
               "text": "定投",
               "kind": "info"
             },
+            "action_key": "定投",
             "has_action": true
           },
           {
@@ -37637,6 +37651,7 @@
               "text": "暂停",
               "kind": "info"
             },
+            "action_key": "暂停",
             "has_action": true
           },
           {
@@ -37708,6 +37723,7 @@
               "text": "暂停",
               "kind": "info"
             },
+            "action_key": "暂停",
             "has_action": true
           }
         ]
@@ -37756,6 +37772,7 @@
               "text": "持有",
               "kind": "muted"
             },
+            "action_key": "持有",
             "has_action": false
           },
           {
@@ -37827,6 +37844,7 @@
               "text": "持有",
               "kind": "info"
             },
+            "action_key": "持有",
             "has_action": false
           },
           {
@@ -37869,6 +37887,7 @@
               "text": "持有",
               "kind": "muted"
             },
+            "action_key": "持有",
             "has_action": false
           }
         ]
@@ -37947,6 +37966,7 @@
               "text": "暂停",
               "kind": "info"
             },
+            "action_key": "暂停",
             "has_action": true
           }
         ]
@@ -38024,6 +38044,7 @@
               "text": "暂停",
               "kind": "info"
             },
+            "action_key": "暂停",
             "has_action": true
           }
         ]
@@ -38103,6 +38124,7 @@
               "text": "定投",
               "kind": "info"
             },
+            "action_key": "定投",
             "has_action": true
           }
         ]

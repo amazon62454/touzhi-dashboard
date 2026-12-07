@@ -346,7 +346,7 @@ function renderFundGroups(groups) {
     const k = c.action_key || '';
     if (k) actCount[k] = (actCount[k] || 0) + 1;
   }));
-  const actOpts = Object.keys(actCount).map(k => `<option value="${esc(k)}">${esc(k)} ${actCount[k]}${U.ui_fund_count_unit||''}</option>`).join('');
+  const actOpts = Object.keys(actCount).map(k => `<option value="${esc(k)}" data-unit="${esc(U.ui_fund_count_unit||'')}">${esc(k)} ${actCount[k]}${U.ui_fund_count_unit||''}</option>`).join('');
   const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select><select id="fund-action-filter"><option value="all">${esc(U.ui_fund_action_all||'全部动作')}</option>${actOpts}</select></div>`;
   const body = groups.map((g, i) => {
     const cards = (g.cards || []).map(c => renderAppCard(c)).join('');
@@ -363,12 +363,13 @@ function bindFundFilter() {
   const apply = () => {
     const v = sel ? sel.value : 'all';
     const a = act ? act.value : 'all';
+    // 1) 按分类+动作过滤卡片，更新每组标题可见计数（2026-12-08：叠加筛选时只数必须联动）
     document.querySelectorAll('.fund-group').forEach(sec => {
       const groupOk = (v === 'all' || sec.dataset.group === v);
       let visible = 0;
       sec.querySelectorAll('[data-action-key]').forEach(card => {
         const ak = card.getAttribute('data-action-key');
-        const cardOk = (a === 'all' || ak === a);
+        const cardOk = groupOk && (a === 'all' || ak === a);
         card.style.display = cardOk ? '' : 'none';
         if (cardOk) visible++;
       });
@@ -376,6 +377,38 @@ function bindFundFilter() {
       if (cnt) cnt.textContent = visible;
       sec.style.display = (groupOk && visible > 0) ? '' : 'none';
     });
+    // 2) 动作下拉选项计数按当前分类范围重算（如选“卫星”后“定投 1只”），0 项隐藏
+    if (act) {
+      const inScope = {};
+      document.querySelectorAll('.fund-group').forEach(sec => {
+        if (v !== 'all' && sec.dataset.group !== v) return;
+        sec.querySelectorAll('[data-action-key]').forEach(card => {
+          const ak = card.getAttribute('data-action-key');
+          if (ak) inScope[ak] = (inScope[ak] || 0) + 1;
+        });
+      });
+      act.querySelectorAll('option').forEach(opt => {
+        const k = opt.value;
+        if (k === 'all') return;
+        const n = inScope[k] || 0;
+        opt.textContent = k + ' ' + n + (opt.getAttribute('data-unit') || '');
+        opt.style.display = n === 0 ? 'none' : '';
+      });
+      if (a !== 'all' && !(inScope[a] > 0)) {
+        act.value = 'all';
+        document.querySelectorAll('.fund-group').forEach(sec => {
+          const groupOk = (v === 'all' || sec.dataset.group === v);
+          let visible = 0;
+          sec.querySelectorAll('[data-action-key]').forEach(card => {
+            card.style.display = groupOk ? '' : 'none';
+            if (groupOk) visible++;
+          });
+          const cnt = sec.querySelector('.fund-group-count');
+          if (cnt) cnt.textContent = visible;
+          sec.style.display = (groupOk && visible > 0) ? '' : 'none';
+        });
+      }
+    }
   };
   if (sel) sel.addEventListener('change', apply);
   if (act) act.addEventListener('change', apply);

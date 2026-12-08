@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:36:39",
+  "generated_at": "2026-12-08T21:39:46",
   "base_date": "2026-12-07",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T21:36:38",
+        "as_of": "2026-12-08T21:39:45",
         "next_review_date": "2026-12-09",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4371,7 +4371,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T21:36:38",
+        "as_of": "2026-12-08T21:39:45",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8057,7 +8057,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T21:36:38",
+        "as_of": "2026-12-08T21:39:45",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -30090,7 +30090,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T21:36:38",
+        "as_of": "2026-12-08T21:39:45",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -34152,7 +34152,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-08T21:36:39",
+    "generated_at": "2026-12-08T21:39:46",
     "projection_id": "wf_6417bc4d4052e810",
     "visual": {
       "title": "操作流程总览",
@@ -35795,11 +35795,6 @@
             },
             "tone": "",
             "note": "8.3% / 目标 10% · 低 1.7 点（低 408 元）"
-          },
-          {
-            "type": "text",
-            "text": "本期动作（引擎判定）：权益核心 60 元 · 权益卫星 41 元 · FOF 30 元 · 黄金 停投（减仓信号停投） · 债券 停投（超目标停投） · 现金留存 676 元",
-            "style": "info"
           }
         ]
       },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:55:20",
+  "generated_at": "2026-12-08T18:42:46",
   "base_date": "2026-12-07",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T17:55:20",
+        "as_of": "2026-12-08T18:42:46",
         "next_review_date": "2026-12-09",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4371,7 +4371,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T17:55:20",
+        "as_of": "2026-12-08T18:42:46",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8057,7 +8057,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T17:55:20",
+        "as_of": "2026-12-08T18:42:46",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -16960,7 +16960,7 @@
                   },
                   {
                     "type": "card",
-                    "title": "再平衡方向｜周日决定转换",
+                    "title": "四资产再平衡方向｜周日决定转换",
                     "kind": "",
                     "children": [
                       {
@@ -17001,7 +17001,7 @@
                       },
                       {
                         "type": "kv",
-                        "label": "再平衡结论",
+                        "label": "四资产再平衡结论",
                         "value": {
                           "value": "本轮无需再平衡",
                           "format": "text"
@@ -29874,7 +29874,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-08T17:55:20",
+        "as_of": "2026-12-08T18:42:46",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -33936,7 +33936,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-08T17:55:20",
+    "generated_at": "2026-12-08T18:42:46",
     "projection_id": "wf_6417bc4d4052e810",
     "visual": {
       "title": "操作流程总览",
@@ -34757,7 +34757,7 @@
     "ui_h2_action_list": "操作清单",
     "ui_h2_cash_pool": "现金池",
     "ui_h2_stop_eval": "止损止盈评估",
-    "ui_h2_rebalance": "再平衡方向｜周日决定转换",
+    "ui_h2_rebalance": "四资产再平衡方向｜周日决定转换",
     "ui_h2_funding_review": "月度资金调度台账",
     "ui_h2_scan": "全市场扫描与比较置换",
     "ui_h2_addon_score": "低估加仓评分",
@@ -34972,10 +34972,10 @@
     "ui_lbl_fof_fixed_amount": "FOF独立固定",
     "ui_lbl_execution_total": "本期执行合计",
     "ui_h2_core_execution": "核心逐只分配",
-    "ui_lbl_debt_rebalance_summary": "债比与再平衡",
+    "ui_lbl_debt_rebalance_summary": "债比与四资产再平衡",
     "ui_lbl_debt_actual_target": "当前债比 / 目标",
     "ui_lbl_debt_excess": "偏离目标（百分点）",
-    "ui_lbl_debt_decision": "再平衡结论",
+    "ui_lbl_debt_decision": "四资产再平衡结论",
     "ui_lbl_debt_execution": "月度判定说明",
     "ui_debt_actual_target_value": "{actual} / {target}",
     "ui_debt_excess_value": "{weight}个百分点 / {amount}",
@@ -35107,7 +35107,7 @@
     "ui_app_action_title": "本期该做什么",
     "ui_app_action_subtitle": "先看动作，点开卡片看原因",
     "ui_action_group_invest": "本期定投",
-    "ui_action_group_rebalance": "再平衡",
+    "ui_action_group_rebalance": "四资产再平衡",
     "ui_action_group_risk": "需处理预警",
     "ui_action_total": "本期定投合计",
     "ui_action_debit_date": "扣款日",
@@ -35118,7 +35118,7 @@
     "ui_action_no_current_note": "定投、加仓、减仓、再平衡本期均无触发",
     "ui_action_risk_remain": "仍有风险观察项，请点开查看原因",
     "ui_action_ready_headline": "本期{count}只基金需要定投",
-    "ui_action_rebalance_ready": "本期有债基再平衡需要处理",
+    "ui_action_rebalance_ready": "本期有四资产再平衡需要处理",
     "ui_action_reason_title": "为什么",
     "ui_action_reason_valuation": "估值分位 {value}%",
     "ui_action_reason_score": "综合评分 {value} 分",
@@ -35128,7 +35128,7 @@
     "ui_action_reason_profit": "当前累计收益率 {value}%",
     "ui_action_reason_stop": "止损参考线 {value}%",
     "ui_action_risk_note": "仅展示风险复核结论，不自动生成交易",
-    "ui_action_rebalance_title": "债基再平衡",
+    "ui_action_rebalance_title": "四资产再平衡",
     "ui_action_rebalance_amount": "计划金额",
     "ui_action_amount_invest": "定投金额",
     "ui_action_fund_status": "当前状态",
@@ -35317,7 +35317,7 @@
         },
         {
           "key": "rebalance",
-          "label": "再平衡",
+          "label": "四资产再平衡",
           "result": "无需",
           "detail": "债比61.93%，目标55.00%，超出目标6.93个百分点／1475.14元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
           "trigger": "超出债券容忍带才转换"

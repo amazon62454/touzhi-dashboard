@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:18:39",
+  "generated_at": "2026-12-10T07:21:59",
   "base_date": "2026-12-09",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "当前有 2 项操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:18:39",
+        "as_of": "2026-12-10T07:21:59",
         "next_review_date": "2026-12-11",
         "source_param": "P142/P206",
         "state": "active",
@@ -4704,7 +4704,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:18:39",
+        "as_of": "2026-12-10T07:21:59",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -4728,6 +4728,44 @@
             "long_postpone_limit": 10,
             "valid_until": "2026-12-14T15:00:00",
             "amount": 53.0,
+            "archive_label": ""
+          },
+          {
+            "fund_code": "160119",
+            "fund_name": "南方中证500ETF联接(LOF)A",
+            "action": "定投",
+            "reason": "按季度锁定的核心比例执行",
+            "params": {
+              "role": "core",
+              "reason_code": "core_locked_ratio"
+            },
+            "planned_execution_date": "2026-12-14",
+            "actual_execution_date": "2026-12-14",
+            "is_postponed": false,
+            "postpone_days": 0,
+            "long_postpone": false,
+            "long_postpone_limit": 10,
+            "valid_until": "2026-12-14T15:00:00",
+            "amount": 39.0,
+            "archive_label": ""
+          },
+          {
+            "fund_code": "000051",
+            "fund_name": "华夏沪深300ETF联接A",
+            "action": "定投",
+            "reason": "按季度锁定的核心比例执行",
+            "params": {
+              "role": "core",
+              "reason_code": "core_locked_ratio"
+            },
+            "planned_execution_date": "2026-12-14",
+            "actual_execution_date": "2026-12-14",
+            "is_postponed": false,
+            "postpone_days": 0,
+            "long_postpone": false,
+            "long_postpone_limit": 10,
+            "valid_until": "2026-12-14T15:00:00",
+            "amount": 39.0,
             "archive_label": ""
           },
           {
@@ -4822,44 +4860,6 @@
             "long_postpone_limit": 10,
             "valid_until": "2026-12-14T15:00:00",
             "blocked_reason": "债券超配或预算不足，本期不新增"
-          },
-          {
-            "fund_code": "160119",
-            "fund_name": "南方中证500ETF联接(LOF)A",
-            "action": "定投",
-            "reason": "按季度锁定的核心比例执行",
-            "params": {
-              "role": "core",
-              "reason_code": "core_locked_ratio"
-            },
-            "planned_execution_date": "2026-12-14",
-            "actual_execution_date": "2026-12-14",
-            "is_postponed": false,
-            "postpone_days": 0,
-            "long_postpone": false,
-            "long_postpone_limit": 10,
-            "valid_until": "2026-12-14T15:00:00",
-            "archive_label": "",
-            "blocked_reason": "同基金方向冲突：卖出优先，买入让位"
-          },
-          {
-            "fund_code": "000051",
-            "fund_name": "华夏沪深300ETF联接A",
-            "action": "定投",
-            "reason": "按季度锁定的核心比例执行",
-            "params": {
-              "role": "core",
-              "reason_code": "core_locked_ratio"
-            },
-            "planned_execution_date": "2026-12-14",
-            "actual_execution_date": "2026-12-14",
-            "is_postponed": false,
-            "postpone_days": 0,
-            "long_postpone": false,
-            "long_postpone_limit": 10,
-            "valid_until": "2026-12-14T15:00:00",
-            "archive_label": "",
-            "blocked_reason": "同基金方向冲突：卖出优先，买入让位"
           }
         ],
         "expired": [],
@@ -8486,14 +8486,13 @@
         "action_view": {
           "engine_contract": "h5_band_action_v1",
           "complete": false,
-          "headline": "2026-12-14执行2只，合计83元",
+          "headline": "2026-12-14执行4只，合计161元",
           "note": "暂停项不补买、不替代扣款；逐只金额见下方执行明细。",
           "pending_title": "当前限制与阻断项",
           "pending_items": [
             "已达卫星结构上限，新增额度顺延下一名（2只）",
             "回撤达强制减仓线，本期暂停定投",
             "债券超配或预算不足，本期不新增",
-            "同基金方向冲突：卖出优先，买入让位（2只）",
             "加仓流程：买入条件未通过"
           ]
         }
@@ -8533,7 +8532,7 @@
             "children": [
               {
                 "type": "text",
-                "text": "2026-12-14执行2只，合计83元",
+                "text": "2026-12-14执行4只，合计161元",
                 "style": "decision-main"
               },
               {
@@ -9654,7 +9653,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:18:39",
+        "as_of": "2026-12-10T07:21:59",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -31278,7 +31277,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "2",
+                                  "value": "4",
                                   "format": "text"
                                 },
                                 {
@@ -31909,7 +31908,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:18:39",
+        "as_of": "2026-12-10T07:21:59",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -35971,7 +35970,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-10T07:18:39",
+    "generated_at": "2026-12-10T07:21:59",
     "projection_id": "wf_5b9a12c016bf3ff6",
     "visual": {
       "title": "操作流程总览",
@@ -36544,7 +36543,7 @@
           },
           {
             "label": "可执行基金数",
-            "value": "2",
+            "value": "4",
             "source": "档位正式有效性"
           },
           {
@@ -38314,40 +38313,40 @@
         ],
         "timelines": [
           {
-            "kind": "减仓",
-            "title": "减仓",
-            "band": "band_daily",
+            "kind": "定投",
+            "title": "定投",
+            "band": "band_eval",
             "band_time": "03:10",
-            "band_label": "每日",
-            "band_run_id": "",
+            "band_label": "周日",
+            "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
             "nodes": [
               {
-                "date": "2026-12-10",
+                "date": "2026-12-09",
                 "stage": "判定",
-                "amount": 26.0,
+                "amount": 39.0,
                 "tone": "info",
                 "detail": "待执行，执行后请回传截图"
               },
               {
-                "date": "2026-12-10",
+                "date": "2026-12-13",
                 "stage": "待执行",
                 "amount": null,
                 "tone": "muted",
                 "detail": ""
               }
             ],
-            "state": "待触发",
+            "state": "待定投",
             "blocked": null,
             "closed": false,
             "pending": true,
-            "plan_date": "2026-12-10"
+            "plan_date": "2026-12-13"
           }
         ],
         "lifecycle_status": {
-          "text": "减仓",
+          "text": "定投",
           "kind": "info"
         },
-        "action_key": "减仓",
+        "action_key": "定投",
         "has_action": true
       },
       {
@@ -38399,40 +38398,40 @@
         ],
         "timelines": [
           {
-            "kind": "减仓",
-            "title": "减仓",
-            "band": "band_daily",
+            "kind": "定投",
+            "title": "定投",
+            "band": "band_eval",
             "band_time": "03:10",
-            "band_label": "每日",
-            "band_run_id": "",
+            "band_label": "周日",
+            "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
             "nodes": [
               {
-                "date": "2026-12-10",
+                "date": "2026-12-09",
                 "stage": "判定",
-                "amount": 16.0,
+                "amount": 39.0,
                 "tone": "info",
                 "detail": "待执行，执行后请回传截图"
               },
               {
-                "date": "2026-12-10",
+                "date": "2026-12-13",
                 "stage": "待执行",
                 "amount": null,
                 "tone": "muted",
                 "detail": ""
               }
             ],
-            "state": "待触发",
+            "state": "待定投",
             "blocked": null,
             "closed": false,
             "pending": true,
-            "plan_date": "2026-12-10"
+            "plan_date": "2026-12-13"
           }
         ],
         "lifecycle_status": {
-          "text": "减仓",
+          "text": "定投",
           "kind": "info"
         },
-        "action_key": "减仓",
+        "action_key": "定投",
         "has_action": true
       },
       {
@@ -38792,40 +38791,40 @@
             ],
             "timelines": [
               {
-                "kind": "减仓",
-                "title": "减仓",
-                "band": "band_daily",
+                "kind": "定投",
+                "title": "定投",
+                "band": "band_eval",
                 "band_time": "03:10",
-                "band_label": "每日",
-                "band_run_id": "",
+                "band_label": "周日",
+                "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
                 "nodes": [
                   {
-                    "date": "2026-12-10",
+                    "date": "2026-12-09",
                     "stage": "判定",
-                    "amount": 26.0,
+                    "amount": 39.0,
                     "tone": "info",
                     "detail": "待执行，执行后请回传截图"
                   },
                   {
-                    "date": "2026-12-10",
+                    "date": "2026-12-13",
                     "stage": "待执行",
                     "amount": null,
                     "tone": "muted",
                     "detail": ""
                   }
                 ],
-                "state": "待触发",
+                "state": "待定投",
                 "blocked": null,
                 "closed": false,
                 "pending": true,
-                "plan_date": "2026-12-10"
+                "plan_date": "2026-12-13"
               }
             ],
             "lifecycle_status": {
-              "text": "减仓",
+              "text": "定投",
               "kind": "info"
             },
-            "action_key": "减仓",
+            "action_key": "定投",
             "has_action": true
           },
           {
@@ -38877,40 +38876,40 @@
             ],
             "timelines": [
               {
-                "kind": "减仓",
-                "title": "减仓",
-                "band": "band_daily",
+                "kind": "定投",
+                "title": "定投",
+                "band": "band_eval",
                 "band_time": "03:10",
-                "band_label": "每日",
-                "band_run_id": "",
+                "band_label": "周日",
+                "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
                 "nodes": [
                   {
-                    "date": "2026-12-10",
+                    "date": "2026-12-09",
                     "stage": "判定",
-                    "amount": 16.0,
+                    "amount": 39.0,
                     "tone": "info",
                     "detail": "待执行，执行后请回传截图"
                   },
                   {
-                    "date": "2026-12-10",
+                    "date": "2026-12-13",
                     "stage": "待执行",
                     "amount": null,
                     "tone": "muted",
                     "detail": ""
                   }
                 ],
-                "state": "待触发",
+                "state": "待定投",
                 "blocked": null,
                 "closed": false,
                 "pending": true,
-                "plan_date": "2026-12-10"
+                "plan_date": "2026-12-13"
               }
             ],
             "lifecycle_status": {
-              "text": "减仓",
+              "text": "定投",
               "kind": "info"
             },
-            "action_key": "减仓",
+            "action_key": "定投",
             "has_action": true
           }
         ]

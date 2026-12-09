@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:27:51",
+  "generated_at": "2026-12-10T07:32:28",
   "base_date": "2026-12-09",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -334,13 +334,13 @@
   "funds_page": {
     "period": "11-20~12-19",
     "injection": 1800.0,
-    "spent": 287.0,
-    "remaining": 1513.0,
+    "spent": 317.0,
+    "remaining": 1483.0,
     "cash_pool": 1835.16,
     "channels": [
       {
         "name": "定投",
-        "value": "287.0"
+        "value": "317.0"
       },
       {
         "name": "加仓",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:27:51",
+        "as_of": "2026-12-10T07:32:28",
         "next_review_date": "2026-12-11",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4552,7 +4552,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:27:51",
+        "as_of": "2026-12-10T07:32:28",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9305,7 +9305,7 @@
                     "type": "kv",
                     "label": "回传并更新台账",
                     "value": {
-                      "value": "最新持仓快照2026-12-09；实际扣款/份额回传后才闭环。",
+                      "value": "最新持仓快照2026-12-10；实际扣款/份额回传后才闭环。",
                       "format": "text"
                     },
                     "tone": "",
@@ -9501,7 +9501,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:27:51",
+        "as_of": "2026-12-10T07:32:28",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -18518,7 +18518,7 @@
                         "type": "kv",
                         "label": "定投",
                         "value": {
-                          "value": "287.0",
+                          "value": "317.0",
                           "format": "money"
                         },
                         "tone": "info",
@@ -31386,7 +31386,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "2026-12-09",
+                                  "value": "2026-12-10",
                                   "format": "text"
                                 },
                                 {
@@ -31595,7 +31595,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "2026-12-09",
+                              "value": "2026-12-10",
                               "format": "text"
                             },
                             {
@@ -31613,7 +31613,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "2026-12-09",
+                              "value": "2026-12-10",
                               "format": "text"
                             },
                             {
@@ -31756,7 +31756,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:27:51",
+        "as_of": "2026-12-10T07:32:28",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -35818,8 +35818,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-10T07:27:51",
-    "projection_id": "wf_bec2e4f6c07066b2",
+    "generated_at": "2026-12-10T07:32:28",
+    "projection_id": "wf_1691f580fae955d1",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -35954,7 +35954,7 @@
             {
               "name": "回传并更新台账",
               "status": "pending",
-              "detail": "最新持仓快照2026-12-09；实际扣款/份额回传后才闭环。"
+              "detail": "最新持仓快照2026-12-10；实际扣款/份额回传后才闭环。"
             }
           ],
           "lines": [
@@ -36485,7 +36485,7 @@
         "inputs": [
           {
             "label": "最新持仓快照日",
-            "value": "2026-12-09",
+            "value": "2026-12-10",
             "source": "position_snapshots"
           },
           {
@@ -36572,7 +36572,7 @@
         "target": "ledger",
         "label": "实际执行结果",
         "status": "manual",
-        "actual": "2026-12-09",
+        "actual": "2026-12-10",
         "guidance": "截图/回传→识别核对→台账。",
         "status_label": "人工执行"
       },
@@ -36581,7 +36581,7 @@
         "target": "monthly",
         "label": "持仓与现金事实反馈",
         "status": "feedback",
-        "actual": "2026-12-09",
+        "actual": "2026-12-10",
         "guidance": "台账事实进入后续评估，形成闭环。",
         "status_label": "事实反馈"
       }
@@ -37651,7 +37651,7 @@
             "type": "kv",
             "label": "本期已投",
             "value": {
-              "value": 287.0,
+              "value": 317.0,
               "format": "money"
             },
             "tone": "info",
@@ -37661,7 +37661,7 @@
             "type": "kv",
             "label": "本期剩余",
             "value": {
-              "value": 1513.0,
+              "value": 1483.0,
               "format": "money"
             },
             "tone": "info",

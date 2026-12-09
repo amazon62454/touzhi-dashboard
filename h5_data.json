@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:21:59",
+  "generated_at": "2026-12-10T07:27:51",
   "base_date": "2026-12-09",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -367,47 +367,16 @@
     "band_daily": {
       "band": "band_daily",
       "title": "每日档 · 风控监控",
-      "summary": "当前有 2 项操作",
+      "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:21:59",
+        "as_of": "2026-12-10T07:27:51",
         "next_review_date": "2026-12-11",
         "source_param": "P142/P206",
-        "state": "active",
-        "headline": "当前有 2 项操作",
+        "state": "no_action",
+        "headline": "今天无需操作",
         "data_complete": true,
-        "actions": [
-          {
-            "fund_code": "000051",
-            "fund_name": "华夏沪深300ETF联接A",
-            "action": "减仓",
-            "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-            "planned_execution_date": "2026-12-10",
-            "actual_execution_date": "2026-12-10",
-            "is_postponed": false,
-            "postpone_days": 0,
-            "long_postpone": false,
-            "long_postpone_limit": 10,
-            "valid_until": "2026-12-10T10:30:00",
-            "amount": 16.0,
-            "archive_label": ""
-          },
-          {
-            "fund_code": "160119",
-            "fund_name": "南方中证500ETF联接(LOF)A",
-            "action": "减仓",
-            "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-            "planned_execution_date": "2026-12-10",
-            "actual_execution_date": "2026-12-10",
-            "is_postponed": false,
-            "postpone_days": 0,
-            "long_postpone": false,
-            "long_postpone_limit": 10,
-            "valid_until": "2026-12-10T10:30:00",
-            "amount": 26.0,
-            "archive_label": ""
-          }
-        ],
+        "actions": [],
         "blocked": [],
         "expired": [],
         "planned_execution_date": "2026-12-10",
@@ -419,12 +388,12 @@
         "valid_until": "2026-12-10T10:30:00",
         "next_review_at": "2026-12-11T03:10:00",
         "result_visible_until": "2026-12-11T03:10:00",
-        "result_effective_from": "2026-12-10T03:12:05",
+        "result_effective_from": "2026-12-10T07:26:08",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-12-09",
-      "generated_at": "2026-12-10T03:12:05",
-      "run_kind": "scheduled_formal",
+      "generated_at": "2026-12-10T07:26:08",
+      "run_kind": "manual_formal",
       "items": [
         {
           "fund_code": "017491",
@@ -521,74 +490,6 @@
           }
         },
         {
-          "fund_code": "000051",
-          "fund_name": "华夏沪深300ETF联接A",
-          "action": "减仓",
-          "amount": 16.0,
-          "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-          "params": {
-            "channel": "peak_warning",
-            "reduce_ratio": 30.0,
-            "halt_dca": true,
-            "signals": {
-              "valuation_pct": 77.28,
-              "leader_growth_min": -6.9,
-              "growth_quarters": 1,
-              "flow_out": 1,
-              "above_long_ma": false,
-              "below_long_ma": true,
-              "rally_from_low": 2.26,
-              "turnover_pct": 30.0,
-              "peak_signals": {
-                "profit_deceleration": true,
-                "flow_out": false,
-                "below_long_ma": true,
-                "turnover_hot": false,
-                "rally_overdrawn": false
-              }
-            },
-            "valuation_pct": 77.28,
-            "market_value": 54.27,
-            "cost": 55.0,
-            "profit_rate": -1.33,
-            "current_amount": 0.0
-          }
-        },
-        {
-          "fund_code": "160119",
-          "fund_name": "南方中证500ETF联接(LOF)A",
-          "action": "减仓",
-          "amount": 26.0,
-          "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-          "params": {
-            "channel": "peak_warning",
-            "reduce_ratio": 30.0,
-            "halt_dca": true,
-            "signals": {
-              "valuation_pct": 62.37,
-              "leader_growth_min": 16.14,
-              "growth_quarters": 2,
-              "flow_out": 1,
-              "above_long_ma": false,
-              "below_long_ma": true,
-              "rally_from_low": 9.91,
-              "turnover_pct": 65.0,
-              "peak_signals": {
-                "profit_deceleration": false,
-                "flow_out": false,
-                "below_long_ma": true,
-                "turnover_hot": false,
-                "rally_overdrawn": false
-              }
-            },
-            "valuation_pct": 62.37,
-            "market_value": 89.02,
-            "cost": 87.0,
-            "profit_rate": 2.32,
-            "current_amount": 0.0
-          }
-        },
-        {
           "fund_code": "017140",
           "fund_name": "华宝中证有色金属ETF联接A",
           "action": "持有",
@@ -601,6 +502,21 @@
             "market_value": 347.75,
             "cost": 380.0,
             "current_amount": 25.0
+          }
+        },
+        {
+          "fund_code": "000051",
+          "fund_name": "华夏沪深300ETF联接A",
+          "action": "持有",
+          "amount": null,
+          "reason": "未触发需处理的风控条件",
+          "params": {
+            "profit_rate": -1.33,
+            "drawdown": 0.0,
+            "valuation_pct": 77.28,
+            "market_value": 54.27,
+            "cost": 55.0,
+            "current_amount": 0.0
           }
         },
         {
@@ -631,6 +547,21 @@
             "cost": 2146.98,
             "current_amount": 65.0
           }
+        },
+        {
+          "fund_code": "160119",
+          "fund_name": "南方中证500ETF联接(LOF)A",
+          "action": "持有",
+          "amount": null,
+          "reason": "未触发需处理的风控条件",
+          "params": {
+            "profit_rate": 2.32,
+            "drawdown": 0.0,
+            "valuation_pct": 62.37,
+            "market_value": 89.02,
+            "cost": 87.0,
+            "current_amount": 0.0
+          }
         }
       ],
       "fund_operations": {
@@ -645,14 +576,14 @@
             "erp_amount": 79,
             "detail": "核心宽基；ERP按季度锁比例",
             "fund_codes": [
-              "160119",
-              "000051"
+              "000051",
+              "160119"
             ],
             "reduce": {
-              "amount": 42.0,
-              "display": "42",
-              "compact_display": "42",
-              "tone": "warn"
+              "amount": 0.0,
+              "display": "0",
+              "compact_display": "0",
+              "tone": "muted"
             }
           },
           {
@@ -766,10 +697,10 @@
           "erp_amount": 1800,
           "monthly_remaining": 1513,
           "reduce": {
-            "amount": 42.0,
-            "display": "42",
-            "compact_display": "42",
-            "tone": "warn"
+            "amount": 0.0,
+            "display": "0",
+            "compact_display": "0",
+            "tone": "muted"
           },
           "detail": "11只基金；减仓以每日风控判决与实际成交回传为准"
         },
@@ -781,55 +712,10 @@
         },
         "rows": [
           {
-            "fund_code": "160119",
-            "fund_name": "南方中证500ETF联接(LOF)A",
-            "display_name": "01. 南方中证500ETF联接(LOF)A",
-            "serial_no": 1,
-            "role": "core",
-            "role_label": "核心",
-            "role_order": 10,
-            "regular": {
-              "amount": 39.0,
-              "decision": "定投",
-              "display": "定投39元",
-              "compact_display": "39",
-              "tone": "pos",
-              "reason": "按季度锁定的核心比例执行"
-            },
-            "addon": {
-              "amount": 0.0,
-              "decision": "不参与",
-              "display": "加仓0元",
-              "compact_display": "0",
-              "tone": "muted",
-              "reason": "分位62.37%未进真低估区(<30.0%)"
-            },
-            "conversion": {
-              "amount": 0.0,
-              "decision": "不转换",
-              "display": "转换0元",
-              "compact_display": "0",
-              "tone": "muted",
-              "reason": "未达到真低估门槛；评分29.0低于转换线60.0"
-            },
-            "reduce": {
-              "amount": 26.0,
-              "decision": "减仓",
-              "display": "减仓26元",
-              "compact_display": "26",
-              "tone": "warn",
-              "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道"
-            },
-            "detail_lines": [
-              "减仓｜见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-              "本周定投：定投39元（按季度锁定的核心比例执行）"
-            ]
-          },
-          {
             "fund_code": "000051",
             "fund_name": "华夏沪深300ETF联接A",
-            "display_name": "02. 华夏沪深300ETF联接A",
-            "serial_no": 2,
+            "display_name": "01. 华夏沪深300ETF联接A",
+            "serial_no": 1,
             "role": "core",
             "role_label": "核心",
             "role_order": 10,
@@ -858,15 +744,60 @@
               "reason": "未达到真低估门槛；评分19.0低于转换线60.0"
             },
             "reduce": {
-              "amount": 16.0,
-              "decision": "减仓",
-              "display": "减仓16元",
-              "compact_display": "16",
-              "tone": "warn",
-              "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道"
+              "amount": 0.0,
+              "decision": "持有",
+              "display": "持有·不减仓",
+              "compact_display": "0",
+              "tone": "muted",
+              "reason": "未触发需处理的风控条件"
             },
             "detail_lines": [
-              "减仓｜见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
+              "持有｜未触发需处理的风控条件",
+              "本周定投：定投39元（按季度锁定的核心比例执行）"
+            ]
+          },
+          {
+            "fund_code": "160119",
+            "fund_name": "南方中证500ETF联接(LOF)A",
+            "display_name": "02. 南方中证500ETF联接(LOF)A",
+            "serial_no": 2,
+            "role": "core",
+            "role_label": "核心",
+            "role_order": 10,
+            "regular": {
+              "amount": 39.0,
+              "decision": "定投",
+              "display": "定投39元",
+              "compact_display": "39",
+              "tone": "pos",
+              "reason": "按季度锁定的核心比例执行"
+            },
+            "addon": {
+              "amount": 0.0,
+              "decision": "不参与",
+              "display": "加仓0元",
+              "compact_display": "0",
+              "tone": "muted",
+              "reason": "分位62.37%未进真低估区(<30.0%)"
+            },
+            "conversion": {
+              "amount": 0.0,
+              "decision": "不转换",
+              "display": "转换0元",
+              "compact_display": "0",
+              "tone": "muted",
+              "reason": "未达到真低估门槛；评分29.0低于转换线60.0"
+            },
+            "reduce": {
+              "amount": 0.0,
+              "decision": "持有",
+              "display": "持有·不减仓",
+              "compact_display": "0",
+              "tone": "muted",
+              "reason": "未触发需处理的风控条件"
+            },
+            "detail_lines": [
+              "持有｜未触发需处理的风控条件",
               "本周定投：定投39元（按季度锁定的核心比例执行）"
             ]
           },
@@ -1278,38 +1209,7 @@
         ],
         "candidate_actions": []
       },
-      "attention_items": [
-        {
-          "fund_code": "000051",
-          "fund_name": "华夏沪深300ETF联接A",
-          "action": "减仓",
-          "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-          "planned_execution_date": "2026-12-10",
-          "actual_execution_date": "2026-12-10",
-          "is_postponed": false,
-          "postpone_days": 0,
-          "long_postpone": false,
-          "long_postpone_limit": 10,
-          "valid_until": "2026-12-10T10:30:00",
-          "amount": 16.0,
-          "archive_label": ""
-        },
-        {
-          "fund_code": "160119",
-          "fund_name": "南方中证500ETF联接(LOF)A",
-          "action": "减仓",
-          "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-          "planned_execution_date": "2026-12-10",
-          "actual_execution_date": "2026-12-10",
-          "is_postponed": false,
-          "postpone_days": 0,
-          "long_postpone": false,
-          "long_postpone_limit": 10,
-          "valid_until": "2026-12-10T10:30:00",
-          "amount": 26.0,
-          "archive_label": ""
-        }
-      ],
+      "attention_items": [],
       "normal_items": [
         {
           "fund_code": "017140",
@@ -1324,6 +1224,21 @@
             "market_value": 347.75,
             "cost": 380.0,
             "current_amount": 25.0
+          }
+        },
+        {
+          "fund_code": "000051",
+          "fund_name": "华夏沪深300ETF联接A",
+          "action": "持有",
+          "amount": null,
+          "reason": "未触发需处理的风控条件",
+          "params": {
+            "profit_rate": -1.33,
+            "drawdown": 0.0,
+            "valuation_pct": 77.28,
+            "market_value": 54.27,
+            "cost": 55.0,
+            "current_amount": 0.0
           }
         },
         {
@@ -1353,6 +1268,21 @@
             "market_value": 2151.0,
             "cost": 2146.98,
             "current_amount": 65.0
+          }
+        },
+        {
+          "fund_code": "160119",
+          "fund_name": "南方中证500ETF联接(LOF)A",
+          "action": "持有",
+          "amount": null,
+          "reason": "未触发需处理的风控条件",
+          "params": {
+            "profit_rate": 2.32,
+            "drawdown": 0.0,
+            "valuation_pct": 62.37,
+            "market_value": 89.02,
+            "cost": 87.0,
+            "current_amount": 0.0
           }
         }
       ],
@@ -1467,85 +1397,23 @@
           "run_mode": "live",
           "fund_name": "易方达高质量严选三年持有",
           "rank": null
-        },
-        {
-          "fund_code": "000051",
-          "action": "减仓",
-          "amount": 16.0,
-          "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-          "params": {
-            "channel": "peak_warning",
-            "reduce_ratio": 30.0,
-            "halt_dca": true,
-            "signals": {
-              "valuation_pct": 77.28,
-              "leader_growth_min": -6.9,
-              "growth_quarters": 1,
-              "flow_out": 1,
-              "above_long_ma": false,
-              "below_long_ma": true,
-              "rally_from_low": 2.26,
-              "turnover_pct": 30.0,
-              "peak_signals": {
-                "profit_deceleration": true,
-                "flow_out": false,
-                "below_long_ma": true,
-                "turnover_hot": false,
-                "rally_overdrawn": false
-              }
-            }
-          },
-          "run_mode": "live",
-          "fund_name": "华夏沪深300ETF联接A",
-          "rank": null
-        },
-        {
-          "fund_code": "160119",
-          "action": "减仓",
-          "amount": 26.0,
-          "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-          "params": {
-            "channel": "peak_warning",
-            "reduce_ratio": 30.0,
-            "halt_dca": true,
-            "signals": {
-              "valuation_pct": 62.37,
-              "leader_growth_min": 16.14,
-              "growth_quarters": 2,
-              "flow_out": 1,
-              "above_long_ma": false,
-              "below_long_ma": true,
-              "rally_from_low": 9.91,
-              "turnover_pct": 65.0,
-              "peak_signals": {
-                "profit_deceleration": false,
-                "flow_out": false,
-                "below_long_ma": true,
-                "turnover_hot": false,
-                "rally_overdrawn": false
-              }
-            }
-          },
-          "run_mode": "live",
-          "fund_name": "南方中证500ETF联接(LOF)A",
-          "rank": null
         }
       ],
       "allocation": {
         "amounts": {
-          "权益": 6509.700000000001,
-          "养老FOF": 1180.03,
-          "债券": 12719.17,
           "现金": 1987.5300000000002,
-          "黄金": 1218.65
+          "黄金": 1218.65,
+          "债券": 12719.17,
+          "权益": 6509.700000000001,
+          "养老FOF": 1180.03
         },
         "total": 23615.079999999998,
         "weights": {
-          "权益": 27.57,
-          "养老FOF": 5.0,
-          "债券": 53.86,
           "现金": 8.42,
-          "黄金": 5.16
+          "黄金": 5.16,
+          "债券": 53.86,
+          "权益": 27.57,
+          "养老FOF": 5.0
         }
       },
       "asset_allocation": {
@@ -2193,7 +2061,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-12-10T03:12:05",
+        "generated_at": "2026-12-10T07:26:08",
         "total_assets": 21627.55,
         "position_count": 11,
         "peak_reduce": {
@@ -2239,6 +2107,24 @@
               "code": "009290",
               "name": "富国添享一年持有债券A",
               "drawdown_pct": 1.72,
+              "line_pct": null,
+              "action": "持有",
+              "reason": "未触发需处理的风控条件",
+              "source": "rules_impl"
+            },
+            {
+              "code": "000051",
+              "name": "华夏沪深300ETF联接A",
+              "drawdown_pct": 0.0,
+              "line_pct": null,
+              "action": "持有",
+              "reason": "未触发需处理的风控条件",
+              "source": "rules_impl"
+            },
+            {
+              "code": "160119",
+              "name": "南方中证500ETF联接(LOF)A",
+              "drawdown_pct": 0.0,
               "line_pct": null,
               "action": "持有",
               "reason": "未触发需处理的风控条件",
@@ -2316,12 +2202,12 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-12-10 03:12"
+              "now": "2026-12-10 07:26"
             }
           }
         },
         "summary": {
-          "peak_reduce_count": 5,
+          "peak_reduce_count": 7,
           "position_limit_count": 1,
           "data_missing_dims": [],
           "delegated_dims": [
@@ -2854,7 +2740,7 @@
             "missing": [
               "long_performance:基准指数季度不足:中证港股通综合指数(人民币)"
             ],
-            "reused": false,
+            "reused": true,
             "eval_dims": {
               "manager": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "scale_risk": "达标✅·≈23.81亿(2026-09-30基金资产净值)",
@@ -2876,7 +2762,7 @@
             "missing": [
               "long_performance:基准指数季度不足:中证中小盘700指数"
             ],
-            "reused": false,
+            "reused": true,
             "eval_dims": {
               "manager": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "scale_risk": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
@@ -2922,8 +2808,8 @@
         "action_view": {
           "engine_contract": "h5_band_action_v1",
           "complete": true,
-          "headline": "2026-12-10执行2只，合计42元",
-          "note": "暂停项不补买、不替代扣款；逐只金额见下方执行明细。",
+          "headline": "今天无需操作",
+          "note": "",
           "pending_title": "当前限制与阻断项",
           "pending_items": []
         }
@@ -2942,25 +2828,14 @@
         "template": "沪深300 PE 5年分位 {pct} {cmp} 阈值 {th}% → 四资产ERP {label}态（权益/债券调整，黄金与现金保持战略锚）",
         "template_basis": "四资产ERP {label}态：权益目标与债券派生均扣除黄金目标和现金目标；完整配置见季度档"
       },
-      "next_review": [
-        {
-          "fund_name": "华夏沪深300ETF联接A",
-          "action": "减仓",
-          "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道"
-        },
-        {
-          "fund_name": "南方中证500ETF联接(LOF)A",
-          "action": "减仓",
-          "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道"
-        }
-      ],
+      "next_review": [],
       "source_file": "band_daily|2026-12-09|2026-12-10|2026-12-09#R1#live",
       "data_missing": [],
       "display": {
         "header": {
           "title": "每日档 · 风控监控",
           "base_date": "2026-12-09",
-          "state_label": "可执行",
+          "state_label": "无需操作",
           "state_kind": "muted",
           "run_notice": "",
           "legend": "",
@@ -2974,13 +2849,8 @@
             "children": [
               {
                 "type": "text",
-                "text": "2026-12-10执行2只，合计42元",
+                "text": "今天无需操作",
                 "style": "decision-main"
-              },
-              {
-                "type": "text",
-                "text": "暂停项不补买、不替代扣款；逐只金额见下方执行明细。",
-                "style": "decision-note"
               }
             ]
           },
@@ -2995,10 +2865,10 @@
                   {
                     "id": "reduce",
                     "title": "每日风控与减仓流程",
-                    "tab_state": "待执行",
-                    "state_label": "待执行",
-                    "tone": "info",
-                    "progress": "4/5 步已完成",
+                    "tab_state": "本轮已结束",
+                    "state_label": "本轮已结束",
+                    "tone": "muted",
+                    "progress": "4/5 步已完成 · 1 步无需执行",
                     "steps": [
                       {
                         "name": "每日风控扫描",
@@ -3022,15 +2892,11 @@
                       },
                       {
                         "name": "本人执行与到账回传",
-                        "status": "current",
-                        "status_label": "当前"
+                        "status": "not_applicable",
+                        "status_label": "无需执行"
                       }
                     ],
-                    "current_detail": {
-                      "label": "当前步骤",
-                      "text": "有有效卖出指令才执行；到账后回传。",
-                      "kind": "current"
-                    },
+                    "current_detail": null,
                     "time_rows": [
                       {
                         "type": "flow_time",
@@ -3201,31 +3067,8 @@
                     "detail": "核心宽基；ERP按季度锁比例",
                     "rows": [
                       {
-                        "fund_code": "160119",
-                        "fund_name": "01. 南方中证500ETF联接(LOF)A",
-                        "role_label": "核心",
-                        "holding_amount": 89.02,
-                        "regular": {
-                          "amount": 39.0,
-                          "decision": "定投",
-                          "display": "定投39元",
-                          "compact_display": "39",
-                          "tone": "pos",
-                          "reason": "按季度锁定的核心比例执行"
-                        },
-                        "reduce": {
-                          "amount": 26.0,
-                          "decision": "减仓",
-                          "display": "减仓26元",
-                          "compact_display": "26",
-                          "tone": "warn",
-                          "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道"
-                        },
-                        "detail": "减仓｜见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道；本周定投：定投39元（按季度锁定的核心比例执行）"
-                      },
-                      {
                         "fund_code": "000051",
-                        "fund_name": "02. 华夏沪深300ETF联接A",
+                        "fund_name": "01. 华夏沪深300ETF联接A",
                         "role_label": "核心",
                         "holding_amount": 54.27,
                         "regular": {
@@ -3237,14 +3080,37 @@
                           "reason": "按季度锁定的核心比例执行"
                         },
                         "reduce": {
-                          "amount": 16.0,
-                          "decision": "减仓",
-                          "display": "减仓16元",
-                          "compact_display": "16",
-                          "tone": "warn",
-                          "reason": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道"
+                          "amount": 0.0,
+                          "decision": "持有",
+                          "display": "持有·不减仓",
+                          "compact_display": "0",
+                          "tone": "muted",
+                          "reason": "未触发需处理的风控条件"
                         },
-                        "detail": "减仓｜见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道；本周定投：定投39元（按季度锁定的核心比例执行）"
+                        "detail": "持有｜未触发需处理的风控条件；本周定投：定投39元（按季度锁定的核心比例执行）"
+                      },
+                      {
+                        "fund_code": "160119",
+                        "fund_name": "02. 南方中证500ETF联接(LOF)A",
+                        "role_label": "核心",
+                        "holding_amount": 89.02,
+                        "regular": {
+                          "amount": 39.0,
+                          "decision": "定投",
+                          "display": "定投39元",
+                          "compact_display": "39",
+                          "tone": "pos",
+                          "reason": "按季度锁定的核心比例执行"
+                        },
+                        "reduce": {
+                          "amount": 0.0,
+                          "decision": "持有",
+                          "display": "持有·不减仓",
+                          "compact_display": "0",
+                          "tone": "muted",
+                          "reason": "未触发需处理的风控条件"
+                        },
+                        "detail": "持有｜未触发需处理的风控条件；本周定投：定投39元（按季度锁定的核心比例执行）"
                       }
                     ]
                   },
@@ -3512,10 +3378,10 @@
                   "erp_amount": 21627.55,
                   "monthly_remaining": 1513,
                   "reduce": {
-                    "amount": 42.0,
-                    "display": "42",
-                    "compact_display": "42",
-                    "tone": "warn"
+                    "amount": 0.0,
+                    "display": "0",
+                    "compact_display": "0",
+                    "tone": "muted"
                   },
                   "detail": "11只基金；减仓以每日风控判决与实际成交回传为准",
                   "holding_amount": 21627.55
@@ -4467,7 +4333,7 @@
                     "type": "kv",
                     "label": "生成卖出指令",
                     "value": {
-                      "value": "指令金额42元。",
+                      "value": "已形成“不卖出”结论，不生成卖出金额，也不记成交。",
                       "format": "text"
                     },
                     "tone": "",
@@ -4477,65 +4343,11 @@
                     "type": "kv",
                     "label": "本人执行与到账回传",
                     "value": {
-                      "value": "有有效卖出指令才执行；到账后回传。",
+                      "value": "本轮无卖出指令，无需本人执行或回传。",
                       "format": "text"
                     },
                     "tone": "",
                     "note": ""
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "card",
-            "title": "再评估时点",
-            "kind": "",
-            "children": [
-              {
-                "type": "fund_rows",
-                "rows": [
-                  {
-                    "name": "华夏沪深300ETF联接A",
-                    "code": "",
-                    "badges": [
-                      {
-                        "text": "减仓",
-                        "kind": "muted"
-                      }
-                    ],
-                    "lines": [
-                      [
-                        {
-                          "value": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-                          "format": "text"
-                        }
-                      ]
-                    ],
-                    "detail": "",
-                    "detail_style": "lead",
-                    "amount": null
-                  },
-                  {
-                    "name": "南方中证500ETF联接(LOF)A",
-                    "code": "",
-                    "badges": [
-                      {
-                        "text": "减仓",
-                        "kind": "muted"
-                      }
-                    ],
-                    "lines": [
-                      [
-                        {
-                          "value": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-                          "format": "text"
-                        }
-                      ]
-                    ],
-                    "detail": "",
-                    "detail_style": "lead",
-                    "amount": null
                   }
                 ]
               }
@@ -4548,7 +4360,7 @@
             "children": [
               {
                 "type": "details",
-                "summary": "高点回撤分档（5 只）",
+                "summary": "高点回撤分档（7 只）",
                 "children": [
                   {
                     "type": "table",
@@ -4650,6 +4462,42 @@
                           "value": "未触发需处理的风控条件",
                           "format": "text"
                         }
+                      ],
+                      [
+                        {
+                          "value": "华夏沪深300ETF联接A",
+                          "format": "text"
+                        },
+                        {
+                          "value": 0.0,
+                          "format": "pct"
+                        },
+                        {
+                          "value": "持有",
+                          "format": "text"
+                        },
+                        {
+                          "value": "未触发需处理的风控条件",
+                          "format": "text"
+                        }
+                      ],
+                      [
+                        {
+                          "value": "南方中证500ETF联接(LOF)A",
+                          "format": "text"
+                        },
+                        {
+                          "value": 0.0,
+                          "format": "pct"
+                        },
+                        {
+                          "value": "持有",
+                          "format": "text"
+                        },
+                        {
+                          "value": "未触发需处理的风控条件",
+                          "format": "text"
+                        }
                       ]
                     ]
                   }
@@ -4704,7 +4552,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:21:59",
+        "as_of": "2026-12-10T07:27:51",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9653,7 +9501,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:21:59",
+        "as_of": "2026-12-10T07:27:51",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -11325,13 +11173,13 @@
           "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
           "next_action": "下一正式补跑只重取该缺项",
           "status": "escalated",
-          "attempt_count": 6,
-          "escalation_count": 5,
+          "attempt_count": 7,
+          "escalation_count": 6,
           "first_seen_at": "2026-12-09T19:10:44+00:00",
-          "last_attempt_at": "2026-12-09T23:15:46+00:00",
+          "last_attempt_at": "2026-12-09T23:26:07+00:00",
           "resolved_at": null,
           "created_at": "2026-12-09T19:10:44+00:00",
-          "updated_at": "2026-12-09T23:15:46+00:00",
+          "updated_at": "2026-12-09T23:26:07+00:00",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -11362,13 +11210,13 @@
           "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
           "next_action": "下一正式补跑只重取该缺项",
           "status": "escalated",
-          "attempt_count": 6,
-          "escalation_count": 5,
+          "attempt_count": 7,
+          "escalation_count": 6,
           "first_seen_at": "2026-12-09T19:11:15+00:00",
-          "last_attempt_at": "2026-12-09T23:15:46+00:00",
+          "last_attempt_at": "2026-12-09T23:26:07+00:00",
           "resolved_at": null,
           "created_at": "2026-12-09T19:11:15+00:00",
-          "updated_at": "2026-12-09T23:15:46+00:00",
+          "updated_at": "2026-12-09T23:26:07+00:00",
           "band": null,
           "gap_type": null,
           "fund_code": null,
@@ -19969,7 +19817,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试6次 · 升级5次",
+                              "value": "尝试7次 · 升级6次",
                               "format": "text"
                             },
                             "tone": "",
@@ -20040,7 +19888,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试6次 · 升级5次",
+                              "value": "尝试7次 · 升级6次",
                               "format": "text"
                             },
                             "tone": "",
@@ -31320,7 +31168,7 @@
                       {
                         "type": "parameter_node",
                         "title": "每日｜独立风控",
-                        "state_label": "可执行",
+                        "state_label": "正式数据已生成",
                         "children": [
                           {
                             "type": "text",
@@ -31464,7 +31312,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "可执行",
+                                  "value": "正式数据已生成",
                                   "format": "text"
                                 },
                                 {
@@ -31711,7 +31559,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "可执行",
+                              "value": "正式数据已生成",
                               "format": "text"
                             },
                             {
@@ -31908,7 +31756,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T07:21:59",
+        "as_of": "2026-12-10T07:27:51",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -35970,8 +35818,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-10T07:21:59",
-    "projection_id": "wf_5b9a12c016bf3ff6",
+    "generated_at": "2026-12-10T07:27:51",
+    "projection_id": "wf_bec2e4f6c07066b2",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -35982,6 +35830,7 @@
       "next_action": "2026-12-14按161元计划执行，完成后回传实际扣款。",
       "missing": [
         "本轮无加仓指令",
+        "本轮无减仓指令",
         "本轮无再平衡指令"
       ],
       "steps": [
@@ -36016,14 +35865,14 @@
           "id": "reduce",
           "title": "③ 每日风控与减仓流程",
           "lines": [
-            "待执行｜42元",
+            "本轮已结束｜无需卖出",
             "每日风控 → 四条件/专项评估 → 卖出指令 → 到账回传",
-            "当前：本人执行与到账回传"
+            "本轮已结束"
           ],
           "status": "waiting",
-          "status_label": "待执行｜42元",
+          "status_label": "本轮已结束｜无需卖出",
           "out_label": "下一步",
-          "reason": "按有效卖出指令执行42元并回传到账。"
+          "reason": "继续每日监控；止损观察不等于立即赎回。"
         },
         {
           "id": "rebalance",
@@ -36172,10 +36021,10 @@
         {
           "id": "reduce",
           "title": "③ 每日风控与减仓流程",
-          "state": "待执行｜42元",
+          "state": "本轮已结束｜无需卖出",
           "cadence": "每日风控 → 四条件/专项评估 → 卖出指令 → 到账回传",
-          "current": 5,
-          "next": "按有效卖出指令执行42元并回传到账。",
+          "current": null,
+          "next": "继续每日监控；止损观察不等于立即赎回。",
           "steps": [
             {
               "name": "每日风控扫描",
@@ -36195,19 +36044,19 @@
             {
               "name": "生成卖出指令",
               "status": "done",
-              "detail": "指令金额42元。"
+              "detail": "已形成“不卖出”结论，不生成卖出金额，也不记成交。"
             },
             {
               "name": "本人执行与到账回传",
-              "status": "current",
-              "detail": "有有效卖出指令才执行；到账后回传。"
+              "status": "not_applicable",
+              "detail": "本轮无卖出指令，无需本人执行或回传。"
             }
           ],
           "lines": [
             "财通景气甄选一年持有C(017491)累计收益率-37.57%：系统待补证据，评估截止2026-12-14；信澳匠心臻选两年持有(010363)累计收益率-34.25%：系统待补证据，评估截止2026-12-14",
             "①估值未满足 | ②连续下跌未满足 | ③资金流出未满足 | ④行业见顶满足 → 未形成减仓闭环(①②③自动满足+④AI核查确认缺一不可),不输出减仓指令"
           ],
-          "not_applicable_count": 0,
+          "not_applicable_count": 1,
           "skipped_count": 0,
           "owner_band": "band_daily",
           "related_bands": [
@@ -36562,12 +36411,12 @@
         "id": "daily",
         "title": "每日｜独立风控",
         "trigger": "工作日；高层档日合并",
-        "state": "blocked",
-        "state_label": "可执行",
+        "state": "ready",
+        "state_label": "正式数据已生成",
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-12-09",
         "review_date": "2026-12-10",
-        "generated_at": "2026-12-10T03:12:05",
+        "generated_at": "2026-12-10T07:26:08",
         "inputs": [
           {
             "label": "风控数据基准",
@@ -36611,7 +36460,7 @@
           },
           {
             "label": "风控放行状态",
-            "value": "可执行",
+            "value": "正式数据已生成",
             "source": "每日控制链"
           }
         ],
@@ -36705,7 +36554,7 @@
         "target": "execution",
         "label": "风控控制信号",
         "status": "control",
-        "actual": "可执行",
+        "actual": "正式数据已生成",
         "guidance": "风控优先于实际动作。",
         "status_label": "独立控制"
       },
@@ -37324,60 +37173,6 @@
       ]
     },
     "groups": [
-      {
-        "key": "reduce",
-        "title": "减仓",
-        "cards": [
-          {
-            "id": "risk-000051",
-            "title": "华夏沪深300ETF联接A",
-            "subtitle": "000051",
-            "status": {
-              "text": "减仓",
-              "kind": "warn"
-            },
-            "amount": {
-              "value": 10.53,
-              "format": "number"
-            },
-            "amount_label": "建议减仓份额(份)",
-            "reasons": [
-              "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-              "仅展示风险复核结论，不自动生成交易",
-              "约合金额16.0元（以执行日净值为准）"
-            ],
-            "detail": "",
-            "tone": "warn",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "risk-160119",
-            "title": "南方中证500ETF联接(LOF)A",
-            "subtitle": "160119",
-            "status": {
-              "text": "减仓",
-              "kind": "warn"
-            },
-            "amount": {
-              "value": 14.29,
-              "format": "number"
-            },
-            "amount_label": "建议减仓份额(份)",
-            "reasons": [
-              "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-              "仅展示风险复核结论，不自动生成交易",
-              "约合金额26.0元（以执行日净值为准）"
-            ],
-            "detail": "",
-            "tone": "warn",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          }
-        ]
-      },
       {
         "key": "suspend",
         "title": "暂停/恢复",
@@ -38274,13 +38069,14 @@
         },
         "amount_label": "当前持有市值",
         "reasons": [
-          "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-          "仅展示风险复核结论，不自动生成交易",
-          "约合金额26.0元（以执行日净值为准）",
+          "按季度锁定的核心比例执行",
+          "估值分位 65.05%",
+          "组合角色：核心",
+          "计划扣款日：2026-12-14",
           "五维合计29分（估值0/趋势12.5/资金0/基本面12.5/情绪4），仅作加仓参考；本档定投不按五维评分执行"
         ],
-        "detail": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-        "tone": "warn",
+        "detail": "按季度锁定的核心比例执行",
+        "tone": "info",
         "meta": [
           {
             "label": "持仓收益",
@@ -38301,16 +38097,6 @@
         ],
         "collapsible": true,
         "amount_first": true,
-        "actions": [
-          {
-            "text": "减仓 14.29元",
-            "kind": "warn"
-          },
-          {
-            "text": "本期定投 39元",
-            "kind": "info"
-          }
-        ],
         "timelines": [
           {
             "kind": "定投",
@@ -38359,13 +38145,14 @@
         },
         "amount_label": "当前持有市值",
         "reasons": [
-          "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-          "仅展示风险复核结论，不自动生成交易",
-          "约合金额16.0元（以执行日净值为准）",
+          "按季度锁定的核心比例执行",
+          "估值分位 77.64%",
+          "组合角色：核心",
+          "计划扣款日：2026-12-14",
           "五维合计18.5分（估值0/趋势0/资金0/基本面6/情绪12.5），仅作加仓参考；本档定投不按五维评分执行"
         ],
-        "detail": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-        "tone": "warn",
+        "detail": "按季度锁定的核心比例执行",
+        "tone": "info",
         "meta": [
           {
             "label": "持仓收益",
@@ -38386,16 +38173,6 @@
         ],
         "collapsible": true,
         "amount_first": true,
-        "actions": [
-          {
-            "text": "减仓 10.53元",
-            "kind": "warn"
-          },
-          {
-            "text": "本期定投 39元",
-            "kind": "info"
-          }
-        ],
         "timelines": [
           {
             "kind": "定投",
@@ -38752,13 +38529,14 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-              "仅展示风险复核结论，不自动生成交易",
-              "约合金额26.0元（以执行日净值为准）",
+              "按季度锁定的核心比例执行",
+              "估值分位 65.05%",
+              "组合角色：核心",
+              "计划扣款日：2026-12-14",
               "五维合计29分（估值0/趋势12.5/资金0/基本面12.5/情绪4），仅作加仓参考；本档定投不按五维评分执行"
             ],
-            "detail": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-            "tone": "warn",
+            "detail": "按季度锁定的核心比例执行",
+            "tone": "info",
             "meta": [
               {
                 "label": "持仓收益",
@@ -38779,16 +38557,6 @@
             ],
             "collapsible": true,
             "amount_first": true,
-            "actions": [
-              {
-                "text": "减仓 14.29元",
-                "kind": "warn"
-              },
-              {
-                "text": "本期定投 39元",
-                "kind": "info"
-              }
-            ],
             "timelines": [
               {
                 "kind": "定投",
@@ -38837,13 +38605,14 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-              "仅展示风险复核结论，不自动生成交易",
-              "约合金额16.0元（以执行日净值为准）",
+              "按季度锁定的核心比例执行",
+              "估值分位 77.64%",
+              "组合角色：核心",
+              "计划扣款日：2026-12-14",
               "五维合计18.5分（估值0/趋势0/资金0/基本面6/情绪12.5），仅作加仓参考；本档定投不按五维评分执行"
             ],
-            "detail": "见顶预警触发（高景气结束）→转减仓首批30%，走2.3减仓通道",
-            "tone": "warn",
+            "detail": "按季度锁定的核心比例执行",
+            "tone": "info",
             "meta": [
               {
                 "label": "持仓收益",
@@ -38864,16 +38633,6 @@
             ],
             "collapsible": true,
             "amount_first": true,
-            "actions": [
-              {
-                "text": "减仓 10.53元",
-                "kind": "warn"
-              },
-              {
-                "text": "本期定投 39元",
-                "kind": "info"
-              }
-            ],
             "timelines": [
               {
                 "kind": "定投",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:21:09",
+  "generated_at": "2026-12-10T20:49:53",
   "base_date": "2026-12-10",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -372,7 +372,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T20:21:09",
+        "as_of": "2026-12-10T20:49:53",
         "next_review_date": "2026-12-11",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4364,7 +4364,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T20:21:09",
+        "as_of": "2026-12-10T20:49:53",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9443,7 +9443,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T20:21:09",
+        "as_of": "2026-12-10T20:49:53",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -33105,7 +33105,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T20:21:09",
+        "as_of": "2026-12-10T20:49:53",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -37167,7 +37167,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-10T20:21:09",
+    "generated_at": "2026-12-10T20:49:53",
     "projection_id": "wf_4d64e13b6fede582",
     "visual": {
       "title": "操作流程总览",
@@ -38483,20 +38483,14 @@
       "base_label": "持仓基准 2026-12-10"
     },
     "hero": {
-      "headline": "本期4只基金需要定投",
-      "note": "普通定投按周期锁与实际扣款核销；再平衡资金单独记账，不重复占月预算",
-      "tone": "info",
-      "primary": {
-        "label": "本期定投合计",
-        "value": {
-          "value": 131.0,
-          "format": "money"
-        },
-        "tone": "info"
-      },
+      "headline": "本期已执行完毕（2026-12-07），无需再操作",
+      "note": "下期计划 2026-12-14（周一）执行，金额以周日最终版为准；现在不必设定投",
+      "tone": "muted",
+      "primary": null,
       "meta": [
+        null,
         {
-          "label": "扣款日",
+          "label": "扣款日（周一）",
           "value": {
             "value": "2026-12-14",
             "format": "date"
@@ -38560,112 +38554,6 @@
             ],
             "detail": "债比55.72%，目标55.00%，超出目标0.72个百分点／168.69元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
             "tone": "muted",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          }
-        ]
-      },
-      {
-        "key": "invest",
-        "title": "本期定投",
-        "cards": [
-          {
-            "id": "invest-017140",
-            "title": "华宝中证有色金属ETF联接A",
-            "subtitle": "017140",
-            "status": {
-              "text": "本期定投",
-              "kind": "info"
-            },
-            "amount": {
-              "value": 41.0,
-              "format": "money"
-            },
-            "amount_label": "定投金额",
-            "reasons": [
-              "按月度排名与剩余结构额度分配",
-              "估值分位 37.05%",
-              "月度排名第 3",
-              "组合角色：卫星",
-              "计划扣款日：2026-12-14"
-            ],
-            "detail": "金额依据： 本月权益预算 450 − 已投 317 = 剩余 133 元 扣除 FOF 待投 30 元 → 被动权益可用 103 元 本月还剩 1 周 → 每周被动权益 103 元 剩余按评分排名分配 → 卫星周预算 41 元 ⚠️ 较上版 53 元修正为 41 元（依据最新已投与预算重算，请以本版为准）",
-            "tone": "info",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "invest-160119",
-            "title": "南方中证500ETF联接(LOF)A",
-            "subtitle": "160119",
-            "status": {
-              "text": "本期定投",
-              "kind": "info"
-            },
-            "amount": {
-              "value": 30.0,
-              "format": "money"
-            },
-            "amount_label": "定投金额",
-            "reasons": [
-              "按季度锁定的核心比例执行",
-              "估值分位 65.05%",
-              "组合角色：核心",
-              "计划扣款日：2026-12-14"
-            ],
-            "detail": "金额依据： 本月权益预算 450 − 已投 317 = 剩余 133 元 扣除 FOF 待投 30 元 → 被动权益可用 103 元 本月还剩 1 周 → 每周被动权益 103 元 核心占比 59.67% → 核心周预算 61.46 元 核心 2 只均分 → 每只 30.73 元，向下取整到元 ⚠️ 较上版 39 元修正为 30 元（依据最新已投与预算重算，请以本版为准）",
-            "tone": "info",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "invest-000051",
-            "title": "华夏沪深300ETF联接A",
-            "subtitle": "000051",
-            "status": {
-              "text": "本期定投",
-              "kind": "info"
-            },
-            "amount": {
-              "value": 30.0,
-              "format": "money"
-            },
-            "amount_label": "定投金额",
-            "reasons": [
-              "按季度锁定的核心比例执行",
-              "估值分位 77.64%",
-              "组合角色：核心",
-              "计划扣款日：2026-12-14"
-            ],
-            "detail": "金额依据： 本月权益预算 450 − 已投 317 = 剩余 133 元 扣除 FOF 待投 30 元 → 被动权益可用 103 元 本月还剩 1 周 → 每周被动权益 103 元 核心占比 59.67% → 核心周预算 61.46 元 核心 2 只均分 → 每只 30.73 元，向下取整到元 ⚠️ 较上版 39 元修正为 30 元（依据最新已投与预算重算，请以本版为准）",
-            "tone": "info",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "invest-010267",
-            "title": "兴全安泰积极养老目标五年FOF A",
-            "subtitle": "010267",
-            "status": {
-              "text": "本期定投",
-              "kind": "info"
-            },
-            "amount": {
-              "value": 30.0,
-              "format": "money"
-            },
-            "amount_label": "定投金额",
-            "reasons": [
-              "FOF固定周投，从权益预算独立承担",
-              "组合角色：养老FOF",
-              "计划扣款日：2026-12-14"
-            ],
-            "detail": "金额依据： 本月权益预算 450 − 已投 317 = 剩余 133 元 扣除 FOF 待投 30 元 → 被动权益可用 103 元 本月还剩 1 周 → 每周被动权益 103 元",
-            "tone": "info",
             "meta": [],
             "collapsible": true,
             "amount_first": false
@@ -39256,311 +39144,6 @@
         "has_action": true
       },
       {
-        "id": "fund-010267",
-        "title": "兴全安泰积极养老目标五年FOF A",
-        "subtitle": "010267 · 养老FOF",
-        "amount": {
-          "value": 1180.03,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "FOF固定周投，从权益预算独立承担",
-          "组合角色：养老FOF",
-          "计划扣款日：2026-12-14",
-          "本期持有，无新增动作",
-          "本档未评分，不按0分处理"
-        ],
-        "detail": "FOF固定周投，从权益预算独立承担",
-        "tone": "info",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -123.97,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -9.51,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true,
-        "amount_first": true,
-        "timelines": [
-          {
-            "kind": "定投",
-            "title": "定投",
-            "band": "band_eval",
-            "band_time": "03:10",
-            "band_label": "周日",
-            "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
-            "nodes": [
-              {
-                "date": "2026-12-10",
-                "stage": "判定",
-                "amount": 30.0,
-                "tone": "info",
-                "detail": "待执行，执行后请回传截图"
-              },
-              {
-                "date": "2026-12-13",
-                "stage": "待执行",
-                "amount": null,
-                "tone": "muted",
-                "detail": ""
-              }
-            ],
-            "state": "待定投",
-            "blocked": null,
-            "closed": false,
-            "pending": true,
-            "plan_date": "2026-12-13"
-          }
-        ],
-        "lifecycle_status": {
-          "text": "定投",
-          "kind": "info"
-        },
-        "action_key": "定投",
-        "has_action": true
-      },
-      {
-        "id": "fund-017140",
-        "title": "华宝中证有色金属ETF联接A",
-        "subtitle": "017140 · 卫星",
-        "amount": {
-          "value": 347.75,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "按月度排名与剩余结构额度分配",
-          "估值分位 37.05%",
-          "月度排名第 3",
-          "组合角色：卫星",
-          "计划扣款日：2026-12-14",
-          "五维合计64分（估值30/趋势9/资金0/基本面12.5/情绪12.5），未达到加仓门槛，本笔不操作"
-        ],
-        "detail": "按月度排名与剩余结构额度分配",
-        "tone": "info",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -32.25,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -8.49,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true,
-        "amount_first": true,
-        "timelines": [
-          {
-            "kind": "定投",
-            "title": "定投",
-            "band": "band_eval",
-            "band_time": "03:10",
-            "band_label": "周日",
-            "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
-            "nodes": [
-              {
-                "date": "2026-12-10",
-                "stage": "判定",
-                "amount": 41.0,
-                "tone": "info",
-                "detail": "待执行，执行后请回传截图"
-              },
-              {
-                "date": "2026-12-13",
-                "stage": "待执行",
-                "amount": null,
-                "tone": "muted",
-                "detail": ""
-              }
-            ],
-            "state": "待定投",
-            "blocked": null,
-            "closed": false,
-            "pending": true,
-            "plan_date": "2026-12-13"
-          }
-        ],
-        "lifecycle_status": {
-          "text": "定投",
-          "kind": "info"
-        },
-        "action_key": "定投",
-        "has_action": true
-      },
-      {
-        "id": "fund-160119",
-        "title": "南方中证500ETF联接(LOF)A",
-        "subtitle": "160119 · 核心",
-        "amount": {
-          "value": 89.02,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "按季度锁定的核心比例执行",
-          "估值分位 65.05%",
-          "组合角色：核心",
-          "计划扣款日：2026-12-14",
-          "五维合计29分（估值0/趋势12.5/资金0/基本面12.5/情绪4），仅作加仓参考；本档定投不按五维评分执行"
-        ],
-        "detail": "按季度锁定的核心比例执行",
-        "tone": "info",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": 2.02,
-              "format": "money"
-            },
-            "tone": "pos"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": 2.32,
-              "format": "pct"
-            },
-            "tone": "pos"
-          }
-        ],
-        "collapsible": true,
-        "amount_first": true,
-        "timelines": [
-          {
-            "kind": "定投",
-            "title": "定投",
-            "band": "band_eval",
-            "band_time": "03:10",
-            "band_label": "周日",
-            "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
-            "nodes": [
-              {
-                "date": "2026-12-10",
-                "stage": "判定",
-                "amount": 30.0,
-                "tone": "info",
-                "detail": "待执行，执行后请回传截图"
-              },
-              {
-                "date": "2026-12-13",
-                "stage": "待执行",
-                "amount": null,
-                "tone": "muted",
-                "detail": ""
-              }
-            ],
-            "state": "待定投",
-            "blocked": null,
-            "closed": false,
-            "pending": true,
-            "plan_date": "2026-12-13"
-          }
-        ],
-        "lifecycle_status": {
-          "text": "定投",
-          "kind": "info"
-        },
-        "action_key": "定投",
-        "has_action": true
-      },
-      {
-        "id": "fund-000051",
-        "title": "华夏沪深300ETF联接A",
-        "subtitle": "000051 · 核心",
-        "amount": {
-          "value": 54.27,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "按季度锁定的核心比例执行",
-          "估值分位 77.64%",
-          "组合角色：核心",
-          "计划扣款日：2026-12-14",
-          "五维合计18.5分（估值0/趋势0/资金0/基本面6/情绪12.5），仅作加仓参考；本档定投不按五维评分执行"
-        ],
-        "detail": "按季度锁定的核心比例执行",
-        "tone": "info",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -0.73,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -1.33,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true,
-        "amount_first": true,
-        "timelines": [
-          {
-            "kind": "定投",
-            "title": "定投",
-            "band": "band_eval",
-            "band_time": "03:10",
-            "band_label": "周日",
-            "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
-            "nodes": [
-              {
-                "date": "2026-12-10",
-                "stage": "判定",
-                "amount": 30.0,
-                "tone": "info",
-                "detail": "待执行，执行后请回传截图"
-              },
-              {
-                "date": "2026-12-13",
-                "stage": "待执行",
-                "amount": null,
-                "tone": "muted",
-                "detail": ""
-              }
-            ],
-            "state": "待定投",
-            "blocked": null,
-            "closed": false,
-            "pending": true,
-            "plan_date": "2026-12-13"
-          }
-        ],
-        "lifecycle_status": {
-          "text": "定投",
-          "kind": "info"
-        },
-        "action_key": "定投",
-        "has_action": true
-      },
-      {
         "id": "fund-024328",
         "title": "易方达恒生港股通创新药ETF联接A",
         "subtitle": "024328 · 卫星",
@@ -39702,6 +39285,79 @@
           "kind": "info"
         },
         "action_key": "暂停",
+        "has_action": true
+      },
+      {
+        "id": "fund-010267",
+        "title": "兴全安泰积极养老目标五年FOF A",
+        "subtitle": "010267 · 养老FOF",
+        "amount": {
+          "value": 1180.03,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "本期持有，无新增动作",
+          "本档未评分，不按0分处理"
+        ],
+        "detail": "养老底仓·固定定投",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -123.97,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -9.51,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true,
+        "amount_first": true,
+        "timelines": [
+          {
+            "kind": "定投",
+            "title": "定投",
+            "band": "band_eval",
+            "band_time": "03:10",
+            "band_label": "周日",
+            "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
+            "nodes": [
+              {
+                "date": "2026-12-10",
+                "stage": "判定",
+                "amount": 30.0,
+                "tone": "info",
+                "detail": "待执行，执行后请回传截图"
+              },
+              {
+                "date": "2026-12-13",
+                "stage": "待执行",
+                "amount": null,
+                "tone": "muted",
+                "detail": ""
+              }
+            ],
+            "state": "待定投",
+            "blocked": null,
+            "closed": false,
+            "pending": true,
+            "plan_date": "2026-12-13"
+          }
+        ],
+        "lifecycle_status": {
+          "text": "定投",
+          "kind": "info"
+        },
+        "action_key": "定投",
         "has_action": true
       },
       {
@@ -39861,6 +39517,222 @@
         },
         "action_key": "持有",
         "has_action": false
+      },
+      {
+        "id": "fund-017140",
+        "title": "华宝中证有色金属ETF联接A",
+        "subtitle": "017140 · 卫星",
+        "amount": {
+          "value": 347.75,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "五维合计64分（估值30/趋势9/资金0/基本面12.5/情绪12.5），未达到加仓门槛，本笔不操作"
+        ],
+        "detail": "正常定投",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -32.25,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -8.49,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true,
+        "amount_first": true,
+        "timelines": [
+          {
+            "kind": "定投",
+            "title": "定投",
+            "band": "band_eval",
+            "band_time": "03:10",
+            "band_label": "周日",
+            "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
+            "nodes": [
+              {
+                "date": "2026-12-10",
+                "stage": "判定",
+                "amount": 41.0,
+                "tone": "info",
+                "detail": "待执行，执行后请回传截图"
+              },
+              {
+                "date": "2026-12-13",
+                "stage": "待执行",
+                "amount": null,
+                "tone": "muted",
+                "detail": ""
+              }
+            ],
+            "state": "待定投",
+            "blocked": null,
+            "closed": false,
+            "pending": true,
+            "plan_date": "2026-12-13"
+          }
+        ],
+        "lifecycle_status": {
+          "text": "定投",
+          "kind": "info"
+        },
+        "action_key": "定投",
+        "has_action": true
+      },
+      {
+        "id": "fund-160119",
+        "title": "南方中证500ETF联接(LOF)A",
+        "subtitle": "160119 · 核心",
+        "amount": {
+          "value": 89.02,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "五维合计29分（估值0/趋势12.5/资金0/基本面12.5/情绪4），仅作加仓参考；本档定投不按五维评分执行"
+        ],
+        "detail": "正常定投",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": 2.02,
+              "format": "money"
+            },
+            "tone": "pos"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": 2.32,
+              "format": "pct"
+            },
+            "tone": "pos"
+          }
+        ],
+        "collapsible": true,
+        "amount_first": true,
+        "timelines": [
+          {
+            "kind": "定投",
+            "title": "定投",
+            "band": "band_eval",
+            "band_time": "03:10",
+            "band_label": "周日",
+            "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
+            "nodes": [
+              {
+                "date": "2026-12-10",
+                "stage": "判定",
+                "amount": 30.0,
+                "tone": "info",
+                "detail": "待执行，执行后请回传截图"
+              },
+              {
+                "date": "2026-12-13",
+                "stage": "待执行",
+                "amount": null,
+                "tone": "muted",
+                "detail": ""
+              }
+            ],
+            "state": "待定投",
+            "blocked": null,
+            "closed": false,
+            "pending": true,
+            "plan_date": "2026-12-13"
+          }
+        ],
+        "lifecycle_status": {
+          "text": "定投",
+          "kind": "info"
+        },
+        "action_key": "定投",
+        "has_action": true
+      },
+      {
+        "id": "fund-000051",
+        "title": "华夏沪深300ETF联接A",
+        "subtitle": "000051 · 核心",
+        "amount": {
+          "value": 54.27,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "五维合计18.5分（估值0/趋势0/资金0/基本面6/情绪12.5），仅作加仓参考；本档定投不按五维评分执行"
+        ],
+        "detail": "正常定投",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -0.73,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -1.33,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true,
+        "amount_first": true,
+        "timelines": [
+          {
+            "kind": "定投",
+            "title": "定投",
+            "band": "band_eval",
+            "band_time": "03:10",
+            "band_label": "周日",
+            "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
+            "nodes": [
+              {
+                "date": "2026-12-10",
+                "stage": "判定",
+                "amount": 30.0,
+                "tone": "info",
+                "detail": "待执行，执行后请回传截图"
+              },
+              {
+                "date": "2026-12-13",
+                "stage": "待执行",
+                "amount": null,
+                "tone": "muted",
+                "detail": ""
+              }
+            ],
+            "state": "待定投",
+            "blocked": null,
+            "closed": false,
+            "pending": true,
+            "plan_date": "2026-12-13"
+          }
+        ],
+        "lifecycle_status": {
+          "text": "定投",
+          "kind": "info"
+        },
+        "action_key": "定投",
+        "has_action": true
       }
     ],
     "groups": [
@@ -39878,14 +39750,10 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "按季度锁定的核心比例执行",
-              "估值分位 65.05%",
-              "组合角色：核心",
-              "计划扣款日：2026-12-14",
               "五维合计29分（估值0/趋势12.5/资金0/基本面12.5/情绪4），仅作加仓参考；本档定投不按五维评分执行"
             ],
-            "detail": "按季度锁定的核心比例执行",
-            "tone": "info",
+            "detail": "正常定投",
+            "tone": "muted",
             "meta": [
               {
                 "label": "持仓收益",
@@ -39954,14 +39822,10 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "按季度锁定的核心比例执行",
-              "估值分位 77.64%",
-              "组合角色：核心",
-              "计划扣款日：2026-12-14",
               "五维合计18.5分（估值0/趋势0/资金0/基本面6/情绪12.5），仅作加仓参考；本档定投不按五维评分执行"
             ],
-            "detail": "按季度锁定的核心比例执行",
-            "tone": "info",
+            "detail": "正常定投",
+            "tone": "muted",
             "meta": [
               {
                 "label": "持仓收益",
@@ -40036,15 +39900,10 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "按月度排名与剩余结构额度分配",
-              "估值分位 37.05%",
-              "月度排名第 3",
-              "组合角色：卫星",
-              "计划扣款日：2026-12-14",
               "五维合计64分（估值30/趋势9/资金0/基本面12.5/情绪12.5），未达到加仓门槛，本笔不操作"
             ],
-            "detail": "按月度排名与剩余结构额度分配",
-            "tone": "info",
+            "detail": "正常定投",
+            "tone": "muted",
             "meta": [
               {
                 "label": "持仓收益",
@@ -40585,14 +40444,11 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "FOF固定周投，从权益预算独立承担",
-              "组合角色：养老FOF",
-              "计划扣款日：2026-12-14",
               "本期持有，无新增动作",
               "本档未评分，不按0分处理"
             ],
-            "detail": "FOF固定周投，从权益预算独立承担",
-            "tone": "info",
+            "detail": "养老底仓·固定定投",
+            "tone": "muted",
             "meta": [
               {
                 "label": "持仓收益",

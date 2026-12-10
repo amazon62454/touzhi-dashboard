@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:49:53",
+  "generated_at": "2026-12-10T20:53:08",
   "base_date": "2026-12-10",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -372,7 +372,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T20:49:53",
+        "as_of": "2026-12-10T20:53:07",
         "next_review_date": "2026-12-11",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4364,7 +4364,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T20:49:53",
+        "as_of": "2026-12-10T20:53:07",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9443,7 +9443,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T20:49:53",
+        "as_of": "2026-12-10T20:53:07",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -33105,7 +33105,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T20:49:53",
+        "as_of": "2026-12-10T20:53:07",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -37167,7 +37167,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-10T20:49:53",
+    "generated_at": "2026-12-10T20:53:08",
     "projection_id": "wf_4d64e13b6fede582",
     "visual": {
       "title": "操作流程总览",
@@ -38483,8 +38483,8 @@
       "base_label": "持仓基准 2026-12-10"
     },
     "hero": {
-      "headline": "本期已执行完毕（2026-12-07），无需再操作",
-      "note": "下期计划 2026-12-14（周一）执行，金额以周日最终版为准；现在不必设定投",
+      "headline": "当前无需新增操作",
+      "note": "定投、加仓、减仓、再平衡本期均无触发",
       "tone": "muted",
       "primary": null,
       "meta": [
@@ -38515,52 +38515,7 @@
         }
       ]
     },
-    "groups": [
-      {
-        "key": "suspend",
-        "title": "暂停/恢复",
-        "cards": [
-          {
-            "id": "suspend-004253",
-            "title": "国泰黄金ETF联接C",
-            "subtitle": "004253",
-            "status": {
-              "text": "暂停定投",
-              "kind": "muted"
-            },
-            "amount": null,
-            "amount_label": null,
-            "reasons": [
-              "回撤达强制减仓线，本期暂停定投"
-            ],
-            "detail": "回撤达强制减仓线，本期暂停定投",
-            "tone": "muted",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "suspend-009290",
-            "title": "富国添享一年持有债券A",
-            "subtitle": "009290",
-            "status": {
-              "text": "暂停定投",
-              "kind": "muted"
-            },
-            "amount": null,
-            "amount_label": null,
-            "reasons": [
-              "债比55.72%，目标55.00%，超出目标0.72个百分点／168.69元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令"
-            ],
-            "detail": "债比55.72%，目标55.00%，超出目标0.72个百分点／168.69元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
-            "tone": "muted",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          }
-        ]
-      }
-    ],
+    "groups": [],
     "checked": {
       "title": "其余检查项 · 本期不用动",
       "items": [
@@ -39007,12 +38962,11 @@
         },
         "amount_label": "当前持有市值",
         "reasons": [
-          "债比55.72%，目标55.00%，超出目标0.72个百分点／168.69元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
+          "债券超配或预算不足，本期不新增",
           "本期持有，无新增动作",
-          "本档未评分，不按0分处理",
-          "债券超配或预算不足，本期不新增"
+          "本档未评分，不按0分处理"
         ],
-        "detail": "债比55.72%，目标55.00%，超出目标0.72个百分点／168.69元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
+        "detail": "债券超配或预算不足，本期不新增",
         "tone": "muted",
         "meta": [
           {
@@ -39048,78 +39002,6 @@
                 "amount": null,
                 "tone": "muted",
                 "detail": "债券超配或预算不足，本期不新增"
-              },
-              {
-                "date": "2026-12-14",
-                "stage": "暂停新增",
-                "amount": null,
-                "tone": "muted",
-                "detail": ""
-              }
-            ],
-            "state": "暂停",
-            "blocked": null,
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-12-14"
-          }
-        ],
-        "lifecycle_status": {
-          "text": "暂停",
-          "kind": "info"
-        },
-        "action_key": "暂停",
-        "has_action": true
-      },
-      {
-        "id": "fund-004253",
-        "title": "国泰黄金ETF联接C",
-        "subtitle": "004253 · 黄金",
-        "amount": {
-          "value": 1218.65,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "回撤达强制减仓线，本期暂停定投",
-          "五维合计38分（估值0/趋势9/资金12.5/基本面12.5/情绪4），仅作加仓参考；本档定投不按五维评分执行"
-        ],
-        "detail": "回撤达强制减仓线，本期暂停定投",
-        "tone": "muted",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -142.05,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -10.44,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true,
-        "amount_first": true,
-        "timelines": [
-          {
-            "kind": "暂停",
-            "title": "暂停",
-            "band": "band_eval",
-            "band_time": "03:10",
-            "band_label": "周日",
-            "nodes": [
-              {
-                "date": "2026-12-10",
-                "stage": "判定",
-                "amount": null,
-                "tone": "muted",
-                "detail": "回撤达强制减仓线，本期暂停定投"
               },
               {
                 "date": "2026-12-14",
@@ -39264,6 +39146,78 @@
                 "amount": null,
                 "tone": "muted",
                 "detail": "已达卫星结构上限，新增额度顺延下一名"
+              },
+              {
+                "date": "2026-12-14",
+                "stage": "暂停新增",
+                "amount": null,
+                "tone": "muted",
+                "detail": ""
+              }
+            ],
+            "state": "暂停",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-14"
+          }
+        ],
+        "lifecycle_status": {
+          "text": "暂停",
+          "kind": "info"
+        },
+        "action_key": "暂停",
+        "has_action": true
+      },
+      {
+        "id": "fund-004253",
+        "title": "国泰黄金ETF联接C",
+        "subtitle": "004253 · 黄金",
+        "amount": {
+          "value": 1218.65,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "回撤达强制减仓线，本期暂停定投",
+          "五维合计38分（估值0/趋势9/资金12.5/基本面12.5/情绪4），仅作加仓参考；本档定投不按五维评分执行"
+        ],
+        "detail": "回撤达强制减仓线，本期暂停定投",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -142.05,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -10.44,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true,
+        "amount_first": true,
+        "timelines": [
+          {
+            "kind": "暂停",
+            "title": "暂停",
+            "band": "band_eval",
+            "band_time": "03:10",
+            "band_label": "周日",
+            "nodes": [
+              {
+                "date": "2026-12-10",
+                "stage": "判定",
+                "amount": null,
+                "tone": "muted",
+                "detail": "回撤达强制减仓线，本期暂停定投"
               },
               {
                 "date": "2026-12-14",
@@ -40286,12 +40240,11 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "债比55.72%，目标55.00%，超出目标0.72个百分点／168.69元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
+              "债券超配或预算不足，本期不新增",
               "本期持有，无新增动作",
-              "本档未评分，不按0分处理",
-              "债券超配或预算不足，本期不新增"
+              "本档未评分，不按0分处理"
             ],
-            "detail": "债比55.72%，目标55.00%，超出目标0.72个百分点／168.69元；本轮无需再平衡；未超债券目标容忍带，不生成转换指令",
+            "detail": "债券超配或预算不足，本期不新增",
             "tone": "muted",
             "meta": [
               {

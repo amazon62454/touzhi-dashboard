@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:36:56",
+  "generated_at": "2026-12-10T20:21:09",
   "base_date": "2026-12-10",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -369,14 +369,14 @@
     "band_daily": {
       "band": "band_daily",
       "title": "每日档 · 风控监控",
-      "summary": "今天无需操作",
+      "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T08:36:56",
+        "as_of": "2026-12-10T20:21:09",
         "next_review_date": "2026-12-11",
         "source_param": "P142/P206",
-        "state": "no_action",
-        "headline": "今天无需操作",
+        "state": "expired",
+        "headline": "本次动作已失效，不执行；等待重新评估",
         "data_complete": true,
         "actions": [],
         "blocked": [],
@@ -2747,7 +2747,7 @@
               "manager": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "scale_risk": "达标✅·≈23.81亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-43.75%，同期沪深300仅跌约-8.54%；2026Q3持仓显示电子(33.82%)、通信(20.08%)、机械设备(17.58%)合计占比超71%，重仓南亚新材(8.86%)、鼎泰高科(8.47%)、源杰科技(7.16%)等AI算力/光模块标的，12月9日单日重仓股普遍下跌（南亚新材-5.72%、源杰科技-4.36%、昀冢科技-4.58%），与科技赛道同期大幅回调高度吻合。但缺乏基金经理变更、风格漂移或选股能力持续恶化的直接证据，故fund_quality_deteriorating无法判定。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-43.75%，同期沪深300仅跌-8.54%；持仓集中于电子(33.82%)、通信(20.08%)等科技赛道，前十大重仓占比70.22%，高集中度放大板块回调冲击。但基金经理金梓才任期年化回报+32.60%，2026上半年选股贡献+149.53%，晨星三年评级5星，夏普比率优于98%同类，超额收益能力未恶化，回撤主因系赛道beta下行而非管理能力退化。"
             }
           },
           {
@@ -2769,7 +2769,7 @@
               "manager": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "scale_risk": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3个月最大回撤达28.03%-40.91%，同期重仓行业电子(26.16%)、机械设备(19.63%)及制造业(77.32%)处于调整周期；2026上半年选股贡献+99.78%、行业配置贡献+65.96%，但近3月收益-34.14%显著跑输沪深300(-8.54%月度)，显示赛道beta拖累明显。持仓集中度Top10约50.81%，Q3新进日联科技、汇聚科技等，调仓频繁但未获取到基金经理变更或风控指标恶化等质量劣化证据。"
+              "attribution": "赛道整体回调=False；基金质量恶化=False；依据：截至2026-12-09基金净值1.4814；2026Q3十大重仓股近1月(11.11-12.10)涨跌幅分化显著：芯碁微装+32.94%、精智达+12.61%、南亚新材+9.74%、飞荣达+5.47%、日联科技+2.52%，而东山精密-11.06%、剑桥科技-5.95%、睿创微纳-5.68%。重仓赛道（半导体设备/PCB/光模块）内部表现分化，非系统性板块回调；缺乏基金经理调仓失误或选股能力下降的直接证据，无法判定质量恶化。"
             }
           }
         ],
@@ -2810,7 +2810,7 @@
         "action_view": {
           "engine_contract": "h5_band_action_v1",
           "complete": true,
-          "headline": "今天无需操作",
+          "headline": "本次动作已失效，不执行；等待重新评估",
           "note": "",
           "pending_title": "当前限制与阻断项",
           "pending_items": []
@@ -2837,25 +2837,24 @@
         "header": {
           "title": "每日档 · 风控监控",
           "base_date": "2026-12-09",
-          "state_label": "无需操作",
+          "state_label": "本期动作已失效",
           "state_kind": "muted",
           "run_notice": "",
-          "legend": "",
-          "time_rows": []
+          "legend": "时间说明：数据基准日＝本次结果所用数据的截止日；结果展示至＝下次评估发布后自动替换。",
+          "time_rows": [
+            {
+              "type": "kv",
+              "label": "动作有效期至",
+              "value": {
+                "value": "2026-12-10T10:30:00",
+                "format": "datetime"
+              },
+              "tone": "",
+              "note": ""
+            }
+          ]
         },
         "sections": [
-          {
-            "type": "card",
-            "title": "本期行动结论",
-            "kind": "accent",
-            "children": [
-              {
-                "type": "text",
-                "text": "今天无需操作",
-                "style": "decision-main"
-              }
-            ]
-          },
           {
             "type": "card",
             "title": "本档操作流程",
@@ -4354,195 +4353,6 @@
                 ]
               }
             ]
-          },
-          {
-            "type": "card",
-            "title": "风险守卫",
-            "kind": "warn",
-            "children": [
-              {
-                "type": "details",
-                "summary": "高点回撤分档（7 只）",
-                "children": [
-                  {
-                    "type": "table",
-                    "headers": [
-                      "基金",
-                      "回撤",
-                      "处置",
-                      "原因"
-                    ],
-                    "aligns": [],
-                    "class_name": "",
-                    "rows": [
-                      [
-                        {
-                          "value": "易方达恒生港股通创新药ETF联接A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 10.22,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "易方达高质量严选三年持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": 36.97,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "观察",
-                          "format": "text"
-                        },
-                        {
-                          "value": "高点回撤达强制减仓线，持有期内到期执行",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "华宝中证有色金属ETF联接A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 23.74,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "国泰黄金ETF联接C",
-                          "format": "text"
-                        },
-                        {
-                          "value": 22.2,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "观察",
-                          "format": "text"
-                        },
-                        {
-                          "value": "高点回撤达审视线，启动专项评估",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "富国添享一年持有债券A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 1.72,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "华夏沪深300ETF联接A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 0.0,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "南方中证500ETF联接(LOF)A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 0.0,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ]
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "details",
-                "summary": "单只仓位上限（1 只）",
-                "children": [
-                  {
-                    "type": "table",
-                    "headers": [
-                      "基金",
-                      "当前占比",
-                      "上限",
-                      "处置"
-                    ],
-                    "aligns": [],
-                    "class_name": "",
-                    "rows": [
-                      [
-                        {
-                          "value": "富国添享一年持有债券A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 58.81,
-                          "format": "pct"
-                        },
-                        {
-                          "value": 30.0,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "停止新增·不机械卖出·存量待自然消化",
-                          "format": "text"
-                        }
-                      ]
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "empty": null
@@ -4554,7 +4364,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T08:36:56",
+        "as_of": "2026-12-10T20:21:09",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -4722,11 +4532,11 @@
         "valid_until": "2026-12-14T15:00:00",
         "next_review_at": "2026-12-13T03:10:00",
         "result_visible_until": "2026-12-13T03:10:00",
-        "result_effective_from": "2026-12-10T08:33:42",
+        "result_effective_from": "2026-12-10T20:19:54",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-12-10",
-      "generated_at": "2026-12-10T08:33:42",
+      "generated_at": "2026-12-10T20:19:54",
       "run_kind": "formal_repair",
       "items": [
         {
@@ -5799,18 +5609,18 @@
       "allocation": {
         "amounts": {
           "现金": 1987.5300000000002,
-          "黄金": 1218.65,
+          "养老FOF": 1180.03,
           "债券": 12719.17,
           "权益": 6509.700000000001,
-          "养老FOF": 1180.03
+          "黄金": 1218.65
         },
         "total": 23615.079999999998,
         "weights": {
           "现金": 8.42,
-          "黄金": 5.16,
+          "养老FOF": 5.0,
           "债券": 53.86,
           "权益": 27.57,
-          "养老FOF": 5.0
+          "黄金": 5.16
         }
       },
       "asset_allocation": {
@@ -7327,7 +7137,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-12-10T08:33:42",
+        "generated_at": "2026-12-10T20:19:54",
         "total_assets": 21627.55,
         "position_count": 11,
         "peak_reduce": {
@@ -7404,7 +7214,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-12-10 08:33"
+              "now": "2026-12-10 20:19"
             }
           }
         },
@@ -7897,7 +7707,7 @@
               "manager": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "scale_risk": "达标✅·≈23.81亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-43.75%，同期沪深300仅跌约-8.54%；2026Q3持仓显示电子(33.82%)、通信(20.08%)、机械设备(17.58%)合计占比超71%，重仓南亚新材(8.86%)、鼎泰高科(8.47%)、源杰科技(7.16%)等AI算力/光模块标的，12月9日单日重仓股普遍下跌（南亚新材-5.72%、源杰科技-4.36%、昀冢科技-4.58%），与科技赛道同期大幅回调高度吻合。但缺乏基金经理变更、风格漂移或选股能力持续恶化的直接证据，故fund_quality_deteriorating无法判定。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-43.75%，同期沪深300仅跌-8.54%；持仓集中于电子(33.82%)、通信(20.08%)等科技赛道，前十大重仓占比70.22%，高集中度放大板块回调冲击。但基金经理金梓才任期年化回报+32.60%，2026上半年选股贡献+149.53%，晨星三年评级5星，夏普比率优于98%同类，超额收益能力未恶化，回撤主因系赛道beta下行而非管理能力退化。"
             }
           },
           {
@@ -7919,7 +7729,7 @@
               "manager": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "scale_risk": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3个月最大回撤达28.03%-40.91%，同期重仓行业电子(26.16%)、机械设备(19.63%)及制造业(77.32%)处于调整周期；2026上半年选股贡献+99.78%、行业配置贡献+65.96%，但近3月收益-34.14%显著跑输沪深300(-8.54%月度)，显示赛道beta拖累明显。持仓集中度Top10约50.81%，Q3新进日联科技、汇聚科技等，调仓频繁但未获取到基金经理变更或风控指标恶化等质量劣化证据。"
+              "attribution": "赛道整体回调=False；基金质量恶化=False；依据：截至2026-12-09基金净值1.4814；2026Q3十大重仓股近1月(11.11-12.10)涨跌幅分化显著：芯碁微装+32.94%、精智达+12.61%、南亚新材+9.74%、飞荣达+5.47%、日联科技+2.52%，而东山精密-11.06%、剑桥科技-5.95%、睿创微纳-5.68%。重仓赛道（半导体设备/PCB/光模块）内部表现分化，非系统性板块回调；缺乏基金经理调仓失误或选股能力下降的直接证据，无法判定质量恶化。"
             }
           }
         ],
@@ -8489,7 +8299,7 @@
         "template_basis": "四资产ERP {label}态：权益目标与债券派生均扣除黄金目标和现金目标；完整配置见季度档"
       },
       "next_review": [],
-      "source_file": "band_eval|2026-12-10|2026-12-10|2026-12-10#R4#live",
+      "source_file": "band_eval|2026-12-10|2026-12-10|2026-12-10#R5#live",
       "data_missing": [
         "gold_layer:资金",
         "gold_layer:趋势"
@@ -9633,7 +9443,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T08:36:56",
+        "as_of": "2026-12-10T20:21:09",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -11087,6 +10897,524 @@
       },
       "data_issues": [
         {
+          "issue_key": "dimension:2026-12-10:160119:flows",
+          "source": "同基准衍生数据",
+          "target_key": "160119",
+          "metric": "主力5日净流入",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "160119的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:38:39+00:00",
+          "last_attempt_at": "2026-12-10T12:18:58+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:38:39+00:00",
+          "updated_at": "2026-12-10T12:18:58+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:017140:flows",
+          "source": "同基准衍生数据",
+          "target_key": "017140",
+          "metric": "主力5日净流入",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "017140的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:37:31+00:00",
+          "last_attempt_at": "2026-12-10T12:18:57+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:37:31+00:00",
+          "updated_at": "2026-12-10T12:18:57+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:024328:trends",
+          "source": "同基准衍生数据",
+          "target_key": "024328",
+          "metric": "趋势",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "024328的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:37:50+00:00",
+          "last_attempt_at": "2026-12-10T12:18:57+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:37:50+00:00",
+          "updated_at": "2026-12-10T12:18:57+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:024328:flows",
+          "source": "同基准衍生数据",
+          "target_key": "024328",
+          "metric": "主力5日净流入",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "024328的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:38:01+00:00",
+          "last_attempt_at": "2026-12-10T12:18:57+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:38:01+00:00",
+          "updated_at": "2026-12-10T12:18:57+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:024328:leader",
+          "source": "同基准衍生数据",
+          "target_key": "024328",
+          "metric": "核心龙头逐季净利增速",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "024328的核心龙头逐季净利增速未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:38:01+00:00",
+          "last_attempt_at": "2026-12-10T12:18:57+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:38:01+00:00",
+          "updated_at": "2026-12-10T12:18:57+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:160119:trends",
+          "source": "同基准衍生数据",
+          "target_key": "160119",
+          "metric": "趋势",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "160119的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:38:14+00:00",
+          "last_attempt_at": "2026-12-10T12:18:57+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:38:14+00:00",
+          "updated_at": "2026-12-10T12:18:57+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:004253:flows",
+          "source": "同基准衍生数据",
+          "target_key": "004253",
+          "metric": "主力5日净流入",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "004253的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:36:39+00:00",
+          "last_attempt_at": "2026-12-10T12:18:56+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:36:39+00:00",
+          "updated_at": "2026-12-10T12:18:56+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:004253:leader",
+          "source": "同基准衍生数据",
+          "target_key": "004253",
+          "metric": "核心龙头逐季净利增速",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "004253的核心龙头逐季净利增速未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:36:39+00:00",
+          "last_attempt_at": "2026-12-10T12:18:56+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:36:39+00:00",
+          "updated_at": "2026-12-10T12:18:56+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:012544:trends",
+          "source": "同基准衍生数据",
+          "target_key": "012544",
+          "metric": "趋势",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "012544的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:36:49+00:00",
+          "last_attempt_at": "2026-12-10T12:18:56+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:36:49+00:00",
+          "updated_at": "2026-12-10T12:18:56+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:012544:flows",
+          "source": "同基准衍生数据",
+          "target_key": "012544",
+          "metric": "主力5日净流入",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "012544的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:37:03+00:00",
+          "last_attempt_at": "2026-12-10T12:18:56+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:37:03+00:00",
+          "updated_at": "2026-12-10T12:18:56+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:017140:trends",
+          "source": "同基准衍生数据",
+          "target_key": "017140",
+          "metric": "趋势",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "017140的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:37:11+00:00",
+          "last_attempt_at": "2026-12-10T12:18:56+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:37:11+00:00",
+          "updated_at": "2026-12-10T12:18:56+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:000051:trends",
+          "source": "同基准衍生数据",
+          "target_key": "000051",
+          "metric": "趋势",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "000051的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:35:59+00:00",
+          "last_attempt_at": "2026-12-10T12:18:55+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:35:59+00:00",
+          "updated_at": "2026-12-10T12:18:55+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:000051:flows",
+          "source": "同基准衍生数据",
+          "target_key": "000051",
+          "metric": "主力5日净流入",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "000051的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:36:18+00:00",
+          "last_attempt_at": "2026-12-10T12:18:55+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:36:18+00:00",
+          "updated_at": "2026-12-10T12:18:55+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
+          "issue_key": "dimension:2026-12-10:004253:trends",
+          "source": "同基准衍生数据",
+          "target_key": "004253",
+          "metric": "趋势",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-10\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-12-10\"]",
+          "last_success_date": null,
+          "error_category": "data_unavailable",
+          "raw_error": "004253的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
+          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+          "next_action": "下一正式补跑只重取该缺项",
+          "status": "escalated",
+          "attempt_count": 5,
+          "escalation_count": 4,
+          "first_seen_at": "2026-12-09T23:36:26+00:00",
+          "last_attempt_at": "2026-12-10T12:18:55+00:00",
+          "resolved_at": null,
+          "created_at": "2026-12-09T23:36:26+00:00",
+          "updated_at": "2026-12-10T12:18:55+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-10"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-12-10"
+          ]
+        },
+        {
           "issue_key": "band_daily:dimension:024328",
           "source": null,
           "target_key": null,
@@ -11289,524 +11617,6 @@
           "actual_coverage": [],
           "missing_coverage": [],
           "fund_name": "财通景气甄选一年持有C"
-        },
-        {
-          "issue_key": "dimension:2026-12-10:160119:flows",
-          "source": "同基准衍生数据",
-          "target_key": "160119",
-          "metric": "主力5日净流入",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "160119的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:38:39+00:00",
-          "last_attempt_at": "2026-12-10T00:32:40+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:38:39+00:00",
-          "updated_at": "2026-12-10T00:32:40+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:024328:trends",
-          "source": "同基准衍生数据",
-          "target_key": "024328",
-          "metric": "趋势",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "024328的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:37:50+00:00",
-          "last_attempt_at": "2026-12-10T00:32:28+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:37:50+00:00",
-          "updated_at": "2026-12-10T00:32:28+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:024328:flows",
-          "source": "同基准衍生数据",
-          "target_key": "024328",
-          "metric": "主力5日净流入",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "024328的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:38:01+00:00",
-          "last_attempt_at": "2026-12-10T00:32:28+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:38:01+00:00",
-          "updated_at": "2026-12-10T00:32:28+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:024328:leader",
-          "source": "同基准衍生数据",
-          "target_key": "024328",
-          "metric": "核心龙头逐季净利增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "024328的核心龙头逐季净利增速未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:38:01+00:00",
-          "last_attempt_at": "2026-12-10T00:32:28+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:38:01+00:00",
-          "updated_at": "2026-12-10T00:32:28+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:160119:trends",
-          "source": "同基准衍生数据",
-          "target_key": "160119",
-          "metric": "趋势",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "160119的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:38:14+00:00",
-          "last_attempt_at": "2026-12-10T00:32:28+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:38:14+00:00",
-          "updated_at": "2026-12-10T00:32:28+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:012544:flows",
-          "source": "同基准衍生数据",
-          "target_key": "012544",
-          "metric": "主力5日净流入",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "012544的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:37:03+00:00",
-          "last_attempt_at": "2026-12-10T00:32:27+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:37:03+00:00",
-          "updated_at": "2026-12-10T00:32:27+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:017140:trends",
-          "source": "同基准衍生数据",
-          "target_key": "017140",
-          "metric": "趋势",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "017140的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:37:11+00:00",
-          "last_attempt_at": "2026-12-10T00:32:27+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:37:11+00:00",
-          "updated_at": "2026-12-10T00:32:27+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:017140:flows",
-          "source": "同基准衍生数据",
-          "target_key": "017140",
-          "metric": "主力5日净流入",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "017140的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:37:31+00:00",
-          "last_attempt_at": "2026-12-10T00:32:27+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:37:31+00:00",
-          "updated_at": "2026-12-10T00:32:27+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:004253:flows",
-          "source": "同基准衍生数据",
-          "target_key": "004253",
-          "metric": "主力5日净流入",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "004253的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:36:39+00:00",
-          "last_attempt_at": "2026-12-10T00:32:26+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:36:39+00:00",
-          "updated_at": "2026-12-10T00:32:26+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:004253:leader",
-          "source": "同基准衍生数据",
-          "target_key": "004253",
-          "metric": "核心龙头逐季净利增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "004253的核心龙头逐季净利增速未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:36:39+00:00",
-          "last_attempt_at": "2026-12-10T00:32:26+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:36:39+00:00",
-          "updated_at": "2026-12-10T00:32:26+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:012544:trends",
-          "source": "同基准衍生数据",
-          "target_key": "012544",
-          "metric": "趋势",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "012544的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:36:49+00:00",
-          "last_attempt_at": "2026-12-10T00:32:26+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:36:49+00:00",
-          "updated_at": "2026-12-10T00:32:26+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:004253:trends",
-          "source": "同基准衍生数据",
-          "target_key": "004253",
-          "metric": "趋势",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "004253的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:36:26+00:00",
-          "last_attempt_at": "2026-12-10T00:32:18+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:36:26+00:00",
-          "updated_at": "2026-12-10T00:32:18+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:000051:flows",
-          "source": "同基准衍生数据",
-          "target_key": "000051",
-          "metric": "主力5日净流入",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "000051的主力5日净流入未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:36:18+00:00",
-          "last_attempt_at": "2026-12-10T00:32:12+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:36:18+00:00",
-          "updated_at": "2026-12-10T00:32:12+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-10:000051:trends",
-          "source": "同基准衍生数据",
-          "target_key": "000051",
-          "metric": "趋势",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-10\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-10\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "000051的趋势未取得2026-12-10基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "escalated",
-          "attempt_count": 4,
-          "escalation_count": 3,
-          "first_seen_at": "2026-12-09T23:35:59+00:00",
-          "last_attempt_at": "2026-12-10T00:31:55+00:00",
-          "resolved_at": null,
-          "created_at": "2026-12-09T23:35:59+00:00",
-          "updated_at": "2026-12-10T00:31:55+00:00",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-10"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-10"
-          ]
         },
         {
           "issue_key": "dimension:2026-12-09:004253:leader",
@@ -17765,7 +17575,7 @@
               "manager": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "scale_risk": "达标✅·≈23.81亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-43.75%，同期沪深300仅跌约-8.54%；2026Q3持仓显示电子(33.82%)、通信(20.08%)、机械设备(17.58%)合计占比超71%，重仓南亚新材(8.86%)、鼎泰高科(8.47%)、源杰科技(7.16%)等AI算力/光模块标的，12月9日单日重仓股普遍下跌（南亚新材-5.72%、源杰科技-4.36%、昀冢科技-4.58%），与科技赛道同期大幅回调高度吻合。但缺乏基金经理变更、风格漂移或选股能力持续恶化的直接证据，故fund_quality_deteriorating无法判定。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-43.75%，同期沪深300仅跌-8.54%；持仓集中于电子(33.82%)、通信(20.08%)等科技赛道，前十大重仓占比70.22%，高集中度放大板块回调冲击。但基金经理金梓才任期年化回报+32.60%，2026上半年选股贡献+149.53%，晨星三年评级5星，夏普比率优于98%同类，超额收益能力未恶化，回撤主因系赛道beta下行而非管理能力退化。"
             }
           },
           {
@@ -17787,7 +17597,7 @@
               "manager": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "scale_risk": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3个月最大回撤达28.03%-40.91%，同期重仓行业电子(26.16%)、机械设备(19.63%)及制造业(77.32%)处于调整周期；2026上半年选股贡献+99.78%、行业配置贡献+65.96%，但近3月收益-34.14%显著跑输沪深300(-8.54%月度)，显示赛道beta拖累明显。持仓集中度Top10约50.81%，Q3新进日联科技、汇聚科技等，调仓频繁但未获取到基金经理变更或风控指标恶化等质量劣化证据。"
+              "attribution": "赛道整体回调=False；基金质量恶化=False；依据：截至2026-12-09基金净值1.4814；2026Q3十大重仓股近1月(11.11-12.10)涨跌幅分化显著：芯碁微装+32.94%、精智达+12.61%、南亚新材+9.74%、飞荣达+5.47%、日联科技+2.52%，而东山精密-11.06%、剑桥科技-5.95%、睿创微纳-5.68%。重仓赛道（半导体设备/PCB/光模块）内部表现分化，非系统性板块回调；缺乏基金经理调仓失误或选股能力下降的直接证据，无法判定质量恶化。"
             }
           }
         ],
@@ -19966,432 +19776,6 @@
                       },
                       {
                         "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "换问法/换数据源补维度；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "换问法/换数据源补维度；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "补复核缺项/换源；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "补复核缺项/换源；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "补复核缺项/换源；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "补复核缺项/换源；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
                         "summary": "160119 · 主力5日净流入",
                         "children": [
                           {
@@ -20433,433 +19817,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试4次 · 升级3次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "024328 · 趋势",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试4次 · 升级3次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "024328 · 主力5日净流入",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试4次 · 升级3次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "024328 · 核心龙头逐季净利增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试4次 · 升级3次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "160119 · 趋势",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试4次 · 升级3次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "012544 · 主力5日净流入",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试4次 · 升级3次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "017140 · 趋势",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试4次 · 升级3次",
+                              "value": "尝试5次 · 升级4次",
                               "format": "text"
                             },
                             "tone": "",
@@ -20930,7 +19888,291 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试4次 · 升级3次",
+                              "value": "尝试5次 · 升级4次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "024328 · 趋势",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "同基准衍生数据",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "数据不可得",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试5次 · 升级4次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "024328 · 主力5日净流入",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "同基准衍生数据",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "数据不可得",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试5次 · 升级4次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "024328 · 核心龙头逐季净利增速",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "同基准衍生数据",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "数据不可得",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试5次 · 升级4次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "160119 · 趋势",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "同基准衍生数据",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "数据不可得",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试5次 · 升级4次",
                               "format": "text"
                             },
                             "tone": "",
@@ -21001,7 +20243,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试4次 · 升级3次",
+                              "value": "尝试5次 · 升级4次",
                               "format": "text"
                             },
                             "tone": "",
@@ -21072,7 +20314,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试4次 · 升级3次",
+                              "value": "尝试5次 · 升级4次",
                               "format": "text"
                             },
                             "tone": "",
@@ -21143,7 +20385,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试4次 · 升级3次",
+                              "value": "尝试5次 · 升级4次",
                               "format": "text"
                             },
                             "tone": "",
@@ -21173,7 +20415,7 @@
                       },
                       {
                         "type": "details",
-                        "summary": "004253 · 趋势",
+                        "summary": "012544 · 主力5日净流入",
                         "children": [
                           {
                             "type": "text",
@@ -21214,7 +20456,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试4次 · 升级3次",
+                              "value": "尝试5次 · 升级4次",
                               "format": "text"
                             },
                             "tone": "",
@@ -21244,7 +20486,7 @@
                       },
                       {
                         "type": "details",
-                        "summary": "000051 · 主力5日净流入",
+                        "summary": "017140 · 趋势",
                         "children": [
                           {
                             "type": "text",
@@ -21285,7 +20527,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试4次 · 升级3次",
+                              "value": "尝试5次 · 升级4次",
                               "format": "text"
                             },
                             "tone": "",
@@ -21356,7 +20598,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试4次 · 升级3次",
+                              "value": "尝试5次 · 升级4次",
                               "format": "text"
                             },
                             "tone": "",
@@ -21377,6 +20619,574 @@
                             "label": "系统下一动作",
                             "value": {
                               "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "000051 · 主力5日净流入",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "同基准衍生数据",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "数据不可得",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试5次 · 升级4次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "004253 · 趋势",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "同基准衍生数据",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "数据不可得",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试5次 · 升级4次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "换问法/换数据源补维度；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "换问法/换数据源补维度；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
                               "format": "text"
                             },
                             "tone": "",
@@ -32707,7 +32517,7 @@
                       {
                         "type": "parameter_node",
                         "title": "每日｜独立风控",
-                        "state_label": "正式数据已生成",
+                        "state_label": "已失效",
                         "children": [
                           {
                             "type": "text",
@@ -32851,7 +32661,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "正式数据已生成",
+                                  "value": "已失效",
                                   "format": "text"
                                 },
                                 {
@@ -33098,7 +32908,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "正式数据已生成",
+                              "value": "已失效",
                               "format": "text"
                             },
                             {
@@ -33295,7 +33105,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-10T08:36:56",
+        "as_of": "2026-12-10T20:21:09",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -34943,7 +34753,7 @@
               "基金经理": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "规模风险": "达标✅·≈23.81亿(2026-09-30基金资产净值)",
               "长期业绩": "无回测数据",
-              "归因": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-43.75%，同期沪深300仅跌约-8.54%；2026Q3持仓显示电子(33.82%)、通信(20.08%)、机械设备(17.58%)合计占比超71%，重仓南亚新材(8.86%)、鼎泰高科(8.47%)、源杰科技(7.16%)等AI算力/光模块标的，12月9日单日重仓股普遍下跌（南亚新材-5.72%、源杰科技-4.36%、昀冢科技-4.58%），与科技赛道同期大幅回调高度吻合。但缺乏基金经理变更、风格漂移或选股能力持续恶化的直接证据，故fund_quality_deteriorating无法判定。"
+              "归因": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-43.75%，同期沪深300仅跌-8.54%；持仓集中于电子(33.82%)、通信(20.08%)等科技赛道，前十大重仓占比70.22%，高集中度放大板块回调冲击。但基金经理金梓才任期年化回报+32.60%，2026上半年选股贡献+149.53%，晨星三年评级5星，夏普比率优于98%同类，超额收益能力未恶化，回撤主因系赛道beta下行而非管理能力退化。"
             },
             "status": "pending",
             "trigger_kind": "",
@@ -34965,7 +34775,7 @@
               "基金经理": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "规模风险": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
               "长期业绩": "无回测数据",
-              "归因": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3个月最大回撤达28.03%-40.91%，同期重仓行业电子(26.16%)、机械设备(19.63%)及制造业(77.32%)处于调整周期；2026上半年选股贡献+99.78%、行业配置贡献+65.96%，但近3月收益-34.14%显著跑输沪深300(-8.54%月度)，显示赛道beta拖累明显。持仓集中度Top10约50.81%，Q3新进日联科技、汇聚科技等，调仓频繁但未获取到基金经理变更或风控指标恶化等质量劣化证据。"
+              "归因": "赛道整体回调=False；基金质量恶化=False；依据：截至2026-12-09基金净值1.4814；2026Q3十大重仓股近1月(11.11-12.10)涨跌幅分化显著：芯碁微装+32.94%、精智达+12.61%、南亚新材+9.74%、飞荣达+5.47%、日联科技+2.52%，而东山精密-11.06%、剑桥科技-5.95%、睿创微纳-5.68%。重仓赛道（半导体设备/PCB/光模块）内部表现分化，非系统性板块回调；缺乏基金经理调仓失误或选股能力下降的直接证据，无法判定质量恶化。"
             },
             "status": "pending",
             "trigger_kind": "",
@@ -35082,7 +34892,7 @@
               "manager": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "scale_risk": "达标✅·≈23.81亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-43.75%，同期沪深300仅跌约-8.54%；2026Q3持仓显示电子(33.82%)、通信(20.08%)、机械设备(17.58%)合计占比超71%，重仓南亚新材(8.86%)、鼎泰高科(8.47%)、源杰科技(7.16%)等AI算力/光模块标的，12月9日单日重仓股普遍下跌（南亚新材-5.72%、源杰科技-4.36%、昀冢科技-4.58%），与科技赛道同期大幅回调高度吻合。但缺乏基金经理变更、风格漂移或选股能力持续恶化的直接证据，故fund_quality_deteriorating无法判定。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-43.75%，同期沪深300仅跌-8.54%；持仓集中于电子(33.82%)、通信(20.08%)等科技赛道，前十大重仓占比70.22%，高集中度放大板块回调冲击。但基金经理金梓才任期年化回报+32.60%，2026上半年选股贡献+149.53%，晨星三年评级5星，夏普比率优于98%同类，超额收益能力未恶化，回撤主因系赛道beta下行而非管理能力退化。"
             }
           },
           {
@@ -35104,7 +34914,7 @@
               "manager": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "scale_risk": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3个月最大回撤达28.03%-40.91%，同期重仓行业电子(26.16%)、机械设备(19.63%)及制造业(77.32%)处于调整周期；2026上半年选股贡献+99.78%、行业配置贡献+65.96%，但近3月收益-34.14%显著跑输沪深300(-8.54%月度)，显示赛道beta拖累明显。持仓集中度Top10约50.81%，Q3新进日联科技、汇聚科技等，调仓频繁但未获取到基金经理变更或风控指标恶化等质量劣化证据。"
+              "attribution": "赛道整体回调=False；基金质量恶化=False；依据：截至2026-12-09基金净值1.4814；2026Q3十大重仓股近1月(11.11-12.10)涨跌幅分化显著：芯碁微装+32.94%、精智达+12.61%、南亚新材+9.74%、飞荣达+5.47%、日联科技+2.52%，而东山精密-11.06%、剑桥科技-5.95%、睿创微纳-5.68%。重仓赛道（半导体设备/PCB/光模块）内部表现分化，非系统性板块回调；缺乏基金经理调仓失误或选股能力下降的直接证据，无法判定质量恶化。"
             }
           }
         ],
@@ -37357,7 +37167,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-10T08:36:56",
+    "generated_at": "2026-12-10T20:21:09",
     "projection_id": "wf_4d64e13b6fede582",
     "visual": {
       "title": "操作流程总览",
@@ -37905,7 +37715,7 @@
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-12-10",
         "review_date": "2026-12-10",
-        "generated_at": "2026-12-10T08:33:42",
+        "generated_at": "2026-12-10T20:19:54",
         "inputs": [
           {
             "label": "周期预算锁",
@@ -37950,8 +37760,8 @@
         "id": "daily",
         "title": "每日｜独立风控",
         "trigger": "工作日；高层档日合并",
-        "state": "ready",
-        "state_label": "正式数据已生成",
+        "state": "blocked",
+        "state_label": "已失效",
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-12-09",
         "review_date": "2026-12-10",
@@ -37990,7 +37800,7 @@
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-12-10",
         "review_date": "2026-12-10",
-        "generated_at": "2026-12-10T08:33:42",
+        "generated_at": "2026-12-10T20:19:54",
         "inputs": [
           {
             "label": "可执行计划",
@@ -37999,7 +37809,7 @@
           },
           {
             "label": "风控放行状态",
-            "value": "正式数据已生成",
+            "value": "已失效",
             "source": "每日控制链"
           }
         ],
@@ -38093,7 +37903,7 @@
         "target": "execution",
         "label": "风控控制信号",
         "status": "control",
-        "actual": "正式数据已生成",
+        "actual": "已失效",
         "guidance": "风控优先于实际动作。",
         "status_label": "独立控制"
       },
@@ -38780,7 +38590,7 @@
               "组合角色：卫星",
               "计划扣款日：2026-12-14"
             ],
-            "detail": "金额依据： 本月权益预算 450 − 已投 317 = 剩余 133 元 扣除 FOF 待投 30 元 → 被动权益可用 103 元 本月还剩 1 周 → 每周被动权益 103 元 剩余按评分排名分配 → 卫星周预算 41 元",
+            "detail": "金额依据： 本月权益预算 450 − 已投 317 = 剩余 133 元 扣除 FOF 待投 30 元 → 被动权益可用 103 元 本月还剩 1 周 → 每周被动权益 103 元 剩余按评分排名分配 → 卫星周预算 41 元 ⚠️ 较上版 53 元修正为 41 元（依据最新已投与预算重算，请以本版为准）",
             "tone": "info",
             "meta": [],
             "collapsible": true,
@@ -38805,7 +38615,7 @@
               "组合角色：核心",
               "计划扣款日：2026-12-14"
             ],
-            "detail": "金额依据： 本月权益预算 450 − 已投 317 = 剩余 133 元 扣除 FOF 待投 30 元 → 被动权益可用 103 元 本月还剩 1 周 → 每周被动权益 103 元 核心占比 59.67% → 核心周预算 61.46 元 核心 2 只均分 → 每只 30.73 元，向下取整到元",
+            "detail": "金额依据： 本月权益预算 450 − 已投 317 = 剩余 133 元 扣除 FOF 待投 30 元 → 被动权益可用 103 元 本月还剩 1 周 → 每周被动权益 103 元 核心占比 59.67% → 核心周预算 61.46 元 核心 2 只均分 → 每只 30.73 元，向下取整到元 ⚠️ 较上版 39 元修正为 30 元（依据最新已投与预算重算，请以本版为准）",
             "tone": "info",
             "meta": [],
             "collapsible": true,
@@ -38830,7 +38640,7 @@
               "组合角色：核心",
               "计划扣款日：2026-12-14"
             ],
-            "detail": "金额依据： 本月权益预算 450 − 已投 317 = 剩余 133 元 扣除 FOF 待投 30 元 → 被动权益可用 103 元 本月还剩 1 周 → 每周被动权益 103 元 核心占比 59.67% → 核心周预算 61.46 元 核心 2 只均分 → 每只 30.73 元，向下取整到元",
+            "detail": "金额依据： 本月权益预算 450 − 已投 317 = 剩余 133 元 扣除 FOF 待投 30 元 → 被动权益可用 103 元 本月还剩 1 周 → 每周被动权益 103 元 核心占比 59.67% → 核心周预算 61.46 元 核心 2 只均分 → 每只 30.73 元，向下取整到元 ⚠️ 较上版 39 元修正为 30 元（依据最新已投与预算重算，请以本版为准）",
             "tone": "info",
             "meta": [],
             "collapsible": true,

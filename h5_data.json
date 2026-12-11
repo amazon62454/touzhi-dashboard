@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:25:28",
+  "generated_at": "2026-12-11T23:41:25",
   "base_date": "2026-12-10",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T23:25:27",
+        "as_of": "2026-12-11T23:41:25",
         "next_review_date": "2026-12-14",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4417,7 +4417,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T23:25:27",
+        "as_of": "2026-12-11T23:41:25",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9417,7 +9417,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T23:25:27",
+        "as_of": "2026-12-11T23:41:25",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -33040,7 +33040,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T23:25:27",
+        "as_of": "2026-12-11T23:41:25",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -37104,7 +37104,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-11T23:25:28",
+    "generated_at": "2026-12-11T23:41:25",
     "projection_id": "wf_f3e8f26ba787b029",
     "visual": {
       "title": "操作流程总览",
@@ -38837,9 +38837,9 @@
           },
           {
             "type": "kv",
-            "label": "赚得最多",
+            "label": "易方达恒生港股通创新药ETF联接A",
             "value": {
-              "value": "易方达恒生港股通创新药ETF联接A +110.02 元",
+              "value": "+110.02 元",
               "format": "text"
             },
             "tone": "good",
@@ -38847,9 +38847,9 @@
           },
           {
             "type": "kv",
-            "label": "赚得最多",
+            "label": "国泰黄金ETF联接C",
             "value": {
-              "value": "国泰黄金ETF联接C +39.05 元",
+              "value": "+39.05 元",
               "format": "text"
             },
             "tone": "good",
@@ -38857,9 +38857,9 @@
           },
           {
             "type": "kv",
-            "label": "赚得最多",
+            "label": "兴全安泰积极养老目标五年FOF A",
             "value": {
-              "value": "兴全安泰积极养老目标五年FOF A +32.94 元",
+              "value": "+32.94 元",
               "format": "text"
             },
             "tone": "good",
@@ -38867,9 +38867,49 @@
           },
           {
             "type": "kv",
-            "label": "亏得最多",
+            "label": "易方达高质量严选三年持有",
             "value": {
-              "value": "财通景气甄选一年持有C -91.68 元",
+              "value": "+7.84 元",
+              "format": "text"
+            },
+            "tone": "good",
+            "note": ""
+          },
+          {
+            "type": "kv",
+            "label": "华宝中证有色金属ETF联接A",
+            "value": {
+              "value": "+5.94 元",
+              "format": "text"
+            },
+            "tone": "good",
+            "note": ""
+          },
+          {
+            "type": "kv",
+            "label": "南方中证500ETF联接(LOF)A",
+            "value": {
+              "value": "+0.77 元",
+              "format": "text"
+            },
+            "tone": "good",
+            "note": ""
+          },
+          {
+            "type": "kv",
+            "label": "富国添享一年持有债券A",
+            "value": {
+              "value": "+0.00 元",
+              "format": "text"
+            },
+            "tone": "good",
+            "note": ""
+          },
+          {
+            "type": "kv",
+            "label": "华夏沪深300ETF联接A",
+            "value": {
+              "value": "-0.43 元",
               "format": "text"
             },
             "tone": "bad",
@@ -38877,9 +38917,9 @@
           },
           {
             "type": "kv",
-            "label": "亏得最多",
+            "label": "信澳匠心臻选两年持有",
             "value": {
-              "value": "嘉实中证新能源汽车指数C -55.59 元",
+              "value": "-26.65 元",
               "format": "text"
             },
             "tone": "bad",
@@ -38887,9 +38927,19 @@
           },
           {
             "type": "kv",
-            "label": "亏得最多",
+            "label": "嘉实中证新能源汽车指数C",
             "value": {
-              "value": "信澳匠心臻选两年持有 -26.65 元",
+              "value": "-55.59 元",
+              "format": "text"
+            },
+            "tone": "bad",
+            "note": ""
+          },
+          {
+            "type": "kv",
+            "label": "财通景气甄选一年持有C",
+            "value": {
+              "value": "-91.68 元",
               "format": "text"
             },
             "tone": "bad",

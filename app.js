@@ -538,17 +538,31 @@ const AUTO_REFRESH_MS = 15000;
 let lastGeneratedAt = null;
 
 function h5DataFile() {
-  // 2026-11-29 固定加载 h5_data.json（版本化文件曾因发布清理误删致 404；?t= 已绕缓存，无需版本化）
+  // R1394（2026-12-11）：GitHub Pages CDN 对固定名 h5_data.json 缓存不可靠，仅 ?t= 不能
+  // 保证端上拿到新数据（发布脚本注释亦如此说明）。改为读 index.html 的 h5-data-version
+  // （发布时按内容 sha256 前12位写入）→ 加载内容指纹文件；旧页面引用已清理指纹时
+  // loadData() 自动回退固定名 + ?t=，保持可用。
+  const m = document.querySelector('meta[name="h5-data-version"]');
+  const v = m && (m.content || '').trim();
+  if (v && /^[a-f0-9]{12}$/.test(v)) return `h5_data_${v}.json`;
   return 'h5_data.json';
+}
+
+async function loadData() {
+  const primary = h5DataFile();
+  let r = await fetch(primary, { cache: 'no-store' });
+  if (!r.ok && primary !== 'h5_data.json') {
+    r = await fetch(`h5_data.json?t=${Date.now()}`, { cache: 'no-store' });
+  }
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r.json();
 }
 
 async function pollForUpdates() {
   if (document.visibilityState !== 'visible' || !lastGeneratedAt) return;
   if (document.activeElement && document.activeElement.id === 'rule-search') return;
   try {
-    const response = await fetch(`${h5DataFile()}?t=${Date.now()}`, { cache: 'no-store' });
-    if (!response.ok) return;
-    const next = await response.json();
+    const next = await loadData();
     if (!next.generated_at || next.generated_at === lastGeneratedAt) return;
     const activePage = document.querySelector('.page.active');
     const scrollY = window.scrollY;
@@ -590,9 +604,7 @@ function renderShell() {
 
 async function init() {
   try {
-    const response = await fetch(`${h5DataFile()}?t=${Date.now()}`);
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    D = await response.json();
+    D = await loadData();
     U = D.ui_labels || {};
     renderShell();
     renderNav();

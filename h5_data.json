@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:09:31",
+  "generated_at": "2026-12-11T15:14:50",
   "base_date": "2026-12-10",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T15:09:31",
+        "as_of": "2026-12-11T15:14:50",
         "next_review_date": "2026-12-14",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4417,7 +4417,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T15:09:31",
+        "as_of": "2026-12-11T15:14:50",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9417,7 +9417,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T15:09:31",
+        "as_of": "2026-12-11T15:14:50",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -33040,7 +33040,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T15:09:31",
+        "as_of": "2026-12-11T15:14:50",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -37104,7 +37104,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-11T15:09:31",
+    "generated_at": "2026-12-11T15:14:50",
     "projection_id": "wf_f3e8f26ba787b029",
     "visual": {
       "title": "操作流程总览",
@@ -38421,7 +38421,7 @@
     },
     "hero": {
       "headline": "当前无需新增操作",
-      "note": "仍有风险观察项，请点开查看原因",
+      "note": "另有 3 只风险观察项（持有期锁定，当前不可操作），详见基金页",
       "tone": "warn",
       "primary": null,
       "meta": [
@@ -38452,76 +38452,7 @@
         }
       ]
     },
-    "groups": [
-      {
-        "key": "risk",
-        "title": "需处理预警",
-        "cards": [
-          {
-            "id": "risk-017491",
-            "title": "财通景气甄选一年持有C",
-            "subtitle": "017491",
-            "status": {
-              "text": "观察",
-              "kind": "warn"
-            },
-            "amount": null,
-            "amount_label": "",
-            "reasons": [
-              "收益率已触及止损线，持有期内到期再评",
-              "当前累计收益率 -36.45%",
-              "止损参考线 -25.0%"
-            ],
-            "detail": "",
-            "tone": "warn",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "risk-010363",
-            "title": "信澳匠心臻选两年持有",
-            "subtitle": "010363",
-            "status": {
-              "text": "观察",
-              "kind": "warn"
-            },
-            "amount": null,
-            "amount_label": "",
-            "reasons": [
-              "收益率已触及止损线，持有期内到期再评",
-              "当前累计收益率 -33.68%",
-              "止损参考线 -25.0%"
-            ],
-            "detail": "",
-            "tone": "warn",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          },
-          {
-            "id": "risk-010340",
-            "title": "易方达高质量严选三年持有",
-            "subtitle": "010340",
-            "status": {
-              "text": "观察",
-              "kind": "warn"
-            },
-            "amount": null,
-            "amount_label": "",
-            "reasons": [
-              "高点回撤达强制减仓线，持有期内到期执行",
-              "仅展示风险复核结论，不自动生成交易"
-            ],
-            "detail": "",
-            "tone": "warn",
-            "meta": [],
-            "collapsible": true,
-            "amount_first": false
-          }
-        ]
-      }
-    ],
+    "groups": [],
     "checked": {
       "title": "其余检查项 · 本期不用动",
       "items": [
@@ -38959,172 +38890,6 @@
     "children": [],
     "cards": [
       {
-        "id": "fund-017491",
-        "title": "财通景气甄选一年持有C",
-        "subtitle": "017491 · 主动权益",
-        "amount": {
-          "value": 946.61,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "收益率已触及止损线，持有期内到期再评",
-          "当前累计收益率 -36.45%",
-          "止损参考线 -25.0%",
-          "已到持有观察止损线，启动退出评估",
-          "下次复核：2026-12-20",
-          "本档未评分，不按0分处理"
-        ],
-        "detail": "收益率已触及止损线，持有期内到期再评",
-        "tone": "warn",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -542.89,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -36.45,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true,
-        "amount_first": true,
-        "lifecycle_status": {
-          "text": "持有",
-          "kind": "muted"
-        },
-        "action_key": "持有",
-        "has_action": false
-      },
-      {
-        "id": "fund-010340",
-        "title": "易方达高质量严选三年持有",
-        "subtitle": "010340 · 主动权益",
-        "amount": {
-          "value": 894.43,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "高点回撤达强制减仓线，持有期内到期执行",
-          "仅展示风险复核结论，不自动生成交易",
-          "本期持有，无新增动作",
-          "本档未评分，不按0分处理"
-        ],
-        "detail": "高点回撤达强制减仓线，持有期内到期执行",
-        "tone": "warn",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -226.57,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -20.21,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true,
-        "amount_first": true,
-        "timelines": [
-          {
-            "kind": "持有期",
-            "title": "持有期",
-            "band": "band_daily",
-            "band_time": "03:10",
-            "band_label": "每日",
-            "nodes": [
-              {
-                "date": "2026-12-10",
-                "stage": "持有期锁定",
-                "amount": null,
-                "tone": "muted",
-                "detail": "持有期锁定至2029-04-17，暂不可减仓"
-              },
-              {
-                "date": "2029-04-17",
-                "stage": "可赎回",
-                "amount": null,
-                "tone": "info",
-                "detail": ""
-              }
-            ],
-            "state": "持有",
-            "blocked": null,
-            "closed": false,
-            "pending": false,
-            "plan_date": "2029-04-17"
-          }
-        ],
-        "lifecycle_status": {
-          "text": "持有",
-          "kind": "info"
-        },
-        "action_key": "持有",
-        "has_action": false
-      },
-      {
-        "id": "fund-010363",
-        "title": "信澳匠心臻选两年持有",
-        "subtitle": "010363 · 主动权益",
-        "amount": {
-          "value": 740.11,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "收益率已触及止损线，持有期内到期再评",
-          "当前累计收益率 -33.68%",
-          "止损参考线 -25.0%",
-          "已到持有观察止损线，启动退出评估",
-          "下次复核：2026-12-20",
-          "本档未评分，不按0分处理"
-        ],
-        "detail": "收益率已触及止损线，持有期内到期再评",
-        "tone": "warn",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -375.89,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -33.68,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true,
-        "amount_first": true,
-        "lifecycle_status": {
-          "text": "持有",
-          "kind": "muted"
-        },
-        "action_key": "持有",
-        "has_action": false
-      },
-      {
         "id": "fund-009290",
         "title": "富国添享一年持有债券A",
         "subtitle": "009290 · 债基",
@@ -39485,6 +39250,164 @@
         },
         "action_key": "暂停",
         "has_action": true
+      },
+      {
+        "id": "fund-017491",
+        "title": "财通景气甄选一年持有C",
+        "subtitle": "017491 · 主动权益",
+        "amount": {
+          "value": 946.61,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "已到持有观察止损线，启动退出评估",
+          "下次复核：2026-12-20",
+          "本档未评分，不按0分处理"
+        ],
+        "detail": "退出类",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -542.89,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -36.45,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true,
+        "amount_first": true,
+        "lifecycle_status": {
+          "text": "持有",
+          "kind": "muted"
+        },
+        "action_key": "持有",
+        "has_action": false
+      },
+      {
+        "id": "fund-010340",
+        "title": "易方达高质量严选三年持有",
+        "subtitle": "010340 · 主动权益",
+        "amount": {
+          "value": 894.43,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "本期持有，无新增动作",
+          "本档未评分，不按0分处理"
+        ],
+        "detail": "退出类",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -226.57,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -20.21,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true,
+        "amount_first": true,
+        "timelines": [
+          {
+            "kind": "持有期",
+            "title": "持有期",
+            "band": "band_daily",
+            "band_time": "03:10",
+            "band_label": "每日",
+            "nodes": [
+              {
+                "date": "2026-12-10",
+                "stage": "持有期锁定",
+                "amount": null,
+                "tone": "muted",
+                "detail": "持有期锁定至2029-04-17，暂不可减仓"
+              },
+              {
+                "date": "2029-04-17",
+                "stage": "可赎回",
+                "amount": null,
+                "tone": "info",
+                "detail": ""
+              }
+            ],
+            "state": "持有",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2029-04-17"
+          }
+        ],
+        "lifecycle_status": {
+          "text": "持有",
+          "kind": "info"
+        },
+        "action_key": "持有",
+        "has_action": false
+      },
+      {
+        "id": "fund-010363",
+        "title": "信澳匠心臻选两年持有",
+        "subtitle": "010363 · 主动权益",
+        "amount": {
+          "value": 740.11,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "已到持有观察止损线，启动退出评估",
+          "下次复核：2026-12-20",
+          "本档未评分，不按0分处理"
+        ],
+        "detail": "退出类",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -375.89,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -33.68,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true,
+        "amount_first": true,
+        "lifecycle_status": {
+          "text": "持有",
+          "kind": "muted"
+        },
+        "action_key": "持有",
+        "has_action": false
       },
       {
         "id": "fund-017140",
@@ -40090,15 +40013,12 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "收益率已触及止损线，持有期内到期再评",
-              "当前累计收益率 -36.45%",
-              "止损参考线 -25.0%",
               "已到持有观察止损线，启动退出评估",
               "下次复核：2026-12-20",
               "本档未评分，不按0分处理"
             ],
-            "detail": "收益率已触及止损线，持有期内到期再评",
-            "tone": "warn",
+            "detail": "退出类",
+            "tone": "muted",
             "meta": [
               {
                 "label": "持仓收益",
@@ -40136,13 +40056,11 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "高点回撤达强制减仓线，持有期内到期执行",
-              "仅展示风险复核结论，不自动生成交易",
               "本期持有，无新增动作",
               "本档未评分，不按0分处理"
             ],
-            "detail": "高点回撤达强制减仓线，持有期内到期执行",
-            "tone": "warn",
+            "detail": "退出类",
+            "tone": "muted",
             "meta": [
               {
                 "label": "持仓收益",
@@ -40210,15 +40128,12 @@
             },
             "amount_label": "当前持有市值",
             "reasons": [
-              "收益率已触及止损线，持有期内到期再评",
-              "当前累计收益率 -33.68%",
-              "止损参考线 -25.0%",
               "已到持有观察止损线，启动退出评估",
               "下次复核：2026-12-20",
               "本档未评分，不按0分处理"
             ],
-            "detail": "收益率已触及止损线，持有期内到期再评",
-            "tone": "warn",
+            "detail": "退出类",
+            "tone": "muted",
             "meta": [
               {
                 "label": "持仓收益",

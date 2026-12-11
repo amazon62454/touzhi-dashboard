@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:14:50",
+  "generated_at": "2026-12-11T15:20:07",
   "base_date": "2026-12-10",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T15:14:50",
+        "as_of": "2026-12-11T15:20:07",
         "next_review_date": "2026-12-14",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4417,7 +4417,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T15:14:50",
+        "as_of": "2026-12-11T15:20:07",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9417,7 +9417,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T15:14:50",
+        "as_of": "2026-12-11T15:20:07",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -33040,7 +33040,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-11T15:14:50",
+        "as_of": "2026-12-11T15:20:07",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -37104,7 +37104,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-11T15:14:50",
+    "generated_at": "2026-12-11T15:20:07",
     "projection_id": "wf_f3e8f26ba787b029",
     "visual": {
       "title": "操作流程总览",
@@ -38425,9 +38425,16 @@
       "tone": "warn",
       "primary": null,
       "meta": [
-        null,
         {
-          "label": "扣款日（周一）",
+          "label": "今日风控",
+          "value": {
+            "value": "已扫描11只 · 2项需关注",
+            "format": "text"
+          },
+          "tone": "warn"
+        },
+        {
+          "label": "下次定投（周一）",
           "value": {
             "value": "2026-12-14",
             "format": "date"
@@ -38435,18 +38442,18 @@
           "tone": ""
         },
         {
-          "label": "动作有效期至",
+          "label": "设置截止",
           "value": {
-            "value": "2026-12-14T15:00:00",
-            "format": "datetime"
+            "value": "12-14 15:00前改设置",
+            "format": "text"
           },
           "tone": ""
         },
         {
-          "label": "下次正式评估",
+          "label": "下次结论",
           "value": {
-            "value": "2026-12-13T03:10:00",
-            "format": "datetime"
+            "value": "12-13（周日）",
+            "format": "text"
           },
           "tone": ""
         }

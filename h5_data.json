@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:37:43",
+  "generated_at": "2026-12-12T21:53:08",
   "base_date": "2026-12-11",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-12T11:37:42",
+        "as_of": "2026-12-12T21:53:08",
         "next_review_date": "2026-12-14",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -406,7 +406,7 @@
             "stop_line": -25.0,
             "market_value": 927.29,
             "cost": 1489.5,
-            "current_amount": null
+            "amount_note": "无金额"
           }
         },
         {
@@ -420,7 +420,8 @@
             "stop_line": -25.0,
             "market_value": 722.03,
             "cost": 1116.0,
-            "current_amount": null
+            "current_amount": 0.0,
+            "amount_note": "已停投·到期赎回退出2026-10-31拍板"
           }
         },
         {
@@ -439,7 +440,8 @@
             "market_value": 884.71,
             "cost": 1121.0,
             "profit_rate": -21.08,
-            "current_amount": null
+            "current_amount": 0.0,
+            "amount_note": "已暂停"
           }
         },
         {
@@ -4607,7 +4609,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-12T11:37:42",
+        "as_of": "2026-12-12T21:53:08",
         "next_review_date": "2026-12-13",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9607,7 +9609,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-12T11:37:42",
+        "as_of": "2026-12-12T21:53:08",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -9738,7 +9740,7 @@
             "market_value": 867.01,
             "cost": 1489.5,
             "profit_rate": -41.79,
-            "current_amount": null
+            "amount_note": "无金额"
           }
         },
         {
@@ -9751,7 +9753,8 @@
             "market_value": 848.77,
             "cost": 1121.0,
             "profit_rate": -24.28,
-            "current_amount": null
+            "current_amount": 0.0,
+            "amount_note": "已暂停"
           }
         },
         {
@@ -9764,7 +9767,8 @@
             "market_value": 622.33,
             "cost": 1116.0,
             "profit_rate": -44.24,
-            "current_amount": null
+            "current_amount": 0.0,
+            "amount_note": "已停投·到期赎回退出2026-10-31拍板"
           }
         },
         {
@@ -10415,7 +10419,7 @@
             "market_value": 867.01,
             "cost": 1489.5,
             "profit_rate": -41.79,
-            "current_amount": null
+            "amount_note": "无金额"
           }
         },
         {
@@ -10428,7 +10432,8 @@
             "market_value": 848.77,
             "cost": 1121.0,
             "profit_rate": -24.28,
-            "current_amount": null
+            "current_amount": 0.0,
+            "amount_note": "已暂停"
           }
         },
         {
@@ -10441,7 +10446,8 @@
             "market_value": 622.33,
             "cost": 1116.0,
             "profit_rate": -44.24,
-            "current_amount": null
+            "current_amount": 0.0,
+            "amount_note": "已停投·到期赎回退出2026-10-31拍板"
           }
         },
         {
@@ -11060,6 +11066,45 @@
         "writes": 0
       },
       "data_issues": [
+        {
+          "issue_key": "local_amount_refresh:931250",
+          "source": "东方财富妙想",
+          "target_key": "HSSCID.HI",
+          "metric": "成交额",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-11\"]",
+          "actual_coverage_json": "[\"2026-12-10\"]",
+          "missing_coverage_json": "[\"2026-12-11\"]",
+          "last_success_date": "2026-12-10",
+          "error_category": "SourceQuotaExhausted",
+          "raw_error": "妙想当日调用预算已用完(55/55次)，停用至次日，保本周额度",
+          "human_message": "本地成交额序列增量回补失败：妙想当日调用预算已用完(55/55次)，停用至次日，保本周额度",
+          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
+          "status": "escalated",
+          "attempt_count": 573,
+          "escalation_count": 565,
+          "first_seen_at": "2026-11-25T08:46:02+00:00",
+          "last_attempt_at": "2026-12-12T13:00:09+00:00",
+          "resolved_at": null,
+          "created_at": "2026-11-25T08:46:02+00:00",
+          "updated_at": "2026-12-12T13:00:09+00:00",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-11"
+          ],
+          "actual_coverage": [
+            "2026-12-10"
+          ],
+          "missing_coverage": [
+            "2026-12-11"
+          ]
+        },
         {
           "issue_key": "band_daily:review_missing:five_dimension_scores:000051",
           "source": null,
@@ -19896,8 +19941,79 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "当前153项待处理；系统持续自动补数与升级，不依赖人工识别",
+                        "text": "当前154项待处理；系统持续自动补数与升级，不依赖人工识别",
                         "style": "lead"
+                      },
+                      {
+                        "type": "details",
+                        "summary": "HSSCID.HI · 成交额",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "本地成交额序列增量回补失败：妙想当日调用预算已用完(55/55次)，停用至次日，保本周额度",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "东方财富妙想",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "配额耗尽",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "1/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试573次 · 升级565次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
                       },
                       {
                         "type": "details",
@@ -33230,7 +33346,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-12T11:37:42",
+        "as_of": "2026-12-12T21:53:08",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -33258,7 +33374,8 @@
             "profit_rate": -44.24,
             "market_value": 722.03,
             "cost": 1116.0,
-            "current_amount": null
+            "current_amount": 0.0,
+            "amount_note": "已停投·到期赎回退出2026-10-31拍板"
           }
         },
         {
@@ -33271,7 +33388,7 @@
             "profit_rate": -41.79,
             "market_value": 927.29,
             "cost": 1489.5,
-            "current_amount": null
+            "amount_note": "无金额"
           }
         },
         {
@@ -33317,7 +33434,8 @@
             "market_value": 884.71,
             "cost": 1121.0,
             "profit_rate": -21.08,
-            "current_amount": null
+            "current_amount": 0.0,
+            "amount_note": "已暂停"
           }
         },
         {
@@ -34063,7 +34181,8 @@
             "market_value": 884.71,
             "cost": 1121.0,
             "profit_rate": -21.08,
-            "current_amount": null
+            "current_amount": 0.0,
+            "amount_note": "已暂停"
           }
         },
         {
@@ -37294,7 +37413,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-12T11:37:43",
+    "generated_at": "2026-12-12T21:53:08",
     "projection_id": "wf_bfdc1ffcdfdb8489",
     "visual": {
       "title": "操作流程总览",

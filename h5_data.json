@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:19:31",
+  "generated_at": "2026-12-14T07:30:54",
   "base_date": "2026-12-11",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-14T07:19:31",
+        "as_of": "2026-12-14T07:30:54",
         "next_review_date": "2026-12-15",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4584,7 +4584,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-14T07:19:31",
+        "as_of": "2026-12-14T07:30:54",
         "next_review_date": "2026-12-20",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9448,7 +9448,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-14T07:19:31",
+        "as_of": "2026-12-14T07:30:54",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -33310,7 +33310,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-14T07:19:31",
+        "as_of": "2026-12-14T07:30:54",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -37378,7 +37378,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-14T07:19:31",
+    "generated_at": "2026-12-14T07:30:54",
     "projection_id": "wf_ab8e7599ccbb76ab",
     "visual": {
       "title": "操作流程总览",
@@ -38719,14 +38719,6 @@
             "format": "text"
           },
           "tone": "info"
-        },
-        {
-          "label": "风控",
-          "value": {
-            "value": "2 项风险待看（基金页有详情）",
-            "format": "text"
-          },
-          "tone": "warn"
         }
       ]
     },

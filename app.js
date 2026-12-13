@@ -267,7 +267,11 @@ function appCardInner(card) {
   // R1005：状态位=单一动作名词；金额+持有市值并入副标题行（用户口径：与基金代码同一行）
   const _stList = (card.lifecycle_status && card.lifecycle_status.text) ? [card.lifecycle_status]
                 : ((card.actions && card.actions.length) ? card.actions : (card.status && card.status.text ? [card.status] : []));
-  const status = _stList.map(s => badge({ text: s.text, kind: s.kind })).join(' ');
+  // R1403：风险标签直接挂在标题行，用户不用展开就能看到哪只带风险
+  const _riskTag = card.risk_level
+    ? `<span class="risk-tag ${esc(card.risk_level)}" title="${esc((card.risk_items || []).join('、'))}">${esc(card.risk_level === 'red' ? (U.ui_fund_risk_tag || '风险') : (U.ui_fund_risk_tag_warn || '提示'))}</span>`
+    : '';
+  const status = _riskTag + _stList.map(s => badge({ text: s.text, kind: s.kind })).join(' ');
   const amtInline = card.amount
     ? `<span class="app-card-amount-inline ${esc((card.amount.tone || card.tone) || '')}">${formatCell(card.amount)}</span>`
     : '';
@@ -285,11 +289,11 @@ function renderAppCard(card) {
   const ak = esc(card.action_key || '');
   const body = `${card.detail ? `<p class="app-card-detail">${esc(card.detail)}</p>` : ''}${renderAppMeta(card.meta)}`;
   if (!card.collapsible) {
-    return `<article class="app-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}" data-action-key="${ak}">${appCardInner(card)}${body}</article>`;
+    return `<article class="app-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}" data-action-key="${ak}" data-risk="${esc(card.risk_level || '')}">${appCardInner(card)}${body}</article>`;
   }
   const reasons = (card.reasons || []).map(reason => `<li>${esc(reason)}</li>`).join('');
   // R1002：时间轴已移到金额右侧（appCardInner 内），折叠里不再重复
-  return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}" data-action-key="${ak}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${body}</div></details>`;
+  return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}" data-action-key="${ak}" data-risk="${esc(card.risk_level || '')}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${body}</div></details>`;
 }
 
 function renderTimelineInline(tls) {
@@ -347,7 +351,21 @@ function renderFundGroups(groups) {
     if (k) actCount[k] = (actCount[k] || 0) + 1;
   }));
   const actOpts = Object.keys(actCount).map(k => `<option value="${esc(k)}" data-unit="${esc(U.ui_fund_count_unit||'')}">${esc(k)} ${actCount[k]}${U.ui_fund_count_unit||''}</option>`).join('');
-  const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select><select id="fund-action-filter"><option value="all">${esc(U.ui_fund_action_all||'全部动作')}</option>${actOpts}</select></div>`;
+  // R1403（2026-12-14 用户：推送说"2 项风险待看"，基金页找不到）：
+  // 加第三维"状态"筛选——风险待看(N)/提示(N)，按卡片 risk_level 过滤。
+  const riskCount = { red: 0, warn: 0 };
+  groups.forEach(g => (g.cards || []).forEach(c => {
+    if (c.risk_level === 'red') riskCount.red++;
+    else if (c.risk_level === 'warn') riskCount.warn++;
+  }));
+  const unit = U.ui_fund_count_unit || '';
+  let riskOpts = '';
+  if (riskCount.red) riskOpts += `<option value="red" data-unit="${esc(unit)}">${esc(U.ui_fund_risk_red || '风险待看')} ${riskCount.red}${unit}</option>`;
+  if (riskCount.warn) riskOpts += `<option value="warn" data-unit="${esc(unit)}">${esc(U.ui_fund_risk_warn || '提示')} ${riskCount.warn}${unit}</option>`;
+  const riskSel = riskOpts
+    ? `<select id="fund-risk-filter"><option value="all">${esc(U.ui_fund_risk_all || '全部状态')}</option>${riskOpts}</select>`
+    : '';
+  const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select><select id="fund-action-filter"><option value="all">${esc(U.ui_fund_action_all||'全部动作')}</option>${actOpts}</select>${riskSel}</div>`;
   const body = groups.map((g, i) => {
     const cards = (g.cards || []).map(c => renderAppCard(c)).join('');
     const empty = g.empty ? `<p class="fund-group-empty">${esc(g.empty)}</p>` : '';
@@ -359,17 +377,21 @@ function renderFundGroups(groups) {
 function bindFundFilter() {
   const sel = document.getElementById('fund-filter');
   const act = document.getElementById('fund-action-filter');
-  if (!sel && !act) return;
+  const rsk = document.getElementById('fund-risk-filter');
+  if (!sel && !act && !rsk) return;
   const apply = () => {
     const v = sel ? sel.value : 'all';
     const a = act ? act.value : 'all';
+    const r = rsk ? rsk.value : 'all';
     // 1) 按分类+动作过滤卡片，更新每组标题可见计数（2026-12-08：叠加筛选时只数必须联动）
     document.querySelectorAll('.fund-group').forEach(sec => {
       const groupOk = (v === 'all' || sec.dataset.group === v);
       let visible = 0;
       sec.querySelectorAll('[data-action-key]').forEach(card => {
         const ak = card.getAttribute('data-action-key');
-        const cardOk = groupOk && (a === 'all' || ak === a);
+        const rl = card.getAttribute('data-risk') || '';
+        const riskOk = (r === 'all' || rl === r);
+        const cardOk = groupOk && (a === 'all' || ak === a) && riskOk;
         card.style.display = cardOk ? '' : 'none';
         if (cardOk) visible++;
       });
@@ -412,6 +434,7 @@ function bindFundFilter() {
   };
   if (sel) sel.addEventListener('change', apply);
   if (act) act.addEventListener('change', apply);
+  if (rsk) rsk.addEventListener('change', apply);
 }
 
 function renderAppSimplePage(display) {

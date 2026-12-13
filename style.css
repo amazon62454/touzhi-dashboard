@@ -569,6 +569,11 @@ nav.top a.active::after {
 .fund-filter { margin: var(--sp-3) 0 var(--sp-2); display: flex; gap: var(--sp-2); }
 .fund-filter select { width: 100%; min-height: var(--tap); padding: 0 var(--sp-3); border: 1px solid var(--c-border); border-radius: var(--radius-s); background: var(--c-surface); color: var(--c-text); font-size: var(--fs-base); }
 .fund-filter #fund-action-filter { flex: 0 0 auto; width: auto; min-width: 7.5em; }
+/* R1403：状态筛选（风险待看/提示）与风险标签 */
+.fund-filter #fund-risk-filter { flex: 0 0 auto; width: auto; min-width: 7.5em; }
+.risk-tag { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; margin-right: 6px; border-radius: 10px; font-size: 11px; font-weight: 700; line-height: 1; white-space: nowrap; }
+.risk-tag.red { background: #ffe9e9; color: #c62828; border: 1px solid #f5b5b5; }
+.risk-tag.warn { background: #fff6e0; color: #a06a00; border: 1px solid #f0d18a; }
 .fund-group summary h2 { display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; letter-spacing: -.005em; color: var(--c-text); }
 .fund-group > summary, .app-action-group > summary { color: var(--c-text); }
 .fund-group > summary::after, .app-action-group > summary::after { color: #b0b7c3; font-weight: 500; font-size: 12px; }

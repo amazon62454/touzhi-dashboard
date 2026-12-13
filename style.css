@@ -566,11 +566,13 @@ nav.top a.active::after {
 .app-summary-primary strong.info { color: var(--c-primary); }
 .app-action-group { margin-top: var(--sp-5); }
 .app-action-group summary h2 { margin: 0; font-size: var(--fs-md); }
-.fund-filter { margin: var(--sp-3) 0 var(--sp-2); display: flex; gap: var(--sp-2); }
-.fund-filter select { width: 100%; min-height: var(--tap); padding: 0 var(--sp-3); border: 1px solid var(--c-border); border-radius: var(--radius-s); background: var(--c-surface); color: var(--c-text); font-size: var(--fs-base); }
-.fund-filter #fund-action-filter { flex: 0 0 auto; width: auto; min-width: 7.5em; }
-/* R1403：状态筛选（风险待看/提示）与风险标签 */
-.fund-filter #fund-risk-filter { flex: 0 0 auto; width: auto; min-width: 7.5em; }
+/* R1575（2026-12-14 用户：三个下拉挤一行显示不全）→ 换行布局：
+   第1行 分类独占整行；第2行 动作 + 状态 各占一半。 */
+.fund-filter { margin: var(--sp-3) 0 var(--sp-2); display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.fund-filter select { min-width: 0; min-height: var(--tap); padding: 0 var(--sp-3); border: 1px solid var(--c-border); border-radius: var(--radius-s); background: var(--c-surface); color: var(--c-text); font-size: var(--fs-base); text-overflow: ellipsis; }
+.fund-filter #fund-filter { flex: 1 0 100%; width: 100%; }
+.fund-filter #fund-action-filter,
+.fund-filter #fund-risk-filter { flex: 1 1 0; width: auto; }
 .risk-tag { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; margin-right: 6px; border-radius: 10px; font-size: 11px; font-weight: 700; line-height: 1; white-space: nowrap; }
 .risk-tag.red { background: #ffe9e9; color: #c62828; border: 1px solid #f5b5b5; }
 .risk-tag.warn { background: #fff6e0; color: #a06a00; border: 1px solid #f0d18a; }

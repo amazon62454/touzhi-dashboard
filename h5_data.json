@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:45:14",
+  "generated_at": "2026-12-14T05:32:07",
   "base_date": "2026-12-11",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,8 +370,8 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-13T10:45:14",
-        "next_review_date": "2026-12-14",
+        "as_of": "2026-12-14T05:32:07",
+        "next_review_date": "2026-12-15",
         "source_param": "P142/P206",
         "state": "no_action",
         "headline": "今天无需操作",
@@ -386,14 +386,14 @@
         "long_postpone": false,
         "long_postpone_limit": 10,
         "valid_until": "2026-12-14T10:30:00",
-        "next_review_at": "2026-12-14T03:10:00",
-        "result_visible_until": "2026-12-14T03:10:00",
-        "result_effective_from": "2026-12-13T10:36:15",
+        "next_review_at": "2026-12-15T03:10:00",
+        "result_visible_until": "2026-12-15T03:10:00",
+        "result_effective_from": "2026-12-14T05:31:15",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-12-11",
-      "review_date": "2026-12-13",
-      "generated_at": "2026-12-13T10:36:15",
+      "review_date": "2026-12-14",
+      "generated_at": "2026-12-14T05:31:15",
       "run_kind": "scheduled_formal",
       "items": [
         {
@@ -710,7 +710,7 @@
         "amount_rule": "金额单位为元；减仓未定价时以实际成交回传为准",
         "structure_source": {
           "band": "band_eval",
-          "run_id": "band_eval|2026-12-11|2026-12-13|2026-12-11#R3#live",
+          "run_id": "band_eval|2026-12-11|2026-12-13|2026-12-11#R4#live",
           "base_date": "2026-12-11"
         },
         "rows": [
@@ -744,7 +744,7 @@
               "display": "转换0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "未达到真低估门槛；评分4.0低于转换线60.0；五维证据未齐"
+              "reason": "未达到真低估门槛；评分10.0低于转换线60.0"
             },
             "reduce": {
               "amount": 0.0,
@@ -789,7 +789,7 @@
               "display": "转换0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "未达到真低估门槛；评分16.5低于转换线60.0；五维证据未齐"
+              "reason": "未达到真低估门槛；评分29.0低于转换线60.0"
             },
             "reduce": {
               "amount": 0.0,
@@ -834,7 +834,7 @@
               "display": "转换0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "评分59.0低于转换线60.0；五维证据未齐；被动池内部占比超过核心单基金参考上限，仅限制新增"
+              "reason": "五维证据未齐；被动池内部占比超过核心单基金参考上限，仅限制新增"
             },
             "reduce": {
               "amount": 0.0,
@@ -879,7 +879,7 @@
               "display": "转换0元",
               "compact_display": "0",
               "tone": "muted",
-              "reason": "未达到真低估门槛；评分39.0低于转换线60.0；五维证据未齐"
+              "reason": "未达到真低估门槛；评分51.5低于转换线60.0"
             },
             "reduce": {
               "amount": 0.0,
@@ -1408,18 +1408,18 @@
       "allocation": {
         "amounts": {
           "权益": 6502.259999999999,
-          "黄金": 1192.53,
           "养老FOF": 1239.34,
           "债券": 12713.03,
-          "现金": 1987.5300000000002
+          "现金": 1987.5300000000002,
+          "黄金": 1192.53
         },
         "total": 23634.69,
         "weights": {
           "权益": 27.51,
-          "黄金": 5.05,
           "养老FOF": 5.24,
           "债券": 53.79,
-          "现金": 8.41
+          "现金": 8.41,
+          "黄金": 5.05
         }
       },
       "asset_allocation": {
@@ -2093,7 +2093,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-12-13T10:36:15",
+        "generated_at": "2026-12-14T05:31:15",
         "total_assets": 21647.16,
         "position_count": 11,
         "peak_reduce": {
@@ -2222,19 +2222,19 @@
         "execution_timing": {
           "status": "ok",
           "can_change_amount": {
-            "allowed": false,
-            "reason": "非定投日(周一)不可改额",
-            "state": "wrong_weekday"
+            "allowed": true,
+            "reason": "未到08:00截止，可改额",
+            "state": "before"
           },
           "in_dca_place": {
             "inside": false,
             "detail": {
-              "state": "wrong_weekday",
+              "state": "before",
               "key": "dca_place",
-              "weekday_ok": false,
+              "weekday_ok": true,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-12-13 10:36"
+              "now": "2026-12-14 05:31"
             }
           }
         },
@@ -2763,7 +2763,7 @@
             "fund_name": "财通景气甄选一年持有C",
             "status": "pending",
             "trigger_kind": "",
-            "review_date": "2026-12-13",
+            "review_date": "2026-12-14",
             "conclusion": null,
             "next_review_date": "2026-12-15",
             "cooldown_until": "2026-12-26",
@@ -2772,12 +2772,12 @@
             "missing": [
               "long_performance:基准指数季度不足:中证港股通综合指数(人民币)"
             ],
-            "reused": true,
+            "reused": false,
             "eval_dims": {
               "manager": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "scale_risk": "清盘风险专项评估·≈23.81亿(2026-12-11基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-45.66%，同期沪深300仅跌约-8.54%（2026年10月），超额回撤显著；持仓高度集中于电子(33.82%)、通信(20.08%)、机械设备(17.58%)等科技制造赛道，前十大重仓占比70.22%，且12月11日重仓股普遍下跌（鼎泰高科-4.83%、太辰光-7.05%、仕佳光子-4.88%、源杰科技-3.67%），与AI算力/光模块赛道同期调整一致。但基金经理金梓才任期回报+160.13%，2026上半年选股贡献+149.53%，晨星三年评级5星，夏普比率0.73优于98%同类，无证据显示管理能力恶化，回撤主因系高集中度赛道贝塔回调。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-45.66%，最大回撤起始于2026-06-25；2026Q3持仓显示电子(33.82%)、通信(20.08%)、机械设备(17.58%)合计占比超71%，重仓股南亚新材(-2.56%)、鼎泰高科(-4.83%)、太辰光(-7.05%)等科技制造标的近期跌幅显著，与AI算力/光模块赛道同期回调高度吻合。但基金今年以来仍录得+4.93%正收益，跑赢沪深300(-13.83%)约18.76个百分点，2026上半年选股贡献达+149.53%，超额收益能力未恶化，当前回撤主因系高弹性科技赛道系统性调整而非基金自身质量退化。"
             }
           },
           {
@@ -2785,7 +2785,7 @@
             "fund_name": "信澳匠心臻选两年持有",
             "status": "pending",
             "trigger_kind": "",
-            "review_date": "2026-12-13",
+            "review_date": "2026-12-14",
             "conclusion": null,
             "next_review_date": "2026-12-15",
             "cooldown_until": "2026-12-26",
@@ -2794,12 +2794,12 @@
             "missing": [
               "long_performance:基准指数季度不足:中证中小盘700指数"
             ],
-            "reused": true,
+            "reused": false,
             "eval_dims": {
               "manager": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "scale_risk": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3个月最大回撤达45.79%，近1年最大回撤57.33%；2026年三季报重仓股集中于半导体设备、PCB及AI算力硬件赛道（如芯碁微装8.03%、东山精密8.16%、精智达7.60%、南亚新材5.55%、深南电路4.18%等），Q3期间对东山精密减仓7120万元、芯碁微装减仓8440万元、南亚新材减仓5164万元，显示持仓赛道经历显著调整。但缺乏同期赛道指数跌幅与基金超额收益的精确对比数据，无法判断回撤是否完全由赛道beta驱动，亦无足够证据确认基金自身选股能力恶化。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3月回撤-34.02%，同期同类均值-15.49%；重仓电子(26.16%)、机械设备(19.63%)，前十大重仓股精智达(-6.24%)、日联科技(-4.49%)、芯碁微装(-3.73%)等近期跌幅显著大于沪深300同期表现，显示赛道回调是主因。但缺乏基金经理变更、持仓集中度异常恶化或选股能力持续下滑的可核验证据，无法判定基金质量是否恶化。"
             }
           }
         ],
@@ -2861,7 +2861,7 @@
         "template_basis": "四资产ERP {label}态：权益目标与债券派生均扣除黄金目标和现金目标；完整配置见季度档"
       },
       "next_review": [],
-      "source_file": "band_daily|2026-12-11|2026-12-13|2026-12-11#R4#live",
+      "source_file": "band_daily|2026-12-11|2026-12-14|2026-12-11#R5#live",
       "data_missing": [],
       "display": {
         "header": {
@@ -2934,7 +2934,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-14T03:10:00",
+                          "value": "2026-12-15T03:10:00",
                           "format": "datetime"
                         }
                       }
@@ -4584,7 +4584,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-13T10:45:14",
+        "as_of": "2026-12-14T05:32:07",
         "next_review_date": "2026-12-20",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -7701,7 +7701,7 @@
             "fund_name": "财通景气甄选一年持有C",
             "status": "pending",
             "trigger_kind": "",
-            "review_date": "2026-12-13",
+            "review_date": "2026-12-14",
             "conclusion": null,
             "next_review_date": "2026-12-15",
             "cooldown_until": "2026-12-26",
@@ -7715,7 +7715,7 @@
               "manager": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "scale_risk": "清盘风险专项评估·≈23.81亿(2026-12-11基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-45.66%，同期沪深300仅跌约-8.54%（2026年10月），超额回撤显著；持仓高度集中于电子(33.82%)、通信(20.08%)、机械设备(17.58%)等科技制造赛道，前十大重仓占比70.22%，且12月11日重仓股普遍下跌（鼎泰高科-4.83%、太辰光-7.05%、仕佳光子-4.88%、源杰科技-3.67%），与AI算力/光模块赛道同期调整一致。但基金经理金梓才任期回报+160.13%，2026上半年选股贡献+149.53%，晨星三年评级5星，夏普比率0.73优于98%同类，无证据显示管理能力恶化，回撤主因系高集中度赛道贝塔回调。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-45.66%，最大回撤起始于2026-06-25；2026Q3持仓显示电子(33.82%)、通信(20.08%)、机械设备(17.58%)合计占比超71%，重仓股南亚新材(-2.56%)、鼎泰高科(-4.83%)、太辰光(-7.05%)等科技制造标的近期跌幅显著，与AI算力/光模块赛道同期回调高度吻合。但基金今年以来仍录得+4.93%正收益，跑赢沪深300(-13.83%)约18.76个百分点，2026上半年选股贡献达+149.53%，超额收益能力未恶化，当前回撤主因系高弹性科技赛道系统性调整而非基金自身质量退化。"
             }
           },
           {
@@ -7723,7 +7723,7 @@
             "fund_name": "信澳匠心臻选两年持有",
             "status": "pending",
             "trigger_kind": "",
-            "review_date": "2026-12-13",
+            "review_date": "2026-12-14",
             "conclusion": null,
             "next_review_date": "2026-12-15",
             "cooldown_until": "2026-12-26",
@@ -7737,7 +7737,7 @@
               "manager": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "scale_risk": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3个月最大回撤达45.79%，近1年最大回撤57.33%；2026年三季报重仓股集中于半导体设备、PCB及AI算力硬件赛道（如芯碁微装8.03%、东山精密8.16%、精智达7.60%、南亚新材5.55%、深南电路4.18%等），Q3期间对东山精密减仓7120万元、芯碁微装减仓8440万元、南亚新材减仓5164万元，显示持仓赛道经历显著调整。但缺乏同期赛道指数跌幅与基金超额收益的精确对比数据，无法判断回撤是否完全由赛道beta驱动，亦无足够证据确认基金自身选股能力恶化。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3月回撤-34.02%，同期同类均值-15.49%；重仓电子(26.16%)、机械设备(19.63%)，前十大重仓股精智达(-6.24%)、日联科技(-4.49%)、芯碁微装(-3.73%)等近期跌幅显著大于沪深300同期表现，显示赛道回调是主因。但缺乏基金经理变更、持仓集中度异常恶化或选股能力持续下滑的可核验证据，无法判定基金质量是否恶化。"
             }
           }
         ],
@@ -9448,7 +9448,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-13T10:45:14",
+        "as_of": "2026-12-14T05:32:07",
         "next_review_date": "2026-12-20",
         "source_param": "P114",
         "state": "observation",
@@ -10927,14 +10927,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_daily",
           "gap_type": "review_missing",
           "fund_code": "000051",
           "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"000051\", \"missing\": [\"趋势\", \"资金\", \"基本面\", \"情绪\"], \"data_issues\": []}",
           "owner": "小艺",
-          "occurrences": 12,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 13,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -10961,14 +10961,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_daily",
           "gap_type": "review_missing",
           "fund_code": "012544",
           "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"012544\", \"missing\": [\"趋势\", \"资金\", \"基本面\", \"情绪\"], \"data_issues\": []}",
           "owner": "小艺",
-          "occurrences": 12,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 13,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -10995,14 +10995,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_daily",
           "gap_type": "review_missing",
           "fund_code": "017140",
           "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"017140\", \"missing\": [\"趋势\", \"资金\", \"基本面\", \"情绪\"], \"data_issues\": []}",
           "owner": "小艺",
-          "occurrences": 12,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 13,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11029,14 +11029,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_daily",
           "gap_type": "review_missing",
           "fund_code": "024328",
           "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"024328\", \"missing\": [\"趋势\", \"资金\", \"基本面\", \"情绪\"], \"data_issues\": []}",
           "owner": "小艺",
-          "occurrences": 12,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 13,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11063,14 +11063,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_daily",
           "gap_type": "review_missing",
           "fund_code": "160119",
           "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"160119\", \"missing\": [\"趋势\", \"资金\", \"基本面\", \"情绪\"], \"data_issues\": []}",
           "owner": "小艺",
-          "occurrences": 12,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 13,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11097,14 +11097,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_daily",
           "gap_type": "review_missing",
           "fund_code": "004253",
           "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"004253\", \"missing\": [\"趋势\", \"资金\", \"基本面\", \"情绪\"], \"data_issues\": []}",
           "owner": "小艺",
-          "occurrences": 8,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 9,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11131,14 +11131,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_daily",
           "gap_type": "review_missing",
           "fund_code": "017491",
-          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"017491\", \"fund_name\": \"财通景气甄选一年持有C\", \"missing\": [\"long_performance:基准指数无返回:中证港股通综合指数(人民币)\"], \"status\": \"pending\"}",
+          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"017491\", \"fund_name\": \"财通景气甄选一年持有C\", \"missing\": [\"long_performance:基准指数季度不足:中证港股通综合指数(人民币)\"], \"status\": \"pending\"}",
           "owner": "小艺",
-          "occurrences": 12,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 13,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11165,14 +11165,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_daily",
           "gap_type": "review_missing",
           "fund_code": "010363",
           "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"010363\", \"fund_name\": \"信澳匠心臻选两年持有\", \"missing\": [\"long_performance:基准指数季度不足:中证中小盘700指数\"], \"status\": \"pending\"}",
           "owner": "小艺",
-          "occurrences": 13,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 14,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11199,14 +11199,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "review_missing",
           "fund_code": "010363",
           "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"010363\", \"fund_name\": \"信澳匠心臻选两年持有\", \"missing\": [\"long_performance:基准指数季度不足:中证中小盘700指数\"], \"status\": \"pending\"}",
           "owner": "小艺",
-          "occurrences": 12,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 13,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11233,14 +11233,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "review_missing",
           "fund_code": "017491",
           "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"017491\", \"fund_name\": \"财通景气甄选一年持有C\", \"missing\": [\"long_performance:基准指数季度不足:中证港股通综合指数(人民币)\"], \"status\": \"pending\"}",
           "owner": "小艺",
-          "occurrences": 11,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 12,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11267,14 +11267,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "review_missing",
           "fund_code": "012544",
           "detail": "{\"kind\": \"add_on_reviews\", \"fund_code\": \"012544\", \"fund_name\": \"嘉实中证新能源汽车指数C\", \"missing\": [\"资金\", \"基本面\"], \"status\": null}",
           "owner": "小艺",
-          "occurrences": 9,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 10,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11301,14 +11301,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "review_missing",
           "fund_code": "024328",
           "detail": "{\"kind\": \"add_on_reviews\", \"fund_code\": \"024328\", \"fund_name\": \"易方达恒生港股通创新药ETF联接A\", \"missing\": [\"资金\", \"基本面\"], \"status\": null}",
           "owner": "小艺",
-          "occurrences": 9,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 10,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11335,14 +11335,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "dimension",
           "fund_code": "024328",
-          "detail": "{\"attempts\": [], \"cache_status\": \"\", \"detail\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"dimension\": \"fundamentals\", \"fund_code\": \"024328\", \"metric\": \"龙头净利润增速\", \"reason\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"reason_code\": \"slow_offday\", \"source\": \"问财\"}",
+          "detail": "{\"attempts\": [], \"cache_status\": \"\", \"detail\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"dimension\": \"leader\", \"fund_code\": \"024328\", \"metric\": \"核心龙头逐季净利增速\", \"reason\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"reason_code\": \"slow_offday\", \"source\": \"问财\"}",
           "owner": "小艺",
-          "occurrences": 13,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 15,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11369,14 +11369,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "dimension",
           "fund_code": "000051",
-          "detail": "{\"attempts\": [], \"cache_status\": \"\", \"detail\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"dimension\": \"fundamentals\", \"fund_code\": \"000051\", \"metric\": \"龙头净利润增速\", \"reason\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"reason_code\": \"slow_offday\", \"source\": \"问财\"}",
+          "detail": "{\"attempts\": [], \"cache_status\": \"\", \"detail\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"dimension\": \"leader\", \"fund_code\": \"000051\", \"metric\": \"核心龙头逐季净利增速\", \"reason\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"reason_code\": \"slow_offday\", \"source\": \"问财\"}",
           "owner": "小艺",
-          "occurrences": 7,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 8,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11403,14 +11403,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "dimension",
           "fund_code": "012544",
-          "detail": "{\"attempts\": [], \"cache_status\": \"\", \"detail\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"dimension\": \"fundamentals\", \"fund_code\": \"012544\", \"metric\": \"龙头净利润增速\", \"reason\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"reason_code\": \"slow_offday\", \"source\": \"问财\"}",
+          "detail": "{\"attempts\": [], \"cache_status\": \"\", \"detail\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"dimension\": \"leader\", \"fund_code\": \"012544\", \"metric\": \"核心龙头逐季净利增速\", \"reason\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"reason_code\": \"slow_offday\", \"source\": \"问财\"}",
           "owner": "小艺",
-          "occurrences": 8,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 10,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11437,14 +11437,14 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "dimension",
           "fund_code": "017140",
-          "detail": "{\"attempts\": [], \"cache_status\": \"\", \"detail\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"dimension\": \"fundamentals\", \"fund_code\": \"017140\", \"metric\": \"龙头净利润增速\", \"reason\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"reason_code\": \"slow_offday\", \"source\": \"问财\"}",
+          "detail": "{\"attempts\": [], \"cache_status\": \"\", \"detail\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"dimension\": \"leader\", \"fund_code\": \"017140\", \"metric\": \"核心龙头逐季净利增速\", \"reason\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"reason_code\": \"slow_offday\", \"source\": \"问财\"}",
           "owner": "小艺",
-          "occurrences": 7,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 8,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11471,52 +11471,18 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "dimension",
           "fund_code": "160119",
-          "detail": "{\"attempts\": [], \"cache_status\": \"\", \"detail\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"dimension\": \"fundamentals\", \"fund_code\": \"160119\", \"metric\": \"龙头净利润增速\", \"reason\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"reason_code\": \"slow_offday\", \"source\": \"问财\"}",
+          "detail": "{\"attempts\": [], \"cache_status\": \"\", \"detail\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"dimension\": \"leader\", \"fund_code\": \"160119\", \"metric\": \"核心龙头逐季净利增速\", \"reason\": \"慢变量(估值/基本面/龙头增速/档案)非刷新日(周6)，本次不取数，且无(7.0自然日)内可用缓存\", \"reason_code\": \"slow_offday\", \"source\": \"问财\"}",
           "owner": "小艺",
-          "occurrences": 7,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 8,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
           "fund_name": "南方中证500ETF联接(LOF)A"
-        },
-        {
-          "issue_key": "band_eval:review_missing:five_dimension_scores:000051",
-          "source": null,
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": null,
-          "next_action": "补复核缺项/换源；小艺处理",
-          "status": "escalated",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-12-10T21:26:48",
-          "last_attempt_at": null,
-          "resolved_at": null,
-          "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
-          "band": "band_eval",
-          "gap_type": "review_missing",
-          "fund_code": "000051",
-          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"000051\", \"missing\": [\"基本面\"], \"data_issues\": []}",
-          "owner": "小艺",
-          "occurrences": 4,
-          "last_seen_at": "2026-12-13T07:11:31",
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": [],
-          "fund_name": "华夏沪深300ETF联接A"
         },
         {
           "issue_key": "band_eval:review_missing:five_dimension_scores:012544",
@@ -11539,52 +11505,18 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "review_missing",
           "fund_code": "012544",
-          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"012544\", \"missing\": [\"资金\", \"基本面\"], \"data_issues\": []}",
+          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"012544\", \"missing\": [\"资金\"], \"data_issues\": []}",
           "owner": "小艺",
-          "occurrences": 4,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 5,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
           "fund_name": "嘉实中证新能源汽车指数C"
-        },
-        {
-          "issue_key": "band_eval:review_missing:five_dimension_scores:017140",
-          "source": null,
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": null,
-          "next_action": "补复核缺项/换源；小艺处理",
-          "status": "escalated",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-12-10T21:26:48",
-          "last_attempt_at": null,
-          "resolved_at": null,
-          "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
-          "band": "band_eval",
-          "gap_type": "review_missing",
-          "fund_code": "017140",
-          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"017140\", \"missing\": [\"基本面\"], \"data_issues\": []}",
-          "owner": "小艺",
-          "occurrences": 4,
-          "last_seen_at": "2026-12-13T07:11:31",
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": [],
-          "fund_name": "华宝中证有色金属ETF联接A"
         },
         {
           "issue_key": "band_eval:review_missing:five_dimension_scores:024328",
@@ -11607,52 +11539,18 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
+          "updated_at": "2026-12-13T13:13:09",
           "band": "band_eval",
           "gap_type": "review_missing",
           "fund_code": "024328",
-          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"024328\", \"missing\": [\"资金\", \"基本面\"], \"data_issues\": []}",
+          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"024328\", \"missing\": [\"资金\"], \"data_issues\": []}",
           "owner": "小艺",
-          "occurrences": 4,
-          "last_seen_at": "2026-12-13T07:11:31",
+          "occurrences": 5,
+          "last_seen_at": "2026-12-13T13:13:09",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
           "fund_name": "易方达恒生港股通创新药ETF联接A"
-        },
-        {
-          "issue_key": "band_eval:review_missing:five_dimension_scores:160119",
-          "source": null,
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": null,
-          "next_action": "补复核缺项/换源；小艺处理",
-          "status": "escalated",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-12-10T21:26:48",
-          "last_attempt_at": null,
-          "resolved_at": null,
-          "created_at": null,
-          "updated_at": "2026-12-13T07:11:31",
-          "band": "band_eval",
-          "gap_type": "review_missing",
-          "fund_code": "160119",
-          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"160119\", \"missing\": [\"基本面\"], \"data_issues\": []}",
-          "owner": "小艺",
-          "occurrences": 4,
-          "last_seen_at": "2026-12-13T07:11:31",
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": [],
-          "fund_name": "南方中证500ETF联接(LOF)A"
         },
         {
           "issue_key": "dimension:2026-12-11:012544:flows",
@@ -16635,6 +16533,108 @@
           ]
         },
         {
+          "issue_key": "band_eval:review_missing:five_dimension_scores:000051",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "resolved",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-10T21:26:48",
+          "last_attempt_at": null,
+          "resolved_at": "2026-12-13T13:13:09",
+          "created_at": null,
+          "updated_at": "2026-12-13T13:13:09",
+          "band": "band_eval",
+          "gap_type": "review_missing",
+          "fund_code": "000051",
+          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"000051\", \"missing\": [\"基本面\"], \"data_issues\": []}",
+          "owner": "小艺",
+          "occurrences": 4,
+          "last_seen_at": "2026-12-13T07:11:31",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "华夏沪深300ETF联接A"
+        },
+        {
+          "issue_key": "band_eval:review_missing:five_dimension_scores:017140",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "resolved",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-10T21:26:48",
+          "last_attempt_at": null,
+          "resolved_at": "2026-12-13T13:13:09",
+          "created_at": null,
+          "updated_at": "2026-12-13T13:13:09",
+          "band": "band_eval",
+          "gap_type": "review_missing",
+          "fund_code": "017140",
+          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"017140\", \"missing\": [\"基本面\"], \"data_issues\": []}",
+          "owner": "小艺",
+          "occurrences": 4,
+          "last_seen_at": "2026-12-13T07:11:31",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "华宝中证有色金属ETF联接A"
+        },
+        {
+          "issue_key": "band_eval:review_missing:five_dimension_scores:160119",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "resolved",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-10T21:26:48",
+          "last_attempt_at": null,
+          "resolved_at": "2026-12-13T13:13:09",
+          "created_at": null,
+          "updated_at": "2026-12-13T13:13:09",
+          "band": "band_eval",
+          "gap_type": "review_missing",
+          "fund_code": "160119",
+          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"160119\", \"missing\": [\"基本面\"], \"data_issues\": []}",
+          "owner": "小艺",
+          "occurrences": 4,
+          "last_seen_at": "2026-12-13T07:11:31",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "南方中证500ETF联接(LOF)A"
+        },
+        {
           "issue_key": "band_eval:dimension:004253",
           "source": null,
           "target_key": null,
@@ -17624,7 +17624,7 @@
             "fund_name": "财通景气甄选一年持有C",
             "status": "pending",
             "trigger_kind": "",
-            "review_date": "2026-12-13",
+            "review_date": "2026-12-14",
             "conclusion": "持有·到期再评",
             "next_review_date": "2026-12-15",
             "cooldown_until": "2026-12-26",
@@ -17638,7 +17638,7 @@
               "manager": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "scale_risk": "清盘风险专项评估·≈23.81亿(2026-12-11基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-45.66%，同期沪深300仅跌约-8.54%（2026年10月），超额回撤显著；持仓高度集中于电子(33.82%)、通信(20.08%)、机械设备(17.58%)等科技制造赛道，前十大重仓占比70.22%，且12月11日重仓股普遍下跌（鼎泰高科-4.83%、太辰光-7.05%、仕佳光子-4.88%、源杰科技-3.67%），与AI算力/光模块赛道同期调整一致。但基金经理金梓才任期回报+160.13%，2026上半年选股贡献+149.53%，晨星三年评级5星，夏普比率0.73优于98%同类，无证据显示管理能力恶化，回撤主因系高集中度赛道贝塔回调。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-45.66%，最大回撤起始于2026-06-25；2026Q3持仓显示电子(33.82%)、通信(20.08%)、机械设备(17.58%)合计占比超71%，重仓股南亚新材(-2.56%)、鼎泰高科(-4.83%)、太辰光(-7.05%)等科技制造标的近期跌幅显著，与AI算力/光模块赛道同期回调高度吻合。但基金今年以来仍录得+4.93%正收益，跑赢沪深300(-13.83%)约18.76个百分点，2026上半年选股贡献达+149.53%，超额收益能力未恶化，当前回撤主因系高弹性科技赛道系统性调整而非基金自身质量退化。"
             }
           },
           {
@@ -17646,7 +17646,7 @@
             "fund_name": "信澳匠心臻选两年持有",
             "status": "pending",
             "trigger_kind": "",
-            "review_date": "2026-12-13",
+            "review_date": "2026-12-14",
             "conclusion": "持有·到期再评",
             "next_review_date": "2026-12-15",
             "cooldown_until": "2026-12-26",
@@ -17660,7 +17660,7 @@
               "manager": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "scale_risk": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3个月最大回撤达45.79%，近1年最大回撤57.33%；2026年三季报重仓股集中于半导体设备、PCB及AI算力硬件赛道（如芯碁微装8.03%、东山精密8.16%、精智达7.60%、南亚新材5.55%、深南电路4.18%等），Q3期间对东山精密减仓7120万元、芯碁微装减仓8440万元、南亚新材减仓5164万元，显示持仓赛道经历显著调整。但缺乏同期赛道指数跌幅与基金超额收益的精确对比数据，无法判断回撤是否完全由赛道beta驱动，亦无足够证据确认基金自身选股能力恶化。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3月回撤-34.02%，同期同类均值-15.49%；重仓电子(26.16%)、机械设备(19.63%)，前十大重仓股精智达(-6.24%)、日联科技(-4.49%)、芯碁微装(-3.73%)等近期跌幅显著大于沪深300同期表现，显示赛道回调是主因。但缺乏基金经理变更、持仓集中度异常恶化或选股能力持续下滑的可核验证据，无法判定基金质量是否恶化。"
             }
           }
         ],
@@ -19834,7 +19834,7 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "当前170项待处理；系统持续自动补数与升级，不依赖人工识别",
+                        "text": "当前167项待处理；系统持续自动补数与升级，不依赖人工识别",
                         "style": "lead"
                       },
                       {
@@ -21037,219 +21037,6 @@
                             "label": "系统下一动作",
                             "value": {
                               "value": "换问法/换数据源补维度；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "补复核缺项/换源；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "补复核缺项/换源；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "补复核缺项/换源；小艺处理",
                               "format": "text"
                             },
                             "tone": "",
@@ -31970,6 +31757,219 @@
                             "type": "kv",
                             "label": "系统下一动作",
                             "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
                               "value": "换问法/换数据源补维度；小艺处理",
                               "format": "text"
                             },
@@ -33310,7 +33310,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-13T10:45:14",
+        "as_of": "2026-12-14T05:32:07",
         "next_review_date": "2026-12-20",
         "source_param": "P115",
         "state": "observation",
@@ -34964,7 +34964,7 @@
               "基金经理": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "规模风险": "清盘风险专项评估·≈23.81亿(2026-12-11基金资产净值)",
               "长期业绩": "无回测数据",
-              "归因": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-45.66%，同期沪深300仅跌约-8.54%（2026年10月），超额回撤显著；持仓高度集中于电子(33.82%)、通信(20.08%)、机械设备(17.58%)等科技制造赛道，前十大重仓占比70.22%，且12月11日重仓股普遍下跌（鼎泰高科-4.83%、太辰光-7.05%、仕佳光子-4.88%、源杰科技-3.67%），与AI算力/光模块赛道同期调整一致。但基金经理金梓才任期回报+160.13%，2026上半年选股贡献+149.53%，晨星三年评级5星，夏普比率0.73优于98%同类，无证据显示管理能力恶化，回撤主因系高集中度赛道贝塔回调。"
+              "归因": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-45.66%，最大回撤起始于2026-06-25；2026Q3持仓显示电子(33.82%)、通信(20.08%)、机械设备(17.58%)合计占比超71%，重仓股南亚新材(-2.56%)、鼎泰高科(-4.83%)、太辰光(-7.05%)等科技制造标的近期跌幅显著，与AI算力/光模块赛道同期回调高度吻合。但基金今年以来仍录得+4.93%正收益，跑赢沪深300(-13.83%)约18.76个百分点，2026上半年选股贡献达+149.53%，超额收益能力未恶化，当前回撤主因系高弹性科技赛道系统性调整而非基金自身质量退化。"
             },
             "status": "pending",
             "trigger_kind": "",
@@ -34986,7 +34986,7 @@
               "基金经理": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "规模风险": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
               "长期业绩": "无回测数据",
-              "归因": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3个月最大回撤达45.79%，近1年最大回撤57.33%；2026年三季报重仓股集中于半导体设备、PCB及AI算力硬件赛道（如芯碁微装8.03%、东山精密8.16%、精智达7.60%、南亚新材5.55%、深南电路4.18%等），Q3期间对东山精密减仓7120万元、芯碁微装减仓8440万元、南亚新材减仓5164万元，显示持仓赛道经历显著调整。但缺乏同期赛道指数跌幅与基金超额收益的精确对比数据，无法判断回撤是否完全由赛道beta驱动，亦无足够证据确认基金自身选股能力恶化。"
+              "归因": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3月回撤-34.02%，同期同类均值-15.49%；重仓电子(26.16%)、机械设备(19.63%)，前十大重仓股精智达(-6.24%)、日联科技(-4.49%)、芯碁微装(-3.73%)等近期跌幅显著大于沪深300同期表现，显示赛道回调是主因。但缺乏基金经理变更、持仓集中度异常恶化或选股能力持续下滑的可核验证据，无法判定基金质量是否恶化。"
             },
             "status": "pending",
             "trigger_kind": "",
@@ -35089,7 +35089,7 @@
             "fund_name": "财通景气甄选一年持有C",
             "status": "pending",
             "trigger_kind": "",
-            "review_date": "2026-12-13",
+            "review_date": "2026-12-14",
             "conclusion": "持有·到期再评",
             "next_review_date": "2026-12-15",
             "cooldown_until": "2026-12-26",
@@ -35103,7 +35103,7 @@
               "manager": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "scale_risk": "清盘风险专项评估·≈23.81亿(2026-12-11基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-45.66%，同期沪深300仅跌约-8.54%（2026年10月），超额回撤显著；持仓高度集中于电子(33.82%)、通信(20.08%)、机械设备(17.58%)等科技制造赛道，前十大重仓占比70.22%，且12月11日重仓股普遍下跌（鼎泰高科-4.83%、太辰光-7.05%、仕佳光子-4.88%、源杰科技-3.67%），与AI算力/光模块赛道同期调整一致。但基金经理金梓才任期回报+160.13%，2026上半年选股贡献+149.53%，晨星三年评级5星，夏普比率0.73优于98%同类，无证据显示管理能力恶化，回撤主因系高集中度赛道贝塔回调。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金017491近3月回撤-45.66%，最大回撤起始于2026-06-25；2026Q3持仓显示电子(33.82%)、通信(20.08%)、机械设备(17.58%)合计占比超71%，重仓股南亚新材(-2.56%)、鼎泰高科(-4.83%)、太辰光(-7.05%)等科技制造标的近期跌幅显著，与AI算力/光模块赛道同期回调高度吻合。但基金今年以来仍录得+4.93%正收益，跑赢沪深300(-13.83%)约18.76个百分点，2026上半年选股贡献达+149.53%，超额收益能力未恶化，当前回撤主因系高弹性科技赛道系统性调整而非基金自身质量退化。"
             }
           },
           {
@@ -35111,7 +35111,7 @@
             "fund_name": "信澳匠心臻选两年持有",
             "status": "pending",
             "trigger_kind": "",
-            "review_date": "2026-12-13",
+            "review_date": "2026-12-14",
             "conclusion": "持有·到期再评",
             "next_review_date": "2026-12-15",
             "cooldown_until": "2026-12-26",
@@ -35125,7 +35125,7 @@
               "manager": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "scale_risk": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
               "long_performance": null,
-              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3个月最大回撤达45.79%，近1年最大回撤57.33%；2026年三季报重仓股集中于半导体设备、PCB及AI算力硬件赛道（如芯碁微装8.03%、东山精密8.16%、精智达7.60%、南亚新材5.55%、深南电路4.18%等），Q3期间对东山精密减仓7120万元、芯碁微装减仓8440万元、南亚新材减仓5164万元，显示持仓赛道经历显著调整。但缺乏同期赛道指数跌幅与基金超额收益的精确对比数据，无法判断回撤是否完全由赛道beta驱动，亦无足够证据确认基金自身选股能力恶化。"
+              "attribution": "赛道整体回调=True；基金质量恶化=False；依据：基金010363近3月回撤-34.02%，同期同类均值-15.49%；重仓电子(26.16%)、机械设备(19.63%)，前十大重仓股精智达(-6.24%)、日联科技(-4.49%)、芯碁微装(-3.73%)等近期跌幅显著大于沪深300同期表现，显示赛道回调是主因。但缺乏基金经理变更、持仓集中度异常恶化或选股能力持续下滑的可核验证据，无法判定基金质量是否恶化。"
             }
           }
         ],
@@ -37378,7 +37378,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-13T10:45:14",
+    "generated_at": "2026-12-14T05:32:07",
     "projection_id": "wf_ab8e7599ccbb76ab",
     "visual": {
       "title": "操作流程总览",
@@ -37974,8 +37974,8 @@
         "state_label": "正式数据已生成",
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-12-11",
-        "review_date": "2026-12-13",
-        "generated_at": "2026-12-13T10:36:15",
+        "review_date": "2026-12-14",
+        "generated_at": "2026-12-14T05:31:15",
         "inputs": [
           {
             "label": "风控数据基准",

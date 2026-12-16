@@ -36,7 +36,7 @@ function formatCell(cell) {
   switch (cell.format) {
     case 'money': return money(value);
     case 'pct': return pct(value);
-    case 'score': return `${esc(value)}${esc(U.ui_unit_score || '分')}`;
+    case 'score': return `${esc(value)}${esc(U.ui_unit_score)}`;
     case 'date': return esc(dateText(value));
     case 'datetime': return esc(dateTimeText(value));
     case 'period': {
@@ -171,7 +171,7 @@ function renderQuarterCandidateTable(node) {
       <div class="candidate-meta">
         ${meta(U.ui_candidate_scale, row.scale)}
         ${meta(U.ui_candidate_fee, row.fee)}
-        ${meta(U.ui_candidate_lifecycle || '生命周期', row.lifecycle)}
+        ${meta(U.ui_candidate_lifecycle, row.lifecycle)}
         ${meta(U.ui_candidate_next, row.next_review)}
       </div>
       <div class="candidate-status">${badge({ text: row.status || '—', kind: statusKind })}</div>
@@ -269,7 +269,7 @@ function appCardInner(card) {
                 : ((card.actions && card.actions.length) ? card.actions : (card.status && card.status.text ? [card.status] : []));
   // R1403：风险标签直接挂在标题行，用户不用展开就能看到哪只带风险
   const _riskTag = card.risk_level
-    ? `<span class="risk-tag ${esc(card.risk_level)}" title="${esc((card.risk_items || []).join('、'))}">${esc(card.risk_level === 'red' ? (U.ui_fund_risk_tag || '风险') : (U.ui_fund_risk_tag_warn || '提示'))}</span>`
+    ? `<span class="risk-tag ${esc(card.risk_level)}" title="${esc((card.risk_items || []).join('、'))}">${esc(card.risk_level === 'red' ? (U.ui_fund_risk_tag) : (U.ui_fund_risk_tag_warn))}</span>`
     : '';
   const status = _riskTag + _stList.map(s => badge({ text: s.text, kind: s.kind })).join(' ');
   const amtInline = card.amount
@@ -327,7 +327,7 @@ function renderFundTimelines(tls) {
     const kindText = `${esc(t.title || '')}${t.band_label ? ' · ' + esc(t.band_label) + '档' : ''}${t.plan_date ? ' · ' + dateLabel + timelineDate(t.plan_date) : ''}`;
     return `<div class="app-tl-row"><span class="app-tl-kind">${kindText}</span><ol class="app-tl-track">${nodes}</ol>${flag}</div>`;
   }).join('');
-  return `<div class="app-tl"><h2 class="app-tl-title">${esc(U.ui_fund_timeline_multi || '动作生命周期')}</h2>${rows}</div>`;
+  return `<div class="app-tl"><h2 class="app-tl-title">${esc(U.ui_fund_timeline_multi)}</h2>${rows}</div>`;
 }
 
 function renderActionPage(display) {
@@ -360,12 +360,12 @@ function renderFundGroups(groups) {
   }));
   const unit = U.ui_fund_count_unit || '';
   let riskOpts = '';
-  if (riskCount.red) riskOpts += `<option value="red" data-unit="${esc(unit)}">${esc(U.ui_fund_risk_red || '风险待看')} ${riskCount.red}${unit}</option>`;
-  if (riskCount.warn) riskOpts += `<option value="warn" data-unit="${esc(unit)}">${esc(U.ui_fund_risk_warn || '提示')} ${riskCount.warn}${unit}</option>`;
+  if (riskCount.red) riskOpts += `<option value="red" data-unit="${esc(unit)}">${esc(U.ui_fund_risk_red)} ${riskCount.red}${unit}</option>`;
+  if (riskCount.warn) riskOpts += `<option value="warn" data-unit="${esc(unit)}">${esc(U.ui_fund_risk_warn)} ${riskCount.warn}${unit}</option>`;
   const riskSel = riskOpts
-    ? `<select id="fund-risk-filter"><option value="all">${esc(U.ui_fund_risk_all || '全部状态')}</option>${riskOpts}</select>`
+    ? `<select id="fund-risk-filter"><option value="all">${esc(U.ui_fund_risk_all)}</option>${riskOpts}</select>`
     : '';
-  const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select><select id="fund-action-filter"><option value="all">${esc(U.ui_fund_action_all||'全部动作')}</option>${actOpts}</select>${riskSel}</div>`;
+  const filter = `<div class="fund-filter"><select id="fund-filter"><option value="all">${U.ui_fund_all||''}</option>${opts}</select><select id="fund-action-filter"><option value="all">${esc(U.ui_fund_action_all)}</option>${actOpts}</select>${riskSel}</div>`;
   const body = groups.map((g, i) => {
     const cards = (g.cards || []).map(c => renderAppCard(c)).join('');
     const empty = g.empty ? `<p class="fund-group-empty">${esc(g.empty)}</p>` : '';

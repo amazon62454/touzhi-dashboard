@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:56:29",
+  "generated_at": "2026-12-20T10:19:54",
   "base_date": "2026-12-18",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "休市中 · 显示最近一期（基准 2026-12-17）· 下个交易日早间重评",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-20T09:56:28",
+        "as_of": "2026-12-20T10:19:53",
         "next_review_date": "2026-12-21",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4441,7 +4441,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-20T09:56:28",
+        "as_of": "2026-12-20T10:19:53",
         "next_review_date": "2026-12-27",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9587,7 +9587,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-20T09:56:28",
+        "as_of": "2026-12-20T10:19:53",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -21123,7 +21123,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-20T09:56:28",
+        "as_of": "2026-12-20T10:19:53",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -25870,7 +25870,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-20T09:56:29",
+    "generated_at": "2026-12-20T10:19:54",
     "projection_id": "wf_4b5650a33835b9ff",
     "visual": {
       "title": "操作流程总览",
@@ -27522,6 +27522,44 @@
             "meta": [],
             "collapsible": true,
             "amount_first": false
+          },
+          {
+            "id": "suspend-012544",
+            "title": "嘉实中证新能源汽车指数C",
+            "subtitle": "012544",
+            "status": {
+              "text": "暂停定投",
+              "kind": "muted"
+            },
+            "amount": null,
+            "amount_label": null,
+            "reasons": [
+              "已达卫星结构上限，新增额度顺延下一名"
+            ],
+            "detail": "已达卫星结构上限，新增额度顺延下一名",
+            "tone": "muted",
+            "meta": [],
+            "collapsible": true,
+            "amount_first": false
+          },
+          {
+            "id": "suspend-024328",
+            "title": "易方达恒生港股通创新药ETF联接A",
+            "subtitle": "024328",
+            "status": {
+              "text": "暂停定投",
+              "kind": "muted"
+            },
+            "amount": null,
+            "amount_label": null,
+            "reasons": [
+              "已达卫星结构上限，新增额度顺延下一名"
+            ],
+            "detail": "已达卫星结构上限，新增额度顺延下一名",
+            "tone": "muted",
+            "meta": [],
+            "collapsible": true,
+            "amount_first": false
           }
         ]
       },
@@ -28302,6 +28340,159 @@
         "risk_items": []
       },
       {
+        "id": "fund-024328",
+        "title": "易方达恒生港股通创新药ETF联接A",
+        "subtitle": "024328 · 卫星",
+        "amount": {
+          "value": 2127.42,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "已达卫星结构上限，新增额度顺延下一名",
+          "五维合计73.5分（估值45/趋势12.5/资金6/基本面6/情绪4），评分与数据闸门通过，再核现金池和频率闸门"
+        ],
+        "detail": "已达卫星结构上限，新增额度顺延下一名",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -19.56,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -0.91,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true,
+        "amount_first": true,
+        "timelines": [
+          {
+            "kind": "暂停",
+            "title": "暂停",
+            "band": "band_eval",
+            "band_time": "03:10",
+            "band_label": "周日",
+            "nodes": [
+              {
+                "date": "2026-12-18",
+                "stage": "判定",
+                "amount": null,
+                "tone": "muted",
+                "detail": "已达卫星结构上限，新增额度顺延下一名"
+              },
+              {
+                "date": "2026-12-21",
+                "stage": "暂停新增",
+                "amount": null,
+                "tone": "muted",
+                "detail": ""
+              }
+            ],
+            "state": "暂停",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-21"
+          }
+        ],
+        "lifecycle_status": {
+          "text": "暂停",
+          "kind": "info"
+        },
+        "action_key": "暂停",
+        "has_action": true,
+        "risk_level": "warn",
+        "risk_items": [
+          "持仓估值越档"
+        ]
+      },
+      {
+        "id": "fund-012544",
+        "title": "嘉实中证新能源汽车指数C",
+        "subtitle": "012544 · 卫星",
+        "amount": {
+          "value": 1346.61,
+          "format": "money"
+        },
+        "amount_label": "当前持有市值",
+        "reasons": [
+          "已达卫星结构上限，新增额度顺延下一名",
+          "五维合计90分（估值50/趋势9/资金6/基本面12.5/情绪12.5），评分与数据闸门通过，再核现金池和频率闸门"
+        ],
+        "detail": "已达卫星结构上限，新增额度顺延下一名",
+        "tone": "muted",
+        "meta": [
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -120.13,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -8.19,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ],
+        "collapsible": true,
+        "amount_first": true,
+        "timelines": [
+          {
+            "kind": "暂停",
+            "title": "暂停",
+            "band": "band_eval",
+            "band_time": "03:10",
+            "band_label": "周日",
+            "nodes": [
+              {
+                "date": "2026-12-18",
+                "stage": "判定",
+                "amount": null,
+                "tone": "muted",
+                "detail": "已达卫星结构上限，新增额度顺延下一名"
+              },
+              {
+                "date": "2026-12-21",
+                "stage": "暂停新增",
+                "amount": null,
+                "tone": "muted",
+                "detail": ""
+              }
+            ],
+            "state": "暂停",
+            "blocked": null,
+            "closed": false,
+            "pending": false,
+            "plan_date": "2026-12-21"
+          }
+        ],
+        "lifecycle_status": {
+          "text": "暂停",
+          "kind": "info"
+        },
+        "action_key": "暂停",
+        "has_action": true,
+        "risk_level": "warn",
+        "risk_items": [
+          "持仓估值越档",
+          "规模预警"
+        ]
+      },
+      {
         "id": "fund-010267",
         "title": "兴全安泰积极养老目标五年FOF A",
         "subtitle": "010267 · 养老FOF",
@@ -28690,159 +28881,6 @@
         "risk_level": "warn",
         "risk_items": [
           "持仓估值越档"
-        ]
-      },
-      {
-        "id": "fund-024328",
-        "title": "易方达恒生港股通创新药ETF联接A",
-        "subtitle": "024328 · 卫星",
-        "amount": {
-          "value": 2127.42,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "已达卫星结构上限，新增额度顺延下一名",
-          "五维合计73.5分（估值45/趋势12.5/资金6/基本面6/情绪4），评分与数据闸门通过，再核现金池和频率闸门"
-        ],
-        "detail": "已达卫星结构上限，新增额度顺延下一名",
-        "tone": "muted",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -19.56,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -0.91,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true,
-        "amount_first": true,
-        "timelines": [
-          {
-            "kind": "暂停",
-            "title": "暂停",
-            "band": "band_eval",
-            "band_time": "03:10",
-            "band_label": "周日",
-            "nodes": [
-              {
-                "date": "2026-12-18",
-                "stage": "判定",
-                "amount": null,
-                "tone": "muted",
-                "detail": "已达卫星结构上限，新增额度顺延下一名"
-              },
-              {
-                "date": "2026-12-21",
-                "stage": "暂停新增",
-                "amount": null,
-                "tone": "muted",
-                "detail": ""
-              }
-            ],
-            "state": "暂停",
-            "blocked": null,
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-12-21"
-          }
-        ],
-        "lifecycle_status": {
-          "text": "暂停",
-          "kind": "info"
-        },
-        "action_key": "暂停",
-        "has_action": true,
-        "risk_level": "warn",
-        "risk_items": [
-          "持仓估值越档"
-        ]
-      },
-      {
-        "id": "fund-012544",
-        "title": "嘉实中证新能源汽车指数C",
-        "subtitle": "012544 · 卫星",
-        "amount": {
-          "value": 1346.61,
-          "format": "money"
-        },
-        "amount_label": "当前持有市值",
-        "reasons": [
-          "已达卫星结构上限，新增额度顺延下一名",
-          "五维合计90分（估值50/趋势9/资金6/基本面12.5/情绪12.5），评分与数据闸门通过，再核现金池和频率闸门"
-        ],
-        "detail": "已达卫星结构上限，新增额度顺延下一名",
-        "tone": "muted",
-        "meta": [
-          {
-            "label": "持仓收益",
-            "value": {
-              "value": -120.13,
-              "format": "money"
-            },
-            "tone": "neg"
-          },
-          {
-            "label": "持仓收益率",
-            "value": {
-              "value": -8.19,
-              "format": "pct"
-            },
-            "tone": "neg"
-          }
-        ],
-        "collapsible": true,
-        "amount_first": true,
-        "timelines": [
-          {
-            "kind": "暂停",
-            "title": "暂停",
-            "band": "band_eval",
-            "band_time": "03:10",
-            "band_label": "周日",
-            "nodes": [
-              {
-                "date": "2026-12-18",
-                "stage": "判定",
-                "amount": null,
-                "tone": "muted",
-                "detail": "已达卫星结构上限，新增额度顺延下一名"
-              },
-              {
-                "date": "2026-12-21",
-                "stage": "暂停新增",
-                "amount": null,
-                "tone": "muted",
-                "detail": ""
-              }
-            ],
-            "state": "暂停",
-            "blocked": null,
-            "closed": false,
-            "pending": false,
-            "plan_date": "2026-12-21"
-          }
-        ],
-        "lifecycle_status": {
-          "text": "暂停",
-          "kind": "info"
-        },
-        "action_key": "暂停",
-        "has_action": true,
-        "risk_level": "warn",
-        "risk_items": [
-          "持仓估值越档",
-          "规模预警"
         ]
       },
       {

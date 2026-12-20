@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:53:52",
+  "generated_at": "2026-12-20T09:55:08",
   "base_date": "2026-12-18",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "休市中 · 显示最近一期（基准 2026-12-17）· 下个交易日早间重评",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-20T09:53:52",
+        "as_of": "2026-12-20T09:55:07",
         "next_review_date": "2026-12-21",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4441,7 +4441,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-20T09:53:52",
+        "as_of": "2026-12-20T09:55:07",
         "next_review_date": "2026-12-27",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9587,7 +9587,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-20T09:53:52",
+        "as_of": "2026-12-20T09:55:07",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -21123,7 +21123,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-20T09:53:52",
+        "as_of": "2026-12-20T09:55:07",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -25870,7 +25870,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-20T09:53:52",
+    "generated_at": "2026-12-20T09:55:08",
     "projection_id": "wf_4b5650a33835b9ff",
     "visual": {
       "title": "操作流程总览",
@@ -27452,7 +27452,11 @@
     "ui_ev_cross_col_pct": "分位",
     "ui_ev_cross_col_pe": "腾讯PE",
     "ui_ev_cross_col_peoff": "中证PE",
-    "ui_ev_cross_note": "PE 来自腾讯财经与中证官方独立通道，分位来自授权源；仅并列展示供交叉核对，不参与判定。"
+    "ui_ev_cross_note": "PE 来自腾讯财经与中证官方独立通道，分位来自授权源；仅并列展示供交叉核对，不参与判定。",
+    "ui_action_group_quarter_exit": "季度退出评估",
+    "ui_checked_pending": "{count} 只在评估中",
+    "ui_checked_quarter_exit_detail": "{names}：已到持有观察止损线，系统评估中，无需你操作",
+    "ui_trigger_quarter_exit": "季度复核出结论才生成赎回指令"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -27665,6 +27669,13 @@
           "result": "无",
           "detail": "净增未触发（占比未达预警线或火力未溢出）",
           "trigger": "占比超预警线才净增"
+        },
+        {
+          "key": "quarter_exit",
+          "label": "季度退出评估",
+          "result": "2 只在评估中",
+          "detail": "017491 财通景气甄选一年持有C、010363 信澳匠心臻选两年持有：已到持有观察止损线，系统评估中，无需你操作",
+          "trigger": "季度复核出结论才生成赎回指令"
         },
         {
           "key": "rebalance",

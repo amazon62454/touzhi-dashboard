@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:02:47",
+  "generated_at": "2026-12-23T19:31:47",
   "base_date": "2026-12-22",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T17:02:46",
+        "as_of": "2026-12-23T19:31:47",
         "next_review_date": "2026-12-24",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4484,7 +4484,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T17:02:46",
+        "as_of": "2026-12-23T19:31:47",
         "next_review_date": "2026-12-27",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8537,7 +8537,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T17:02:46",
+        "as_of": "2026-12-23T19:31:47",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -15470,7 +15470,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T17:02:46",
+        "as_of": "2026-12-23T19:31:47",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -20217,7 +20217,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-23T17:02:47",
+    "generated_at": "2026-12-23T19:31:47",
     "projection_id": "wf_d65c79aff0c93ecc",
     "visual": {
       "title": "操作流程总览",
@@ -21806,7 +21806,9 @@
     "ui_trigger_quarter_exit": "季度复核出结论才生成赎回指令",
     "ui_pension_principal_years": "累计投入（当前市值＋未来 {years} 年每月 {monthly} 元）",
     "ui_pension_hypothesis": "测算假设：从现在起每月投入 {monthly} 元，按 {rate}% 年化复利 {years} 年到 {date}；历史年化不代表未来收益。",
-    "ui_as_pool_gap_note": "资金池账面 {pool} 元，其中 {gap} 元已到账未分配、不计入四资产现金层"
+    "ui_as_pool_gap_note": "资金池账面 {pool} 元，其中 {gap} 元已到账未分配、不计入四资产现金层",
+    "ui_as_alloc_title": "资产分布",
+    "ui_as_details_summary": "{title} · {value}"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -21889,8 +21891,13 @@
     },
     "children": [
       {
-        "type": "metrics",
-        "items": [
+        "type": "hero",
+        "label": "总资产",
+        "value": {
+          "value": 23465.91,
+          "format": "money"
+        },
+        "sub": [
           {
             "label": "累计收益",
             "value": {
@@ -21927,43 +21934,33 @@
       },
       {
         "type": "card",
-        "title": "资产总览",
+        "title": "资产分布",
         "kind": "",
         "children": [
           {
-            "type": "kv",
-            "label": "总资产",
-            "value": {
-              "value": 23465.91,
-              "format": "money"
-            },
-            "tone": "info",
-            "note": ""
-          },
-          {
-            "type": "kv",
-            "label": "基金持仓",
-            "value": {
-              "value": 21639.38,
-              "format": "money"
-            },
-            "tone": "muted",
-            "note": ""
-          },
-          {
-            "type": "kv",
-            "label": "资金池（未投现金）",
-            "value": {
-              "value": 1826.53,
-              "format": "money"
-            },
-            "tone": "muted",
-            "note": ""
-          },
-          {
-            "type": "text",
-            "text": "四资产结构（金额 · 实际占比 / 目标占比）",
-            "style": "muted"
+            "type": "alloc_bar",
+            "segments": [
+              {
+                "key": "equity",
+                "label": "权益（含FOF穿透）",
+                "pct": 32.1
+              },
+              {
+                "key": "debt",
+                "label": "债券",
+                "pct": 55.7
+              },
+              {
+                "key": "gold",
+                "label": "黄金",
+                "pct": 5.1
+              },
+              {
+                "key": "cash",
+                "label": "现金层（资金池可用）",
+                "pct": 7.1
+              }
+            ]
           },
           {
             "type": "kv",
@@ -22009,13 +22006,32 @@
             "type": "text",
             "text": "资金池账面 1,827 元，其中 152 元已到账未分配、不计入四资产现金层",
             "style": "muted"
+          },
+          {
+            "type": "kv",
+            "label": "基金持仓",
+            "value": {
+              "value": 21639.38,
+              "format": "money"
+            },
+            "tone": "muted",
+            "note": ""
+          },
+          {
+            "type": "kv",
+            "label": "资金池（未投现金）",
+            "value": {
+              "value": 1826.53,
+              "format": "money"
+            },
+            "tone": "muted",
+            "note": ""
           }
         ]
       },
       {
-        "type": "card",
-        "title": "本月收益明细",
-        "kind": "",
+        "type": "details",
+        "summary": "本月收益明细 · -222.37 元",
         "children": [
           {
             "type": "kv",
@@ -22150,9 +22166,8 @@
         ]
       },
       {
-        "type": "card",
-        "title": "回撤风险",
-        "kind": "",
+        "type": "details",
+        "summary": "回撤风险 · -1.03%",
         "children": [
           {
             "type": "kv",
@@ -22257,9 +22272,8 @@
         ]
       },
       {
-        "type": "card",
-        "title": "本月资金账本",
-        "kind": "",
+        "type": "details",
+        "summary": "本月资金账本",
         "children": [
           {
             "type": "kv",
@@ -22324,7 +22338,8 @@
         "style": "muted"
       }
     ],
-    "cards": []
+    "cards": [],
+    "flat": true
   },
   "pension_display": {
     "header": {

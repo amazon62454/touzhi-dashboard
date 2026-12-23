@@ -700,3 +700,29 @@ nav.top a.active::after {
 .app-tl-amt { display: block; color: var(--text-muted, #6b7280); }
 .app-tl-date { display: block; color: var(--text-muted, #9ca3af); }
 .app-tl-flag { flex: 0 0 auto; align-self: center; font-size: 11px; color: #b45309; background: #fef3c7; border-radius: 4px; padding: 1px 5px; max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ---------- 20. 资产页版式（R2018 2026-12-23·仿投资APP资产页） ---------- */
+.hero { margin: var(--sp-3) 0; padding: var(--sp-4); border-radius: var(--radius-m);
+  background: linear-gradient(135deg, var(--c-primary), #1e40af); color: #fff;
+  box-shadow: var(--shadow-2, 0 6px 18px rgba(37,99,235,.25)); animation: fadeUp var(--dur) var(--ease); }
+.hero-label { font-size: var(--fs-xs); opacity: .88; letter-spacing: .02em; }
+.hero-value { font-size: var(--fs-2xl); font-weight: 750; line-height: 1.15; margin-top: 2px;
+  font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.hero-subs { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-2); margin-top: var(--sp-3); }
+.hero-sub { background: rgba(255,255,255,.14); border-radius: var(--radius-s, 8px); padding: 6px 10px; }
+.hero-sub span { display: block; font-size: var(--fs-xs); opacity: .88; }
+.hero-sub strong { font-size: var(--fs-base); font-weight: 650; color: #fff; font-variant-numeric: tabular-nums; }
+.alloc-bar { display: flex; height: 10px; border-radius: 999px; overflow: hidden;
+  background: var(--c-border); margin: 0 0 var(--sp-2); }
+.alloc-seg { display: block; height: 100%; }
+.seg-equity { background: #2563eb; } .seg-debt { background: #16a34a; }
+.seg-gold { background: #d97706; } .seg-cash { background: #94a3b8; }
+.alloc-legend { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-3); margin-bottom: var(--sp-3);
+  font-size: var(--fs-xs); color: var(--c-text-2); }
+.alloc-legend-item { display: inline-flex; align-items: center; gap: 4px; }
+.alloc-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
+.page-app > details { background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius-m); box-shadow: var(--shadow-1); padding: var(--sp-2) var(--sp-4);
+  margin: var(--sp-3) 0; }
+.page-app > details > summary { color: var(--c-text); }
+.page-app > details > summary::after { color: var(--c-primary); }

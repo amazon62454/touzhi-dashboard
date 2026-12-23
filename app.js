@@ -189,6 +189,20 @@ function renderQuarterCandidateTable(node) {
 function renderNode(node) {
   if (!node) return '';
   switch (node.type) {
+    case 'hero': {
+      const subs = (node.sub || []).map(it =>
+        `<div class="hero-sub"><span>${esc(it.label || '')}</span><strong>${formatCell(it.value)}</strong></div>`).join('');
+      return `<div class="hero"><div class="hero-label">${esc(node.label || '')}</div>`
+        + `<div class="hero-value">${formatCell(node.value)}</div>`
+        + `<div class="hero-subs">${subs}</div></div>`;
+    }
+    case 'alloc_bar': {
+      const segs = (node.segments || []).filter(it => Number(it.pct) > 0)
+        .map(it => `<i class="alloc-seg seg-${esc(it.key || '')}" style="width:${Number(it.pct).toFixed(1)}%"></i>`).join('');
+      const legend = (node.segments || []).map(it =>
+        `<span class="alloc-legend-item"><i class="alloc-dot seg-${esc(it.key || '')}"></i>${esc(it.label || '')} ${esc(String(it.pct || 0))}%</span>`).join('');
+      return `<div class="alloc-bar">${segs}</div><div class="alloc-legend">${legend}</div>`;
+    }
     case 'card':
       return `<div class="card ${esc(node.kind || '')}">${node.title ? `<h2>${esc(node.title)}</h2>` : ''}${renderChildren(node.children)}</div>`;
     case 'details':
@@ -442,6 +456,10 @@ function renderAppSimplePage(display) {
   const head = renderAppHeader(display.header || {});
   if (display.groups && display.groups.length) {
     return head + renderFundGroups(display.groups);
+  }
+  if (display.flat) {
+    // R2018：资产页 children 直出（hero + 独立卡片 + 折叠块），不再整包进一张大卡（防卡套卡）
+    return head + renderChildren(display.children) + `<div class="app-card-list">${(display.cards || []).map(renderAppCard).join('')}</div>` + renderNode(display.empty);
   }
   return head + `<div class="card">${renderChildren(display.children)}</div>` + `<div class="app-card-list">${(display.cards || []).map(renderAppCard).join('')}</div>` + renderNode(display.empty);
 }

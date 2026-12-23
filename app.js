@@ -253,7 +253,11 @@ function renderNode(node) {
     case 'parameter_node':
       return `<details class="parameter-node"><summary><strong>${esc(node.title)}</strong><em>${esc(node.state_label)}</em></summary>${renderChildren(node.children)}</details>`;
     default:
-      return `<div class="empty">${esc(U.ui_action_contract_missing || '')}</div>`;
+      // R2019：未知节点类型以前兜底成「等待引擎生成行动结论」——那是行动页空态文案，
+      // 数据里多一个新节点（如 hero/alloc_bar）而客户端还是旧 app.js 时，页面会满屏
+      // 显示「等待引擎生成行动结论」，误导成"引擎没出结论"。改为留痕跳过，不编文案。
+      console.warn('unknown node type:', node.type);
+      return '';
   }
 }
 

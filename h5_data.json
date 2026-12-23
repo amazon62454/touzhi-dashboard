@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:09:21",
+  "generated_at": "2026-12-23T17:02:47",
   "base_date": "2026-12-22",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T16:09:20",
+        "as_of": "2026-12-23T17:02:46",
         "next_review_date": "2026-12-24",
         "source_param": "P142/P206",
         "state": "expired",
@@ -3072,24 +3072,8 @@
                 "type": "kv",
                 "label": "组合回撤（峰值口径）",
                 "value": {
-                  "value": {
-                    "value": -1.0,
-                    "format": "pct"
-                  },
-                  "format": "text"
-                },
-                "tone": "pos",
-                "note": ""
-              },
-              {
-                "type": "kv",
-                "label": "成本浮亏",
-                "value": {
-                  "value": {
-                    "value": -0.2,
-                    "format": "pct"
-                  },
-                  "format": "text"
+                  "value": -1.0,
+                  "format": "pct"
                 },
                 "tone": "neg",
                 "note": ""
@@ -3168,24 +3152,18 @@
                 "type": "kv",
                 "label": "历史高点",
                 "value": {
-                  "value": {
-                    "value": 23710.49,
-                    "format": "money"
-                  },
-                  "format": "text"
+                  "value": 23710.49,
+                  "format": "money"
                 },
                 "tone": "",
                 "note": ""
               },
               {
                 "type": "kv",
-                "label": "当前市值",
+                "label": "当前总资产",
                 "value": {
-                  "value": {
-                    "value": 23465.91,
-                    "format": "money"
-                  },
-                  "format": "text"
+                  "value": 23465.91,
+                  "format": "money"
                 },
                 "tone": "",
                 "note": ""
@@ -4506,7 +4484,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T16:09:20",
+        "as_of": "2026-12-23T17:02:46",
         "next_review_date": "2026-12-27",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8559,7 +8537,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T16:09:20",
+        "as_of": "2026-12-23T17:02:46",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -13249,11 +13227,8 @@
                         "type": "kv",
                         "label": "偏离目标（百分点）",
                         "value": {
-                          "value": {
-                            "value": 0.2937904290987987,
-                            "format": "pct"
-                          },
-                          "format": "text"
+                          "value": 0.2937904290987987,
+                          "format": "pct"
                         },
                         "tone": "",
                         "note": ""
@@ -15495,7 +15470,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T16:09:20",
+        "as_of": "2026-12-23T17:02:46",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -20242,7 +20217,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-23T16:09:21",
+    "generated_at": "2026-12-23T17:02:47",
     "projection_id": "wf_d65c79aff0c93ecc",
     "visual": {
       "title": "操作流程总览",
@@ -21347,7 +21322,7 @@
     "ui_lbl_risk_status": "状态",
     "ui_lbl_risk_reduce_plan": "减仓计划",
     "ui_lbl_risk_peak": "历史高点",
-    "ui_lbl_risk_current_value": "当前市值",
+    "ui_lbl_risk_current_value": "当前总资产",
     "ui_risk_budget_ok": "预算内",
     "ui_risk_budget_level1": "一级红线",
     "ui_risk_budget_level2": "二级红线",
@@ -21680,16 +21655,16 @@
     "ui_as_total_assets": "总资产",
     "ui_as_fund_mv": "基金持仓",
     "ui_as_pool_cash": "资金池（未投现金）",
-    "ui_as_four_asset_title": "四资产结构（实际占比 / 目标占比）",
+    "ui_as_four_asset_title": "四资产结构（金额 · 实际占比 / 目标占比）",
     "ui_asset_equity_fof": "权益（含FOF穿透）",
-    "ui_asset_cash_pool": "现金（资金池）",
+    "ui_asset_cash_pool": "现金层（资金池可用）",
     "ui_as_alloc_ok": "{actual}% / 目标 {target}% · 到位",
     "ui_as_alloc_diff": "{actual}% / 目标 {target}% · {dir} {gap} 点{suffix}",
     "ui_as_alloc_amt": "（{dir} {amt} 元）",
     "ui_as_over": "超",
     "ui_as_under": "低",
     "ui_as_pool_note": "本期剩余留在资金池内，各层按规则从池出账，未用完即低估期弹药",
-    "ui_as_pool_split": "资金池 {pool} 元 = 现金层 {cash}（四资产现金{pct}%层，原“现金池”即此层）+ 未分配待投 {rest}",
+    "ui_as_pool_split": "资金池 {pool} 元 = 本月现金注入额 {cash} + 其余待投额度 {rest}（四资产现金层另按可用池口径计）",
     "ui_as_pool_wait": "资金池：{day}号封账入池后启用，当前按现金池口径",
     "ui_as_closed_pool": "上期（{old}）已封账，结余 {cash} 元已计入资金池期初",
     "ui_as_month_total": "本月合计",
@@ -21830,7 +21805,8 @@
     "ui_checked_quarter_exit_detail": "{names}：{action}（下次复核 {date}）",
     "ui_trigger_quarter_exit": "季度复核出结论才生成赎回指令",
     "ui_pension_principal_years": "累计投入（当前市值＋未来 {years} 年每月 {monthly} 元）",
-    "ui_pension_hypothesis": "测算假设：从现在起每月投入 {monthly} 元，按 {rate}% 年化复利 {years} 年到 {date}；历史年化不代表未来收益。"
+    "ui_pension_hypothesis": "测算假设：从现在起每月投入 {monthly} 元，按 {rate}% 年化复利 {years} 年到 {date}；历史年化不代表未来收益。",
+    "ui_as_pool_gap_note": "资金池账面 {pool} 元，其中 {gap} 元已到账未分配、不计入四资产现金层"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -21986,7 +21962,7 @@
           },
           {
             "type": "text",
-            "text": "四资产结构（实际占比 / 目标占比）",
+            "text": "四资产结构（金额 · 实际占比 / 目标占比）",
             "style": "muted"
           },
           {
@@ -22021,13 +21997,18 @@
           },
           {
             "type": "kv",
-            "label": "现金（资金池）",
+            "label": "现金层（资金池可用）",
             "value": {
               "value": 1674.16,
               "format": "money"
             },
             "tone": "",
             "note": "7.1% / 目标 10% · 低 2.9 点（低 673 元）"
+          },
+          {
+            "type": "text",
+            "text": "资金池账面 1,827 元，其中 152 元已到账未分配、不计入四资产现金层",
+            "style": "muted"
           }
         ]
       },
@@ -22177,24 +22158,8 @@
             "type": "kv",
             "label": "组合回撤（峰值口径）",
             "value": {
-              "value": {
-                "value": -1.0,
-                "format": "pct"
-              },
-              "format": "text"
-            },
-            "tone": "pos",
-            "note": ""
-          },
-          {
-            "type": "kv",
-            "label": "成本浮亏",
-            "value": {
-              "value": {
-                "value": -0.2,
-                "format": "pct"
-              },
-              "format": "text"
+              "value": -1.0,
+              "format": "pct"
             },
             "tone": "neg",
             "note": ""
@@ -22273,24 +22238,18 @@
             "type": "kv",
             "label": "历史高点",
             "value": {
-              "value": {
-                "value": 23710.49,
-                "format": "money"
-              },
-              "format": "text"
+              "value": 23710.49,
+              "format": "money"
             },
             "tone": "",
             "note": ""
           },
           {
             "type": "kv",
-            "label": "当前市值",
+            "label": "当前总资产",
             "value": {
-              "value": {
-                "value": 23465.91,
-                "format": "money"
-              },
-              "format": "text"
+              "value": 23465.91,
+              "format": "money"
             },
             "tone": "",
             "note": ""
@@ -22349,7 +22308,7 @@
           },
           {
             "type": "text",
-            "text": "资金池 1,827 元 = 现金层 180（四资产现金10%层，原“现金池”即此层）+ 未分配待投 1,647",
+            "text": "资金池 1,827 元 = 本月现金注入额 180 + 其余待投额度 1,647（四资产现金层另按可用池口径计）",
             "style": "muted"
           },
           {

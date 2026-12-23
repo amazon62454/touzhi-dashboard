@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:38:45",
+  "generated_at": "2026-12-23T16:09:21",
   "base_date": "2026-12-22",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -367,14 +367,14 @@
     "band_daily": {
       "band": "band_daily",
       "title": "每日档 · 风控监控",
-      "summary": "今天无需操作",
+      "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T05:38:45",
+        "as_of": "2026-12-23T16:09:20",
         "next_review_date": "2026-12-24",
         "source_param": "P142/P206",
-        "state": "no_action",
-        "headline": "今天无需操作",
+        "state": "expired",
+        "headline": "本次动作已失效，不执行；等待重新评估",
         "data_complete": true,
         "actions": [],
         "blocked": [],
@@ -2901,7 +2901,7 @@
         "action_view": {
           "engine_contract": "h5_band_action_v1",
           "complete": true,
-          "headline": "今天无需操作",
+          "headline": "本次动作已失效，不执行；等待重新评估",
           "note": "",
           "pending_title": "当前限制与阻断项",
           "pending_items": []
@@ -2985,25 +2985,24 @@
         "header": {
           "title": "每日档 · 风控监控",
           "base_date": "2026-12-22",
-          "state_label": "无需操作",
+          "state_label": "本期动作已失效",
           "state_kind": "muted",
           "run_notice": "",
-          "legend": "",
-          "time_rows": []
+          "legend": "时间说明：数据基准日＝本次结果所用数据的截止日；结果展示至＝下次评估发布后自动替换。",
+          "time_rows": [
+            {
+              "type": "kv",
+              "label": "动作有效期至",
+              "value": {
+                "value": "2026-12-23T10:30:00",
+                "format": "datetime"
+              },
+              "tone": "",
+              "note": ""
+            }
+          ]
         },
         "sections": [
-          {
-            "type": "card",
-            "title": "本期行动结论",
-            "kind": "accent",
-            "children": [
-              {
-                "type": "text",
-                "text": "今天无需操作",
-                "style": "decision-main"
-              }
-            ]
-          },
           {
             "type": "card",
             "title": "本档操作流程",
@@ -4496,195 +4495,6 @@
                 ]
               }
             ]
-          },
-          {
-            "type": "card",
-            "title": "风险守卫",
-            "kind": "warn",
-            "children": [
-              {
-                "type": "details",
-                "summary": "高点回撤分档（7 只）",
-                "children": [
-                  {
-                    "type": "table",
-                    "headers": [
-                      "基金",
-                      "回撤",
-                      "处置",
-                      "原因"
-                    ],
-                    "aligns": [],
-                    "class_name": "",
-                    "rows": [
-                      [
-                        {
-                          "value": "易方达恒生港股通创新药ETF联接A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 10.22,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "易方达高质量严选三年持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": 36.97,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "观察",
-                          "format": "text"
-                        },
-                        {
-                          "value": "高点回撤达强制减仓线，持有期内到期执行",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "华宝中证有色金属ETF联接A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 23.74,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "国泰黄金ETF联接C",
-                          "format": "text"
-                        },
-                        {
-                          "value": 22.2,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "观察",
-                          "format": "text"
-                        },
-                        {
-                          "value": "高点回撤达审视线，启动专项评估",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "富国添享一年持有债券A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 1.72,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "华夏沪深300ETF联接A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 0.0,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "南方中证500ETF联接(LOF)A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 0.0,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ]
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "details",
-                "summary": "单只仓位上限（1 只）",
-                "children": [
-                  {
-                    "type": "table",
-                    "headers": [
-                      "基金",
-                      "当前占比",
-                      "上限",
-                      "处置"
-                    ],
-                    "aligns": [],
-                    "class_name": "",
-                    "rows": [
-                      [
-                        {
-                          "value": "富国添享一年持有债券A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 54.02,
-                          "format": "pct"
-                        },
-                        {
-                          "value": 30.0,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "停止新增·不机械卖出·存量待自然消化",
-                          "format": "text"
-                        }
-                      ]
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "empty": null
@@ -4696,7 +4506,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T05:38:45",
+        "as_of": "2026-12-23T16:09:20",
         "next_review_date": "2026-12-27",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8749,7 +8559,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T05:38:45",
+        "as_of": "2026-12-23T16:09:20",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -10497,600 +10307,7 @@
           "count": 0
         }
       },
-      "data_issues": [
-        {
-          "issue_key": "dimension:2026-12-18:007077:fundamentals",
-          "source": "同基准衍生数据",
-          "target_key": "007077",
-          "metric": "龙头净利润增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "007077的龙头净利润增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:05:30",
-          "last_attempt_at": "2026-12-21T21:05:30",
-          "resolved_at": "2026-12-22T08:31:57",
-          "created_at": "2026-12-21T21:05:30",
-          "updated_at": "2026-12-22T08:31:57",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:005693:fundamentals",
-          "source": "同基准衍生数据",
-          "target_key": "005693",
-          "metric": "龙头净利润增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "005693的龙头净利润增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:05:21",
-          "last_attempt_at": "2026-12-21T21:05:21",
-          "resolved_at": "2026-12-22T08:31:56",
-          "created_at": "2026-12-21T21:05:21",
-          "updated_at": "2026-12-22T08:31:56",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:007077:leader",
-          "source": "同基准衍生数据",
-          "target_key": "007077",
-          "metric": "核心龙头逐季净利增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "007077的核心龙头逐季净利增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:05:33",
-          "last_attempt_at": "2026-12-21T21:05:33",
-          "resolved_at": "2026-12-22T08:31:09",
-          "created_at": "2026-12-21T21:05:33",
-          "updated_at": "2026-12-22T08:31:09",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:005693:leader",
-          "source": "同基准衍生数据",
-          "target_key": "005693",
-          "metric": "核心龙头逐季净利增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "005693的核心龙头逐季净利增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:05:25",
-          "last_attempt_at": "2026-12-21T21:05:25",
-          "resolved_at": "2026-12-22T08:30:19",
-          "created_at": "2026-12-21T21:05:25",
-          "updated_at": "2026-12-22T08:30:19",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:007300:fundamentals",
-          "source": "同基准衍生数据",
-          "target_key": "007300",
-          "metric": "龙头净利润增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "007300的龙头净利润增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:05:44",
-          "last_attempt_at": "2026-12-21T21:05:44",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:05:44",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:007300:leader",
-          "source": "同基准衍生数据",
-          "target_key": "007300",
-          "metric": "核心龙头逐季净利增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "007300的核心龙头逐季净利增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:05:48",
-          "last_attempt_at": "2026-12-21T21:05:48",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:05:48",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:009881:fundamentals",
-          "source": "同基准衍生数据",
-          "target_key": "009881",
-          "metric": "龙头净利润增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "009881的龙头净利润增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:05:51",
-          "last_attempt_at": "2026-12-21T21:05:51",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:05:51",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:009881:leader",
-          "source": "同基准衍生数据",
-          "target_key": "009881",
-          "metric": "核心龙头逐季净利增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "009881的核心龙头逐季净利增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:05:55",
-          "last_attempt_at": "2026-12-21T21:05:55",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:05:55",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:011613:fundamentals",
-          "source": "同基准衍生数据",
-          "target_key": "011613",
-          "metric": "龙头净利润增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "011613的龙头净利润增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:05:58",
-          "last_attempt_at": "2026-12-21T21:05:58",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:05:58",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:011613:leader",
-          "source": "同基准衍生数据",
-          "target_key": "011613",
-          "metric": "核心龙头逐季净利增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "011613的核心龙头逐季净利增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:06:02",
-          "last_attempt_at": "2026-12-21T21:06:02",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:06:02",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:019856:fundamentals",
-          "source": "同基准衍生数据",
-          "target_key": "019856",
-          "metric": "龙头净利润增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "019856的龙头净利润增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:06:06",
-          "last_attempt_at": "2026-12-21T21:06:06",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:06:06",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:019856:leader",
-          "source": "同基准衍生数据",
-          "target_key": "019856",
-          "metric": "核心龙头逐季净利增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "019856的核心龙头逐季净利增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:06:10",
-          "last_attempt_at": "2026-12-21T21:06:10",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:06:10",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:110026:fundamentals",
-          "source": "同基准衍生数据",
-          "target_key": "110026",
-          "metric": "龙头净利润增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "110026的龙头净利润增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:06:13",
-          "last_attempt_at": "2026-12-21T21:06:13",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:06:13",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:110026:leader",
-          "source": "同基准衍生数据",
-          "target_key": "110026",
-          "metric": "核心龙头逐季净利增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "110026的核心龙头逐季净利增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:06:16",
-          "last_attempt_at": "2026-12-21T21:06:16",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:06:16",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:161725:fundamentals",
-          "source": "同基准衍生数据",
-          "target_key": "161725",
-          "metric": "龙头净利润增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "161725的龙头净利润增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:06:20",
-          "last_attempt_at": "2026-12-21T21:06:20",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:06:20",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        },
-        {
-          "issue_key": "dimension:2026-12-18:161725:leader",
-          "source": "同基准衍生数据",
-          "target_key": "161725",
-          "metric": "核心龙头逐季净利增速",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-18\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-12-18\"]",
-          "last_success_date": null,
-          "error_category": "data_unavailable",
-          "raw_error": "161725的核心龙头逐季净利增速未取得2026-12-18基准数据；旧交易日或其他日期数据不能顶替",
-          "human_message": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-          "next_action": "下一正式补跑只重取该缺项",
-          "status": "resolved",
-          "attempt_count": 1,
-          "escalation_count": 0,
-          "first_seen_at": "2026-12-21T21:06:23",
-          "last_attempt_at": "2026-12-21T21:06:23",
-          "resolved_at": "2026-12-22T08:17:37",
-          "created_at": "2026-12-21T21:06:23",
-          "updated_at": "2026-12-22T08:17:37",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-18"
-          ],
-          "actual_coverage": [],
-          "missing_coverage": [
-            "2026-12-18"
-          ]
-        }
-      ],
+      "data_issues": [],
       "five_dimension_scores": {
         "000051": {
           "score": 18.5,
@@ -14735,1154 +13952,6 @@
                   },
                   {
                     "type": "card",
-                    "title": "数据问题与系统处理",
-                    "kind": "warn",
-                    "children": [
-                      {
-                        "type": "text",
-                        "text": "当前0项待处理；系统持续自动补数与升级，不依赖人工识别",
-                        "style": "lead"
-                      },
-                      {
-                        "type": "details",
-                        "summary": "007077 · 龙头净利润增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "005693 · 龙头净利润增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "007077 · 核心龙头逐季净利增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "005693 · 核心龙头逐季净利增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "007300 · 龙头净利润增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "007300 · 核心龙头逐季净利增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "009881 · 龙头净利润增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "009881 · 核心龙头逐季净利增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "011613 · 龙头净利润增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "011613 · 核心龙头逐季净利增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "019856 · 龙头净利润增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "019856 · 核心龙头逐季净利增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "110026 · 龙头净利润增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "110026 · 核心龙头逐季净利增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "161725 · 龙头净利润增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "161725 · 核心龙头逐季净利增速",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "下一正式补跑只重取该缺项；原始序列备援验收后改本地复算",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "同基准衍生数据",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "数据不可得",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试1次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "type": "card",
                     "title": "债券止盈检查",
                     "kind": "",
                     "children": [
@@ -16794,7 +14863,7 @@
                       {
                         "type": "parameter_node",
                         "title": "每日｜独立风控",
-                        "state_label": "正式数据已生成",
+                        "state_label": "已失效",
                         "children": [
                           {
                             "type": "text",
@@ -16938,7 +15007,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "正式数据已生成",
+                                  "value": "已失效",
                                   "format": "text"
                                 },
                                 {
@@ -17185,7 +15254,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "正式数据已生成",
+                              "value": "已失效",
                               "format": "text"
                             },
                             {
@@ -17426,7 +15495,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T05:38:45",
+        "as_of": "2026-12-23T16:09:20",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -22173,7 +20242,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-23T05:38:45",
+    "generated_at": "2026-12-23T16:09:21",
     "projection_id": "wf_d65c79aff0c93ecc",
     "visual": {
       "title": "操作流程总览",
@@ -22763,8 +20832,8 @@
         "id": "daily",
         "title": "每日｜独立风控",
         "trigger": "工作日；高层档日合并",
-        "state": "ready",
-        "state_label": "正式数据已生成",
+        "state": "blocked",
+        "state_label": "已失效",
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-12-22",
         "review_date": "2026-12-23",
@@ -22812,7 +20881,7 @@
           },
           {
             "label": "风控放行状态",
-            "value": "正式数据已生成",
+            "value": "已失效",
             "source": "每日控制链"
           }
         ],
@@ -22906,7 +20975,7 @@
         "target": "execution",
         "label": "风控控制信号",
         "status": "control",
-        "actual": "正式数据已生成",
+        "actual": "已失效",
         "guidance": "风控优先于实际动作。",
         "status_label": "独立控制"
       },
@@ -23371,10 +21440,10 @@
     "ui_assets_title": "资产总览",
     "ui_assets_subtitle": "市值收益 · 组合风控 · 资金账本",
     "ui_pension_title": "养老测算",
-    "ui_pension_subtitle": "按真实年化测算",
+    "ui_pension_subtitle": "按在管基金成立以来年化加权测算",
     "ui_pension_sensitivity": "到期预期收益三档",
     "ui_pension_profit": "到期预期收益",
-    "ui_pension_target": "测算总资产",
+    "ui_pension_target": "退休时测算总资产",
     "ui_pension_disclaimer": "按历史年化测算，不代表未来收益",
     "ui_h2_fund_ledger": "本月资金账本",
     "ui_ledger_period": "本期周期",
@@ -23452,7 +21521,7 @@
     "ui_ledger_cash_breakdown_fmt": "构成：结转 {balance} + 赎回待分配 {pending} 元",
     "ui_pension_actual": "按真实年化测算",
     "ui_pension_profit_actual": "测算收益",
-    "ui_pension_actual_rate": "真实年化 {rate}% → 测算收益",
+    "ui_pension_actual_rate": "假设年化 {rate}% → 测算收益",
     "ui_unit_score": "分",
     "ui_fund_lock_stage": "持有期锁定",
     "ui_fund_lock_detail": "持有期锁定至{date}，暂不可减仓",
@@ -23759,7 +21828,9 @@
     "ui_action_group_quarter_exit": "季度退出评估",
     "ui_checked_pending": "{count} 只{action}",
     "ui_checked_quarter_exit_detail": "{names}：{action}（下次复核 {date}）",
-    "ui_trigger_quarter_exit": "季度复核出结论才生成赎回指令"
+    "ui_trigger_quarter_exit": "季度复核出结论才生成赎回指令",
+    "ui_pension_principal_years": "累计投入（当前市值＋未来 {years} 年每月 {monthly} 元）",
+    "ui_pension_hypothesis": "测算假设：从现在起每月投入 {monthly} 元，按 {rate}% 年化复利 {years} 年到 {date}；历史年化不代表未来收益。"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -24299,11 +22370,48 @@
   "pension_display": {
     "header": {
       "title": "养老测算",
-      "subtitle": "按真实年化测算",
+      "subtitle": "按在管基金成立以来年化加权测算",
       "base_date": "2026-12-22",
       "base_label": "持仓基准 2026-12-22"
     },
     "children": [
+      {
+        "type": "metrics",
+        "items": [
+          {
+            "label": "当前持有市值",
+            "value": {
+              "value": 21639.38,
+              "format": "money"
+            },
+            "tone": "info"
+          },
+          {
+            "label": "持仓成本",
+            "value": {
+              "value": 23512.32,
+              "format": "money"
+            },
+            "tone": "info"
+          },
+          {
+            "label": "持仓收益",
+            "value": {
+              "value": -1872.9399999999987,
+              "format": "money"
+            },
+            "tone": "neg"
+          },
+          {
+            "label": "持仓收益率",
+            "value": {
+              "value": -7.965781343567962,
+              "format": "pct"
+            },
+            "tone": "neg"
+          }
+        ]
+      },
       {
         "type": "metrics",
         "items": [
@@ -24316,7 +22424,23 @@
             "tone": "info"
           },
           {
-            "label": "测算总资产",
+            "label": "当前持仓市值（测算起点）",
+            "value": {
+              "value": 21795.07,
+              "format": "money"
+            },
+            "tone": "info"
+          },
+          {
+            "label": "每月持续投入",
+            "value": {
+              "value": 1800.0,
+              "format": "money"
+            },
+            "tone": "info"
+          },
+          {
+            "label": "退休时测算总资产",
             "value": {
               "value": 569600,
               "format": "money"
@@ -24324,7 +22448,7 @@
             "tone": "info"
           },
           {
-            "label": "累计投入（当前市值＋未来每月投入）",
+            "label": "累计投入（当前市值＋未来 19.8 年每月 1800 元）",
             "value": {
               "value": 449301,
               "format": "money"
@@ -24332,7 +22456,7 @@
             "tone": "info"
           },
           {
-            "label": "真实年化 2.21% → 测算收益",
+            "label": "假设年化 2.21% → 测算收益",
             "value": {
               "value": 120299.0,
               "format": "money"
@@ -24343,12 +22467,12 @@
       },
       {
         "type": "text",
-        "text": "年化数据覆盖 8/8 只在管基金（已剔除3只退出类/暂停申购）",
+        "text": "测算假设：从现在起每月投入 1800 元，按 2.21% 年化复利 19.8 年到 2046-10-05；历史年化不代表未来收益。",
         "style": "muted"
       },
       {
         "type": "text",
-        "text": "按在管基金成立以来年化加权测算；历史年化不代表未来收益。",
+        "text": "年化数据覆盖 8/8 只在管基金（已剔除3只退出类/暂停申购）",
         "style": "muted"
       }
     ],

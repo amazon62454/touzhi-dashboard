@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:39:19",
+  "generated_at": "2026-12-23T21:23:02",
   "base_date": "2026-12-22",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T19:39:18",
+        "as_of": "2026-12-23T21:23:02",
         "next_review_date": "2026-12-24",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4484,7 +4484,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T19:39:18",
+        "as_of": "2026-12-23T21:23:02",
         "next_review_date": "2026-12-27",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8537,7 +8537,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T19:39:18",
+        "as_of": "2026-12-23T21:23:02",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -15470,7 +15470,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-23T19:39:18",
+        "as_of": "2026-12-23T21:23:02",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -20217,7 +20217,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-23T19:39:19",
+    "generated_at": "2026-12-23T21:23:02",
     "projection_id": "wf_d65c79aff0c93ecc",
     "visual": {
       "title": "操作流程总览",
@@ -21808,7 +21808,10 @@
     "ui_pension_hypothesis": "测算假设：从现在起每月投入 {monthly} 元，按 {rate}% 年化复利 {years} 年到 {date}；历史年化不代表未来收益。",
     "ui_as_pool_gap_note": "资金池账面 {pool} 元，其中 {gap} 元已到账未分配、不计入四资产现金层",
     "ui_as_alloc_title": "资产分布",
-    "ui_as_details_summary": "{title} · {value}"
+    "ui_as_details_summary": "{title} · {value}",
+    "ui_pension_assumption_title": "测算假设与覆盖",
+    "ui_funds_hold_count": "持有只数",
+    "ui_funds_hold_count_fmt": "{n} 只"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -22350,16 +22353,13 @@
     },
     "children": [
       {
-        "type": "metrics",
-        "items": [
-          {
-            "label": "当前持有市值",
-            "value": {
-              "value": 21639.38,
-              "format": "money"
-            },
-            "tone": "info"
-          },
+        "type": "hero",
+        "label": "当前持有市值",
+        "value": {
+          "value": 21639.38,
+          "format": "money"
+        },
+        "sub": [
           {
             "label": "持仓成本",
             "value": {
@@ -22383,27 +22383,6 @@
               "format": "pct"
             },
             "tone": "neg"
-          }
-        ]
-      },
-      {
-        "type": "metrics",
-        "items": [
-          {
-            "label": "退休时间",
-            "value": {
-              "value": "2046-10-05",
-              "format": "text"
-            },
-            "tone": "info"
-          },
-          {
-            "label": "当前持仓市值（测算起点）",
-            "value": {
-              "value": 21795.07,
-              "format": "money"
-            },
-            "tone": "info"
           },
           {
             "label": "每月持续投入",
@@ -22412,46 +22391,96 @@
               "format": "money"
             },
             "tone": "info"
+          }
+        ]
+      },
+      {
+        "type": "card",
+        "title": "退休目标测算",
+        "kind": "",
+        "children": [
+          {
+            "type": "kv",
+            "label": "退休时间",
+            "value": {
+              "value": "2046-10-05",
+              "format": "text"
+            },
+            "tone": "info",
+            "note": ""
           },
           {
+            "type": "kv",
+            "label": "当前持仓市值（测算起点）",
+            "value": {
+              "value": 21795.07,
+              "format": "money"
+            },
+            "tone": "info",
+            "note": ""
+          },
+          {
+            "type": "kv",
+            "label": "每月持续投入",
+            "value": {
+              "value": 1800.0,
+              "format": "money"
+            },
+            "tone": "info",
+            "note": ""
+          },
+          {
+            "type": "kv",
             "label": "退休时测算总资产",
             "value": {
               "value": 569600,
               "format": "money"
             },
-            "tone": "info"
+            "tone": "info",
+            "note": ""
           },
           {
+            "type": "kv",
             "label": "累计投入（当前市值＋未来 19.8 年每月 1800 元）",
             "value": {
               "value": 449301,
               "format": "money"
             },
-            "tone": "info"
+            "tone": "info",
+            "note": ""
           },
           {
+            "type": "kv",
             "label": "假设年化 2.21% → 测算收益",
             "value": {
               "value": 120299.0,
               "format": "money"
             },
-            "tone": "pos"
+            "tone": "pos",
+            "note": ""
           }
         ]
       },
       {
-        "type": "text",
-        "text": "测算假设：从现在起每月投入 1800 元，按 2.21% 年化复利 19.8 年到 2046-10-05；历史年化不代表未来收益。",
-        "style": "muted"
-      },
-      {
-        "type": "text",
-        "text": "年化数据覆盖 8/8 只在管基金（已剔除3只退出类/暂停申购）",
-        "style": "muted"
+        "type": "details",
+        "summary": "测算假设与覆盖",
+        "children": [
+          {
+            "type": "text",
+            "text": "测算假设：从现在起每月投入 1800 元，按 2.21% 年化复利 19.8 年到 2046-10-05；历史年化不代表未来收益。",
+            "style": "muted"
+          },
+          {
+            "type": "text",
+            "text": "年化数据覆盖 8/8 只在管基金（已剔除3只退出类/暂停申购）",
+            "style": "muted"
+          }
+        ]
       }
     ],
     "cards": [],
-    "empty": null
+    "empty": null,
+    "flat": true
   },
   "fund_display": {
     "header": {
@@ -22459,6 +22488,48 @@
       "subtitle": "按分类查看持仓与状态",
       "base_date": "2026-12-22",
       "base_label": "持仓基准 2026-12-22"
+    },
+    "hero": {
+      "type": "hero",
+      "label": "当前持有市值",
+      "value": {
+        "value": 21639.38,
+        "format": "money"
+      },
+      "sub": [
+        {
+          "label": "持仓成本",
+          "value": {
+            "value": 23512.32,
+            "format": "money"
+          },
+          "tone": "info"
+        },
+        {
+          "label": "持仓收益",
+          "value": {
+            "value": -1872.9399999999987,
+            "format": "money"
+          },
+          "tone": "neg"
+        },
+        {
+          "label": "持仓收益率",
+          "value": {
+            "value": -7.965781343567962,
+            "format": "pct"
+          },
+          "tone": "neg"
+        },
+        {
+          "label": "持有只数",
+          "value": {
+            "value": "11 只",
+            "format": "text"
+          },
+          "tone": "info"
+        }
+      ]
     },
     "children": [
       {

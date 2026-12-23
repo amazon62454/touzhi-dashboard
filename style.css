@@ -726,3 +726,19 @@ nav.top a.active::after {
   margin: var(--sp-3) 0; }
 .page-app > details > summary { color: var(--c-text); }
 .page-app > details > summary::after { color: var(--c-primary); }
+
+/* ---------- 21. 行动页 summary 统一为 hero 视觉（R2020 2026-12-23 四页风格统一） ---------- */
+.app-summary { background: linear-gradient(135deg, var(--c-primary), #1e40af); border: none;
+  border-radius: var(--radius-m); color: #fff; box-shadow: var(--shadow-2, 0 6px 18px rgba(37,99,235,.25)); }
+.app-summary.warn { background: linear-gradient(135deg, #d97706, #b45309); }
+.app-summary.muted { background: linear-gradient(135deg, #64748b, #475569); }
+.app-summary-headline { color: #fff; }
+.app-summary > p { color: rgba(255,255,255,.9); }
+.app-summary-primary { border-top-color: rgba(255,255,255,.3); }
+.app-summary-primary > span { color: rgba(255,255,255,.88); }
+.app-summary-primary strong { color: #fff; }
+.app-summary .app-meta-item { background: rgba(255,255,255,.14); }
+.app-summary .app-meta-item > span { color: rgba(255,255,255,.85); }
+.app-summary .app-meta-item > strong { color: #fff; }
+.page-app > .hero + .app-page-heading,
+.page-app > .app-page-heading + .hero { margin-top: var(--sp-2); }

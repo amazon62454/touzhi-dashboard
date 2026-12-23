@@ -459,7 +459,9 @@ function renderAppSimplePage(display) {
   if (!display) return `<div class="empty">${esc(U.ui_action_contract_missing || '')}</div>`;
   const head = renderAppHeader(display.header || {});
   if (display.groups && display.groups.length) {
-    return head + renderFundGroups(display.groups);
+    // R2020：基金页同样带 hero（当前持有市值 + 成本/收益/收益率/只数），与资产页统一
+    const fundHero = display.hero ? renderNode({ type: 'hero', label: display.hero.label, value: display.hero.value, sub: display.hero.sub }) : '';
+    return head + fundHero + renderFundGroups(display.groups);
   }
   if (display.flat) {
     // R2018：资产页 children 直出（hero + 独立卡片 + 折叠块），不再整包进一张大卡（防卡套卡）

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:38:56",
+  "generated_at": "2026-12-24T07:49:35",
   "base_date": "2026-12-23",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-24T05:38:55",
+        "as_of": "2026-12-24T07:49:34",
         "next_review_date": "2026-12-25",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -386,8 +386,8 @@
         "long_postpone": false,
         "long_postpone_limit": 10,
         "valid_until": "2026-12-24T10:30:00",
-        "next_review_at": "2026-12-25T03:10:00",
-        "result_visible_until": "2026-12-25T03:10:00",
+        "next_review_at": "2026-12-25T05:30:00",
+        "result_visible_until": "2026-12-25T05:30:00",
         "result_effective_from": "2026-12-24T05:31:34",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
@@ -3060,7 +3060,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-25T03:10:00",
+                          "value": "2026-12-25T05:30:00",
                           "format": "datetime"
                         }
                       }
@@ -4697,7 +4697,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-24T05:38:55",
+        "as_of": "2026-12-24T07:49:34",
         "next_review_date": "2026-12-27",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -4866,8 +4866,8 @@
         "long_postpone": false,
         "long_postpone_limit": 10,
         "valid_until": "2026-12-21T15:00:00",
-        "next_review_at": "2026-12-27T03:10:00",
-        "result_visible_until": "2026-12-27T03:10:00",
+        "next_review_at": "2026-12-27T05:30:00",
+        "result_visible_until": "2026-12-27T05:30:00",
         "result_effective_from": "2026-12-20T09:52:41",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
@@ -8633,7 +8633,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-27T03:10:00",
+                          "value": "2026-12-27T05:30:00",
                           "format": "datetime"
                         }
                       }
@@ -8683,7 +8683,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-27T03:10:00",
+                          "value": "2026-12-27T05:30:00",
                           "format": "datetime"
                         }
                       }
@@ -8728,7 +8728,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-27T03:10:00",
+                          "value": "2026-12-27T05:30:00",
                           "format": "datetime"
                         }
                       }
@@ -8750,7 +8750,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-24T05:38:55",
+        "as_of": "2026-12-24T07:49:34",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -8759,8 +8759,8 @@
         "actions": [],
         "blocked": [],
         "expired": [],
-        "next_review_at": "2027-01-20T03:10:00",
-        "result_visible_until": "2027-01-20T03:10:00",
+        "next_review_at": "2027-01-20T05:30:00",
+        "result_visible_until": "2027-01-20T05:30:00",
         "result_effective_from": "2026-12-21T21:01:56",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
@@ -12679,7 +12679,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2027-01-20T03:10:00",
+                          "value": "2027-01-20T05:30:00",
                           "format": "datetime"
                         }
                       }
@@ -12725,7 +12725,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2027-01-20T03:10:00",
+                          "value": "2027-01-20T05:30:00",
                           "format": "datetime"
                         }
                       }
@@ -15683,7 +15683,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-24T05:38:55",
+        "as_of": "2026-12-24T07:49:34",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -15692,8 +15692,8 @@
         "actions": [],
         "blocked": [],
         "expired": [],
-        "next_review_at": "2027-03-20T03:10:00",
-        "result_visible_until": "2027-03-20T03:10:00",
+        "next_review_at": "2027-03-20T05:30:00",
+        "result_visible_until": "2027-03-20T05:30:00",
         "result_effective_from": "2026-12-20T09:51:15",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
@@ -19029,7 +19029,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2027-03-20T03:10:00",
+                          "value": "2027-03-20T05:30:00",
                           "format": "datetime"
                         }
                       }
@@ -20430,7 +20430,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-24T05:38:56",
+    "generated_at": "2026-12-24T07:49:35",
     "projection_id": "wf_293bde59ce53f565",
     "visual": {
       "title": "操作流程总览",
@@ -22793,7 +22793,7 @@
             "kind": "暂停",
             "title": "暂停",
             "band": "band_eval",
-            "band_time": "03:10",
+            "band_time": "05:30",
             "band_label": "周日",
             "nodes": [
               {
@@ -22867,7 +22867,7 @@
             "kind": "暂停",
             "title": "暂停",
             "band": "band_eval",
-            "band_time": "03:10",
+            "band_time": "05:30",
             "band_label": "周日",
             "nodes": [
               {
@@ -22941,7 +22941,7 @@
             "kind": "暂停",
             "title": "暂停",
             "band": "band_eval",
-            "band_time": "03:10",
+            "band_time": "05:30",
             "band_label": "周日",
             "nodes": [
               {
@@ -23018,7 +23018,7 @@
             "kind": "定投",
             "title": "定投",
             "band": "band_eval",
-            "band_time": "03:10",
+            "band_time": "05:30",
             "band_label": "周日",
             "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
             "nodes": [
@@ -23094,7 +23094,7 @@
             "kind": "暂停",
             "title": "暂停",
             "band": "band_eval",
-            "band_time": "03:10",
+            "band_time": "05:30",
             "band_label": "周日",
             "nodes": [
               {
@@ -23170,7 +23170,7 @@
             "kind": "持有期",
             "title": "持有期",
             "band": "band_daily",
-            "band_time": "03:10",
+            "band_time": "05:30",
             "band_label": "每日",
             "nodes": [
               {
@@ -23339,7 +23339,7 @@
             "kind": "定投",
             "title": "定投",
             "band": "band_eval",
-            "band_time": "03:10",
+            "band_time": "05:30",
             "band_label": "周日",
             "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
             "nodes": [
@@ -23414,7 +23414,7 @@
             "kind": "定投",
             "title": "定投",
             "band": "band_eval",
-            "band_time": "03:10",
+            "band_time": "05:30",
             "band_label": "周日",
             "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
             "nodes": [
@@ -23489,7 +23489,7 @@
             "kind": "定投",
             "title": "定投",
             "band": "band_eval",
-            "band_time": "03:10",
+            "band_time": "05:30",
             "band_label": "周日",
             "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
             "nodes": [
@@ -23570,7 +23570,7 @@
                 "kind": "定投",
                 "title": "定投",
                 "band": "band_eval",
-                "band_time": "03:10",
+                "band_time": "05:30",
                 "band_label": "周日",
                 "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
                 "nodes": [
@@ -23645,7 +23645,7 @@
                 "kind": "定投",
                 "title": "定投",
                 "band": "band_eval",
-                "band_time": "03:10",
+                "band_time": "05:30",
                 "band_label": "周日",
                 "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
                 "nodes": [
@@ -23726,7 +23726,7 @@
                 "kind": "定投",
                 "title": "定投",
                 "band": "band_eval",
-                "band_time": "03:10",
+                "band_time": "05:30",
                 "band_label": "周日",
                 "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
                 "nodes": [
@@ -23802,7 +23802,7 @@
                 "kind": "暂停",
                 "title": "暂停",
                 "band": "band_eval",
-                "band_time": "03:10",
+                "band_time": "05:30",
                 "band_label": "周日",
                 "nodes": [
                   {
@@ -23876,7 +23876,7 @@
                 "kind": "暂停",
                 "title": "暂停",
                 "band": "band_eval",
-                "band_time": "03:10",
+                "band_time": "05:30",
                 "band_label": "周日",
                 "nodes": [
                   {
@@ -23959,7 +23959,7 @@
                 "kind": "持有期",
                 "title": "持有期",
                 "band": "band_daily",
-                "band_time": "03:10",
+                "band_time": "05:30",
                 "band_label": "每日",
                 "nodes": [
                   {
@@ -24136,7 +24136,7 @@
                 "kind": "暂停",
                 "title": "暂停",
                 "band": "band_eval",
-                "band_time": "03:10",
+                "band_time": "05:30",
                 "band_label": "周日",
                 "nodes": [
                   {
@@ -24216,7 +24216,7 @@
                 "kind": "暂停",
                 "title": "暂停",
                 "band": "band_eval",
-                "band_time": "03:10",
+                "band_time": "05:30",
                 "band_label": "周日",
                 "nodes": [
                   {
@@ -24298,7 +24298,7 @@
                 "kind": "定投",
                 "title": "定投",
                 "band": "band_eval",
-                "band_time": "03:10",
+                "band_time": "05:30",
                 "band_label": "周日",
                 "band_run_id": "band_eval|2026-12-04|2026-12-06|2026-12-04#R25#live",
                 "nodes": [

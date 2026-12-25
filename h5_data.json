@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:16:25",
+  "generated_at": "2026-12-26T05:30:09",
   "base_date": "2026-12-24",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -23,109 +23,109 @@
     "source_bands": []
   },
   "retirement": {
-    "total_market_value": 21560.14,
+    "total_market_value": 21465.65,
     "total_cost": 23512.32,
-    "total_profit": -1952.1800000000003,
-    "total_profit_rate": -8.302796151124179,
+    "total_profit": -2046.6699999999983,
+    "total_profit_rate": -8.704670572704005,
     "monthly_budget": 1800.0,
     "funds": [
       {
         "fund_code": "009290",
         "fund_name": "富国添享一年持有债券A",
-        "market_value": 12659.81,
+        "market_value": 12650.6,
         "cost": 12794.4,
-        "profit": -134.59,
-        "profit_rate": -1.05,
+        "profit": -143.8,
+        "profit_rate": -1.12,
         "status": "债比61.93%超目标55%,容忍5%超60%停投"
       },
       {
         "fund_code": "024328",
         "fund_name": "易方达恒生港股通创新药ETF联接A",
-        "market_value": 2085.92,
+        "market_value": 2084.45,
         "cost": 2146.98,
-        "profit": -61.06,
-        "profit_rate": -2.84,
+        "profit": -62.53,
+        "profit_rate": -2.91,
         "status": "集中制档位参与(当前周金额见当前设定金额,随每周集中制档位浮动;分位快照见估值分位参考表) | 金额以理财通实况为准"
       },
       {
         "fund_code": "012544",
         "fund_name": "嘉实中证新能源汽车指数C",
-        "market_value": 1353.85,
+        "market_value": 1347.13,
         "cost": 1466.74,
-        "profit": -112.89,
-        "profit_rate": -7.7,
+        "profit": -119.61,
+        "profit_rate": -8.15,
         "status": "集中制档位参与(当前周金额见当前设定金额,随每周集中制档位浮动;分位快照见估值分位参考表) | 金额以理财通实况为准"
       },
       {
         "fund_code": "010267",
         "fund_name": "兴全安泰积极养老目标五年FOF A",
-        "market_value": 1278.46,
+        "market_value": 1270.44,
         "cost": 1394.0,
-        "profit": -115.54,
-        "profit_rate": -8.29,
+        "profit": -123.56,
+        "profit_rate": -8.86,
         "status": "固定30元/周；独立养老底仓；不参加行业集中制/权益比较置换；按FOF穿透口径测算股债"
       },
       {
         "fund_code": "004253",
         "fund_name": "国泰黄金ETF联接C",
-        "market_value": 1184.92,
+        "market_value": 1179.98,
         "cost": 1360.7,
-        "profit": -175.78,
-        "profit_rate": -12.92,
+        "profit": -180.72,
+        "profit_rate": -13.28,
         "status": "目标；不参加行业集中制；达到目标/高估/商品风控时暂停新增；赎回款先进入待分配现金"
       },
       {
         "fund_code": "010340",
         "fund_name": "易方达高质量严选三年持有",
-        "market_value": 883.67,
+        "market_value": 879.7,
         "cost": 1121.0,
-        "profit": -237.33,
-        "profit_rate": -21.17,
+        "profit": -241.3,
+        "profit_rate": -21.53,
         "status": "已暂停定投(2026-10-20用户实操),存量到期评估留/赎"
       },
       {
         "fund_code": "017491",
         "fund_name": "财通景气甄选一年持有C",
-        "market_value": 840.91,
+        "market_value": 809.26,
         "cost": 1489.5,
-        "profit": -648.59,
-        "profit_rate": -43.54,
+        "profit": -680.24,
+        "profit_rate": -45.67,
         "status": "暂停申购，不可定投,到期赎回退出(2026-10-31拍板:AI硬件方向停用+破止损线,到期后赎回退出,即使恢复申购也不买)"
       },
       {
         "fund_code": "010363",
         "fund_name": "信澳匠心臻选两年持有",
-        "market_value": 690.38,
+        "market_value": 666.56,
         "cost": 1116.0,
-        "profit": -425.62,
-        "profit_rate": -38.14,
+        "profit": -449.44,
+        "profit_rate": -40.27,
         "status": "已暂停定投(2026-10-20用户实操),存量到期评估留/赎"
       },
       {
         "fund_code": "017140",
         "fund_name": "华宝中证有色金属ETF联接A",
-        "market_value": 381.77,
+        "market_value": 379.22,
         "cost": 421.0,
-        "profit": -39.23,
-        "profit_rate": -9.32,
+        "profit": -41.78,
+        "profit_rate": -9.92,
         "status": "集中制档位参与(当前周金额见当前设定金额,随每周集中制档位浮动;分位快照见估值分位参考表) | 金额以理财通实况为准"
       },
       {
         "fund_code": "160119",
         "fund_name": "南方中证500ETF联接(LOF)A",
-        "market_value": 117.52,
+        "market_value": 115.9,
         "cost": 117.0,
-        "profit": 0.52,
-        "profit_rate": 0.44,
+        "profit": -1.1,
+        "profit_rate": -0.94,
         "status": "核心载体已启用；A类长期养老"
       },
       {
         "fund_code": "000051",
         "fund_name": "华夏沪深300ETF联接A",
-        "market_value": 82.93,
+        "market_value": 82.41,
         "cost": 85.0,
-        "profit": -2.07,
-        "profit_rate": -2.44,
+        "profit": -2.59,
+        "profit_rate": -3.05,
         "status": "核心载体已启用；A类长期养老"
       }
     ],
@@ -143,7 +143,7 @@
             {
               "label": "当前持有市值",
               "value": {
-                "value": 21560.14,
+                "value": 21465.65,
                 "format": "money"
               },
               "tone": "info"
@@ -159,7 +159,7 @@
             {
               "label": "持仓收益",
               "value": {
-                "value": -1952.1800000000003,
+                "value": -2046.6699999999983,
                 "format": "money"
               },
               "tone": "neg"
@@ -167,7 +167,7 @@
             {
               "label": "持仓收益率",
               "value": {
-                "value": -8.302796151124179,
+                "value": -8.704670572704005,
                 "format": "pct"
               },
               "tone": "neg"
@@ -367,14 +367,14 @@
     "band_daily": {
       "band": "band_daily",
       "title": "每日档 · 风控监控",
-      "summary": "本次动作已失效，不执行；等待重新评估",
+      "summary": "休市中 · 显示最近一期（基准 2026-12-24）· 下个交易日早间重评",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-25T20:16:24",
+        "as_of": "2026-12-26T05:30:09",
         "next_review_date": "2026-12-28",
         "source_param": "P142/P206",
         "state": "expired",
-        "headline": "本次动作已失效，不执行；等待重新评估",
+        "headline": "休市中 · 显示最近一期（基准 2026-12-24）· 下个交易日早间重评",
         "data_complete": true,
         "actions": [],
         "blocked": [],
@@ -405,7 +405,7 @@
           "params": {
             "profit_rate": -43.54,
             "stop_line": -25.0,
-            "market_value": 840.91,
+            "market_value": 809.26,
             "cost": 1489.5,
             "amount_note": "无金额"
           }
@@ -419,7 +419,7 @@
           "params": {
             "profit_rate": -38.14,
             "stop_line": -25.0,
-            "market_value": 690.38,
+            "market_value": 666.56,
             "cost": 1116.0,
             "current_amount": 0.0,
             "amount_note": "已停投·到期赎回退出2026-10-31拍板"
@@ -438,9 +438,9 @@
             "halt_dca": true,
             "review_window": 2,
             "deferred": true,
-            "market_value": 883.67,
+            "market_value": 879.7,
             "cost": 1121.0,
-            "profit_rate": -21.17,
+            "profit_rate": -21.53,
             "current_amount": 0.0,
             "amount_note": "已暂停"
           }
@@ -457,9 +457,9 @@
             "halt_dca": true,
             "review_window": 2,
             "valuation_pct": 86.31,
-            "market_value": 1184.92,
+            "market_value": 1179.98,
             "cost": 1360.7,
-            "profit_rate": -12.92,
+            "profit_rate": -13.28,
             "current_amount": 0.0
           }
         },
@@ -471,9 +471,9 @@
           "reason": "规模风险：清盘风险专项评估",
           "params": {
             "scale_status": "清盘风险专项评估",
-            "market_value": 1278.46,
+            "market_value": 1270.44,
             "cost": 1394.0,
-            "profit_rate": -8.29,
+            "profit_rate": -8.86,
             "current_amount": 30.0
           }
         },
@@ -486,9 +486,9 @@
           "params": {
             "scale_status": "清盘风险专项评估",
             "valuation_pct": 2.3,
-            "market_value": 1353.85,
+            "market_value": 1347.13,
             "cost": 1466.74,
-            "profit_rate": -7.7,
+            "profit_rate": -8.15,
             "current_amount": 40.0
           }
         },
@@ -502,7 +502,7 @@
             "profit_rate": -9.32,
             "drawdown": 23.74,
             "valuation_pct": 41.05,
-            "market_value": 381.77,
+            "market_value": 379.22,
             "cost": 421.0,
             "current_amount": 25.0
           }
@@ -517,7 +517,7 @@
             "profit_rate": -2.84,
             "drawdown": 10.22,
             "valuation_pct": 24.5,
-            "market_value": 2085.92,
+            "market_value": 2084.45,
             "cost": 2146.98,
             "current_amount": 65.0
           }
@@ -532,7 +532,7 @@
             "profit_rate": -2.44,
             "drawdown": 0.0,
             "valuation_pct": 61.11,
-            "market_value": 82.93,
+            "market_value": 82.41,
             "cost": 85.0,
             "current_amount": 0.0
           }
@@ -546,7 +546,7 @@
           "params": {
             "profit_rate": -1.05,
             "drawdown": 1.72,
-            "market_value": 12659.81,
+            "market_value": 12650.6,
             "cost": 12794.4,
             "current_amount": 45.0
           }
@@ -561,7 +561,7 @@
             "profit_rate": 0.44,
             "drawdown": 0.0,
             "valuation_pct": 49.12,
-            "market_value": 117.52,
+            "market_value": 115.9,
             "cost": 117.0,
             "current_amount": 0.0
           }
@@ -1224,7 +1224,7 @@
             "profit_rate": -9.32,
             "drawdown": 23.74,
             "valuation_pct": 41.05,
-            "market_value": 381.77,
+            "market_value": 379.22,
             "cost": 421.0,
             "current_amount": 25.0
           }
@@ -1239,7 +1239,7 @@
             "profit_rate": -2.84,
             "drawdown": 10.22,
             "valuation_pct": 24.5,
-            "market_value": 2085.92,
+            "market_value": 2084.45,
             "cost": 2146.98,
             "current_amount": 65.0
           }
@@ -1254,7 +1254,7 @@
             "profit_rate": -2.44,
             "drawdown": 0.0,
             "valuation_pct": 61.11,
-            "market_value": 82.93,
+            "market_value": 82.41,
             "cost": 85.0,
             "current_amount": 0.0
           }
@@ -1268,7 +1268,7 @@
           "params": {
             "profit_rate": -1.05,
             "drawdown": 1.72,
-            "market_value": 12659.81,
+            "market_value": 12650.6,
             "cost": 12794.4,
             "current_amount": 45.0
           }
@@ -1283,7 +1283,7 @@
             "profit_rate": 0.44,
             "drawdown": 0.0,
             "valuation_pct": 49.12,
-            "market_value": 117.52,
+            "market_value": 115.9,
             "cost": 117.0,
             "current_amount": 0.0
           }
@@ -2827,7 +2827,7 @@
         "action_view": {
           "engine_contract": "h5_band_action_v1",
           "complete": true,
-          "headline": "本次动作已失效，不执行；等待重新评估",
+          "headline": "休市中 · 显示最近一期（基准 2026-12-24）· 下个交易日早间重评",
           "note": "",
           "pending_title": "当前限制与阻断项",
           "pending_items": []
@@ -3115,14 +3115,14 @@
                     "label": "核心",
                     "fund_count": 2,
                     "role_label": "核心",
-                    "holding_amount": 200.45,
+                    "holding_amount": 198.31,
                     "detail": "核心宽基；ERP按季度锁比例",
                     "rows": [
                       {
                         "fund_code": "000051",
                         "fund_name": "01. 华夏沪深300ETF联接A",
                         "role_label": "核心",
-                        "holding_amount": 82.93,
+                        "holding_amount": 82.41,
                         "regular": {
                           "amount": 17.0,
                           "decision": "定投",
@@ -3145,7 +3145,7 @@
                         "fund_code": "160119",
                         "fund_name": "02. 南方中证500ETF联接(LOF)A",
                         "role_label": "核心",
-                        "holding_amount": 117.52,
+                        "holding_amount": 115.9,
                         "regular": {
                           "amount": 17.0,
                           "decision": "定投",
@@ -3170,14 +3170,14 @@
                     "label": "卫星",
                     "fund_count": 3,
                     "role_label": "卫星",
-                    "holding_amount": 3821.54,
+                    "holding_amount": 3810.8,
                     "detail": "行业卫星；ERP按当期排名",
                     "rows": [
                       {
                         "fund_code": "012544",
                         "fund_name": "03. 嘉实中证新能源汽车指数C",
                         "role_label": "卫星",
-                        "holding_amount": 1353.85,
+                        "holding_amount": 1347.13,
                         "regular": {
                           "amount": 0.0,
                           "decision": "暂停",
@@ -3200,7 +3200,7 @@
                         "fund_code": "017140",
                         "fund_name": "04. 华宝中证有色金属ETF联接A",
                         "role_label": "卫星",
-                        "holding_amount": 381.77,
+                        "holding_amount": 379.22,
                         "regular": {
                           "amount": 24.0,
                           "decision": "定投",
@@ -3223,7 +3223,7 @@
                         "fund_code": "024328",
                         "fund_name": "05. 易方达恒生港股通创新药ETF联接A",
                         "role_label": "卫星",
-                        "holding_amount": 2085.92,
+                        "holding_amount": 2084.45,
                         "regular": {
                           "amount": 0.0,
                           "decision": "暂停",
@@ -3248,14 +3248,14 @@
                     "label": "养老FOF",
                     "fund_count": 1,
                     "role_label": "养老FOF",
-                    "holding_amount": 1278.46,
+                    "holding_amount": 1270.44,
                     "detail": "FOF独立规则",
                     "rows": [
                       {
                         "fund_code": "010267",
                         "fund_name": "06. 兴全安泰积极养老目标五年FOF A",
                         "role_label": "养老FOF",
-                        "holding_amount": 1278.46,
+                        "holding_amount": 1270.44,
                         "regular": {
                           "amount": 30.0,
                           "decision": "定投",
@@ -3280,14 +3280,14 @@
                     "label": "黄金",
                     "fund_count": 1,
                     "role_label": "黄金",
-                    "holding_amount": 1184.92,
+                    "holding_amount": 1179.98,
                     "detail": "黄金独立商品规则",
                     "rows": [
                       {
                         "fund_code": "004253",
                         "fund_name": "07. 国泰黄金ETF联接C",
                         "role_label": "黄金",
-                        "holding_amount": 1184.92,
+                        "holding_amount": 1179.98,
                         "regular": {
                           "amount": 0.0,
                           "decision": "暂停",
@@ -3312,14 +3312,14 @@
                     "label": "债基",
                     "fund_count": 1,
                     "role_label": "债基",
-                    "holding_amount": 12659.81,
+                    "holding_amount": 12650.6,
                     "detail": "债券独立规则",
                     "rows": [
                       {
                         "fund_code": "009290",
                         "fund_name": "08. 富国添享一年持有债券A",
                         "role_label": "债基",
-                        "holding_amount": 12659.81,
+                        "holding_amount": 12650.6,
                         "regular": {
                           "amount": 0.0,
                           "decision": "暂停",
@@ -3344,14 +3344,14 @@
                     "label": "主动权益",
                     "fund_count": 3,
                     "role_label": "主动权益",
-                    "holding_amount": 2414.96,
+                    "holding_amount": 2355.52,
                     "detail": "主动权益不参与ERP新增分配",
                     "rows": [
                       {
                         "fund_code": "010340",
                         "fund_name": "09. 易方达高质量严选三年持有",
                         "role_label": "主动权益",
-                        "holding_amount": 883.67,
+                        "holding_amount": 879.7,
                         "regular": {
                           "amount": null,
                           "decision": "不参与",
@@ -3374,7 +3374,7 @@
                         "fund_code": "010363",
                         "fund_name": "10. 信澳匠心臻选两年持有",
                         "role_label": "主动权益",
-                        "holding_amount": 690.38,
+                        "holding_amount": 666.56,
                         "regular": {
                           "amount": null,
                           "decision": "不参与",
@@ -3397,7 +3397,7 @@
                         "fund_code": "017491",
                         "fund_name": "11. 财通景气甄选一年持有C",
                         "role_label": "主动权益",
-                        "holding_amount": 840.91,
+                        "holding_amount": 809.26,
                         "regular": {
                           "amount": null,
                           "decision": "不参与",
@@ -3431,7 +3431,7 @@
                     "tone": "muted"
                   },
                   "detail": "11只基金；减仓以每日风控判决与实际成交回传为准",
-                  "holding_amount": 21560.14
+                  "holding_amount": 21465.65
                 },
                 "amount_rule": "金额单位为元；减仓未定价时以实际成交回传为准"
               },
@@ -4239,7 +4239,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-25T20:16:24",
+        "as_of": "2026-12-26T05:30:09",
         "next_review_date": "2026-12-27",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -4429,9 +4429,9 @@
             "amount": 65.0,
             "valuation_pct": 2.66,
             "valuation_band": "极度低估",
-            "market_value": 1353.85,
+            "market_value": 1347.13,
             "cost": 1466.74,
-            "profit_rate": -7.7,
+            "profit_rate": -8.15,
             "current_amount": 40.0
           }
         },
@@ -4446,9 +4446,9 @@
             "amount": 40.0,
             "valuation_pct": 6.25,
             "valuation_band": "极度低估",
-            "market_value": 2085.92,
+            "market_value": 2084.45,
             "cost": 2146.98,
-            "profit_rate": -2.84,
+            "profit_rate": -2.91,
             "current_amount": 65.0
           }
         },
@@ -4463,9 +4463,9 @@
             "amount": 25.0,
             "valuation_pct": 33.9,
             "valuation_band": "合理",
-            "market_value": 381.77,
+            "market_value": 379.22,
             "cost": 421.0,
-            "profit_rate": -9.32,
+            "profit_rate": -9.92,
             "current_amount": 25.0
           }
         },
@@ -4477,9 +4477,9 @@
           "reason": "养老目标基金按固定金额定投",
           "params": {
             "fixed_amount": 30.0,
-            "market_value": 1278.46,
+            "market_value": 1270.44,
             "cost": 1394.0,
-            "profit_rate": -8.29,
+            "profit_rate": -8.86,
             "current_amount": 30.0
           }
         },
@@ -4493,9 +4493,9 @@
             "role": "core",
             "reason_code": "core_locked_ratio",
             "valuation_pct": 72.44,
-            "market_value": 82.93,
+            "market_value": 82.41,
             "cost": 85.0,
-            "profit_rate": -2.44,
+            "profit_rate": -3.05,
             "current_amount": 0.0
           }
         },
@@ -4509,9 +4509,9 @@
             "role": "core",
             "reason_code": "core_locked_ratio",
             "valuation_pct": 64.71,
-            "market_value": 117.52,
+            "market_value": 115.9,
             "cost": 117.0,
-            "profit_rate": 0.44,
+            "profit_rate": -0.94,
             "current_amount": 0.0
           }
         },
@@ -4525,9 +4525,9 @@
             "role": "gold",
             "reason_code": "halt_dca_p24_pause",
             "valuation_pct": 85.76,
-            "market_value": 1184.92,
+            "market_value": 1179.98,
             "cost": 1360.7,
-            "profit_rate": -12.92,
+            "profit_rate": -13.28,
             "current_amount": 0.0
           }
         },
@@ -4706,9 +4706,9 @@
               },
               "required": false
             },
-            "market_value": 12659.81,
+            "market_value": 12650.6,
             "cost": 12794.4,
-            "profit_rate": -1.05,
+            "profit_rate": -1.12,
             "current_amount": 45.0
           }
         }
@@ -5362,9 +5362,9 @@
             "amount": 25.0,
             "valuation_pct": 33.9,
             "valuation_band": "合理",
-            "market_value": 381.77,
+            "market_value": 379.22,
             "cost": 421.0,
-            "profit_rate": -9.32,
+            "profit_rate": -9.92,
             "current_amount": 25.0
           }
         },
@@ -5376,9 +5376,9 @@
           "reason": "养老目标基金按固定金额定投",
           "params": {
             "fixed_amount": 30.0,
-            "market_value": 1278.46,
+            "market_value": 1270.44,
             "cost": 1394.0,
-            "profit_rate": -8.29,
+            "profit_rate": -8.86,
             "current_amount": 30.0
           }
         },
@@ -5392,9 +5392,9 @@
             "role": "core",
             "reason_code": "core_locked_ratio",
             "valuation_pct": 72.44,
-            "market_value": 82.93,
+            "market_value": 82.41,
             "cost": 85.0,
-            "profit_rate": -2.44,
+            "profit_rate": -3.05,
             "current_amount": 0.0
           }
         },
@@ -5408,9 +5408,9 @@
             "role": "core",
             "reason_code": "core_locked_ratio",
             "valuation_pct": 64.71,
-            "market_value": 117.52,
+            "market_value": 115.9,
             "cost": 117.0,
-            "profit_rate": 0.44,
+            "profit_rate": -0.94,
             "current_amount": 0.0
           }
         }
@@ -8296,7 +8296,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-25T20:16:24",
+        "as_of": "2026-12-26T05:30:09",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -15062,7 +15062,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "2026-12-24",
+                                  "value": "2026-12-25",
                                   "format": "text"
                                 },
                                 {
@@ -15271,7 +15271,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "2026-12-24",
+                              "value": "2026-12-25",
                               "format": "text"
                             },
                             {
@@ -15289,7 +15289,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "2026-12-24",
+                              "value": "2026-12-25",
                               "format": "text"
                             },
                             {
@@ -15476,7 +15476,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-25T20:16:24",
+        "as_of": "2026-12-26T05:30:09",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -15503,7 +15503,7 @@
           "reason": "已到持有观察止损线，启动退出评估",
           "params": {
             "profit_rate": -36.3,
-            "market_value": 840.91,
+            "market_value": 809.26,
             "cost": 1489.5,
             "amount_note": "无金额"
           }
@@ -15516,7 +15516,7 @@
           "reason": "已到持有观察止损线，启动退出评估",
           "params": {
             "profit_rate": -34.13,
-            "market_value": 690.38,
+            "market_value": 666.56,
             "cost": 1116.0,
             "current_amount": 0.0,
             "amount_note": "已停投·到期赎回退出2026-10-31拍板"
@@ -15529,9 +15529,9 @@
           "amount": null,
           "reason": "持有期内，纳入到期倒排管理",
           "params": {
-            "market_value": 883.67,
+            "market_value": 879.7,
             "cost": 1121.0,
-            "profit_rate": -21.17,
+            "profit_rate": -21.53,
             "current_amount": 0.0,
             "amount_note": "已暂停"
           }
@@ -15544,9 +15544,9 @@
           "reason": "估值分位排名第3，按排名与结构上限级联分配",
           "params": {
             "valuation_pct": 33.9,
-            "market_value": 381.77,
+            "market_value": 379.22,
             "cost": 421.0,
-            "profit_rate": -9.32,
+            "profit_rate": -9.92,
             "current_amount": 25.0
           }
         },
@@ -15557,9 +15557,9 @@
           "amount": null,
           "reason": "持有期内，纳入到期倒排管理",
           "params": {
-            "market_value": 1278.46,
+            "market_value": 1270.44,
             "cost": 1394.0,
-            "profit_rate": -8.29,
+            "profit_rate": -8.86,
             "current_amount": 30.0
           }
         },
@@ -15571,9 +15571,9 @@
           "reason": "估值分位排名第1，按排名与结构上限级联分配",
           "params": {
             "valuation_pct": 2.66,
-            "market_value": 1353.85,
+            "market_value": 1347.13,
             "cost": 1466.74,
-            "profit_rate": -7.7,
+            "profit_rate": -8.15,
             "current_amount": 40.0
           }
         },
@@ -15585,9 +15585,9 @@
           "reason": "估值分位排名第2，按排名与结构上限级联分配",
           "params": {
             "valuation_pct": 6.25,
-            "market_value": 2085.92,
+            "market_value": 2084.45,
             "cost": 2146.98,
-            "profit_rate": -2.84,
+            "profit_rate": -2.91,
             "current_amount": 65.0
           }
         },
@@ -15751,9 +15751,9 @@
               },
               "required": false
             },
-            "market_value": 12659.81,
+            "market_value": 12650.6,
             "cost": 12794.4,
-            "profit_rate": -1.05,
+            "profit_rate": -1.12,
             "current_amount": 45.0
           }
         },
@@ -15765,9 +15765,9 @@
           "reason": "纳入季度配置复核",
           "params": {
             "valuation_pct": 85.76,
-            "market_value": 1184.92,
+            "market_value": 1179.98,
             "cost": 1360.7,
-            "profit_rate": -12.92,
+            "profit_rate": -13.28,
             "current_amount": 0.0
           }
         },
@@ -15779,9 +15779,9 @@
           "reason": "纳入季度配置复核",
           "params": {
             "valuation_pct": 72.44,
-            "market_value": 82.93,
+            "market_value": 82.41,
             "cost": 85.0,
-            "profit_rate": -2.44,
+            "profit_rate": -3.05,
             "current_amount": 0.0
           }
         },
@@ -15793,9 +15793,9 @@
           "reason": "纳入季度配置复核",
           "params": {
             "valuation_pct": 64.71,
-            "market_value": 117.52,
+            "market_value": 115.9,
             "cost": 117.0,
-            "profit_rate": 0.44,
+            "profit_rate": -0.94,
             "current_amount": 0.0
           }
         }
@@ -16473,9 +16473,9 @@
           "reason": "纳入季度配置复核",
           "params": {
             "valuation_pct": 85.76,
-            "market_value": 1184.92,
+            "market_value": 1179.98,
             "cost": 1360.7,
-            "profit_rate": -12.92,
+            "profit_rate": -13.28,
             "current_amount": 0.0
           }
         },
@@ -16487,9 +16487,9 @@
           "reason": "纳入季度配置复核",
           "params": {
             "valuation_pct": 72.44,
-            "market_value": 82.93,
+            "market_value": 82.41,
             "cost": 85.0,
-            "profit_rate": -2.44,
+            "profit_rate": -3.05,
             "current_amount": 0.0
           }
         },
@@ -16501,9 +16501,9 @@
           "reason": "纳入季度配置复核",
           "params": {
             "valuation_pct": 64.71,
-            "market_value": 117.52,
+            "market_value": 115.9,
             "cost": 117.0,
-            "profit_rate": 0.44,
+            "profit_rate": -0.94,
             "current_amount": 0.0
           }
         }
@@ -20355,8 +20355,8 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-25T20:16:25",
-    "projection_id": "wf_1412716c6e83bf09",
+    "generated_at": "2026-12-26T05:30:09",
+    "projection_id": "wf_b550613d6197469b",
     "visual": {
       "title": "操作流程总览",
       "cadence": [],
@@ -20491,7 +20491,7 @@
             {
               "name": "回传并更新台账",
               "status": "skipped",
-              "detail": "最新持仓快照2026-12-24；实际扣款/份额回传后才闭环。"
+              "detail": "最新持仓快照2026-12-25；实际扣款/份额回传后才闭环。"
             }
           ],
           "lines": [
@@ -21021,7 +21021,7 @@
         "inputs": [
           {
             "label": "最新持仓快照日",
-            "value": "2026-12-24",
+            "value": "2026-12-25",
             "source": "position_snapshots"
           },
           {
@@ -21108,7 +21108,7 @@
         "target": "ledger",
         "label": "实际执行结果",
         "status": "manual",
-        "actual": "2026-12-24",
+        "actual": "2026-12-25",
         "guidance": "截图/回传→识别核对→台账。",
         "status_label": "人工执行"
       },
@@ -21117,7 +21117,7 @@
         "target": "monthly",
         "label": "持仓与现金事实反馈",
         "status": "feedback",
-        "actual": "2026-12-24",
+        "actual": "2026-12-25",
         "guidance": "台账事实进入后续评估，形成闭环。",
         "status_label": "事实反馈"
       }
@@ -22051,14 +22051,14 @@
         "type": "hero",
         "label": "总资产",
         "value": {
-          "value": 23386.67,
+          "value": 23292.18,
           "format": "money"
         },
         "sub": [
           {
             "label": "累计收益",
             "value": {
-              "value": -1952.1800000000003,
+              "value": -2046.6699999999983,
               "format": "money"
             },
             "tone": "neg"
@@ -22066,7 +22066,7 @@
           {
             "label": "累计收益率",
             "value": {
-              "value": -8.302796151124179,
+              "value": -8.704670572704005,
               "format": "pct"
             },
             "tone": "neg"
@@ -22074,7 +22074,7 @@
           {
             "label": "本月收益",
             "value": {
-              "value": -301.61,
+              "value": -309.63,
               "format": "money"
             },
             "tone": "neg"
@@ -22082,7 +22082,7 @@
           {
             "label": "组合回撤",
             "value": {
-              "value": -1.3657246223085366,
+              "value": -1.764240216039404,
               "format": "pct"
             },
             "tone": "neg"
@@ -22168,7 +22168,7 @@
             "type": "kv",
             "label": "基金持仓",
             "value": {
-              "value": 21560.14,
+              "value": 21465.65,
               "format": "money"
             },
             "tone": "muted",
@@ -22188,13 +22188,13 @@
       },
       {
         "type": "details",
-        "summary": "本月收益明细 · -301.61 元",
+        "summary": "本月收益明细 · -309.63 元",
         "children": [
           {
             "type": "kv",
             "label": "本月合计",
             "value": {
-              "value": "-301.61 元",
+              "value": "-309.63 元",
               "format": "text"
             },
             "tone": "bad",
@@ -22204,7 +22204,7 @@
             "type": "kv",
             "label": "兴全安泰积极养老目标五年FOF A",
             "value": {
-              "value": "+42.06 元",
+              "value": "+34.04 元",
               "format": "text"
             },
             "tone": "good",
@@ -22324,7 +22324,7 @@
       },
       {
         "type": "details",
-        "summary": "回撤风险 · -1.37%",
+        "summary": "回撤风险 · -1.76%",
         "children": [
           {
             "type": "kv",
@@ -22510,7 +22510,7 @@
         "type": "hero",
         "label": "当前持有市值",
         "value": {
-          "value": 21560.14,
+          "value": 21465.65,
           "format": "money"
         },
         "sub": [
@@ -22525,7 +22525,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -1952.1800000000003,
+              "value": -2046.6699999999983,
               "format": "money"
             },
             "tone": "neg"
@@ -22533,7 +22533,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -8.302796151124179,
+              "value": -8.704670572704005,
               "format": "pct"
             },
             "tone": "neg"
@@ -22647,7 +22647,7 @@
       "type": "hero",
       "label": "当前持有市值",
       "value": {
-        "value": 21560.14,
+        "value": 21465.65,
         "format": "money"
       },
       "sub": [
@@ -22662,7 +22662,7 @@
         {
           "label": "持仓收益",
           "value": {
-            "value": -1952.1800000000003,
+            "value": -2046.6699999999983,
             "format": "money"
           },
           "tone": "neg"
@@ -22670,7 +22670,7 @@
         {
           "label": "持仓收益率",
           "value": {
-            "value": -8.302796151124179,
+            "value": -8.704670572704005,
             "format": "pct"
           },
           "tone": "neg"
@@ -22698,7 +22698,7 @@
         "title": "富国添享一年持有债券A",
         "subtitle": "009290 · 债基",
         "amount": {
-          "value": 12659.81,
+          "value": 12650.6,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -22713,7 +22713,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -134.59,
+              "value": -143.8,
               "format": "money"
             },
             "tone": "neg"
@@ -22721,7 +22721,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -1.05,
+              "value": -1.12,
               "format": "pct"
             },
             "tone": "neg"
@@ -22773,7 +22773,7 @@
         "title": "易方达恒生港股通创新药ETF联接A",
         "subtitle": "024328 · 卫星",
         "amount": {
-          "value": 2085.92,
+          "value": 2084.45,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -22787,7 +22787,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -61.06,
+              "value": -62.53,
               "format": "money"
             },
             "tone": "neg"
@@ -22795,7 +22795,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -2.84,
+              "value": -2.91,
               "format": "pct"
             },
             "tone": "neg"
@@ -22847,7 +22847,7 @@
         "title": "嘉实中证新能源汽车指数C",
         "subtitle": "012544 · 卫星",
         "amount": {
-          "value": 1353.85,
+          "value": 1347.13,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -22861,7 +22861,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -112.89,
+              "value": -119.61,
               "format": "money"
             },
             "tone": "neg"
@@ -22869,7 +22869,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -7.7,
+              "value": -8.15,
               "format": "pct"
             },
             "tone": "neg"
@@ -22924,7 +22924,7 @@
         "title": "兴全安泰积极养老目标五年FOF A",
         "subtitle": "010267 · 养老FOF",
         "amount": {
-          "value": 1278.46,
+          "value": 1270.44,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -22938,7 +22938,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -115.54,
+              "value": -123.56,
               "format": "money"
             },
             "tone": "neg"
@@ -22946,7 +22946,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -8.29,
+              "value": -8.86,
               "format": "pct"
             },
             "tone": "neg"
@@ -23007,7 +23007,7 @@
         "title": "国泰黄金ETF联接C",
         "subtitle": "004253 · 黄金",
         "amount": {
-          "value": 1184.92,
+          "value": 1179.98,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -23021,7 +23021,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -175.78,
+              "value": -180.72,
               "format": "money"
             },
             "tone": "neg"
@@ -23029,7 +23029,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -12.92,
+              "value": -13.28,
               "format": "pct"
             },
             "tone": "neg"
@@ -23083,7 +23083,7 @@
         "title": "易方达高质量严选三年持有",
         "subtitle": "010340 · 主动权益",
         "amount": {
-          "value": 883.67,
+          "value": 879.7,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -23097,7 +23097,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -237.33,
+              "value": -241.3,
               "format": "money"
             },
             "tone": "neg"
@@ -23105,7 +23105,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -21.17,
+              "value": -21.53,
               "format": "pct"
             },
             "tone": "neg"
@@ -23159,7 +23159,7 @@
         "title": "财通景气甄选一年持有C",
         "subtitle": "017491 · 主动权益",
         "amount": {
-          "value": 840.91,
+          "value": 809.26,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -23174,7 +23174,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -648.59,
+              "value": -680.24,
               "format": "money"
             },
             "tone": "neg"
@@ -23182,7 +23182,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -43.54,
+              "value": -45.67,
               "format": "pct"
             },
             "tone": "neg"
@@ -23206,7 +23206,7 @@
         "title": "信澳匠心臻选两年持有",
         "subtitle": "010363 · 主动权益",
         "amount": {
-          "value": 690.38,
+          "value": 666.56,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -23221,7 +23221,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -425.62,
+              "value": -449.44,
               "format": "money"
             },
             "tone": "neg"
@@ -23229,7 +23229,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -38.14,
+              "value": -40.27,
               "format": "pct"
             },
             "tone": "neg"
@@ -23253,7 +23253,7 @@
         "title": "华宝中证有色金属ETF联接A",
         "subtitle": "017140 · 卫星",
         "amount": {
-          "value": 381.77,
+          "value": 379.22,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -23266,7 +23266,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -39.23,
+              "value": -41.78,
               "format": "money"
             },
             "tone": "neg"
@@ -23274,7 +23274,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -9.32,
+              "value": -9.92,
               "format": "pct"
             },
             "tone": "neg"
@@ -23335,7 +23335,7 @@
         "title": "南方中证500ETF联接(LOF)A",
         "subtitle": "160119 · 核心",
         "amount": {
-          "value": 117.52,
+          "value": 115.9,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -23348,18 +23348,18 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": 0.52,
+              "value": -1.1,
               "format": "money"
             },
-            "tone": "pos"
+            "tone": "neg"
           },
           {
             "label": "持仓收益率",
             "value": {
-              "value": 0.44,
+              "value": -0.94,
               "format": "pct"
             },
-            "tone": "pos"
+            "tone": "neg"
           }
         ],
         "collapsible": true,
@@ -23417,7 +23417,7 @@
         "title": "华夏沪深300ETF联接A",
         "subtitle": "000051 · 核心",
         "amount": {
-          "value": 82.93,
+          "value": 82.41,
           "format": "money"
         },
         "amount_label": "当前持有市值",
@@ -23430,7 +23430,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -2.07,
+              "value": -2.59,
               "format": "money"
             },
             "tone": "neg"
@@ -23438,7 +23438,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -2.44,
+              "value": -3.05,
               "format": "pct"
             },
             "tone": "neg"
@@ -23505,7 +23505,7 @@
             "title": "南方中证500ETF联接(LOF)A",
             "subtitle": "160119 · 核心",
             "amount": {
-              "value": 117.52,
+              "value": 115.9,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -23518,18 +23518,18 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": 0.52,
+                  "value": -1.1,
                   "format": "money"
                 },
-                "tone": "pos"
+                "tone": "neg"
               },
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": 0.44,
+                  "value": -0.94,
                   "format": "pct"
                 },
-                "tone": "pos"
+                "tone": "neg"
               }
             ],
             "collapsible": true,
@@ -23587,7 +23587,7 @@
             "title": "华夏沪深300ETF联接A",
             "subtitle": "000051 · 核心",
             "amount": {
-              "value": 82.93,
+              "value": 82.41,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -23600,7 +23600,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -2.07,
+                  "value": -2.59,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -23608,7 +23608,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -2.44,
+                  "value": -3.05,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -23675,7 +23675,7 @@
             "title": "华宝中证有色金属ETF联接A",
             "subtitle": "017140 · 卫星",
             "amount": {
-              "value": 381.77,
+              "value": 379.22,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -23688,7 +23688,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -39.23,
+                  "value": -41.78,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -23696,7 +23696,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -9.32,
+                  "value": -9.92,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -23757,7 +23757,7 @@
             "title": "易方达恒生港股通创新药ETF联接A",
             "subtitle": "024328 · 卫星",
             "amount": {
-              "value": 2085.92,
+              "value": 2084.45,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -23771,7 +23771,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -61.06,
+                  "value": -62.53,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -23779,7 +23779,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -2.84,
+                  "value": -2.91,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -23831,7 +23831,7 @@
             "title": "嘉实中证新能源汽车指数C",
             "subtitle": "012544 · 卫星",
             "amount": {
-              "value": 1353.85,
+              "value": 1347.13,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -23845,7 +23845,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -112.89,
+                  "value": -119.61,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -23853,7 +23853,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -7.7,
+                  "value": -8.15,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -23914,7 +23914,7 @@
             "title": "易方达高质量严选三年持有",
             "subtitle": "010340 · 主动权益",
             "amount": {
-              "value": 883.67,
+              "value": 879.7,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -23928,7 +23928,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -237.33,
+                  "value": -241.3,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -23936,7 +23936,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -21.17,
+                  "value": -21.53,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -23990,7 +23990,7 @@
             "title": "财通景气甄选一年持有C",
             "subtitle": "017491 · 主动权益",
             "amount": {
-              "value": 840.91,
+              "value": 809.26,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -24005,7 +24005,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -648.59,
+                  "value": -680.24,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -24013,7 +24013,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -43.54,
+                  "value": -45.67,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -24037,7 +24037,7 @@
             "title": "信澳匠心臻选两年持有",
             "subtitle": "010363 · 主动权益",
             "amount": {
-              "value": 690.38,
+              "value": 666.56,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -24052,7 +24052,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -425.62,
+                  "value": -449.44,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -24060,7 +24060,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -38.14,
+                  "value": -40.27,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -24090,7 +24090,7 @@
             "title": "富国添享一年持有债券A",
             "subtitle": "009290 · 债基",
             "amount": {
-              "value": 12659.81,
+              "value": 12650.6,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -24105,7 +24105,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -134.59,
+                  "value": -143.8,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -24113,7 +24113,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -1.05,
+                  "value": -1.12,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -24171,7 +24171,7 @@
             "title": "国泰黄金ETF联接C",
             "subtitle": "004253 · 黄金",
             "amount": {
-              "value": 1184.92,
+              "value": 1179.98,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -24185,7 +24185,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -175.78,
+                  "value": -180.72,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -24193,7 +24193,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -12.92,
+                  "value": -13.28,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -24253,7 +24253,7 @@
             "title": "兴全安泰积极养老目标五年FOF A",
             "subtitle": "010267 · 养老FOF",
             "amount": {
-              "value": 1278.46,
+              "value": 1270.44,
               "format": "money"
             },
             "amount_label": "当前持有市值",
@@ -24267,7 +24267,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -115.54,
+                  "value": -123.56,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -24275,7 +24275,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -8.29,
+                  "value": -8.86,
                   "format": "pct"
                 },
                 "tone": "neg"

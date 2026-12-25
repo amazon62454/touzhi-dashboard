@@ -261,17 +261,6 @@ function renderNode(node) {
   }
 }
 
-function renderBandHeader(header) {
-  const times = renderChildren(header.time_rows);
-  return `<div class="card accent"><h1 style="font-size:var(--fs-lg)">${esc(header.title || '')}</h1><div class="muted">${badge({ text: header.state_label, kind: header.state_kind })} ${esc(U.ui_base || '')} ${esc(dateText(header.base_date))}</div>${header.run_notice ? `<p class="status-banner live">${esc(header.run_notice)}</p>` : ''}${times ? `<div class="muted">${times}</div>` : ''}${header.legend ? `<p class="muted" style="font-size:var(--fs-xs);margin:4px 0 0">${esc(header.legend)}</p>` : ''}</div>`;
-}
-
-function renderRetirement(display) {
-  if (!display) return `<div class="empty">${esc(U.ui_action_contract_missing || '')}</div>`;
-  const header = display.header || {};
-  return `<div class="card accent"><h1 style="font-size:var(--fs-lg)">${esc(header.title || '')}</h1><div class="muted">${esc(header.base_label || dateText(header.base_date))}</div></div>${renderChildren(display.children)}`;
-}
-
 function renderAppHeader(header) {
   return `<div class="app-page-heading"><div><h1>${esc(header.title || '')}</h1>${header.subtitle ? `<p>${esc(header.subtitle)}</p>` : ''}</div><span>${esc(header.base_label || dateText(header.base_date))}</span></div>`;
 }
@@ -330,22 +319,6 @@ function renderTimelineInline(tls) {
     return `<div class="app-tli-row"><span class="app-tli-kind">${kindText}</span><div class="app-tli-track">${steps}</div></div>`;
   }).join('');
   return `<div class="app-tli">${rows}</div>`;
-}
-
-function renderFundTimelines(tls) {
-  if (!tls || !tls.length) return '';
-  const rows = tls.map(t => {
-    const nodes = (t.nodes || []).map(n => {
-      const _val = n.value != null ? n.value : n.amount;
-      const amt = _val != null ? `<span class="app-tl-amt">${formatCell({ value: _val, format: n.format || 'money' })}</span>` : '';
-      return `<li class="app-tl-node ${esc(n.tone || '')}"><span class="app-tl-dot" aria-hidden="true"></span><span class="app-tl-stage">${esc(n.stage || '')}</span>${amt}</li>`;
-    }).join('');
-    const flag = t.blocked ? `<span class="app-tl-flag warn">${esc(t.blocked)}</span>` : '';
-    const dateLabel = (t.kind || t.title) === '定投' ? '评估日 ' : '执行日 ';
-    const kindText = `${esc(t.title || '')}${t.band_label ? ' · ' + esc(t.band_label) + '档' : ''}${t.plan_date ? ' · ' + dateLabel + timelineDate(t.plan_date) : ''}`;
-    return `<div class="app-tl-row"><span class="app-tl-kind">${kindText}</span><ol class="app-tl-track">${nodes}</ol>${flag}</div>`;
-  }).join('');
-  return `<div class="app-tl"><h2 class="app-tl-title">${esc(U.ui_fund_timeline_multi)}</h2>${rows}</div>`;
 }
 
 function renderActionPage(display) {
@@ -470,25 +443,6 @@ function renderAppSimplePage(display) {
   return head + `<div class="card">${renderChildren(display.children)}</div>` + `<div class="app-card-list">${(display.cards || []).map(renderAppCard).join('')}</div>` + renderNode(display.empty);
 }
 
-function ruleCards(chapters) {
-  return chapters.map(chapter => `<div class="card" data-rule="${esc(chapter.title)}"><div class="fund-top"><strong>${esc(chapter.title)}</strong></div></div>`).join('') || `<div class="empty">${esc(U.ui_rule_no_match || '')}</div>`;
-}
-
-function renderRules() {
-  const q = ($('rule-search') && $('rule-search').value || '').trim();
-  const chapters = (D.rules || []).filter(chapter => !q || String(chapter.title || '').includes(q));
-  return `<div class="search-wrap"><input id="rule-search" class="search" type="search" placeholder="${esc(U.ui_rule_search_placeholder || '')}" value="${esc(q)}"></div><div class="rule-results">${ruleCards(chapters)}</div><div class="rule-detail-host"></div>`;
-}
-
-function renderRuleDetail(chapter) {
-  const blocks = (chapter.content || []).map(block => {
-    if (block.type === 'table') return renderNode({ type: 'table', headers: (block.rows || [])[0] || [], rows: (block.rows || []).slice(1) });
-    if (block.type === 'list') return `<ul>${(block.items || []).map(item => `<li>${esc(item)}</li>`).join('')}</ul>`;
-    return `<p class="lead">${esc(block.text || '')}</p>`;
-  }).join('');
-  return `<div class="card rule-detail"><h2>${esc(chapter.title)}</h2>${blocks}</div>`;
-}
-
 function renderPage(pageId) {
   const el = $(pageId);
   if (!el) return;
@@ -539,18 +493,6 @@ function showPage(pageId) {
   window.scrollTo({ top: 0 });
 }
 
-function bindRuleSearch() {
-  const input = $('rule-search');
-  if (!input || input.dataset.bound) return;
-  input.dataset.bound = '1';
-  input.addEventListener('input', () => {
-    const q = input.value.trim();
-    const chapters = (D.rules || []).filter(chapter => !q || String(chapter.title || '').includes(q));
-    const results = document.querySelector('.rule-results');
-    if (results) results.innerHTML = ruleCards(chapters);
-  });
-}
-
 document.addEventListener('click', event => {
   const candidateFilter = event.target.closest('[data-candidate-filter]');
   if (candidateFilter) {
@@ -572,12 +514,6 @@ document.addEventListener('click', event => {
     const page = $('page-' + flowButton.dataset.band);
     if (page) renderPage(page.id);
     return;
-  }
-  const rule = event.target.closest('[data-rule]');
-  if (rule) {
-    const chapter = (D.rules || []).find(item => item.title === rule.dataset.rule);
-    const host = document.querySelector('.rule-detail-host');
-    if (chapter && host) host.innerHTML = renderRuleDetail(chapter);
   }
 });
 

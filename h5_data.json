@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:22:48",
+  "generated_at": "2026-12-27T20:03:50",
   "base_date": "2026-12-25",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "休市中 · 显示最近一期（基准 2026-12-24）· 下个交易日早间重评",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T17:22:47",
+        "as_of": "2026-12-27T20:03:49",
         "next_review_date": "2026-12-28",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4235,7 +4235,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T17:22:47",
+        "as_of": "2026-12-27T20:03:49",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -4403,13 +4403,13 @@
         "valid_until": "2026-12-28T15:00:00",
         "next_review_at": "2027-01-03T05:30:00",
         "result_visible_until": "2027-01-03T05:30:00",
-        "result_effective_from": "2026-12-27T17:19:15",
+        "result_effective_from": "2026-12-27T19:15:20",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-12-25",
       "review_date": "2026-12-27",
-      "generated_at": "2026-12-27T17:19:15",
-      "run_kind": "formal_repair",
+      "generated_at": "2026-12-27T19:15:20",
+      "run_kind": "scheduled_formal",
       "items": [
         {
           "fund_code": "012544",
@@ -4420,7 +4420,7 @@
           "params": {
             "rank": 1,
             "amount": 65.0,
-            "valuation_pct": 2.3,
+            "valuation_pct": 1.89,
             "valuation_band": "极度低估",
             "market_value": 1347.13,
             "cost": 1466.74,
@@ -4437,7 +4437,7 @@
           "params": {
             "rank": 2,
             "amount": 40.0,
-            "valuation_pct": 24.5,
+            "valuation_pct": 26.5,
             "valuation_band": "低估",
             "market_value": 2084.45,
             "cost": 2146.98,
@@ -4470,6 +4470,7 @@
           "reason": "养老目标基金按固定金额定投",
           "params": {
             "fixed_amount": 30.0,
+            "valuation_pct": 59.4,
             "market_value": 1270.44,
             "cost": 1394.0,
             "profit_rate": -8.86,
@@ -4485,7 +4486,7 @@
           "params": {
             "role": "core",
             "reason_code": "core_locked_ratio",
-            "valuation_pct": 61.11,
+            "valuation_pct": 57.28,
             "market_value": 82.41,
             "cost": 85.0,
             "profit_rate": -3.05,
@@ -4501,7 +4502,7 @@
           "params": {
             "role": "core",
             "reason_code": "core_locked_ratio",
-            "valuation_pct": 49.12,
+            "valuation_pct": 46.47,
             "market_value": 115.9,
             "cost": 117.0,
             "profit_rate": -0.94,
@@ -4964,7 +4965,7 @@
               "display": "加仓缺数据",
               "compact_display": "缺",
               "tone": "muted",
-              "reason": "分位61.11%未进真低估区(<30.0%)"
+              "reason": "分位57.28%未进真低估区(<30.0%)"
             },
             "conversion": {
               "amount": 0.0,
@@ -5000,7 +5001,7 @@
               "display": "加仓缺数据",
               "compact_display": "缺",
               "tone": "muted",
-              "reason": "分位49.12%未进真低估区(<30.0%)"
+              "reason": "分位46.47%未进真低估区(<30.0%)"
             },
             "conversion": {
               "amount": 0.0,
@@ -5144,7 +5145,7 @@
               "display": "加仓缺数据",
               "compact_display": "缺",
               "tone": "muted",
-              "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+              "reason": "分位59.4%未进真低估区(<30.0%)"
             },
             "conversion": {
               "amount": 0.0,
@@ -5244,7 +5245,7 @@
               "display": "不参与",
               "compact_display": "不参与",
               "tone": "muted",
-              "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+              "reason": "分位67.5%未进真低估区(<30.0%)"
             },
             "addon": {
               "amount": null,
@@ -5252,7 +5253,7 @@
               "display": "加仓缺数据",
               "compact_display": "缺",
               "tone": "muted",
-              "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+              "reason": "分位67.5%未进真低估区(<30.0%)"
             },
             "conversion": {
               "amount": 0.0,
@@ -5263,7 +5264,7 @@
               "reason": ""
             },
             "detail_lines": [
-              "FOF/主动/持有期/暂停基金,不参与加仓评分"
+              "分位67.5%未进真低估区(<30.0%)"
             ],
             "serial_no": 9,
             "display_name": "09. 易方达高质量严选三年持有"
@@ -5280,7 +5281,7 @@
               "display": "不参与",
               "compact_display": "不参与",
               "tone": "muted",
-              "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+              "reason": "分位72.6%未进真低估区(<30.0%)"
             },
             "addon": {
               "amount": null,
@@ -5288,7 +5289,7 @@
               "display": "加仓缺数据",
               "compact_display": "缺",
               "tone": "muted",
-              "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+              "reason": "分位72.6%未进真低估区(<30.0%)"
             },
             "conversion": {
               "amount": 0.0,
@@ -5299,7 +5300,7 @@
               "reason": ""
             },
             "detail_lines": [
-              "FOF/主动/持有期/暂停基金,不参与加仓评分"
+              "分位72.6%未进真低估区(<30.0%)"
             ],
             "serial_no": 10,
             "display_name": "10. 信澳匠心臻选两年持有"
@@ -5316,7 +5317,7 @@
               "display": "不参与",
               "compact_display": "不参与",
               "tone": "muted",
-              "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+              "reason": "分位52.1%未进真低估区(<30.0%)"
             },
             "addon": {
               "amount": null,
@@ -5324,7 +5325,7 @@
               "display": "加仓缺数据",
               "compact_display": "缺",
               "tone": "muted",
-              "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+              "reason": "分位52.1%未进真低估区(<30.0%)"
             },
             "conversion": {
               "amount": 0.0,
@@ -5335,7 +5336,7 @@
               "reason": ""
             },
             "detail_lines": [
-              "FOF/主动/持有期/暂停基金,不参与加仓评分"
+              "分位52.1%未进真低估区(<30.0%)"
             ],
             "serial_no": 11,
             "display_name": "11. 财通景气甄选一年持有C"
@@ -5369,6 +5370,7 @@
           "reason": "养老目标基金按固定金额定投",
           "params": {
             "fixed_amount": 30.0,
+            "valuation_pct": 59.4,
             "market_value": 1270.44,
             "cost": 1394.0,
             "profit_rate": -8.86,
@@ -5384,7 +5386,7 @@
           "params": {
             "role": "core",
             "reason_code": "core_locked_ratio",
-            "valuation_pct": 61.11,
+            "valuation_pct": 57.28,
             "market_value": 82.41,
             "cost": 85.0,
             "profit_rate": -3.05,
@@ -5400,7 +5402,7 @@
           "params": {
             "role": "core",
             "reason_code": "core_locked_ratio",
-            "valuation_pct": 49.12,
+            "valuation_pct": 46.47,
             "market_value": 115.9,
             "cost": 117.0,
             "profit_rate": -0.94,
@@ -5482,18 +5484,18 @@
       "allocation": {
         "amounts": {
           "养老FOF": 1270.44,
-          "黄金": 1179.98,
-          "现金": 1826.53,
           "债券": 12650.6,
-          "权益": 6364.629999999999
+          "现金": 1826.53,
+          "权益": 6364.629999999999,
+          "黄金": 1179.98
         },
         "total": 23292.18,
         "weights": {
           "养老FOF": 5.45,
-          "黄金": 5.07,
-          "现金": 7.84,
           "债券": 54.31,
-          "权益": 27.33
+          "现金": 7.84,
+          "权益": 27.33,
+          "黄金": 5.07
         }
       },
       "asset_allocation": {
@@ -6943,7 +6945,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-12-27T17:19:15",
+        "generated_at": "2026-12-27T19:15:20",
         "total_assets": 23292.18,
         "position_count": 11,
         "total_assets_basis": "持仓市值21465.65 + 现金池1826.53 + 待分配0.00（与 update_peak 同口径）",
@@ -7024,7 +7026,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-12-27 17:19"
+              "now": "2026-12-27 19:15"
             }
           }
         },
@@ -7048,7 +7050,7 @@
           {
             "fund_code": "012544",
             "fund_name": "嘉实中证新能源汽车指数C",
-            "valuation": 2.3,
+            "valuation": 1.89,
             "score": 75.0,
             "scores": {
               "估值": 50.0,
@@ -7116,7 +7118,7 @@
           {
             "fund_code": "024328",
             "fund_name": "易方达恒生港股通创新药ETF联接A",
-            "valuation": 24.5,
+            "valuation": 26.5,
             "score": 54.5,
             "scores": {
               "估值": 30.0,
@@ -7179,44 +7181,44 @@
           {
             "fund_code": "017491",
             "fund_name": "财通景气甄选一年持有C",
-            "valuation": null,
+            "valuation": 52.1,
             "score": null,
             "eligible": false,
             "decision": "不参与",
-            "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分",
+            "reason": "分位52.1%未进真低估区(<30.0%)",
             "scores": {},
             "missing": []
           },
           {
             "fund_code": "010363",
             "fund_name": "信澳匠心臻选两年持有",
-            "valuation": null,
+            "valuation": 72.6,
             "score": null,
             "eligible": false,
             "decision": "不参与",
-            "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分",
+            "reason": "分位72.6%未进真低估区(<30.0%)",
             "scores": {},
             "missing": []
           },
           {
             "fund_code": "010340",
             "fund_name": "易方达高质量严选三年持有",
-            "valuation": null,
+            "valuation": 67.5,
             "score": null,
             "eligible": false,
             "decision": "不参与",
-            "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分",
+            "reason": "分位67.5%未进真低估区(<30.0%)",
             "scores": {},
             "missing": []
           },
           {
             "fund_code": "010267",
             "fund_name": "兴全安泰积极养老目标五年FOF A",
-            "valuation": null,
+            "valuation": 59.4,
             "score": null,
             "eligible": false,
             "decision": "不参与",
-            "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分",
+            "reason": "分位59.4%未进真低估区(<30.0%)",
             "scores": {},
             "missing": []
           },
@@ -7256,22 +7258,22 @@
           {
             "fund_code": "000051",
             "fund_name": "华夏沪深300ETF联接A",
-            "valuation": 61.11,
+            "valuation": 57.28,
             "score": null,
             "eligible": false,
             "decision": "不参与",
-            "reason": "分位61.11%未进真低估区(<30.0%)",
+            "reason": "分位57.28%未进真低估区(<30.0%)",
             "scores": {},
             "missing": []
           },
           {
             "fund_code": "160119",
             "fund_name": "南方中证500ETF联接(LOF)A",
-            "valuation": 49.12,
+            "valuation": 46.47,
             "score": null,
             "eligible": false,
             "decision": "不参与",
-            "reason": "分位49.12%未进真低估区(<30.0%)",
+            "reason": "分位46.47%未进真低估区(<30.0%)",
             "scores": {},
             "missing": []
           }
@@ -8055,26 +8057,15 @@
         "abs_date": "2026-12-25",
         "rows": [
           {
-            "fund_code": "000051",
-            "index_code": "000300",
-            "index_name": "沪深300",
-            "pct": 61.11,
-            "pe_ttm": 13.16,
-            "pe_official": 13.93,
-            "pe_conservative": 13.93,
-            "flag": "双源绝对值相对差异5.53%>(5%)→取保守值13.93",
-            "fund_name": "华夏沪深300ETF联接A"
-          },
-          {
-            "fund_code": "012544",
-            "index_code": "399976",
-            "index_name": "中证新能源汽车指数",
-            "pct": 2.3,
-            "pe_ttm": 15.87,
-            "pe_official": null,
+            "fund_code": "024328",
+            "index_code": "931250",
+            "index_name": "恒生港股通创新药指数",
+            "pct": 26.5,
+            "pe_ttm": null,
+            "pe_official": 34.17,
             "pe_conservative": null,
             "flag": "",
-            "fund_name": "嘉实中证新能源汽车指数C"
+            "fund_name": "易方达恒生港股通创新药ETF联接A"
           },
           {
             "fund_code": "017140",
@@ -8088,21 +8079,32 @@
             "fund_name": "华宝中证有色金属ETF联接A"
           },
           {
-            "fund_code": "024328",
-            "index_code": "931250",
-            "index_name": "恒生港股通创新药指数",
-            "pct": 24.5,
-            "pe_ttm": null,
-            "pe_official": 34.17,
+            "fund_code": "012544",
+            "index_code": "399976",
+            "index_name": "中证新能源汽车指数",
+            "pct": 1.89,
+            "pe_ttm": 15.87,
+            "pe_official": null,
             "pe_conservative": null,
             "flag": "",
-            "fund_name": "易方达恒生港股通创新药ETF联接A"
+            "fund_name": "嘉实中证新能源汽车指数C"
+          },
+          {
+            "fund_code": "000051",
+            "index_code": "000300",
+            "index_name": "沪深300",
+            "pct": 57.28,
+            "pe_ttm": 13.16,
+            "pe_official": 13.93,
+            "pe_conservative": 13.93,
+            "flag": "双源绝对值相对差异5.53%>(5%)→取保守值13.93",
+            "fund_name": "华夏沪深300ETF联接A"
           },
           {
             "fund_code": "160119",
             "index_code": "000905",
             "index_name": "中证500",
-            "pct": 49.12,
+            "pct": 46.47,
             "pe_ttm": 25.31,
             "pe_official": 23.05,
             "pe_conservative": 25.31,
@@ -8115,7 +8117,7 @@
             "fund_code": "000051",
             "index_code": "000300",
             "index_name": "沪深300",
-            "pct": 61.11,
+            "pct": 57.28,
             "pe_ttm": 13.16,
             "pe_official": 13.93,
             "pe_conservative": 13.93,
@@ -8126,7 +8128,7 @@
             "fund_code": "160119",
             "index_code": "000905",
             "index_name": "中证500",
-            "pct": 49.12,
+            "pct": 46.47,
             "pe_ttm": 25.31,
             "pe_official": 23.05,
             "pe_conservative": 25.31,
@@ -8137,7 +8139,7 @@
         "note": "PE来自腾讯财经独立通道(无token)，分位来自授权源，二者供交叉核对"
       },
       "market_env": {
-        "hs300_pe_pct": 61.11,
+        "hs300_pe_pct": 57.28,
         "erp_state": "neutral",
         "impact": {
           "label": "中性",
@@ -8376,7 +8378,7 @@
                           "display": "加仓缺数据",
                           "compact_display": "缺",
                           "tone": "muted",
-                          "reason": "分位61.11%未进真低估区(<30.0%)"
+                          "reason": "分位57.28%未进真低估区(<30.0%)"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -8406,7 +8408,7 @@
                           "display": "加仓缺数据",
                           "compact_display": "缺",
                           "tone": "muted",
-                          "reason": "分位49.12%未进真低估区(<30.0%)"
+                          "reason": "分位46.47%未进真低估区(<30.0%)"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -8544,7 +8546,7 @@
                           "display": "加仓缺数据",
                           "compact_display": "缺",
                           "tone": "muted",
-                          "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+                          "reason": "分位59.4%未进真低估区(<30.0%)"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -8653,7 +8655,7 @@
                           "display": "不参与",
                           "compact_display": "不参与",
                           "tone": "muted",
-                          "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+                          "reason": "分位67.5%未进真低估区(<30.0%)"
                         },
                         "addon": {
                           "amount": null,
@@ -8661,7 +8663,7 @@
                           "display": "加仓缺数据",
                           "compact_display": "缺",
                           "tone": "muted",
-                          "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+                          "reason": "分位67.5%未进真低估区(<30.0%)"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -8671,7 +8673,7 @@
                           "tone": "muted",
                           "reason": ""
                         },
-                        "detail": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+                        "detail": "分位67.5%未进真低估区(<30.0%)"
                       },
                       {
                         "fund_code": "010363",
@@ -8683,7 +8685,7 @@
                           "display": "不参与",
                           "compact_display": "不参与",
                           "tone": "muted",
-                          "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+                          "reason": "分位72.6%未进真低估区(<30.0%)"
                         },
                         "addon": {
                           "amount": null,
@@ -8691,7 +8693,7 @@
                           "display": "加仓缺数据",
                           "compact_display": "缺",
                           "tone": "muted",
-                          "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+                          "reason": "分位72.6%未进真低估区(<30.0%)"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -8701,7 +8703,7 @@
                           "tone": "muted",
                           "reason": ""
                         },
-                        "detail": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+                        "detail": "分位72.6%未进真低估区(<30.0%)"
                       },
                       {
                         "fund_code": "017491",
@@ -8713,7 +8715,7 @@
                           "display": "不参与",
                           "compact_display": "不参与",
                           "tone": "muted",
-                          "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+                          "reason": "分位52.1%未进真低估区(<30.0%)"
                         },
                         "addon": {
                           "amount": null,
@@ -8721,7 +8723,7 @@
                           "display": "加仓缺数据",
                           "compact_display": "缺",
                           "tone": "muted",
-                          "reason": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+                          "reason": "分位52.1%未进真低估区(<30.0%)"
                         },
                         "conversion": {
                           "amount": 0.0,
@@ -8731,7 +8733,7 @@
                           "tone": "muted",
                           "reason": ""
                         },
-                        "detail": "FOF/主动/持有期/暂停基金,不参与加仓评分"
+                        "detail": "分位52.1%未进真低估区(<30.0%)"
                       }
                     ]
                   },
@@ -9235,45 +9237,23 @@
                 "rows": [
                   [
                     {
-                      "value": "000051",
+                      "value": "024328",
                       "format": "text"
                     },
                     {
-                      "value": "沪深300",
+                      "value": "恒生港股通创新药指数",
                       "format": "text"
                     },
                     {
-                      "value": "61.11%",
-                      "format": "text"
-                    },
-                    {
-                      "value": 13.16,
-                      "format": "text"
-                    },
-                    {
-                      "value": 13.93,
-                      "format": "text"
-                    }
-                  ],
-                  [
-                    {
-                      "value": "012544",
-                      "format": "text"
-                    },
-                    {
-                      "value": "中证新能源汽车指数",
-                      "format": "text"
-                    },
-                    {
-                      "value": "2.30%",
-                      "format": "text"
-                    },
-                    {
-                      "value": 15.87,
+                      "value": "26.50%",
                       "format": "text"
                     },
                     {
                       "value": "—",
+                      "format": "text"
+                    },
+                    {
+                      "value": 34.17,
                       "format": "text"
                     }
                   ],
@@ -9301,23 +9281,45 @@
                   ],
                   [
                     {
-                      "value": "024328",
+                      "value": "012544",
                       "format": "text"
                     },
                     {
-                      "value": "恒生港股通创新药指数",
+                      "value": "中证新能源汽车指数",
                       "format": "text"
                     },
                     {
-                      "value": "24.50%",
+                      "value": "1.89%",
+                      "format": "text"
+                    },
+                    {
+                      "value": 15.87,
                       "format": "text"
                     },
                     {
                       "value": "—",
                       "format": "text"
+                    }
+                  ],
+                  [
+                    {
+                      "value": "000051",
+                      "format": "text"
                     },
                     {
-                      "value": 34.17,
+                      "value": "沪深300",
+                      "format": "text"
+                    },
+                    {
+                      "value": "57.28%",
+                      "format": "text"
+                    },
+                    {
+                      "value": 13.16,
+                      "format": "text"
+                    },
+                    {
+                      "value": 13.93,
                       "format": "text"
                     }
                   ],
@@ -9331,7 +9333,7 @@
                       "format": "text"
                     },
                     {
-                      "value": "49.12%",
+                      "value": "46.47%",
                       "format": "text"
                     },
                     {
@@ -9433,7 +9435,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T17:22:47",
+        "as_of": "2026-12-27T20:03:49",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -17454,7 +17456,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T17:22:47",
+        "as_of": "2026-12-27T20:03:49",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -22201,7 +22203,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-27T17:22:48",
+    "generated_at": "2026-12-27T20:03:50",
     "projection_id": "wf_d143a0570697c4c8",
     "visual": {
       "title": "操作流程总览",
@@ -22746,7 +22748,7 @@
         "detail": "读取月度预算与结构快照，形成下周实际动作；不是重新估算月预算。",
         "base_date": "2026-12-25",
         "review_date": "2026-12-27",
-        "generated_at": "2026-12-27T17:19:15",
+        "generated_at": "2026-12-27T19:15:20",
         "inputs": [
           {
             "label": "周期预算锁",
@@ -22831,7 +22833,7 @@
         "detail": "只在有效窗口内按报告执行；过期计划只归档，不再操作。",
         "base_date": "2026-12-25",
         "review_date": "2026-12-27",
-        "generated_at": "2026-12-27T17:19:15",
+        "generated_at": "2026-12-27T19:15:20",
         "inputs": [
           {
             "label": "可执行计划",
@@ -25030,17 +25032,9 @@
                 "amount": null,
                 "tone": "muted",
                 "detail": ""
-              },
-              {
-                "date": "2026-12-28",
-                "stage": "已定投",
-                "amount": null,
-                "tone": "info",
-                "detail": "下次复核 12-28｜退出：估值分位变化超档/评分跌破门槛/暂停触发",
-                "tail_fixed": true
               }
             ],
-            "state": "已定投",
+            "state": "待定投",
             "blocked": null,
             "closed": false,
             "pending": true,
@@ -25193,17 +25187,9 @@
                 "amount": null,
                 "tone": "muted",
                 "detail": ""
-              },
-              {
-                "date": "2026-12-28",
-                "stage": "已定投",
-                "amount": null,
-                "tone": "info",
-                "detail": "下次复核 12-28｜退出：估值分位变化超档/评分跌破门槛/暂停触发",
-                "tail_fixed": true
               }
             ],
-            "state": "已定投",
+            "state": "待定投",
             "blocked": null,
             "closed": false,
             "pending": true,
@@ -25279,17 +25265,9 @@
                 "amount": null,
                 "tone": "muted",
                 "detail": ""
-              },
-              {
-                "date": "2026-12-28",
-                "stage": "已定投",
-                "amount": null,
-                "tone": "info",
-                "detail": "下次复核 12-28｜退出：估值分位变化超档/评分跌破门槛/暂停触发",
-                "tail_fixed": true
               }
             ],
-            "state": "已定投",
+            "state": "待定投",
             "blocked": null,
             "closed": false,
             "pending": true,
@@ -25365,17 +25343,9 @@
                 "amount": null,
                 "tone": "muted",
                 "detail": ""
-              },
-              {
-                "date": "2026-12-28",
-                "stage": "已定投",
-                "amount": null,
-                "tone": "info",
-                "detail": "下次复核 12-28｜退出：估值分位变化超档/评分跌破门槛/暂停触发",
-                "tail_fixed": true
               }
             ],
-            "state": "已定投",
+            "state": "待定投",
             "blocked": null,
             "closed": false,
             "pending": true,
@@ -25627,17 +25597,9 @@
                     "amount": null,
                     "tone": "muted",
                     "detail": ""
-                  },
-                  {
-                    "date": "2026-12-28",
-                    "stage": "已定投",
-                    "amount": null,
-                    "tone": "info",
-                    "detail": "下次复核 12-28｜退出：估值分位变化超档/评分跌破门槛/暂停触发",
-                    "tail_fixed": true
                   }
                 ],
-                "state": "已定投",
+                "state": "待定投",
                 "blocked": null,
                 "closed": false,
                 "pending": true,
@@ -25713,17 +25675,9 @@
                     "amount": null,
                     "tone": "muted",
                     "detail": ""
-                  },
-                  {
-                    "date": "2026-12-28",
-                    "stage": "已定投",
-                    "amount": null,
-                    "tone": "info",
-                    "detail": "下次复核 12-28｜退出：估值分位变化超档/评分跌破门槛/暂停触发",
-                    "tail_fixed": true
                   }
                 ],
-                "state": "已定投",
+                "state": "待定投",
                 "blocked": null,
                 "closed": false,
                 "pending": true,
@@ -25806,17 +25760,9 @@
                     "amount": null,
                     "tone": "muted",
                     "detail": ""
-                  },
-                  {
-                    "date": "2026-12-28",
-                    "stage": "已定投",
-                    "amount": null,
-                    "tone": "info",
-                    "detail": "下次复核 12-28｜退出：估值分位变化超档/评分跌破门槛/暂停触发",
-                    "tail_fixed": true
                   }
                 ],
-                "state": "已定投",
+                "state": "待定投",
                 "blocked": null,
                 "closed": false,
                 "pending": true,
@@ -26389,17 +26335,9 @@
                     "amount": null,
                     "tone": "muted",
                     "detail": ""
-                  },
-                  {
-                    "date": "2026-12-28",
-                    "stage": "已定投",
-                    "amount": null,
-                    "tone": "info",
-                    "detail": "下次复核 12-28｜退出：估值分位变化超档/评分跌破门槛/暂停触发",
-                    "tail_fixed": true
                   }
                 ],
-                "state": "已定投",
+                "state": "待定投",
                 "blocked": null,
                 "closed": false,
                 "pending": true,

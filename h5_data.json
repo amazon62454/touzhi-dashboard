@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:38:10",
+  "generated_at": "2026-12-27T08:23:44",
   "base_date": "2026-12-25",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "休市中 · 显示最近一期（基准 2026-12-24）· 下个交易日早间重评",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T05:38:10",
+        "as_of": "2026-12-27T08:23:43",
         "next_review_date": "2026-12-28",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4235,7 +4235,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T05:38:10",
+        "as_of": "2026-12-27T08:23:43",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9432,7 +9432,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T05:38:10",
+        "as_of": "2026-12-27T08:23:43",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -11182,202 +11182,7 @@
       },
       "data_issues": [
         {
-          "issue_key": "local_amount_refresh:931250",
-          "source": "东方财富妙想",
-          "target_key": "HSSCID.HI",
-          "metric": "成交额",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-25\"]",
-          "actual_coverage_json": "[\"2026-12-24\"]",
-          "missing_coverage_json": "[\"2026-12-25\"]",
-          "last_success_date": "2026-12-24",
-          "error_category": "SourceQuotaExhausted",
-          "raw_error": "妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "human_message": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-          "status": "escalated",
-          "attempt_count": 580,
-          "escalation_count": 570,
-          "first_seen_at": "2026-11-25T08:46:02+00:00",
-          "last_attempt_at": "2026-12-27T05:34:01",
-          "resolved_at": null,
-          "created_at": "2026-11-25T08:46:02+00:00",
-          "updated_at": "2026-12-27T05:34:01",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-25"
-          ],
-          "actual_coverage": [
-            "2026-12-24"
-          ],
-          "missing_coverage": [
-            "2026-12-25"
-          ]
-        },
-        {
-          "issue_key": "local_amount_refresh:399976",
-          "source": "东方财富妙想",
-          "target_key": "399976.SZ",
-          "metric": "成交额",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-25\"]",
-          "actual_coverage_json": "[\"2026-12-24\"]",
-          "missing_coverage_json": "[\"2026-12-25\"]",
-          "last_success_date": "2026-12-24",
-          "error_category": "SourceQuotaExhausted",
-          "raw_error": "妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "human_message": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-          "status": "escalated",
-          "attempt_count": 196,
-          "escalation_count": 188,
-          "first_seen_at": "2026-11-27T09:31:42+00:00",
-          "last_attempt_at": "2026-12-27T00:49:42",
-          "resolved_at": null,
-          "created_at": "2026-11-27T09:31:42+00:00",
-          "updated_at": "2026-12-27T00:49:42",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-25"
-          ],
-          "actual_coverage": [
-            "2026-12-24"
-          ],
-          "missing_coverage": [
-            "2026-12-25"
-          ]
-        },
-        {
-          "issue_key": "local_amount_refresh:518880",
-          "source": "东方财富妙想",
-          "target_key": "518880.SH",
-          "metric": "成交额",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-25\"]",
-          "actual_coverage_json": "[\"2026-12-24\"]",
-          "missing_coverage_json": "[\"2026-12-25\"]",
-          "last_success_date": "2026-12-24",
-          "error_category": "SourceQuotaExhausted",
-          "raw_error": "妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "human_message": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-          "status": "escalated",
-          "attempt_count": 185,
-          "escalation_count": 175,
-          "first_seen_at": "2026-11-24T19:36:47+00:00",
-          "last_attempt_at": "2026-12-26T21:00:13",
-          "resolved_at": null,
-          "created_at": "2026-11-24T19:36:47+00:00",
-          "updated_at": "2026-12-26T21:00:13",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-25"
-          ],
-          "actual_coverage": [
-            "2026-12-24"
-          ],
-          "missing_coverage": [
-            "2026-12-25"
-          ]
-        },
-        {
-          "issue_key": "local_amount_refresh:000905",
-          "source": "东方财富妙想",
-          "target_key": "000905.SH",
-          "metric": "成交额",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-25\"]",
-          "actual_coverage_json": "[\"2026-12-24\"]",
-          "missing_coverage_json": "[\"2026-12-25\"]",
-          "last_success_date": "2026-12-24",
-          "error_category": "SourceQuotaExhausted",
-          "raw_error": "妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "human_message": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-          "status": "escalated",
-          "attempt_count": 555,
-          "escalation_count": 546,
-          "first_seen_at": "2026-11-25T08:46:59+00:00",
-          "last_attempt_at": "2026-12-26T21:00:13",
-          "resolved_at": null,
-          "created_at": "2026-11-25T08:46:59+00:00",
-          "updated_at": "2026-12-26T21:00:13",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-25"
-          ],
-          "actual_coverage": [
-            "2026-12-24"
-          ],
-          "missing_coverage": [
-            "2026-12-25"
-          ]
-        },
-        {
-          "issue_key": "local_amount_refresh:930708",
-          "source": "东方财富妙想",
-          "target_key": "930708.CSI",
-          "metric": "成交额",
-          "period_type": "DAY",
-          "expected_coverage_json": "[\"2026-12-25\"]",
-          "actual_coverage_json": "[\"2026-12-24\"]",
-          "missing_coverage_json": "[\"2026-12-25\"]",
-          "last_success_date": "2026-12-24",
-          "error_category": "SourceQuotaExhausted",
-          "raw_error": "妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "human_message": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-          "status": "escalated",
-          "attempt_count": 191,
-          "escalation_count": 183,
-          "first_seen_at": "2026-11-27T09:31:42+00:00",
-          "last_attempt_at": "2026-12-26T21:00:13",
-          "resolved_at": null,
-          "created_at": "2026-11-27T09:31:42+00:00",
-          "updated_at": "2026-12-26T21:00:13",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-12-25"
-          ],
-          "actual_coverage": [
-            "2026-12-24"
-          ],
-          "missing_coverage": [
-            "2026-12-25"
-          ]
-        },
-        {
-          "issue_key": "band_daily:review_missing:stop_reviews:017491",
+          "issue_key": "band_eval:review_missing:add_on_reviews:024328",
           "source": null,
           "target_key": null,
           "metric": null,
@@ -11393,25 +11198,59 @@
           "status": "escalated",
           "attempt_count": null,
           "escalation_count": null,
-          "first_seen_at": "2026-12-03T05:10:04",
+          "first_seen_at": "2026-12-06T05:10:05",
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-26T07:12:00",
-          "band": "band_daily",
+          "updated_at": "2026-12-27T07:12:24",
+          "band": "band_eval",
           "gap_type": "review_missing",
-          "fund_code": "017491",
-          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"017491\", \"fund_name\": \"财通景气甄选一年持有C\", \"missing\": [\"long_performance:连续季度基金多源均失败:017491|wencai:目标基金代码未返回:017491|ai_zhangle:AI涨乐无返回\"], \"status\": \"pending\"}",
+          "fund_code": "024328",
+          "detail": "{\"kind\": \"add_on_reviews\", \"fund_code\": \"024328\", \"fund_name\": \"易方达恒生港股通创新药ETF联接A\", \"missing\": [\"情绪\"], \"status\": null}",
           "owner": "小艺",
           "occurrences": 25,
-          "last_seen_at": "2026-12-26T07:12:00",
+          "last_seen_at": "2026-12-27T07:12:24",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
-          "fund_name": "财通景气甄选一年持有C"
+          "fund_name": "易方达恒生港股通创新药ETF联接A"
         },
         {
-          "issue_key": "band_daily:review_missing:stop_reviews:010363",
+          "issue_key": "band_eval:dimension:024328",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "换问法/换数据源补维度；小艺处理",
+          "status": "escalated",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-10T05:10:08",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": null,
+          "updated_at": "2026-12-27T07:12:24",
+          "band": "band_eval",
+          "gap_type": "dimension",
+          "fund_code": "024328",
+          "detail": "{\"attempts\": [{\"category\": \"date_mismatch:date=2026-12-24 base=2026-12-25\", \"error\": \"date_mismatch:date=2026-12-24 base=2026-12-25\", \"source\": \"问财\"}, {\"category\": \"empty\", \"error\": \"empty\", \"source\": \"问财\"}, {\"category\": \"empty\", \"error\": \"empty\", \"source\": \"本地SQL复算\"}, {\"category\": \"quota_exhausted\", \"error\": \"quota_exhausted\", \"source\": \"妙想\"}], \"cache_status\": \"近期metric_cache不可用\", \"detail\": \"quota_exhausted\", \"dimension\": \"sentiments\", \"fund_code\": \"024328\", \"metric\": \"情绪\", \"reason\": \"quota_exhausted；近期metric_cache不可用\", \"reason_code\": \"quota_exhausted\", \"source\": \"问财\"}",
+          "owner": "小艺",
+          "occurrences": 34,
+          "last_seen_at": "2026-12-27T07:12:24",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "易方达恒生港股通创新药ETF联接A"
+        },
+        {
+          "issue_key": "band_eval:review_missing:five_dimension_scores:024328",
           "source": null,
           "target_key": null,
           "metric": null,
@@ -11427,22 +11266,22 @@
           "status": "escalated",
           "attempt_count": null,
           "escalation_count": null,
-          "first_seen_at": "2026-12-03T05:10:04",
+          "first_seen_at": "2026-12-10T21:26:48",
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-26T07:12:00",
-          "band": "band_daily",
+          "updated_at": "2026-12-27T07:12:24",
+          "band": "band_eval",
           "gap_type": "review_missing",
-          "fund_code": "010363",
-          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"010363\", \"fund_name\": \"信澳匠心臻选两年持有\", \"missing\": [\"long_performance:连续季度基金多源均失败:010363|wencai:目标基金代码未返回:010363|ai_zhangle:AI涨乐无返回\"], \"status\": \"pending\"}",
+          "fund_code": "024328",
+          "detail": "{\"kind\": \"five_dimension_scores\", \"fund_code\": \"024328\", \"missing\": [\"情绪\"], \"data_issues\": []}",
           "owner": "小艺",
-          "occurrences": 26,
-          "last_seen_at": "2026-12-26T07:12:00",
+          "occurrences": 15,
+          "last_seen_at": "2026-12-27T07:12:24",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
-          "fund_name": "信澳匠心臻选两年持有"
+          "fund_name": "易方达恒生港股通创新药ETF联接A"
         },
         {
           "issue_key": "dimension:2026-12-25:024328:sentiments",
@@ -11480,6 +11319,269 @@
           "missing_coverage": [
             "2026-12-25"
           ]
+        },
+        {
+          "issue_key": "local_amount_refresh:518880",
+          "source": "东方财富妙想",
+          "target_key": "518880.SH",
+          "metric": "成交额",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-25\"]",
+          "actual_coverage_json": "[\"2026-12-24\"]",
+          "missing_coverage_json": "[\"2026-12-25\"]",
+          "last_success_date": "2026-12-24",
+          "error_category": "SourceQuotaExhausted",
+          "raw_error": "妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "human_message": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口｜历史基准日缺口，超期自动归档",
+          "status": "resolved",
+          "attempt_count": 185,
+          "escalation_count": 175,
+          "first_seen_at": "2026-11-24T19:36:47+00:00",
+          "last_attempt_at": "2026-12-26T21:00:13",
+          "resolved_at": "2026-12-27T07:12:24",
+          "created_at": "2026-11-24T19:36:47+00:00",
+          "updated_at": "2026-12-27T07:12:24",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-25"
+          ],
+          "actual_coverage": [
+            "2026-12-24"
+          ],
+          "missing_coverage": [
+            "2026-12-25"
+          ]
+        },
+        {
+          "issue_key": "local_amount_refresh:931250",
+          "source": "东方财富妙想",
+          "target_key": "HSSCID.HI",
+          "metric": "成交额",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-25\"]",
+          "actual_coverage_json": "[\"2026-12-24\"]",
+          "missing_coverage_json": "[\"2026-12-25\"]",
+          "last_success_date": "2026-12-24",
+          "error_category": "SourceQuotaExhausted",
+          "raw_error": "妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "human_message": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口｜历史基准日缺口，超期自动归档",
+          "status": "resolved",
+          "attempt_count": 587,
+          "escalation_count": 577,
+          "first_seen_at": "2026-11-25T08:46:02+00:00",
+          "last_attempt_at": "2026-12-27T05:41:51",
+          "resolved_at": "2026-12-27T07:12:24",
+          "created_at": "2026-11-25T08:46:02+00:00",
+          "updated_at": "2026-12-27T07:12:24",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-25"
+          ],
+          "actual_coverage": [
+            "2026-12-24"
+          ],
+          "missing_coverage": [
+            "2026-12-25"
+          ]
+        },
+        {
+          "issue_key": "local_amount_refresh:000905",
+          "source": "东方财富妙想",
+          "target_key": "000905.SH",
+          "metric": "成交额",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-25\"]",
+          "actual_coverage_json": "[\"2026-12-24\"]",
+          "missing_coverage_json": "[\"2026-12-25\"]",
+          "last_success_date": "2026-12-24",
+          "error_category": "SourceQuotaExhausted",
+          "raw_error": "妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "human_message": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口｜历史基准日缺口，超期自动归档",
+          "status": "resolved",
+          "attempt_count": 555,
+          "escalation_count": 546,
+          "first_seen_at": "2026-11-25T08:46:59+00:00",
+          "last_attempt_at": "2026-12-26T21:00:13",
+          "resolved_at": "2026-12-27T07:12:24",
+          "created_at": "2026-11-25T08:46:59+00:00",
+          "updated_at": "2026-12-27T07:12:24",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-25"
+          ],
+          "actual_coverage": [
+            "2026-12-24"
+          ],
+          "missing_coverage": [
+            "2026-12-25"
+          ]
+        },
+        {
+          "issue_key": "local_amount_refresh:399976",
+          "source": "东方财富妙想",
+          "target_key": "399976.SZ",
+          "metric": "成交额",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-25\"]",
+          "actual_coverage_json": "[\"2026-12-24\"]",
+          "missing_coverage_json": "[\"2026-12-25\"]",
+          "last_success_date": "2026-12-24",
+          "error_category": "SourceQuotaExhausted",
+          "raw_error": "妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "human_message": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口｜历史基准日缺口，超期自动归档",
+          "status": "resolved",
+          "attempt_count": 196,
+          "escalation_count": 188,
+          "first_seen_at": "2026-11-27T09:31:42+00:00",
+          "last_attempt_at": "2026-12-27T00:49:42",
+          "resolved_at": "2026-12-27T07:12:24",
+          "created_at": "2026-11-27T09:31:42+00:00",
+          "updated_at": "2026-12-27T07:12:24",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-25"
+          ],
+          "actual_coverage": [
+            "2026-12-24"
+          ],
+          "missing_coverage": [
+            "2026-12-25"
+          ]
+        },
+        {
+          "issue_key": "local_amount_refresh:930708",
+          "source": "东方财富妙想",
+          "target_key": "930708.CSI",
+          "metric": "成交额",
+          "period_type": "DAY",
+          "expected_coverage_json": "[\"2026-12-25\"]",
+          "actual_coverage_json": "[\"2026-12-24\"]",
+          "missing_coverage_json": "[\"2026-12-25\"]",
+          "last_success_date": "2026-12-24",
+          "error_category": "SourceQuotaExhausted",
+          "raw_error": "妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "human_message": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "next_action": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口｜历史基准日缺口，超期自动归档",
+          "status": "resolved",
+          "attempt_count": 191,
+          "escalation_count": 183,
+          "first_seen_at": "2026-11-27T09:31:42+00:00",
+          "last_attempt_at": "2026-12-26T21:00:13",
+          "resolved_at": "2026-12-27T07:12:24",
+          "created_at": "2026-11-27T09:31:42+00:00",
+          "updated_at": "2026-12-27T07:12:24",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-12-25"
+          ],
+          "actual_coverage": [
+            "2026-12-24"
+          ],
+          "missing_coverage": [
+            "2026-12-25"
+          ]
+        },
+        {
+          "issue_key": "band_daily:review_missing:stop_reviews:017491",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "resolved",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-03T05:10:04",
+          "last_attempt_at": null,
+          "resolved_at": "2026-12-27T07:12:24",
+          "created_at": null,
+          "updated_at": "2026-12-27T07:12:24",
+          "band": "band_daily",
+          "gap_type": "review_missing",
+          "fund_code": "017491",
+          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"017491\", \"fund_name\": \"财通景气甄选一年持有C\", \"missing\": [\"long_performance:连续季度基金多源均失败:017491|wencai:目标基金代码未返回:017491|ai_zhangle:AI涨乐无返回\"], \"status\": \"pending\"}",
+          "owner": "小艺",
+          "occurrences": 25,
+          "last_seen_at": "2026-12-26T07:12:00",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "财通景气甄选一年持有C"
+        },
+        {
+          "issue_key": "band_daily:review_missing:stop_reviews:010363",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "resolved",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-03T05:10:04",
+          "last_attempt_at": null,
+          "resolved_at": "2026-12-27T07:12:24",
+          "created_at": null,
+          "updated_at": "2026-12-27T07:12:24",
+          "band": "band_daily",
+          "gap_type": "review_missing",
+          "fund_code": "010363",
+          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"010363\", \"fund_name\": \"信澳匠心臻选两年持有\", \"missing\": [\"long_performance:连续季度基金多源均失败:010363|wencai:目标基金代码未返回:010363|ai_zhangle:AI涨乐无返回\"], \"status\": \"pending\"}",
+          "owner": "小艺",
+          "occurrences": 26,
+          "last_seen_at": "2026-12-26T07:12:00",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "信澳匠心臻选两年持有"
         }
       ],
       "five_dimension_scores": {
@@ -15128,23 +15230,23 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "当前8项待处理；系统持续自动补数与升级，不依赖人工识别",
+                        "text": "当前4项待处理；系统持续自动补数与升级，不依赖人工识别",
                         "style": "lead"
                       },
                       {
                         "type": "details",
-                        "summary": "HSSCID.HI · 成交额",
+                        "summary": "None · None",
                         "children": [
                           {
                             "type": "text",
-                            "text": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+                            "text": "",
                             "style": "warn"
                           },
                           {
                             "type": "kv",
                             "label": "数据来源",
                             "value": {
-                              "value": "东方财富妙想",
+                              "value": null,
                               "format": "text"
                             },
                             "tone": "",
@@ -15154,7 +15256,7 @@
                             "type": "kv",
                             "label": "失败原因",
                             "value": {
-                              "value": "配额耗尽",
+                              "value": "未知",
                               "format": "text"
                             },
                             "tone": "",
@@ -15164,7 +15266,7 @@
                             "type": "kv",
                             "label": "已验收覆盖",
                             "value": {
-                              "value": "1/1个日期",
+                              "value": "0/0个日期",
                               "format": "text"
                             },
                             "tone": "",
@@ -15174,7 +15276,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试580次 · 升级570次",
+                              "value": "尝试0次 · 升级0次",
                               "format": "text"
                             },
                             "tone": "",
@@ -15194,291 +15296,7 @@
                             "type": "kv",
                             "label": "系统下一动作",
                             "value": {
-                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "399976.SZ · 成交额",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "东方财富妙想",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "配额耗尽",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "1/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试196次 · 升级188次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "518880.SH · 成交额",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "东方财富妙想",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "配额耗尽",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "1/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试185次 · 升级175次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "000905.SH · 成交额",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "东方财富妙想",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "配额耗尽",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "1/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试555次 · 升级546次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "930708.CSI · 成交额",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "东方财富妙想",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "配额耗尽",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "1/1个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试191次 · 升级183次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口",
+                              "value": "补复核缺项/换源；小艺处理",
                               "format": "text"
                             },
                             "tone": "",
@@ -15549,7 +15367,7 @@
                             "type": "kv",
                             "label": "系统下一动作",
                             "value": {
-                              "value": "补复核缺项/换源；小艺处理",
+                              "value": "换问法/换数据源补维度；小艺处理",
                               "format": "text"
                             },
                             "tone": "",
@@ -15692,6 +15510,503 @@
                             "label": "系统下一动作",
                             "value": {
                               "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "518880.SH · 成交额",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "东方财富妙想",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "配额耗尽",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "1/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试185次 · 升级175次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口｜历史基准日缺口，超期自动归档",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "HSSCID.HI · 成交额",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "东方财富妙想",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "配额耗尽",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "1/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试587次 · 升级577次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口｜历史基准日缺口，超期自动归档",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "000905.SH · 成交额",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "东方财富妙想",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "配额耗尽",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "1/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试555次 · 升级546次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口｜历史基准日缺口，超期自动归档",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "399976.SZ · 成交额",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "东方财富妙想",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "配额耗尽",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "1/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试196次 · 升级188次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口｜历史基准日缺口，超期自动归档",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "930708.CSI · 成交额",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "本地成交额序列增量回补失败：妙想本周数据量额度已满，2026-12-28 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "东方财富妙想",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "配额耗尽",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "1/1个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试191次 · 升级183次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一评估周期自动重试增量回补；历史序列继续保留，不用短窗冒充完整窗口｜历史基准日缺口，超期自动归档",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
                               "format": "text"
                             },
                             "tone": "",
@@ -17246,7 +17561,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T05:38:10",
+        "as_of": "2026-12-27T08:23:43",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21993,7 +22308,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-27T05:38:10",
+    "generated_at": "2026-12-27T08:23:44",
     "projection_id": "wf_680cca23da07bbbf",
     "visual": {
       "title": "操作流程总览",
@@ -23589,7 +23904,7 @@
     "ui_funds_hold_count": "持有只数",
     "ui_funds_hold_count_fmt": "{n} 只",
     "ui_meta_daily_risk_label": "今日风控",
-    "ui_meta_daily_risk_value": "已扫描 {n} 只 · {x} 项需关注",
+    "ui_meta_daily_risk_value": "已扫描 {n} 只 · 需关注 {x} 只",
     "ui_meta_version_label": "版本",
     "ui_meta_version_final": "最终版",
     "ui_meta_version_draft": "草案",
@@ -23622,7 +23937,7 @@
       "meta": [
         {
           "label": "今日风控",
-          "value": "已扫描 11 只 · 2 项需关注",
+          "value": "已扫描 11 只 · 需关注 3 只",
           "tone": "warn"
         },
         {
@@ -24530,7 +24845,7 @@
     "children": [
       {
         "type": "text",
-        "text": "需关注 3 只：国泰黄金ETF联接C（高点回撤达暂停定投线，本期暂停定投，按专项评估窗口复核）；财通景气甄选一年持有C（已到持有观察止损线，启动退出评估）；信澳匠心臻选两年持有（已到持有观察止损线，启动退出评估）",
+        "text": "需关注 3 只：易方达高质量严选三年持有（持有期内，纳入到期倒排管理）；财通景气甄选一年持有C（已到持有观察止损线，启动退出评估）；信澳匠心臻选两年持有（已到持有观察止损线，启动退出评估）",
         "style": "warn"
       }
     ],

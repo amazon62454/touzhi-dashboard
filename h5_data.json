@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:52:44",
+  "generated_at": "2026-12-27T23:31:05",
   "base_date": "2026-12-25",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T20:52:44",
+        "as_of": "2026-12-27T23:31:04",
         "next_review_date": "2026-12-28",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4822,7 +4822,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T20:52:44",
+        "as_of": "2026-12-27T23:31:04",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -10094,7 +10094,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T20:52:44",
+        "as_of": "2026-12-27T23:31:04",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -18159,7 +18159,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T20:52:44",
+        "as_of": "2026-12-27T23:31:04",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -23161,7 +23161,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-27T20:52:44",
+    "generated_at": "2026-12-27T23:31:05",
     "projection_id": "wf_a30924d0844dbfdf",
     "visual": {
       "title": "操作流程总览",
@@ -24765,7 +24765,12 @@
     "ui_meta_deadline_label": "设置截止",
     "ui_meta_deadline_value": "{date} 前改设置",
     "ui_meta_next_review_label": "下次结论",
-    "ui_meta_date_wd": "{date}（{wd}）"
+    "ui_meta_date_wd": "{date}（{wd}）",
+    "ui_action_group_take_profit": "止盈",
+    "ui_tp_status_ready": "止盈触发·待执行",
+    "ui_tp_amount_label": "首批赎回金额",
+    "ui_unlock_redeem_status": "到期赎回·待执行",
+    "ui_unlock_redeem_amount": "赎回金额"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:52:36",
+  "generated_at": "2026-12-28T05:31:11",
   "base_date": "2026-12-25",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,8 +370,8 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T23:52:35",
-        "next_review_date": "2026-12-28",
+        "as_of": "2026-12-28T05:31:10",
+        "next_review_date": "2026-12-29",
         "source_param": "P142/P206",
         "state": "no_action",
         "headline": "今天无需操作",
@@ -386,14 +386,14 @@
         "long_postpone": false,
         "long_postpone_limit": 10,
         "valid_until": "2026-12-28T10:30:00",
-        "next_review_at": "2026-12-28T05:30:00",
-        "result_visible_until": "2026-12-28T05:30:00",
-        "result_effective_from": "2026-12-27T20:48:37",
+        "next_review_at": "2026-12-29T05:30:00",
+        "result_visible_until": "2026-12-29T05:30:00",
+        "result_effective_from": "2026-12-28T05:30:27",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-12-25",
-      "review_date": "2026-12-27",
-      "generated_at": "2026-12-27T20:48:37",
+      "review_date": "2026-12-28",
+      "generated_at": "2026-12-28T05:30:27",
       "run_kind": "scheduled_formal",
       "items": [
         {
@@ -489,7 +489,7 @@
           "reason": "估值分位排名第1，按排名与结构上限级联分配",
           "params": {
             "scale_status": "清盘风险专项评估",
-            "valuation_pct": 1.89,
+            "valuation_pct": 2.3,
             "market_value": 1347.13,
             "cost": 1466.74,
             "profit_rate": -8.15,
@@ -520,7 +520,7 @@
           "params": {
             "profit_rate": -3.05,
             "drawdown": 0.0,
-            "valuation_pct": 57.28,
+            "valuation_pct": 61.11,
             "market_value": 82.41,
             "cost": 85.0,
             "current_amount": 0.0
@@ -535,7 +535,7 @@
           "params": {
             "profit_rate": -2.91,
             "drawdown": 10.22,
-            "valuation_pct": 26.5,
+            "valuation_pct": 24.5,
             "market_value": 2084.45,
             "cost": 2146.98,
             "current_amount": 65.0
@@ -564,7 +564,7 @@
           "params": {
             "profit_rate": -0.94,
             "drawdown": 0.0,
-            "valuation_pct": 46.47,
+            "valuation_pct": 49.12,
             "market_value": 115.9,
             "cost": 117.0,
             "current_amount": 0.0
@@ -1242,7 +1242,7 @@
           "params": {
             "profit_rate": -3.05,
             "drawdown": 0.0,
-            "valuation_pct": 57.28,
+            "valuation_pct": 61.11,
             "market_value": 82.41,
             "cost": 85.0,
             "current_amount": 0.0
@@ -1257,7 +1257,7 @@
           "params": {
             "profit_rate": -2.91,
             "drawdown": 10.22,
-            "valuation_pct": 26.5,
+            "valuation_pct": 24.5,
             "market_value": 2084.45,
             "cost": 2146.98,
             "current_amount": 65.0
@@ -1286,7 +1286,7 @@
           "params": {
             "profit_rate": -0.94,
             "drawdown": 0.0,
-            "valuation_pct": 46.47,
+            "valuation_pct": 49.12,
             "market_value": 115.9,
             "cost": 117.0,
             "current_amount": 0.0
@@ -1413,18 +1413,18 @@
       "allocation": {
         "amounts": {
           "养老FOF": 1270.44,
-          "债券": 12650.6,
           "现金": 1826.53,
           "黄金": 1179.98,
-          "权益": 6364.629999999999
+          "权益": 6364.629999999999,
+          "债券": 12650.6
         },
         "total": 23292.18,
         "weights": {
           "养老FOF": 5.45,
-          "债券": 54.31,
           "现金": 7.84,
           "黄金": 5.07,
-          "权益": 27.33
+          "权益": 27.33,
+          "债券": 54.31
         }
       },
       "asset_allocation": {
@@ -2173,7 +2173,7 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-12-27T20:48:37",
+        "generated_at": "2026-12-28T05:30:27",
         "total_assets": 23292.18,
         "position_count": 11,
         "total_assets_basis": "持仓市值21465.65 + 现金池1826.53 + 待分配0.00（与 update_peak 同口径）",
@@ -2306,19 +2306,19 @@
         "execution_timing": {
           "status": "ok",
           "can_change_amount": {
-            "allowed": false,
-            "reason": "非定投日(周一)不可改额",
-            "state": "wrong_weekday"
+            "allowed": true,
+            "reason": "未到08:00截止，可改额",
+            "state": "before"
           },
           "in_dca_place": {
             "inside": false,
             "detail": {
-              "state": "wrong_weekday",
+              "state": "before",
               "key": "dca_place",
-              "weekday_ok": false,
+              "weekday_ok": true,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-12-27 20:48"
+              "now": "2026-12-28 05:30"
             }
           }
         },
@@ -2339,11 +2339,11 @@
       },
       "valuations": {
         "024328": {
-          "value": 26.5,
-          "date": "2026-12-25",
+          "value": 24.5,
+          "date": "2026-12-20",
           "caliber": "PE_10年历史分位",
-          "source": "AI涨乐",
-          "quality": "A"
+          "source": "AI涨乐·非刷新日旧值",
+          "quality": "B"
         },
         "017140": {
           "value": 41.05,
@@ -2353,10 +2353,10 @@
           "quality": "B"
         },
         "012544": {
-          "value": 1.89,
-          "date": "2026-12-25",
+          "value": 2.3,
+          "date": "2026-12-22",
           "caliber": "中证新能源汽车399976 PE10年分位",
-          "source": "本地SQL复算",
+          "source": "本地SQL复算·非刷新日旧值",
           "quality": "B"
         },
         "004253": {
@@ -2367,22 +2367,22 @@
           "quality": "B"
         },
         "000051": {
-          "value": 57.28,
-          "date": "2026-12-25",
-          "caliber": "PE_10年历史分位",
-          "source": "AI涨乐",
-          "quality": "A"
+          "value": 61.11,
+          "date": "2026-12-22",
+          "caliber": "沪深300000300 PE10年分位",
+          "source": "本地SQL复算·非刷新日旧值",
+          "quality": "B"
         },
         "160119": {
-          "value": 46.47,
-          "date": "2026-12-25",
-          "caliber": "PE_10年历史分位",
-          "source": "AI涨乐",
-          "quality": "A"
+          "value": 49.12,
+          "date": "2026-12-22",
+          "caliber": "中证500000905 PE10年分位",
+          "source": "本地SQL复算·非刷新日旧值",
+          "quality": "B"
         },
         "017491": {
           "value": 52.1,
-          "date": "2026-12-25",
+          "date": "2026-12-28",
           "caliber": "基准加权分位",
           "source": "基准加权[000905=45.8,HSI=69.5]·样本不足(522<1000)按上市以来",
           "quality": "A"
@@ -2396,9 +2396,9 @@
         },
         "010340": {
           "value": 67.5,
-          "date": "2026-12-25",
+          "date": "2026-12-28",
           "caliber": "基准加权分位",
-          "source": "基准加权[000300=67.0,930930=68.1]·样本不足(94<1000)按上市以来",
+          "source": "基准加权[000300=67.1,930930=68.1]·样本不足(94<1000)按上市以来",
           "quality": "A"
         },
         "010267": {
@@ -3013,13 +3013,13 @@
         }
       },
       "valuation_cross": {
-        "abs_date": "2026-12-25",
+        "abs_date": "2026-12-28",
         "rows": [
           {
             "fund_code": "024328",
             "index_code": "931250",
             "index_name": "恒生港股通创新药指数",
-            "pct": 26.5,
+            "pct": 24.5,
             "pe_ttm": null,
             "pe_official": 34.17,
             "pe_conservative": null,
@@ -3041,7 +3041,7 @@
             "fund_code": "012544",
             "index_code": "399976",
             "index_name": "中证新能源汽车指数",
-            "pct": 1.89,
+            "pct": 2.3,
             "pe_ttm": 15.87,
             "pe_official": null,
             "pe_conservative": null,
@@ -3052,7 +3052,7 @@
             "fund_code": "000051",
             "index_code": "000300",
             "index_name": "沪深300",
-            "pct": 57.28,
+            "pct": 61.11,
             "pe_ttm": 13.16,
             "pe_official": 13.93,
             "pe_conservative": 13.93,
@@ -3063,7 +3063,7 @@
             "fund_code": "160119",
             "index_code": "000905",
             "index_name": "中证500",
-            "pct": 46.47,
+            "pct": 49.12,
             "pe_ttm": 25.31,
             "pe_official": 23.05,
             "pe_conservative": 25.31,
@@ -3076,7 +3076,7 @@
             "fund_code": "000051",
             "index_code": "000300",
             "index_name": "沪深300",
-            "pct": 57.28,
+            "pct": 61.11,
             "pe_ttm": 13.16,
             "pe_official": 13.93,
             "pe_conservative": 13.93,
@@ -3087,7 +3087,7 @@
             "fund_code": "160119",
             "index_code": "000905",
             "index_name": "中证500",
-            "pct": 46.47,
+            "pct": 49.12,
             "pe_ttm": 25.31,
             "pe_official": 23.05,
             "pe_conservative": 25.31,
@@ -3098,7 +3098,7 @@
         "note": "PE来自腾讯财经独立通道(无token)，分位来自授权源，二者供交叉核对"
       },
       "market_env": {
-        "hs300_pe_pct": 57.28,
+        "hs300_pe_pct": 61.11,
         "erp_state": "neutral",
         "impact": {
           "label": "中性",
@@ -3112,7 +3112,7 @@
         "template_basis": "四资产ERP {label}态：权益目标与债券派生均扣除黄金目标和现金目标；完整配置见季度档"
       },
       "next_review": [],
-      "source_file": "band_daily|2026-12-25|2026-12-27|2026-12-25#R4#live",
+      "source_file": "band_daily|2026-12-25|2026-12-28|2026-12-25#R4#live",
       "data_missing": [],
       "display": {
         "header": {
@@ -3185,7 +3185,7 @@
                         "type": "flow_time",
                         "label": "结果展示至（下次评估时更新）",
                         "value": {
-                          "value": "2026-12-28T05:30:00",
+                          "value": "2026-12-29T05:30:00",
                           "format": "datetime"
                         }
                       }
@@ -4822,7 +4822,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T23:52:35",
+        "as_of": "2026-12-28T05:31:10",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -10094,7 +10094,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T23:52:35",
+        "as_of": "2026-12-28T05:31:10",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -18159,7 +18159,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T23:52:35",
+        "as_of": "2026-12-28T05:31:10",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -23161,7 +23161,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-27T23:52:36",
+    "generated_at": "2026-12-28T05:31:11",
     "projection_id": "wf_a30924d0844dbfdf",
     "visual": {
       "title": "操作流程总览",
@@ -23755,8 +23755,8 @@
         "state_label": "正式数据已生成",
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-12-25",
-        "review_date": "2026-12-27",
-        "generated_at": "2026-12-27T20:48:37",
+        "review_date": "2026-12-28",
+        "generated_at": "2026-12-28T05:30:27",
         "inputs": [
           {
             "label": "风控数据基准",

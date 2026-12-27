@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:23:44",
+  "generated_at": "2026-12-27T08:27:33",
   "base_date": "2026-12-25",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "休市中 · 显示最近一期（基准 2026-12-24）· 下个交易日早间重评",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T08:23:43",
+        "as_of": "2026-12-27T08:27:32",
         "next_review_date": "2026-12-28",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4235,7 +4235,7 @@
       "summary": "评估已完成：部分动作受规则/结构限制，其余按结论执行",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T08:23:43",
+        "as_of": "2026-12-27T08:27:32",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "partial",
@@ -9432,7 +9432,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T08:23:43",
+        "as_of": "2026-12-27T08:27:32",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -17561,7 +17561,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-27T08:23:43",
+        "as_of": "2026-12-27T08:27:32",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -22308,7 +22308,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-27T08:23:44",
+    "generated_at": "2026-12-27T08:27:33",
     "projection_id": "wf_680cca23da07bbbf",
     "visual": {
       "title": "操作流程总览",
@@ -23614,7 +23614,7 @@
     "ui_action_how_to": "{deadline} 前：理财通 → 定投 → 逐只改额",
     "ui_action_final_short": "最终版·金额已锁定",
     "ui_fund_risk_all": "全部状态",
-    "ui_fund_risk_red": "风险待看",
+    "ui_fund_risk_red": "需关注",
     "ui_fund_risk_warn": "提示",
     "ui_fund_risk_tag": "风险",
     "ui_fund_risk_tag_warn": "提示",

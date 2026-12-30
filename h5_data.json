@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:33:35",
+  "generated_at": "2026-12-30T08:01:25",
   "base_date": "2026-12-29",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T05:33:35",
+        "as_of": "2026-12-30T08:01:24",
         "next_review_date": "2026-12-31",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4883,7 +4883,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T05:33:35",
+        "as_of": "2026-12-30T08:01:24",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -9062,7 +9062,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T05:33:35",
+        "as_of": "2026-12-30T08:01:24",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -10812,40 +10812,6 @@
       },
       "data_issues": [
         {
-          "issue_key": "band_daily:quality:024328",
-          "source": null,
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": null,
-          "next_action": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
-          "status": "escalated",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-11-27T04:40:08",
-          "last_attempt_at": null,
-          "resolved_at": null,
-          "created_at": null,
-          "updated_at": "2026-12-29T07:12:15",
-          "band": "band_daily",
-          "gap_type": "quality",
-          "fund_code": "024328",
-          "detail": "{\"quality\": \"C\", \"valuation\": {\"data_date\": \"2026-12-20\", \"lag_trading_days\": 6, \"allowed_trading_days\": 2, \"lag_natural_days\": 8, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}}",
-          "owner": "小艺",
-          "occurrences": 5,
-          "last_seen_at": "2026-12-29T07:12:15",
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": [],
-          "fund_name": "易方达恒生港股通创新药ETF联接A"
-        },
-        {
           "issue_key": "dimension:2026-12-25:024328:flows",
           "source": "同基准衍生数据",
           "target_key": "024328",
@@ -10883,6 +10849,108 @@
           ]
         },
         {
+          "issue_key": "band_eval:quality:024328",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
+          "status": "resolved",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-11-29T05:10:03",
+          "last_attempt_at": null,
+          "resolved_at": "2026-12-30T07:23:28",
+          "created_at": null,
+          "updated_at": "2026-12-30T07:23:28",
+          "band": "band_eval",
+          "gap_type": "quality",
+          "fund_code": "024328",
+          "detail": "{\"quality\": \"C\", \"valuation\": {\"data_date\": \"2026-12-20\", \"lag_trading_days\": 6, \"allowed_trading_days\": 2, \"lag_natural_days\": 8, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}}",
+          "owner": "小艺",
+          "occurrences": 3,
+          "last_seen_at": "2026-12-30T07:12:14",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "易方达恒生港股通创新药ETF联接A"
+        },
+        {
+          "issue_key": "band_eval:valuation:024328",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "刷新估值缓存并同基准补跑；小艺处理",
+          "status": "resolved",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-30T07:12:14",
+          "last_attempt_at": null,
+          "resolved_at": "2026-12-30T07:23:28",
+          "created_at": null,
+          "updated_at": "2026-12-30T07:23:28",
+          "band": "band_eval",
+          "gap_type": "valuation",
+          "fund_code": "024328",
+          "detail": "{\"data_date\": \"2026-12-20\", \"lag_trading_days\": 6, \"allowed_trading_days\": 2, \"lag_natural_days\": 8, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}",
+          "owner": "小艺",
+          "occurrences": 1,
+          "last_seen_at": "2026-12-30T07:12:14",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "易方达恒生港股通创新药ETF联接A"
+        },
+        {
+          "issue_key": "band_daily:quality:024328",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
+          "status": "resolved",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-11-27T04:40:08",
+          "last_attempt_at": null,
+          "resolved_at": "2026-12-30T07:23:22",
+          "created_at": null,
+          "updated_at": "2026-12-30T07:23:22",
+          "band": "band_daily",
+          "gap_type": "quality",
+          "fund_code": "024328",
+          "detail": "{\"quality\": \"C\", \"valuation\": {\"data_date\": \"2026-12-20\", \"lag_trading_days\": 7, \"allowed_trading_days\": 2, \"lag_natural_days\": 9, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}}",
+          "owner": "小艺",
+          "occurrences": 6,
+          "last_seen_at": "2026-12-30T07:12:14",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "易方达恒生港股通创新药ETF联接A"
+        },
+        {
           "issue_key": "band_daily:valuation:024328",
           "source": null,
           "target_key": null,
@@ -10896,21 +10964,21 @@
           "raw_error": null,
           "human_message": null,
           "next_action": "刷新估值缓存并同基准补跑；小艺处理",
-          "status": "open",
+          "status": "resolved",
           "attempt_count": null,
           "escalation_count": null,
           "first_seen_at": "2026-12-09T05:10:16",
           "last_attempt_at": null,
-          "resolved_at": null,
+          "resolved_at": "2026-12-30T07:23:22",
           "created_at": null,
-          "updated_at": "2026-12-29T07:12:15",
+          "updated_at": "2026-12-30T07:23:22",
           "band": "band_daily",
           "gap_type": "valuation",
           "fund_code": "024328",
-          "detail": "{\"data_date\": \"2026-12-20\", \"lag_trading_days\": 6, \"allowed_trading_days\": 2, \"lag_natural_days\": 8, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}",
+          "detail": "{\"data_date\": \"2026-12-20\", \"lag_trading_days\": 7, \"allowed_trading_days\": 2, \"lag_natural_days\": 9, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}",
           "owner": "小艺",
-          "occurrences": 2,
-          "last_seen_at": "2026-12-29T07:12:15",
+          "occurrences": 3,
+          "last_seen_at": "2026-12-30T07:12:14",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -14607,79 +14675,8 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "当前3项待处理；系统持续自动补数与升级，不依赖人工识别",
+                        "text": "当前1项待处理；系统持续自动补数与升级，不依赖人工识别",
                         "style": "lead"
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "已升级",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
                       },
                       {
                         "type": "details",
@@ -14805,7 +14802,220 @@
                             "type": "kv",
                             "label": "处理状态",
                             "value": {
-                              "value": "待处理",
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "刷新估值缓存并同基准补跑；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
                               "format": "text"
                             },
                             "tone": "",
@@ -16370,7 +16580,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T05:33:35",
+        "as_of": "2026-12-30T08:01:24",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21372,7 +21582,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-30T05:33:35",
+    "generated_at": "2026-12-30T08:01:25",
     "projection_id": "wf_54b5bceab452a4ef",
     "visual": {
       "title": "操作流程总览",
@@ -22851,7 +23061,7 @@
     "ui_rk_reduce_amt_note": "约合金额{amount}元（以执行日净值为准）",
     "ui_rk_reduce_shares_label": "建议减仓份额(份)",
     "ui_rk_reduce_amount_label": "建议减仓金额",
-    "ui_act_locked_risk_note": "另有 {n} 只风险观察项（持有期锁定，当前不可操作），详见基金页",
+    "ui_act_locked_risk_note": "风险观察项均因持有期锁定、当前不可操作，详见基金页",
     "ui_act_candidate_note": "候选转正 {n} 只：纳入方式（转换/净增）与本周定投见下方",
     "ui_act_candidate_headline": "本期有 {n} 只候选转正",
     "ui_act_when_now": "本期",
@@ -23000,7 +23210,7 @@
     },
     "hero": {
       "headline": "当前无需新增操作",
-      "note": "另有 3 只风险观察项（持有期锁定，当前不可操作），详见基金页",
+      "note": "风险观察项均因持有期锁定、当前不可操作，详见基金页",
       "tone": "warn",
       "primary": null,
       "meta": [

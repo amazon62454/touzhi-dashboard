@@ -199,28 +199,21 @@ function renderNode(node) {
         + `<div class="hero-subs">${subs}</div></div>`;
     }
     case 'alloc_compare': {
-      // R2689（2026-12-30 用户：分不清哪根是实际/目标）：改「单柱实际 + 柱上目标横线」，
-      // 只有一根柱，不再靠深浅区分两根柱；目标用横线+文字标出。
-      const ymax = Number(node.y_max) > 0 ? Number(node.y_max) : 100;
+      // R2691：实际/目标 两条 100% 堆叠条上下对比（合计恒为 100%，无 y 轴上限）。
       const rows = node.rows || [];
-      const groups = rows.map(it => {
-        const a = Number(it.actual) || 0;
-        const t = Number(it.target);
-        const ha = Math.max(0, Math.min(100, a / ymax * 100));
-        const ht = Number.isFinite(t) ? Math.max(0, Math.min(100, t / ymax * 100)) : null;
-        const mark = ht === null ? '' : `<i class="alloc-bars-mark" style="bottom:${ht.toFixed(1)}%"></i>`;
-        return `<div class="alloc-bars-group">`
-          + `<span class="alloc-bars-val">${a.toFixed(1)}%</span>`
-          + `<span class="alloc-bars-col"><i class="alloc-bars-bar seg-${esc(it.key || '')}" style="height:${ha.toFixed(1)}%"></i>${mark}</span>`
-          + `<span class="alloc-bars-label">${esc(it.label || '')}</span>`
-          + `<span class="alloc-bars-tgt">${Number.isFinite(t) ? esc(it.target_text || '') : ''}</span>`
-          + `</div>`;
+      const bar = (which) => rows.map(it => {
+        const v = Math.max(0, Number(it[which]) || 0);
+        if (!v) return '';
+        const txt = v >= 12 ? `<b>${v.toFixed(0)}%</b>` : '';
+        return `<i class="alloc-cmp2-seg seg-${esc(it.key || '')}" style="width:${v.toFixed(1)}%">${txt}</i>`;
       }).join('');
-      // R2690（2026-12-30 用户问「旁边 60% 是什么」）：裸数字被当成某资产占比 →
-      // 改由数据层给明确文案（刻度上限 60%），前端不拼单位。
-      const axis = node.axis_text ? `<span class="alloc-bars-axis">${esc(node.axis_text)}</span>` : '';
-      const legend = node.legend ? `<div class="alloc-bars-legend">${esc(node.legend)}</div>` : '';
-      return `<div class="alloc-bars"><div class="alloc-bars-plot">${axis}${groups}</div>${legend}</div>`;
+      const line = (which, cls, lab) => `<div class="alloc-cmp2-row"><span class="alloc-cmp2-label">${esc(lab || '')}</span>`
+        + `<span class="alloc-cmp2-track ${cls}">${bar(which)}</span></div>`;
+      const lb = node.labels || {};
+      return `<div class="alloc-cmp2">`
+        + line('actual', 'is-actual', lb.actual)
+        + line('target', 'is-target', lb.target)
+        + `</div>`;
     }
     case 'alloc_bar': {
       const segs = (node.segments || []).filter(it => Number(it.pct) > 0)

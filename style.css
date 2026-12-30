@@ -720,6 +720,14 @@ nav.top a.active::after {
 .alloc-seg { display: block; height: 100%; }
 .seg-equity { background: #2563eb; } .seg-debt { background: #16a34a; }
 .seg-gold { background: #d97706; } .seg-cash { background: #94a3b8; }
+.alloc-cmp2 { display: grid; gap: 6px; margin: 0 0 var(--sp-3); }
+.alloc-cmp2-row { display: flex; align-items: center; gap: var(--sp-2); }
+.alloc-cmp2-label { flex: 0 0 28px; font-size: 10px; color: var(--c-text-3); white-space: nowrap; }
+.alloc-cmp2-track { flex: 1 1 auto; display: flex; height: 16px; border-radius: 4px; overflow: hidden; background: var(--c-border); }
+.alloc-cmp2-track.is-target { height: 10px; }
+.alloc-cmp2-seg { display: flex; align-items: center; justify-content: center; height: 100%; }
+.alloc-cmp2-seg b { font-size: 10px; font-weight: 650; color: #fff; font-variant-numeric: tabular-nums; }
+.alloc-cmp2-track.is-target .alloc-cmp2-seg b { font-size: 9px; }
 .alloc-bars { margin: 0 0 var(--sp-3); }
 .alloc-bars-plot { display: flex; align-items: flex-end; gap: var(--sp-2); }
 .alloc-bars-axis { flex: 0 0 auto; align-self: flex-start; font-size: 10px; color: var(--c-text-3); font-variant-numeric: tabular-nums; padding-top: 1px; }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:43:37",
+  "generated_at": "2026-12-30T19:52:04",
   "base_date": "2026-12-29",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T19:43:36",
+        "as_of": "2026-12-30T19:52:04",
         "next_review_date": "2026-12-31",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4693,7 +4693,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T19:43:36",
+        "as_of": "2026-12-30T19:52:04",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8872,7 +8872,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T19:43:36",
+        "as_of": "2026-12-30T19:52:04",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16390,7 +16390,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T19:43:36",
+        "as_of": "2026-12-30T19:52:04",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21392,7 +21392,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-30T19:43:37",
+    "generated_at": "2026-12-30T19:52:04",
     "projection_id": "wf_54b5bceab452a4ef",
     "visual": {
       "title": "操作流程总览",
@@ -22988,7 +22988,7 @@
     "ui_funds_hold_count": "持有只数",
     "ui_funds_hold_count_fmt": "{n} 只",
     "ui_meta_daily_risk_label": "今日风控",
-    "ui_meta_daily_risk_value": "已扫描 {n} 只 · 需关注 {x} 只",
+    "ui_meta_daily_risk_value": "已扫描 {n} 只 · 待你操作 {x} 项",
     "ui_meta_version_label": "版本",
     "ui_meta_version_final": "最终版",
     "ui_meta_version_draft": "草案",
@@ -23027,8 +23027,8 @@
       "meta": [
         {
           "label": "今日风控",
-          "value": "已扫描 11 只 · 需关注 3 只",
-          "tone": "warn"
+          "value": "已扫描 11 只 · 待你操作 0 项",
+          "tone": ""
         },
         {
           "label": "下次结论",

@@ -220,7 +220,10 @@ function renderNode(node) {
       const isNum = typeof raw === 'number';
       if (isNum && raw === 0) tone = 'zero';
       else if (!isNum && tone === 'pos') tone = 'ok';
-      return `<div class="money-row"><span>${esc(node.label)}${node.note ? `<small> ${esc(node.note)}</small>` : ''}</span><strong class="num ${esc(tone)}">${formatCell(node.value)}</strong></div>`;
+      // R2683（2026-12-30 用户截图：资产分布金额被换行成「7,205.2 / 6元」）：
+      // 数值型 kv 的金额列不折行（nowrap）；文字型仍可折行，防长文本溢出。
+      const _nw = isNum ? ' nowrap' : '';
+      return `<div class="money-row"><span>${esc(node.label)}${node.note ? `<small> ${esc(node.note)}</small>` : ''}</span><strong class="num ${esc(tone)}${_nw}">${formatCell(node.value)}</strong></div>`;
     }
     case 'metrics':
       return `<div class="metric-grid">${(node.items || []).map(item => `<div class="metric ${esc(item.tone || '')}"><div class="metric-label">${esc(item.label)}</div><div class="metric-value ${esc(item.tone || '')}">${formatCell(item.value)}</div></div>`).join('')}</div>`;

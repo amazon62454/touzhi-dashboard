@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:01:25",
+  "generated_at": "2026-12-30T08:36:45",
   "base_date": "2026-12-29",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T08:01:24",
+        "as_of": "2026-12-30T08:36:45",
         "next_review_date": "2026-12-31",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4883,7 +4883,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T08:01:24",
+        "as_of": "2026-12-30T08:36:45",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -9062,7 +9062,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T08:01:24",
+        "as_of": "2026-12-30T08:36:45",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16580,7 +16580,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T08:01:24",
+        "as_of": "2026-12-30T08:36:45",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21582,7 +21582,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-30T08:01:25",
+    "generated_at": "2026-12-30T08:36:45",
     "projection_id": "wf_54b5bceab452a4ef",
     "visual": {
       "title": "操作流程总览",
@@ -23061,7 +23061,7 @@
     "ui_rk_reduce_amt_note": "约合金额{amount}元（以执行日净值为准）",
     "ui_rk_reduce_shares_label": "建议减仓份额(份)",
     "ui_rk_reduce_amount_label": "建议减仓金额",
-    "ui_act_locked_risk_note": "风险观察项均因持有期锁定、当前不可操作，详见基金页",
+    "ui_act_locked_risk_note": "持有期锁定中，期间不可操作，详见基金页",
     "ui_act_candidate_note": "候选转正 {n} 只：纳入方式（转换/净增）与本周定投见下方",
     "ui_act_candidate_headline": "本期有 {n} 只候选转正",
     "ui_act_when_now": "本期",
@@ -23198,7 +23198,8 @@
     "ui_as_anchor_note": "目标口径：季度锚状态 {state}·{date} 锁定（非季度档不重算目标）",
     "ui_erp_state_high": "高估",
     "ui_erp_state_neutral": "中性",
-    "ui_erp_state_low": "低估"
+    "ui_erp_state_low": "低估",
+    "ui_act_locked_risk_note_date": "持有期锁定中（最早 {date} 解锁），期间不可操作，详见基金页"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -23210,7 +23211,7 @@
     },
     "hero": {
       "headline": "当前无需新增操作",
-      "note": "风险观察项均因持有期锁定、当前不可操作，详见基金页",
+      "note": "持有期锁定中（最早 2027-06-25 解锁），期间不可操作，详见基金页",
       "tone": "warn",
       "primary": null,
       "meta": [

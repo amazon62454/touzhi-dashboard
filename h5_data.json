@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:14:44",
+  "generated_at": "2026-12-30T20:21:48",
   "base_date": "2026-12-29",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:14:43",
+        "as_of": "2026-12-30T20:21:47",
         "next_review_date": "2026-12-31",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4693,7 +4693,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:14:43",
+        "as_of": "2026-12-30T20:21:47",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8872,7 +8872,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:14:43",
+        "as_of": "2026-12-30T20:21:47",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16390,7 +16390,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:14:43",
+        "as_of": "2026-12-30T20:21:47",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21392,7 +21392,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-30T20:14:44",
+    "generated_at": "2026-12-30T20:21:48",
     "projection_id": "wf_54b5bceab452a4ef",
     "visual": {
       "title": "操作流程总览",
@@ -22691,7 +22691,7 @@
     "ui_ledger_cash_guard_over": "现金池占比 {pct}%，已连续 {n}/{need} 期超 {trigger}%；满期后月预算下调至 {next} 元",
     "ui_ledger_cash_guard_tier": "现金池超配中：预算档位 {tier}/{max}，建议月预算 {suggested} 元；占比低于 {recover}% 连续 {need} 期回升",
     "ui_lc_stage_deadline": "已截止",
-    "ui_fund_action_all": "全部动作",
+    "ui_fund_action_all": "全部状态",
     "ui_fund_action_has": "有动作",
     "ui_fund_action_none": "无动作",
     "ui_action_group_reduce": "减仓",

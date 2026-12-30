@@ -34,9 +34,11 @@ function formatCell(cell) {
   // 引擎组合显示值可能嵌套一层格式化指令；纯递归展开，禁止把对象直接显示为[object Object]。
   if (value && typeof value === 'object') return formatCell(value);
   switch (cell.format) {
-    case 'money': return money(value);
-    case 'pct': return pct(value);
-    case 'score': return `${esc(value)}${esc(U.ui_unit_score)}`;
+    // R2684（2026-12-30 用户：其他卡片的金额自己排查）：金额/百分比/分值一律 nowrap，
+    // 防「7,205.26 元」在空格处断成两行（一处收口，hero/kv/meta/metric/table 全覆盖）。
+    case 'money': return `<span class="numv">${money(value)}</span>`;
+    case 'pct': return `<span class="numv">${pct(value)}</span>`;
+    case 'score': return `<span class="numv">${esc(value)}${esc(U.ui_unit_score)}</span>`;
     case 'date': return esc(dateText(value));
     case 'datetime': return esc(dateTimeText(value));
     case 'period': {
@@ -222,7 +224,9 @@ function renderNode(node) {
       else if (!isNum && tone === 'pos') tone = 'ok';
       // R2683（2026-12-30 用户截图：资产分布金额被换行成「7,205.2 / 6元」）：
       // 数值型 kv 的金额列不折行（nowrap）；文字型仍可折行，防长文本溢出。
-      const _nw = isNum ? ' nowrap' : '';
+      // 文本型金额（如「-471.37 元」「1800元」）同样不折行；长句子（含说明）仍可折行。
+      const _moneyTxt = typeof raw === 'string' && /^[+-]?[\d,]+(?:\.\d+)?\s*元$/.test(raw.trim());
+      const _nw = (isNum || _moneyTxt) ? ' nowrap' : '';
       return `<div class="money-row"><span>${esc(node.label)}${node.note ? `<small> ${esc(node.note)}</small>` : ''}</span><strong class="num ${esc(tone)}${_nw}">${formatCell(node.value)}</strong></div>`;
     }
     case 'metrics':

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:51:51",
+  "generated_at": "2026-12-30T18:58:05",
   "base_date": "2026-12-29",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T18:51:51",
+        "as_of": "2026-12-30T18:58:04",
         "next_review_date": "2026-12-31",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4693,7 +4693,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T18:51:51",
+        "as_of": "2026-12-30T18:58:04",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8872,7 +8872,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T18:51:51",
+        "as_of": "2026-12-30T18:58:04",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16390,7 +16390,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T18:51:51",
+        "as_of": "2026-12-30T18:58:04",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21392,7 +21392,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-30T18:51:51",
+    "generated_at": "2026-12-30T18:58:05",
     "projection_id": "wf_54b5bceab452a4ef",
     "visual": {
       "title": "操作流程总览",
@@ -23743,7 +23743,7 @@
     "children": [
       {
         "type": "text",
-        "text": "需关注 3 只：易方达高质量严选三年持有（持有期内，纳入到期倒排管理）；财通景气甄选一年持有C（已到持有观察止损线，启动退出评估）；信澳匠心臻选两年持有（已到持有观察止损线，启动退出评估）",
+        "text": "需关注 3 只：易方达高质量严选三年持有、财通景气甄选一年持有C、信澳匠心臻选两年持有",
         "style": "warn"
       }
     ],

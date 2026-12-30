@@ -199,22 +199,22 @@ function renderNode(node) {
         + `<div class="hero-subs">${subs}</div></div>`;
     }
     case 'alloc_compare': {
-      // R2688：改共用 y 轴的竖柱（每组 实际/目标 两根），避免「每行满刻度 → 像合计 400%」。
+      // R2689（2026-12-30 用户：分不清哪根是实际/目标）：改「单柱实际 + 柱上目标横线」，
+      // 只有一根柱，不再靠深浅区分两根柱；目标用横线+文字标出。
       const ymax = Number(node.y_max) > 0 ? Number(node.y_max) : 100;
       const rows = node.rows || [];
       const groups = rows.map(it => {
         const a = Number(it.actual) || 0;
         const t = Number(it.target);
         const ha = Math.max(0, Math.min(100, a / ymax * 100));
-        const ht = Number.isFinite(t) ? Math.max(0, Math.min(100, t / ymax * 100)) : 0;
-        const tbar = Number.isFinite(t)
-          ? `<i class="alloc-bars-bar target seg-${esc(it.key || '')}" style="height:${ht.toFixed(1)}%"></i>` : '';
+        const ht = Number.isFinite(t) ? Math.max(0, Math.min(100, t / ymax * 100)) : null;
+        const mark = ht === null ? '' : `<i class="alloc-bars-mark" style="bottom:${ht.toFixed(1)}%"></i>`;
         return `<div class="alloc-bars-group">`
-          + `<div class="alloc-bars-pair">`
-          + `<i class="alloc-bars-bar actual seg-${esc(it.key || '')}" style="height:${ha.toFixed(1)}%"></i>${tbar}`
-          + `</div>`
-          + `<span class="alloc-bars-val">${a.toFixed(1)}%${Number.isFinite(t) ? `<small>${esc(it.target_text || '')}</small>` : ''}</span>`
-          + `<span class="alloc-bars-label">${esc(it.label || '')}</span></div>`;
+          + `<span class="alloc-bars-val">${a.toFixed(1)}%</span>`
+          + `<span class="alloc-bars-col"><i class="alloc-bars-bar seg-${esc(it.key || '')}" style="height:${ha.toFixed(1)}%"></i>${mark}</span>`
+          + `<span class="alloc-bars-label">${esc(it.label || '')}</span>`
+          + `<span class="alloc-bars-tgt">${Number.isFinite(t) ? esc(it.target_text || '') : ''}</span>`
+          + `</div>`;
       }).join('');
       const axis = `<span class="alloc-bars-axis">${esc(String(ymax))}%</span>`;
       const legend = node.legend ? `<div class="alloc-bars-legend">${esc(node.legend)}</div>` : '';

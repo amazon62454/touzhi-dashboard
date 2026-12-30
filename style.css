@@ -720,6 +720,14 @@ nav.top a.active::after {
 .alloc-seg { display: block; height: 100%; }
 .seg-equity { background: #2563eb; } .seg-debt { background: #16a34a; }
 .seg-gold { background: #d97706; } .seg-cash { background: #94a3b8; }
+.alloc-cmp { display: grid; gap: 6px; margin: 0 0 var(--sp-3); }
+.alloc-cmp-row { display: flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-xs); color: var(--c-text-2); }
+.alloc-cmp-label { flex: 0 0 42px; white-space: nowrap; }
+.alloc-cmp-track { position: relative; flex: 1 1 auto; height: 10px; border-radius: 999px; background: var(--c-border); }
+.alloc-cmp-fill { position: absolute; left: 0; top: 0; height: 100%; border-radius: 999px; }
+.alloc-cmp-target { position: absolute; top: -2px; bottom: -2px; width: 2px; margin-left: -1px; background: var(--c-text); opacity: .55; border-radius: 1px; }
+.alloc-cmp-val { flex: 0 0 auto; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--c-text); }
+.alloc-cmp-val small { color: var(--c-text-3); margin-left: 4px; }
 .alloc-legend { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-3); margin-bottom: var(--sp-3);
   font-size: var(--fs-xs); color: var(--c-text-2); }
 .alloc-legend-item { display: inline-flex; align-items: center; gap: 4px; }

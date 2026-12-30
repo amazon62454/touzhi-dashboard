@@ -198,6 +198,20 @@ function renderNode(node) {
         + `<div class="hero-value">${formatCell(node.value)}</div>`
         + `<div class="hero-subs">${subs}</div></div>`;
     }
+    case 'alloc_compare': {
+      // R2687：实际 vs 目标 对比条（轨道=0~100% 占比轴；实色=实际，竖线=目标；比例全部来自数据）
+      const rows = (node.rows || []).map(it => {
+        const a = Math.max(0, Math.min(100, Number(it.actual) || 0));
+        const t = Number(it.target);
+        const hasT = Number.isFinite(t);
+        const mark = hasT ? `<i class="alloc-cmp-target" style="left:${Math.max(0, Math.min(100, t)).toFixed(1)}%"></i>` : '';
+        const tgt = it.target_text ? `<small>${esc(it.target_text)}</small>` : '';
+        return `<div class="alloc-cmp-row"><span class="alloc-cmp-label">${esc(it.label || '')}</span>`
+          + `<span class="alloc-cmp-track"><i class="alloc-cmp-fill seg-${esc(it.key || '')}" style="width:${a.toFixed(1)}%"></i>${mark}</span>`
+          + `<span class="alloc-cmp-val">${a.toFixed(1)}%${tgt}</span></div>`;
+      }).join('');
+      return `<div class="alloc-cmp">${rows}</div>`;
+    }
     case 'alloc_bar': {
       const segs = (node.segments || []).filter(it => Number(it.pct) > 0)
         .map(it => `<i class="alloc-seg seg-${esc(it.key || '')}" style="width:${Number(it.pct).toFixed(1)}%"></i>`).join('');

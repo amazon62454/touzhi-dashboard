@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:36:22",
+  "generated_at": "2026-12-30T20:40:39",
   "base_date": "2026-12-29",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:36:21",
+        "as_of": "2026-12-30T20:40:39",
         "next_review_date": "2026-12-31",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4693,7 +4693,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:36:21",
+        "as_of": "2026-12-30T20:40:39",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8872,7 +8872,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:36:21",
+        "as_of": "2026-12-30T20:40:39",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16390,7 +16390,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:36:21",
+        "as_of": "2026-12-30T20:40:39",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21392,7 +21392,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-30T20:36:22",
+    "generated_at": "2026-12-30T20:40:39",
     "projection_id": "wf_54b5bceab452a4ef",
     "visual": {
       "title": "操作流程总览",
@@ -23205,7 +23205,7 @@
               "value": 1174.57,
               "format": "money"
             },
-            "tone": "warn",
+            "tone": "",
             "note": "5.1% / 目标 10% · 低 4.9 点（低 1,147 元）"
           },
           {
@@ -23230,7 +23230,7 @@
               "value": 21390.38,
               "format": "money"
             },
-            "tone": "muted",
+            "tone": "info",
             "note": ""
           },
           {
@@ -23240,7 +23240,7 @@
               "value": 1826.53,
               "format": "money"
             },
-            "tone": "muted",
+            "tone": "info",
             "note": ""
           }
         ]

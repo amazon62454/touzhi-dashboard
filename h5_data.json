@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:32:09",
+  "generated_at": "2026-12-30T20:36:22",
   "base_date": "2026-12-29",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:32:09",
+        "as_of": "2026-12-30T20:36:21",
         "next_review_date": "2026-12-31",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4693,7 +4693,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:32:09",
+        "as_of": "2026-12-30T20:36:21",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8872,7 +8872,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:32:09",
+        "as_of": "2026-12-30T20:36:21",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16390,7 +16390,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T20:32:09",
+        "as_of": "2026-12-30T20:36:21",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21392,7 +21392,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-30T20:32:09",
+    "generated_at": "2026-12-30T20:36:22",
     "projection_id": "wf_54b5bceab452a4ef",
     "visual": {
       "title": "操作流程总览",
@@ -23758,7 +23758,8 @@
         "subtitle": "009290 · 债基",
         "amount": {
           "value": 12631.15,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -23833,7 +23834,8 @@
         "subtitle": "024328 · 卫星",
         "amount": {
           "value": 2022.07,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -23908,7 +23910,8 @@
         "subtitle": "012544 · 卫星",
         "amount": {
           "value": 1328.51,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -23986,7 +23989,8 @@
         "subtitle": "010267 · 养老FOF",
         "amount": {
           "value": 1264.67,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -24062,7 +24066,8 @@
         "subtitle": "004253 · 黄金",
         "amount": {
           "value": 1174.57,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -24139,7 +24144,8 @@
         "subtitle": "010340 · 主动权益",
         "amount": {
           "value": 879.38,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -24216,7 +24222,8 @@
         "subtitle": "017491 · 主动权益",
         "amount": {
           "value": 842.05,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -24264,7 +24271,8 @@
         "subtitle": "010363 · 主动权益",
         "amount": {
           "value": 674.29,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -24312,7 +24320,8 @@
         "subtitle": "017140 · 卫星",
         "amount": {
           "value": 375.22,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -24387,7 +24396,8 @@
         "subtitle": "160119 · 核心",
         "amount": {
           "value": 115.87,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -24462,7 +24472,8 @@
         "subtitle": "000051 · 核心",
         "amount": {
           "value": 82.6,
-          "format": "money"
+          "format": "money",
+          "tone": "info"
         },
         "amount_label": "当前持有市值",
         "reasons": [
@@ -24543,7 +24554,8 @@
             "subtitle": "160119 · 核心",
             "amount": {
               "value": 115.87,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [
@@ -24618,7 +24630,8 @@
             "subtitle": "000051 · 核心",
             "amount": {
               "value": 82.6,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [
@@ -24699,7 +24712,8 @@
             "subtitle": "017140 · 卫星",
             "amount": {
               "value": 375.22,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [
@@ -24774,7 +24788,8 @@
             "subtitle": "024328 · 卫星",
             "amount": {
               "value": 2022.07,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [
@@ -24849,7 +24864,8 @@
             "subtitle": "012544 · 卫星",
             "amount": {
               "value": 1328.51,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [
@@ -24933,7 +24949,8 @@
             "subtitle": "010340 · 主动权益",
             "amount": {
               "value": 879.38,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [
@@ -25010,7 +25027,8 @@
             "subtitle": "017491 · 主动权益",
             "amount": {
               "value": 842.05,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [
@@ -25058,7 +25076,8 @@
             "subtitle": "010363 · 主动权益",
             "amount": {
               "value": 674.29,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [
@@ -25112,7 +25131,8 @@
             "subtitle": "009290 · 债基",
             "amount": {
               "value": 12631.15,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [
@@ -25193,7 +25213,8 @@
             "subtitle": "004253 · 黄金",
             "amount": {
               "value": 1174.57,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [
@@ -25276,7 +25297,8 @@
             "subtitle": "010267 · 养老FOF",
             "amount": {
               "value": 1264.67,
-              "format": "money"
+              "format": "money",
+              "tone": "info"
             },
             "amount_label": "当前持有市值",
             "reasons": [

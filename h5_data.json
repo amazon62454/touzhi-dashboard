@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:03:48",
+  "generated_at": "2026-12-30T21:11:57",
   "base_date": "2026-12-29",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T21:03:48",
+        "as_of": "2026-12-30T21:11:57",
         "next_review_date": "2026-12-31",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4693,7 +4693,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T21:03:48",
+        "as_of": "2026-12-30T21:11:57",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8872,7 +8872,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T21:03:48",
+        "as_of": "2026-12-30T21:11:57",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16390,7 +16390,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T21:03:48",
+        "as_of": "2026-12-30T21:11:57",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21392,7 +21392,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-30T21:03:48",
+    "generated_at": "2026-12-30T21:11:57",
     "projection_id": "wf_54b5bceab452a4ef",
     "visual": {
       "title": "操作流程总览",
@@ -23015,7 +23015,8 @@
     "ui_as_auto_done": "已执行 {n} 只：{items}",
     "ui_fund_risk_items_line": "风险项：{items}",
     "ui_as_alloc_target": "目标 {pct}%",
-    "ui_as_alloc_cmp_legend": "柱=实际 · 虚线=目标"
+    "ui_as_alloc_cmp_legend": "柱=实际 · 虚线=目标",
+    "ui_as_alloc_axis": "刻度上限 {pct}%"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -23188,6 +23189,7 @@
               }
             ],
             "y_max": 60.0,
+            "axis_text": "刻度上限 60%",
             "legend": "柱=实际 · 虚线=目标"
           },
           {

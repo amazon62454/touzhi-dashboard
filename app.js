@@ -216,7 +216,9 @@ function renderNode(node) {
           + `<span class="alloc-bars-tgt">${Number.isFinite(t) ? esc(it.target_text || '') : ''}</span>`
           + `</div>`;
       }).join('');
-      const axis = `<span class="alloc-bars-axis">${esc(String(ymax))}%</span>`;
+      // R2690（2026-12-30 用户问「旁边 60% 是什么」）：裸数字被当成某资产占比 →
+      // 改由数据层给明确文案（刻度上限 60%），前端不拼单位。
+      const axis = node.axis_text ? `<span class="alloc-bars-axis">${esc(node.axis_text)}</span>` : '';
       const legend = node.legend ? `<div class="alloc-bars-legend">${esc(node.legend)}</div>` : '';
       return `<div class="alloc-bars"><div class="alloc-bars-plot">${axis}${groups}</div>${legend}</div>`;
     }

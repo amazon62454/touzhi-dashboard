@@ -276,7 +276,7 @@ function appCardInner(card) {
                 : ((card.actions && card.actions.length) ? card.actions : (card.status && card.status.text ? [card.status] : []));
   // R1403：风险标签直接挂在标题行，用户不用展开就能看到哪只带风险
   const _riskTag = card.risk_level
-    ? `<span class="risk-tag ${esc(card.risk_level)}" title="${esc((card.risk_items || []).join('、'))}">${esc(card.risk_level === 'red' ? (U.ui_fund_risk_tag) : (U.ui_fund_risk_tag_warn))}</span>`
+    ? `<span class="risk-tag ${esc(card.risk_level)}" title="${esc((card.risk_items || []).join('、'))}">${esc(card.risk_level === 'red' ? (card.has_action ? U.ui_fund_risk_tag : U.ui_fund_risk_tag_due) : U.ui_fund_risk_tag_warn)}</span>`
     : '';
   const status = _riskTag + _stList.map(s => badge({ text: s.text, kind: s.kind })).join(' ');
   const amtInline = card.amount
@@ -296,11 +296,11 @@ function renderAppCard(card) {
   const ak = esc(card.action_key || '');
   const body = `${card.detail ? `<p class="app-card-detail">${esc(card.detail)}</p>` : ''}${renderAppMeta(card.meta)}`;
   if (!card.collapsible) {
-    return `<article class="app-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}" data-action-key="${ak}" data-risk="${esc(card.risk_level || '')}">${appCardInner(card)}${body}</article>`;
+    return `<article class="app-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}" data-action-key="${ak}" data-risk="${esc(card.risk_level || '')}" data-due="${card.risk_level === 'red' && !card.has_action ? '1' : '0'}">${appCardInner(card)}${body}</article>`;
   }
   const reasons = (card.reasons || []).map(reason => `<li>${esc(reason)}</li>`).join('');
   // R1002：时间轴已移到金额右侧（appCardInner 内），折叠里不再重复
-  return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}" data-action-key="${ak}" data-risk="${esc(card.risk_level || '')}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${body}</div></details>`;
+  return `<details class="app-card app-action-card ${esc(card.tone || 'info')}" id="${esc(card.id || '')}" data-has-action="${ha}" data-action-key="${ak}" data-risk="${esc(card.risk_level || '')}" data-due="${card.risk_level === 'red' && !card.has_action ? '1' : '0'}"><summary>${appCardInner(card)}<span class="app-card-chevron" aria-hidden="true">⌄</span></summary><div class="app-card-reasons"><h2>${esc(U.ui_action_reason_title || '')}</h2><ol>${reasons}</ol>${body}</div></details>`;
 }
 
 function renderTimelineInline(tls) {
@@ -344,14 +344,15 @@ function renderFundGroups(groups) {
   const actOpts = Object.keys(actCount).map(k => `<option value="${esc(k)}" data-unit="${esc(U.ui_fund_count_unit||'')}">${esc(k)} ${actCount[k]}${U.ui_fund_count_unit||''}</option>`).join('');
   // R1403（2026-12-14 用户：推送说"2 项风险待看"，基金页找不到）：
   // 加第三维"状态"筛选——风险待看(N)/提示(N)，按卡片 risk_level 过滤。
-  const riskCount = { red: 0, warn: 0 };
+  const riskCount = { red: 0, due: 0, warn: 0 };
   groups.forEach(g => (g.cards || []).forEach(c => {
-    if (c.risk_level === 'red') riskCount.red++;
+    if (c.risk_level === 'red') { if (c.has_action) riskCount.red++; else riskCount.due++; }
     else if (c.risk_level === 'warn') riskCount.warn++;
   }));
   const unit = U.ui_fund_count_unit || '';
   let riskOpts = '';
   if (riskCount.red) riskOpts += `<option value="red" data-unit="${esc(unit)}">${esc(U.ui_fund_risk_red)} ${riskCount.red}${unit}</option>`;
+  if (riskCount.due) riskOpts += `<option value="due" data-unit="${esc(unit)}">${esc(U.ui_fund_risk_tag_due)} ${riskCount.due}${unit}</option>`;
   if (riskCount.warn) riskOpts += `<option value="warn" data-unit="${esc(unit)}">${esc(U.ui_fund_risk_warn)} ${riskCount.warn}${unit}</option>`;
   const riskSel = riskOpts
     ? `<select id="fund-risk-filter"><option value="all">${esc(U.ui_fund_risk_all)}</option>${riskOpts}</select>`
@@ -381,7 +382,9 @@ function bindFundFilter() {
       sec.querySelectorAll('[data-action-key]').forEach(card => {
         const ak = card.getAttribute('data-action-key');
         const rl = card.getAttribute('data-risk') || '';
-        const riskOk = (r === 'all' || rl === r);
+        const du = card.getAttribute('data-due') === '1';
+        const riskOk = (r === 'all' || (r === 'red' && rl === 'red' && !du)
+                        || (r === 'due' && rl === 'red' && du) || (r === 'warn' && rl === 'warn'));
         const cardOk = groupOk && (a === 'all' || ak === a) && riskOk;
         card.style.display = cardOk ? '' : 'none';
         if (cardOk) visible++;

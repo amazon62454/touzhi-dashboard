@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:52:04",
+  "generated_at": "2026-12-30T20:03:28",
   "base_date": "2026-12-29",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T19:52:04",
+        "as_of": "2026-12-30T20:03:27",
         "next_review_date": "2026-12-31",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4693,7 +4693,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T19:52:04",
+        "as_of": "2026-12-30T20:03:27",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8872,7 +8872,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T19:52:04",
+        "as_of": "2026-12-30T20:03:27",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16390,7 +16390,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-30T19:52:04",
+        "as_of": "2026-12-30T20:03:27",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21392,7 +21392,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-30T19:52:04",
+    "generated_at": "2026-12-30T20:03:28",
     "projection_id": "wf_54b5bceab452a4ef",
     "visual": {
       "title": "操作流程总览",
@@ -22698,10 +22698,10 @@
     "ui_action_how_to": "{deadline} 前：理财通 → 定投 → 逐只改额",
     "ui_action_final_short": "最终版·金额已锁定",
     "ui_fund_risk_all": "全部状态",
-    "ui_fund_risk_red": "需关注",
-    "ui_fund_risk_warn": "提示",
-    "ui_fund_risk_tag": "风险",
-    "ui_fund_risk_tag_warn": "提示",
+    "ui_fund_risk_red": "需处置",
+    "ui_fund_risk_warn": "已自动处置",
+    "ui_fund_risk_tag": "需处置",
+    "ui_fund_risk_tag_warn": "已自动处置",
     "ui_run_notice_release_bootstrap": "上线首发初始基准（用户明确授权）",
     "ui_run_notice_release_bootstrap_quarter": "上线首发初始基准（用户明确授权）；常规季度仍按{schedule}执行",
     "ui_long_postpone_label": "⚠️ 长顺延预警",
@@ -22845,7 +22845,7 @@
     "ui_as_month_total": "本月合计",
     "ui_as_month_range": "统计区间 {start} 至 {end}",
     "ui_as_month_title": "本月收益明细",
-    "ui_as_need_watch": "需关注 {n} 只：{items}",
+    "ui_as_need_watch": "需处置 {n} 只：{items}",
     "ui_guard_count_fmt": "{label}（{n} 只）",
     "ui_ad_month_line": "本期（{start}~{end}）权益预算 {budget} − 已投 {spent} = 剩余 {left} 元",
     "ui_ad_fof_line": "扣除 FOF 待投 {fof} 元 → 被动权益可用 {avail} 元",
@@ -23009,7 +23009,10 @@
     "ui_erp_state_high": "高估",
     "ui_erp_state_neutral": "中性",
     "ui_erp_state_low": "低估",
-    "ui_act_locked_risk_note_date": "持有期锁定中（最早 {date} 解锁），期间不可操作，详见基金页"
+    "ui_act_locked_risk_note_date": "持有期锁定中（最早 {date} 解锁），期间不可操作，详见基金页",
+    "ui_fund_risk_tag_due": "到期处置",
+    "ui_as_need_due": "到期处置 {n} 只：{items}",
+    "ui_as_auto_done": "已自动处置 {n} 只：{items}"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -23743,8 +23746,13 @@
     "children": [
       {
         "type": "text",
-        "text": "需关注 3 只：易方达高质量严选三年持有、财通景气甄选一年持有C、信澳匠心臻选两年持有",
+        "text": "到期处置 3 只：易方达高质量严选三年持有、财通景气甄选一年持有C、信澳匠心臻选两年持有",
         "style": "warn"
+      },
+      {
+        "type": "text",
+        "text": "已自动处置 2 只：嘉实中证新能源汽车指数C、国泰黄金ETF联接C",
+        "style": "muted"
       }
     ],
     "cards": [

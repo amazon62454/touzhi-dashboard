@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:37:49",
+  "generated_at": "2026-12-31T11:49:58",
   "base_date": "2026-12-30",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -367,14 +367,14 @@
     "band_daily": {
       "band": "band_daily",
       "title": "每日档 · 风控监控",
-      "summary": "今天无需操作",
+      "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T08:37:49",
+        "as_of": "2026-12-31T11:49:57",
         "next_review_date": "2027-01-04",
         "source_param": "P142/P206",
-        "state": "no_action",
-        "headline": "今天无需操作",
+        "state": "expired",
+        "headline": "本次动作已失效，不执行；等待重新评估",
         "data_complete": true,
         "actions": [],
         "blocked": [],
@@ -3082,7 +3082,7 @@
         "action_view": {
           "engine_contract": "h5_band_action_v1",
           "complete": true,
-          "headline": "今天无需操作",
+          "headline": "本次动作已失效，不执行；等待重新评估",
           "note": "",
           "pending_title": "当前限制与阻断项",
           "pending_items": []
@@ -3194,25 +3194,24 @@
         "header": {
           "title": "每日档 · 风控监控",
           "base_date": "2026-12-30",
-          "state_label": "无需操作",
+          "state_label": "本期动作已失效",
           "state_kind": "muted",
           "run_notice": "",
-          "legend": "",
-          "time_rows": []
+          "legend": "时间说明：数据基准日＝本次结果所用数据的截止日；结果展示至＝下次评估发布后自动替换。",
+          "time_rows": [
+            {
+              "type": "kv",
+              "label": "动作有效期至",
+              "value": {
+                "value": "2026-12-31T10:30:00",
+                "format": "datetime"
+              },
+              "tone": "",
+              "note": ""
+            }
+          ]
         },
         "sections": [
-          {
-            "type": "card",
-            "title": "本期行动结论",
-            "kind": "accent",
-            "children": [
-              {
-                "type": "text",
-                "text": "今天无需操作",
-                "style": "decision-main"
-              }
-            ]
-          },
           {
             "type": "card",
             "title": "本档操作流程",
@@ -4683,195 +4682,6 @@
                 ]
               }
             ]
-          },
-          {
-            "type": "card",
-            "title": "风险守卫",
-            "kind": "warn",
-            "children": [
-              {
-                "type": "details",
-                "summary": "高点回撤分档（7 只）",
-                "children": [
-                  {
-                    "type": "table",
-                    "headers": [
-                      "基金",
-                      "回撤",
-                      "处置",
-                      "原因"
-                    ],
-                    "aligns": [],
-                    "class_name": "",
-                    "rows": [
-                      [
-                        {
-                          "value": "易方达恒生港股通创新药ETF联接A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 10.22,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "易方达高质量严选三年持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": 36.97,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "观察",
-                          "format": "text"
-                        },
-                        {
-                          "value": "高点回撤达强制减仓线，持有期内到期执行",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "华宝中证有色金属ETF联接A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 23.74,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "国泰黄金ETF联接C",
-                          "format": "text"
-                        },
-                        {
-                          "value": 22.2,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "观察",
-                          "format": "text"
-                        },
-                        {
-                          "value": "高点回撤达审视线，启动专项评估",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "富国添享一年持有债券A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 1.72,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "华夏沪深300ETF联接A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 0.0,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ],
-                      [
-                        {
-                          "value": "南方中证500ETF联接(LOF)A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 0.0,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "持有",
-                          "format": "text"
-                        },
-                        {
-                          "value": "未触发需处理的风控条件",
-                          "format": "text"
-                        }
-                      ]
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "details",
-                "summary": "单只仓位上限（1 只）",
-                "children": [
-                  {
-                    "type": "table",
-                    "headers": [
-                      "基金",
-                      "当前占比",
-                      "上限",
-                      "处置"
-                    ],
-                    "aligns": [],
-                    "class_name": "",
-                    "rows": [
-                      [
-                        {
-                          "value": "富国添享一年持有债券A",
-                          "format": "text"
-                        },
-                        {
-                          "value": 54.49,
-                          "format": "pct"
-                        },
-                        {
-                          "value": 30.0,
-                          "format": "pct"
-                        },
-                        {
-                          "value": "停止新增·不机械卖出·存量待自然消化",
-                          "format": "text"
-                        }
-                      ]
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "empty": null
@@ -4883,7 +4693,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T08:37:49",
+        "as_of": "2026-12-31T11:49:57",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -9062,7 +8872,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T08:37:49",
+        "as_of": "2026-12-31T11:49:57",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -15738,7 +15548,7 @@
                       {
                         "type": "parameter_node",
                         "title": "每日｜独立风控",
-                        "state_label": "正式数据已生成",
+                        "state_label": "已失效",
                         "children": [
                           {
                             "type": "text",
@@ -15882,7 +15692,7 @@
                                   "format": "text"
                                 },
                                 {
-                                  "value": "正式数据已生成",
+                                  "value": "已失效",
                                   "format": "text"
                                 },
                                 {
@@ -16129,7 +15939,7 @@
                               "format": "text"
                             },
                             {
-                              "value": "正式数据已生成",
+                              "value": "已失效",
                               "format": "text"
                             },
                             {
@@ -16370,7 +16180,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T08:37:49",
+        "as_of": "2026-12-31T11:49:57",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21372,7 +21182,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-31T08:37:49",
+    "generated_at": "2026-12-31T11:49:58",
     "projection_id": "wf_bffcfa4b1182ba8d",
     "visual": {
       "title": "操作流程总览",
@@ -21962,8 +21772,8 @@
         "id": "daily",
         "title": "每日｜独立风控",
         "trigger": "工作日；高层档日合并",
-        "state": "ready",
-        "state_label": "正式数据已生成",
+        "state": "blocked",
+        "state_label": "已失效",
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-12-30",
         "review_date": "2026-12-31",
@@ -22011,7 +21821,7 @@
           },
           {
             "label": "风控放行状态",
-            "value": "正式数据已生成",
+            "value": "已失效",
             "source": "每日控制链"
           }
         ],
@@ -22105,7 +21915,7 @@
         "target": "execution",
         "label": "风控控制信号",
         "status": "control",
-        "actual": "正式数据已生成",
+        "actual": "已失效",
         "guidance": "风控优先于实际动作。",
         "status_label": "独立控制"
       },
@@ -22995,7 +22805,7 @@
     "ui_as_auto_done": "已执行 {n} 只：{items}",
     "ui_fund_risk_items_line": "风险项：{items}",
     "ui_as_alloc_target": "目标 {pct}%",
-    "ui_as_alloc_cmp_legend": "条=实际 · 虚线=目标",
+    "ui_as_alloc_cmp_legend": "左=实际 · 右=目标",
     "ui_as_alloc_axis": "刻度上限 {pct}%",
     "ui_as_alloc_row_actual": "实际",
     "ui_as_alloc_row_target": "目标"
@@ -23178,9 +22988,10 @@
                 "target_end": 100.0
               }
             ],
+            "y_max": 100,
             "labels": {
               "bar": "实际",
-              "mark": "条=实际 · 虚线=目标"
+              "mark": "左=实际 · 右=目标"
             }
           },
           {

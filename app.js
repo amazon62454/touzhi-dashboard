@@ -199,23 +199,27 @@ function renderNode(node) {
         + `<div class="hero-subs">${subs}</div></div>`;
     }
     case 'alloc_compare': {
-      // R2695：条 = 实际堆叠（合计 100%），目标用竖虚线标在 target_end（段内=低配，段外=超配）。
+      // R2696：竖柱图，y 轴 0~100%（占比轴，四资产合计=100%，不放大）；左柱实际、右柱目标。
+      const ymax = Number(node.y_max) > 0 ? Number(node.y_max) : 100;
       const rows = node.rows || [];
-      const segs = rows.map(it => {
+      const groups = rows.map(it => {
         const a = Math.max(0, Number(it.actual) || 0);
-        if (!a) return '';
-        const txt = a >= 12 ? `<b>${a.toFixed(0)}%</b>` : '';
-        return `<i class="alloc-one-seg seg-${esc(it.key || '')}" style="width:${a.toFixed(1)}%">${txt}</i>`;
-      }).join('');
-      const marks = rows.slice(0, Math.max(0, rows.length - 1)).map(it => {
-        const e = Number(it.target_end);
-        if (!Number.isFinite(e)) return '';
-        return `<i class="alloc-one-tmark" style="left:${Math.max(0, Math.min(100, e)).toFixed(1)}%"></i>`;
+        const t = Number(it.target);
+        const ha = Math.max(0, Math.min(100, a / ymax * 100));
+        const ht = Number.isFinite(t) ? Math.max(0, Math.min(100, t / ymax * 100)) : 0;
+        return `<div class="alloc-col-group">`
+          + `<span class="alloc-col-num">${a.toFixed(1)}</span>`
+          + `<span class="alloc-col-num tgt">${Number.isFinite(t) ? t.toFixed(0) : ''}</span>`
+          + `<span class="alloc-col-pair">`
+          + `<i class="alloc-col-bar actual seg-${esc(it.key || '')}" style="height:${ha.toFixed(1)}%"></i>`
+          + `<i class="alloc-col-bar target seg-${esc(it.key || '')}" style="height:${ht.toFixed(1)}%"></i>`
+          + `</span>`
+          + `<span class="alloc-col-label">${esc(it.label || '')}</span></div>`;
       }).join('');
       const lb = node.labels || {};
-      return `<div class="alloc-one"><span class="alloc-one-label">${esc(lb.bar || '')}</span>`
-        + `<span class="alloc-one-track">${segs}${marks}</span></div>`
-        + (lb.mark ? `<div class="alloc-one-legend">${esc(lb.mark)}</div>` : '');
+      return `<div class="alloc-cols"><div class="alloc-cols-plot">`
+        + `<span class="alloc-cols-axis"><b>100%</b></span>${groups}</div>`
+        + (lb.mark ? `<div class="alloc-one-legend">${esc(lb.mark)}</div>` : '') + `</div>`;
     }
     case 'alloc_bar': {
       const segs = (node.segments || []).filter(it => Number(it.pct) > 0)

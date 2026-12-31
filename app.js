@@ -207,13 +207,13 @@ function renderNode(node) {
         const t = Number(it.target);
         const ha = Math.max(0, Math.min(100, a / ymax * 100));
         const ht = Number.isFinite(t) ? Math.max(0, Math.min(100, t / ymax * 100)) : 0;
+        // R2697（2026-12-31 用户）：数字要跟着各自的柱顶，不能排在同一条水平线上。
+        const item = (h, val, cls) => `<span class="alloc-col-item">`
+          + `<b class="alloc-col-num ${cls}" style="bottom:calc(${h.toFixed(1)}% + 2px)">${val}</b>`
+          + `<i class="alloc-col-bar ${cls === 'tgt' ? 'target' : 'actual'} seg-${esc(it.key || '')}" style="height:${h.toFixed(1)}%"></i>`
+          + `</span>`;
         return `<div class="alloc-col-group">`
-          + `<span class="alloc-col-num">${a.toFixed(1)}</span>`
-          + `<span class="alloc-col-num tgt">${Number.isFinite(t) ? t.toFixed(0) : ''}</span>`
-          + `<span class="alloc-col-pair">`
-          + `<i class="alloc-col-bar actual seg-${esc(it.key || '')}" style="height:${ha.toFixed(1)}%"></i>`
-          + `<i class="alloc-col-bar target seg-${esc(it.key || '')}" style="height:${ht.toFixed(1)}%"></i>`
-          + `</span>`
+          + `<span class="alloc-col-pair">${item(ha, a.toFixed(1), '')}${item(ht, Number.isFinite(t) ? t.toFixed(0) : '', 'tgt')}</span>`
           + `<span class="alloc-col-label">${esc(it.label || '')}</span></div>`;
       }).join('');
       const lb = node.labels || {};

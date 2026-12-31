@@ -724,13 +724,14 @@ nav.top a.active::after {
 .alloc-cols-plot { display: flex; align-items: flex-end; gap: var(--sp-1); }
 .alloc-cols-axis { flex: 0 0 auto; align-self: flex-start; font-size: 10px; color: var(--c-text-3); font-variant-numeric: tabular-nums; }
 .alloc-cols-axis b { font-weight: 600; }
-.alloc-col-group { flex: 1 1 0; display: grid; grid-template-columns: 1fr 1fr; justify-items: center; gap: 2px; min-width: 0; }
-.alloc-col-num { font-size: 10px; font-weight: 650; color: var(--c-text); font-variant-numeric: tabular-nums; }
+.alloc-col-group { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 0; }
+.alloc-col-pair { display: flex; align-items: flex-end; justify-content: center; gap: 3px; width: 100%; height: 92px; border-bottom: 1px solid var(--c-border); }
+.alloc-col-item { position: relative; display: flex; align-items: flex-end; justify-content: center; width: 50%; height: 100%; }
+.alloc-col-num { position: absolute; left: 50%; transform: translateX(-50%); font-size: 10px; font-weight: 650; color: var(--c-text); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .alloc-col-num.tgt { color: var(--c-text-3); font-weight: 500; }
-.alloc-col-pair { grid-column: 1 / -1; display: flex; align-items: flex-end; justify-content: center; gap: 3px; width: 100%; height: 82px; border-bottom: 1px solid var(--c-border); }
-.alloc-col-bar { display: block; width: 16px; max-width: 42%; border-radius: 3px 3px 0 0; }
+.alloc-col-bar { display: block; width: 16px; max-width: 76%; border-radius: 3px 3px 0 0; }
 .alloc-col-bar.target { opacity: .35; }
-.alloc-col-label { grid-column: 1 / -1; font-size: var(--fs-xs); color: var(--c-text-2); white-space: nowrap; }
+.alloc-col-label { font-size: var(--fs-xs); color: var(--c-text-2); white-space: nowrap; }
 .alloc-one { display: flex; align-items: center; gap: var(--sp-2); margin: 0 0 4px; }
 .alloc-one-label { flex: 0 0 28px; font-size: 10px; color: var(--c-text-3); white-space: nowrap; }
 .alloc-one-track { position: relative; flex: 1 1 auto; display: flex; height: 18px; border-radius: 4px; overflow: visible; background: var(--c-border); }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:56:41",
+  "generated_at": "2026-12-31T12:35:38",
   "base_date": "2026-12-30",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -183,7 +183,7 @@
               "type": "kv",
               "label": "退休目标（动态测算）",
               "value": {
-                "value": 569624,
+                "value": 571798,
                 "format": "money"
               },
               "tone": "info",
@@ -193,7 +193,7 @@
               "type": "kv",
               "label": "在管组合历史年化",
               "value": {
-                "value": 2.24,
+                "value": 2.27,
                 "format": "pct"
               },
               "tone": "pos",
@@ -233,7 +233,7 @@
               "type": "kv",
               "label": "累计投入（当前市值＋未来每月投入）",
               "value": {
-                "value": 448241,
+                "value": 448417,
                 "format": "money"
               },
               "tone": "info",
@@ -243,7 +243,7 @@
               "type": "kv",
               "label": "测算收益",
               "value": {
-                "value": 121383,
+                "value": 123381,
                 "format": "money"
               },
               "tone": "pos",
@@ -274,26 +274,26 @@
     "as_of_date": "2026-12-31",
     "retire_date": "2046-10-05",
     "years_remaining": 19.8,
-    "annual_rate": 2.24,
+    "annual_rate": 2.27,
     "monthly_budget": 1800.0,
-    "target_amount": 569624,
-    "principal": 448241,
-    "projected_profit": 121383,
+    "target_amount": 571798,
+    "principal": 448417,
+    "projected_profit": 123381,
     "sensitivity": [
       {
-        "annual_rate": 1.24,
-        "target_amount": 510741,
-        "projected_profit": 62500
+        "annual_rate": 1.27,
+        "target_amount": 512617,
+        "projected_profit": 64200
       },
       {
-        "annual_rate": 2.24,
-        "target_amount": 569624,
-        "projected_profit": 121383
+        "annual_rate": 2.27,
+        "target_amount": 571798,
+        "projected_profit": 123381
       },
       {
-        "annual_rate": 3.24,
-        "target_amount": 637455,
-        "projected_profit": 189214
+        "annual_rate": 3.27,
+        "target_amount": 639980,
+        "projected_profit": 191562
       }
     ],
     "covered_fund_count": 8,
@@ -328,8 +328,8 @@
     "excluded_market_value": 2377.25,
     "coverage_rate": 100.0,
     "missing_funds": [],
-    "start_market": 21386.13,
-    "zero_return_principal": 448241
+    "start_market": 21562.45,
+    "zero_return_principal": 448417
   },
   "funds_page": {
     "period": "12-20~01-19",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T11:56:40",
+        "as_of": "2026-12-31T12:35:37",
         "next_review_date": "2027-01-04",
         "source_param": "P142/P206",
         "state": "expired",
@@ -388,13 +388,13 @@
         "valid_until": "2026-12-31T10:30:00",
         "next_review_at": "2027-01-04T05:30:00",
         "result_visible_until": "2027-01-04T05:30:00",
-        "result_effective_from": "2026-12-31T05:31:56",
+        "result_effective_from": "2026-12-31T12:33:43",
         "result_retention": "数据基准日＝本次结果所用数据的截止日，不是执行日；结果展示至＝下次评估发布后自动替换。动作到期会更早失效并归档。"
       },
       "base_date": "2026-12-30",
       "review_date": "2026-12-31",
-      "generated_at": "2026-12-31T05:31:56",
-      "run_kind": "scheduled_formal",
+      "generated_at": "2026-12-31T12:33:43",
+      "run_kind": "manual_formal",
       "items": [
         {
           "fund_code": "017491",
@@ -503,7 +503,7 @@
           "amount": null,
           "reason": "估值分位排名第3，按排名与结构上限级联分配",
           "params": {
-            "profit_rate": -9.83,
+            "profit_rate": -8.9,
             "drawdown": 23.74,
             "valuation_pct": 34.75,
             "market_value": 427.25,
@@ -533,11 +533,26 @@
           "amount": null,
           "reason": "未触发需处理的风控条件",
           "params": {
-            "profit_rate": -1.92,
+            "profit_rate": -1.33,
             "drawdown": 0.0,
             "valuation_pct": 60.68,
             "market_value": 118.41,
             "cost": 120.0,
+            "current_amount": 0.0
+          }
+        },
+        {
+          "fund_code": "160119",
+          "fund_name": "南方中证500ETF联接(LOF)A",
+          "action": "持有",
+          "amount": null,
+          "reason": "未触发需处理的风控条件",
+          "params": {
+            "profit_rate": -1.24,
+            "drawdown": 0.0,
+            "valuation_pct": 45.75,
+            "market_value": 150.12,
+            "cost": 152.0,
             "current_amount": 0.0
           }
         },
@@ -553,21 +568,6 @@
             "market_value": 12647.53,
             "cost": 12794.4,
             "current_amount": 45.0
-          }
-        },
-        {
-          "fund_code": "160119",
-          "fund_name": "南方中证500ETF联接(LOF)A",
-          "action": "持有",
-          "amount": null,
-          "reason": "未触发需处理的风控条件",
-          "params": {
-            "profit_rate": -1.02,
-            "drawdown": 0.0,
-            "valuation_pct": 45.75,
-            "market_value": 150.12,
-            "cost": 152.0,
-            "current_amount": 0.0
           }
         }
       ],
@@ -1225,7 +1225,7 @@
           "amount": null,
           "reason": "估值分位排名第3，按排名与结构上限级联分配",
           "params": {
-            "profit_rate": -9.83,
+            "profit_rate": -8.9,
             "drawdown": 23.74,
             "valuation_pct": 34.75,
             "market_value": 427.25,
@@ -1255,11 +1255,26 @@
           "amount": null,
           "reason": "未触发需处理的风控条件",
           "params": {
-            "profit_rate": -1.92,
+            "profit_rate": -1.33,
             "drawdown": 0.0,
             "valuation_pct": 60.68,
             "market_value": 118.41,
             "cost": 120.0,
+            "current_amount": 0.0
+          }
+        },
+        {
+          "fund_code": "160119",
+          "fund_name": "南方中证500ETF联接(LOF)A",
+          "action": "持有",
+          "amount": null,
+          "reason": "未触发需处理的风控条件",
+          "params": {
+            "profit_rate": -1.24,
+            "drawdown": 0.0,
+            "valuation_pct": 45.75,
+            "market_value": 150.12,
+            "cost": 152.0,
             "current_amount": 0.0
           }
         },
@@ -1275,21 +1290,6 @@
             "market_value": 12647.53,
             "cost": 12794.4,
             "current_amount": 45.0
-          }
-        },
-        {
-          "fund_code": "160119",
-          "fund_name": "南方中证500ETF联接(LOF)A",
-          "action": "持有",
-          "amount": null,
-          "reason": "未触发需处理的风控条件",
-          "params": {
-            "profit_rate": -1.02,
-            "drawdown": 0.0,
-            "valuation_pct": 45.75,
-            "market_value": 150.12,
-            "cost": 152.0,
-            "current_amount": 0.0
           }
         }
       ],
@@ -1413,18 +1413,18 @@
       "allocation": {
         "amounts": {
           "债券": 12647.53,
-          "现金": 1826.53,
-          "养老FOF": 1260.15,
+          "养老FOF": 1319.47,
           "黄金": 1154.72,
-          "权益": 6323.730000000001
+          "权益": 6440.7300000000005,
+          "现金": 1826.53
         },
-        "total": 23212.66,
+        "total": 23388.98,
         "weights": {
-          "债券": 54.49,
-          "现金": 7.87,
-          "养老FOF": 5.43,
-          "黄金": 4.97,
-          "权益": 27.24
+          "债券": 54.07,
+          "养老FOF": 5.64,
+          "黄金": 4.94,
+          "权益": 27.54,
+          "现金": 7.81
         }
       },
       "asset_allocation": {
@@ -1445,34 +1445,34 @@
           "gold": 10.0
         },
         "actual": {
-          "cash": 7.868680280502104,
-          "debt": 56.114098944282986,
-          "equity": 31.042693943735877,
-          "gold": 4.974526831479029
+          "cash": 7.809361502724787,
+          "debt": 55.76716470748191,
+          "equity": 31.48644789127187,
+          "gold": 4.937025898521441
         },
         "target_amount": {
-          "cash": 2321.266,
-          "debt": 12766.963,
-          "equity": 5803.165,
-          "gold": 2321.266
+          "cash": 2338.898,
+          "debt": 12863.939,
+          "equity": 5847.245,
+          "gold": 2338.898
         },
         "actual_amount": {
           "cash": 1826.53,
-          "debt": 13025.575,
-          "equity": 7205.835,
+          "debt": 13043.371,
+          "equity": 7364.359,
           "gold": 1154.72
         },
         "gaps": {
-          "cash": 2.13132,
-          "debt": -1.114099,
-          "equity": -6.042694,
-          "gold": 5.025473
+          "cash": 2.190638,
+          "debt": -0.767165,
+          "equity": -6.486448,
+          "gold": 5.062974
         },
         "gap_amount": {
-          "cash": 494.736,
-          "debt": -258.612,
-          "equity": -1402.67,
-          "gold": 1166.546
+          "cash": 512.368,
+          "debt": -179.432,
+          "equity": -1517.114,
+          "gold": 1184.178
         },
         "tolerance": 5.0,
         "fof_proxy": {
@@ -1518,7 +1518,7 @@
           "actual_cash": 1826.53,
           "pending_counts_toward_cash": false
         },
-        "total": 23212.66,
+        "total": 23388.98,
         "target_checks": {
           "high": {
             "sum": 100.0,
@@ -1892,10 +1892,10 @@
         }
       },
       "risk_budget": {
-        "current_drawdown_pct": -2.1,
+        "current_drawdown_pct": -1.4,
         "cost_basis_pct": -1.27,
         "peak_value": 23710.49,
-        "current_value": 23212.66,
+        "current_value": 23388.98,
         "p20": 15.0,
         "p21": 20.0,
         "p22": 25.0,
@@ -1921,7 +1921,7 @@
         "reduce_plan": {
           "level": 0,
           "reduce_amount": 0.0,
-          "target_equity": 6323.7300000000005,
+          "target_equity": 6440.7300000000005,
           "desc": "未触红线",
           "allocations": []
         },
@@ -2257,10 +2257,10 @@
         }
       },
       "guardrails": {
-        "generated_at": "2026-12-31T05:31:56",
-        "total_assets": 23212.66,
+        "generated_at": "2026-12-31T12:33:43",
+        "total_assets": 23388.98,
         "position_count": 11,
-        "total_assets_basis": "持仓市值21386.13 + 现金池1826.53 + 待分配0.00（与 update_peak 同口径）",
+        "total_assets_basis": "持仓市值21562.45 + 现金池1826.53 + 待分配0.00（与 update_peak 同口径）",
         "peak_reduce": {
           "status": "ok",
           "items": [
@@ -2347,15 +2347,15 @@
               "code": "009290",
               "name": "富国添享一年持有债券A",
               "asset_class": "debt",
-              "position_pct": 54.49,
+              "position_pct": 54.07,
               "phase": "over",
               "action": "停止新增·不机械卖出·存量待自然消化",
               "over": true,
               "was_over_after": true,
               "limit_pct": 30.0,
               "recover_pct": 24.0,
-              "limit_amount": 6963.798000000001,
-              "recover_amount": 5571.0383999999995,
+              "limit_amount": 7016.694,
+              "recover_amount": 5613.3552,
               "position_value": 12647.53
             }
           ],
@@ -2402,7 +2402,7 @@
               "weekday_ok": false,
               "start": "14:30",
               "end": "14:50",
-              "now": "2026-12-31 05:31"
+              "now": "2026-12-31 12:33"
             }
           }
         },
@@ -2559,7 +2559,7 @@
             "metrics": [
               {
                 "label": "当前回撤",
-                "value": -2.1,
+                "value": -1.4,
                 "unit": "%",
                 "tone": "neg"
               },
@@ -2589,7 +2589,7 @@
               },
               {
                 "label": "当前总资产",
-                "value": 23212.66,
+                "value": 23388.98,
                 "unit": "元",
                 "tone": "info"
               }
@@ -2791,7 +2791,7 @@
           {
             "name": "持仓快照漂移",
             "status": "账实相符",
-            "detail": "快照2026-12-30:市值21386.13 vs 台账21386.13,漂移0.0%≤2%",
+            "detail": "快照2026-12-30:市值21562.45 vs 台账21562.45,漂移0.0%≤2%",
             "check_id": "snapshot_drift",
             "identity_policy": "shared_market"
           },
@@ -2830,13 +2830,13 @@
             "metrics": [
               {
                 "label": "总市值",
-                "value": 21386.13,
+                "value": 21562.45,
                 "unit": "元",
                 "tone": "info"
               },
               {
                 "label": "债券占比",
-                "value": 59.1,
+                "value": 58.7,
                 "unit": "%",
                 "tone": "info"
               },
@@ -2851,6 +2851,36 @@
                 "value": 5.0,
                 "unit": "pp",
                 "tone": "info"
+              },
+              {
+                "label": "债券只数",
+                "value": 1,
+                "unit": "只",
+                "tone": "neg"
+              },
+              {
+                "label": "单只上限",
+                "value": 30.0,
+                "unit": "%",
+                "tone": "info"
+              },
+              {
+                "label": "建议只数",
+                "value": 2,
+                "unit": "只",
+                "tone": "neg"
+              },
+              {
+                "label": "单只上限金额",
+                "value": 6468.73,
+                "unit": "元",
+                "tone": "info"
+              },
+              {
+                "label": "超限金额",
+                "value": 6178.8,
+                "unit": "元",
+                "tone": "neg"
               }
             ],
             "check_id": "concentration",
@@ -2877,9 +2907,9 @@
             "metrics": [
               {
                 "label": "已登记定投",
-                "value": 0,
+                "value": 4,
                 "unit": "笔",
-                "tone": "zero"
+                "tone": "pos"
               }
             ],
             "check_id": "invest_exec",
@@ -2978,7 +3008,7 @@
             "metrics": [
               {
                 "label": "台账遗漏",
-                "value": 4,
+                "value": 0,
                 "unit": "笔",
                 "tone": "info"
               },
@@ -3003,18 +3033,18 @@
           {
             "fund_code": "017491",
             "fund_name": "财通景气甄选一年持有C",
+            "redeem_pct": 0,
+            "action": "持有",
             "status": "completed",
             "trigger_kind": "",
             "review_date": "2026-12-31",
             "conclusion": "持有·到期再评",
             "next_review_date": "2027-03-20",
-            "redeem_pct": 0,
-            "action": "持有",
             "cooldown_until": "2027-01-30",
             "deadline_date": null,
             "lock_end_date": "2027-06-25",
             "missing": [],
-            "reused": false,
+            "reused": true,
             "eval_dims": {
               "manager": "未变更；现任金梓才，任职开始2023-07-19，状态在职",
               "scale_risk": "清盘风险专项评估·≈23.81亿(2026-12-18基金资产净值)",
@@ -3025,18 +3055,18 @@
           {
             "fund_code": "010363",
             "fund_name": "信澳匠心臻选两年持有",
+            "redeem_pct": 0,
+            "action": "持有",
             "status": "completed",
             "trigger_kind": "",
             "review_date": "2026-12-31",
             "conclusion": "持有·到期再评",
             "next_review_date": "2027-03-20",
-            "redeem_pct": 0,
-            "action": "持有",
             "cooldown_until": "2027-01-30",
             "deadline_date": null,
             "lock_end_date": "2028-10-15",
             "missing": [],
-            "reused": false,
+            "reused": true,
             "eval_dims": {
               "manager": "未变更；现任朱然，任职开始2022-08-16，状态在职",
               "scale_risk": "达标✅·≈10.52亿(2026-09-30基金资产净值)",
@@ -3281,7 +3311,7 @@
                 "type": "kv",
                 "label": "组合回撤（峰值口径）",
                 "value": {
-                  "value": -2.1,
+                  "value": -1.4,
                   "format": "pct"
                 },
                 "tone": "neg",
@@ -3301,7 +3331,7 @@
                 "type": "kv",
                 "label": "距下一级红线",
                 "value": {
-                  "value": "还差 12.9 个点",
+                  "value": "还差 13.6 个点",
                   "format": "text"
                 },
                 "tone": "muted",
@@ -3371,7 +3401,7 @@
                 "type": "kv",
                 "label": "当前总资产",
                 "value": {
-                  "value": 23212.66,
+                  "value": 23388.98,
                   "format": "money"
                 },
                 "tone": "",
@@ -3833,7 +3863,7 @@
                           {
                             "label": "总市值",
                             "value": {
-                              "value": 21386.13,
+                              "value": 21562.45,
                               "format": "money"
                             },
                             "tone": "info"
@@ -3842,7 +3872,7 @@
                             "label": "债券占比",
                             "value": [
                               {
-                                "value": 59.1,
+                                "value": 58.7,
                                 "format": "text"
                               },
                               {
@@ -3879,6 +3909,64 @@
                               }
                             ],
                             "tone": "info"
+                          },
+                          {
+                            "label": "债券只数",
+                            "value": [
+                              {
+                                "value": 1,
+                                "format": "text"
+                              },
+                              {
+                                "value": "只",
+                                "format": "text"
+                              }
+                            ],
+                            "tone": "neg"
+                          },
+                          {
+                            "label": "单只上限",
+                            "value": [
+                              {
+                                "value": 30.0,
+                                "format": "text"
+                              },
+                              {
+                                "value": "%",
+                                "format": "text"
+                              }
+                            ],
+                            "tone": "info"
+                          },
+                          {
+                            "label": "建议只数",
+                            "value": [
+                              {
+                                "value": 2,
+                                "format": "text"
+                              },
+                              {
+                                "value": "只",
+                                "format": "text"
+                              }
+                            ],
+                            "tone": "neg"
+                          },
+                          {
+                            "label": "单只上限金额",
+                            "value": {
+                              "value": 6468.73,
+                              "format": "money"
+                            },
+                            "tone": "info"
+                          },
+                          {
+                            "label": "超限金额",
+                            "value": {
+                              "value": 6178.8,
+                              "format": "money"
+                            },
+                            "tone": "neg"
                           }
                         ]
                       },
@@ -3906,7 +3994,7 @@
                             "label": "已登记定投",
                             "value": [
                               {
-                                "value": 0,
+                                "value": 4,
                                 "format": "text"
                               },
                               {
@@ -3914,7 +4002,7 @@
                                 "format": "text"
                               }
                             ],
-                            "tone": "zero"
+                            "tone": "pos"
                           }
                         ]
                       },
@@ -3928,7 +4016,7 @@
                             "label": "台账遗漏",
                             "value": [
                               {
-                                "value": 4,
+                                "value": 0,
                                 "format": "text"
                               },
                               {
@@ -4100,7 +4188,7 @@
                             "label": "当前回撤",
                             "value": [
                               {
-                                "value": -2.1,
+                                "value": -1.4,
                                 "format": "text"
                               },
                               {
@@ -4163,7 +4251,7 @@
                           {
                             "label": "当前总资产",
                             "value": {
-                              "value": 23212.66,
+                              "value": 23388.98,
                               "format": "money"
                             },
                             "tone": "info"
@@ -4432,7 +4520,7 @@
                         "name": "持仓快照漂移",
                         "status": "账实相符",
                         "status_kind": "muted",
-                        "detail": "快照2026-12-30:市值21386.13 vs 台账21386.13,漂移0.0%≤2%",
+                        "detail": "快照2026-12-30:市值21562.45 vs 台账21562.45,漂移0.0%≤2%",
                         "metrics": []
                       },
                       {
@@ -4682,6 +4770,63 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "card",
+            "title": "债券层拆分",
+            "kind": "warn",
+            "children": [
+              {
+                "type": "kv",
+                "label": "当前/建议只数",
+                "value": {
+                  "value": "1 → 至少 2 只",
+                  "format": "text"
+                },
+                "tone": "warn",
+                "note": ""
+              },
+              {
+                "type": "kv",
+                "label": "单只上限",
+                "value": {
+                  "value": "30.0%（约 6468.73 元）",
+                  "format": "text"
+                },
+                "tone": "",
+                "note": ""
+              },
+              {
+                "type": "kv",
+                "label": "超限金额",
+                "value": {
+                  "value": "6178.8 元",
+                  "format": "text"
+                },
+                "tone": "warn",
+                "note": ""
+              },
+              {
+                "type": "kv",
+                "label": "第二只",
+                "value": {
+                  "value": "004103 中信保诚稳悦债券C",
+                  "format": "text"
+                },
+                "tone": "",
+                "note": ""
+              },
+              {
+                "type": "text",
+                "text": "节奏：月度评审下达 · 每周一执行一次（转当前已解锁份额）",
+                "style": "muted"
+              },
+              {
+                "type": "text",
+                "text": "理财通：把 009290 当前可转份额全部超级转换到 004103 中信保诚稳悦债券C；每周按新解锁份额转一笔，直到 009290 ≤ 6468.73 元",
+                "style": "warn"
+              }
+            ]
           }
         ],
         "empty": null
@@ -4693,7 +4838,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T11:56:40",
+        "as_of": "2026-12-31T12:35:37",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8872,7 +9017,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T11:56:40",
+        "as_of": "2026-12-31T12:35:37",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16180,7 +16325,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T11:56:40",
+        "as_of": "2026-12-31T12:35:37",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21182,7 +21327,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-31T11:56:40",
+    "generated_at": "2026-12-31T12:35:38",
     "projection_id": "wf_bffcfa4b1182ba8d",
     "visual": {
       "title": "操作流程总览",
@@ -21777,7 +21922,7 @@
         "detail": "每日只负责风险控制；不得画成周日计划的下游计算节点。",
         "base_date": "2026-12-30",
         "review_date": "2026-12-31",
-        "generated_at": "2026-12-31T05:31:56",
+        "generated_at": "2026-12-31T12:33:43",
         "inputs": [
           {
             "label": "风控数据基准",
@@ -22808,7 +22953,11 @@
     "ui_as_alloc_cmp_legend": "左=实际 · 右=目标",
     "ui_as_alloc_axis": "刻度上限 {pct}%",
     "ui_as_alloc_row_actual": "实际",
-    "ui_as_alloc_row_target": "目标"
+    "ui_as_alloc_row_target": "目标",
+    "ui_bond_split_title": "债券层拆分",
+    "ui_bond_split_action": "理财通：把 009290 当前可转份额全部超级转换到 {code} {name}；每周按新解锁份额转一笔，直到 009290 ≤ {cap_amt} 元",
+    "ui_bond_split_lbl": "当前/建议只数",
+    "ui_bond_split_cadence": "节奏：月度评审下达 · 每周一执行一次（转当前已解锁份额）"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -22954,34 +23103,34 @@
               {
                 "key": "equity",
                 "label": "权益",
-                "actual": 31.0,
+                "actual": 31.5,
                 "target": 25.0,
                 "target_text": "目标 25%",
-                "actual_end": 31.0,
+                "actual_end": 31.5,
                 "target_end": 25.0
               },
               {
                 "key": "debt",
                 "label": "债券",
-                "actual": 56.1,
+                "actual": 55.8,
                 "target": 55.0,
                 "target_text": "目标 55%",
-                "actual_end": 87.1,
+                "actual_end": 87.3,
                 "target_end": 80.0
               },
               {
                 "key": "gold",
                 "label": "黄金",
-                "actual": 5.0,
+                "actual": 4.9,
                 "target": 10.0,
                 "target_text": "目标 10%",
-                "actual_end": 92.1,
+                "actual_end": 92.2,
                 "target_end": 90.0
               },
               {
                 "key": "cash",
                 "label": "现金",
-                "actual": 7.9,
+                "actual": 7.8,
                 "target": 10.0,
                 "target_text": "目标 10%",
                 "actual_end": 100.0,
@@ -22998,21 +23147,21 @@
             "type": "kv",
             "label": "权益（含FOF穿透）",
             "value": {
-              "value": 7205.835,
+              "value": 7364.359,
               "format": "money"
             },
             "tone": "warn",
-            "note": "超 6 点（超 1,403 元）"
+            "note": "超 6.5 点（超 1,517 元）"
           },
           {
             "type": "kv",
             "label": "债券",
             "value": {
-              "value": 13025.575,
+              "value": 13043.371,
               "format": "money"
             },
             "tone": "",
-            "note": "超 1.1 点（超 259 元）"
+            "note": "超 0.8 点（超 179 元）"
           },
           {
             "type": "kv",
@@ -23022,7 +23171,7 @@
               "format": "money"
             },
             "tone": "warn",
-            "note": "低 5 点（低 1,167 元）"
+            "note": "低 5.1 点（低 1,184 元）"
           },
           {
             "type": "kv",
@@ -23032,7 +23181,7 @@
               "format": "money"
             },
             "tone": "",
-            "note": "低 2.1 点（低 495 元）"
+            "note": "低 2.2 点（低 512 元）"
           },
           {
             "type": "text",
@@ -23205,7 +23354,7 @@
             "type": "kv",
             "label": "组合回撤（峰值口径）",
             "value": {
-              "value": -2.1,
+              "value": -1.4,
               "format": "pct"
             },
             "tone": "neg",
@@ -23225,7 +23374,7 @@
             "type": "kv",
             "label": "距下一级红线",
             "value": {
-              "value": "还差 12.9 个点",
+              "value": "还差 13.6 个点",
               "format": "text"
             },
             "tone": "muted",
@@ -23295,7 +23444,7 @@
             "type": "kv",
             "label": "当前总资产",
             "value": {
-              "value": 23212.66,
+              "value": 23388.98,
               "format": "money"
             },
             "tone": "",
@@ -23442,7 +23591,7 @@
             "type": "kv",
             "label": "当前持仓市值（测算起点）",
             "value": {
-              "value": 21386.13,
+              "value": 21562.45,
               "format": "money"
             },
             "tone": "info",
@@ -23462,7 +23611,7 @@
             "type": "kv",
             "label": "退休时测算总资产",
             "value": {
-              "value": 569624,
+              "value": 571798,
               "format": "money"
             },
             "tone": "info",
@@ -23472,7 +23621,7 @@
             "type": "kv",
             "label": "累计投入（当前市值＋未来 19.8 年每月 1800 元）",
             "value": {
-              "value": 448241,
+              "value": 448417,
               "format": "money"
             },
             "tone": "info",
@@ -23480,9 +23629,9 @@
           },
           {
             "type": "kv",
-            "label": "假设年化 2.24% → 测算收益",
+            "label": "假设年化 2.27% → 测算收益",
             "value": {
-              "value": 121383.0,
+              "value": 123381.0,
               "format": "money"
             },
             "tone": "pos",
@@ -23496,7 +23645,7 @@
         "children": [
           {
             "type": "text",
-            "text": "测算假设：从现在起每月投入 1800 元，按 2.24% 年化复利 19.8 年到 2046-10-05；历史年化不代表未来收益。",
+            "text": "测算假设：从现在起每月投入 1800 元，按 2.27% 年化复利 19.8 年到 2046-10-05；历史年化不代表未来收益。",
             "style": "muted"
           },
           {

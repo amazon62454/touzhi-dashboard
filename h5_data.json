@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:34:29",
+  "generated_at": "2026-12-31T08:29:10",
   "base_date": "2026-12-30",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -23,10 +23,10 @@
     "source_bands": []
   },
   "retirement": {
-    "total_market_value": 21386.13,
-    "total_cost": 23512.32,
-    "total_profit": -2126.1899999999987,
-    "total_profit_rate": -9.042876245304583,
+    "total_market_value": 21562.45,
+    "total_cost": 23690.32,
+    "total_profit": -2127.869999999999,
+    "total_profit_rate": -8.982023037257408,
     "monthly_budget": 1800.0,
     "funds": [
       {
@@ -59,10 +59,10 @@
       {
         "fund_code": "010267",
         "fund_name": "兴全安泰积极养老目标五年FOF A",
-        "market_value": 1260.15,
-        "cost": 1394.0,
-        "profit": -133.85,
-        "profit_rate": -9.6,
+        "market_value": 1319.47,
+        "cost": 1454.0,
+        "profit": -134.53,
+        "profit_rate": -9.25,
         "status": "固定30元/周；独立养老底仓；不参加行业集中制/权益比较置换；按FOF穿透口径测算股债"
       },
       {
@@ -104,28 +104,28 @@
       {
         "fund_code": "017140",
         "fund_name": "华宝中证有色金属ETF联接A",
-        "market_value": 379.6,
-        "cost": 421.0,
-        "profit": -41.4,
-        "profit_rate": -9.83,
+        "market_value": 427.25,
+        "cost": 469.0,
+        "profit": -41.75,
+        "profit_rate": -8.9,
         "status": "集中制档位参与(当前周金额见当前设定金额,随每周集中制档位浮动;分位快照见估值分位参考表) | 金额以理财通实况为准"
       },
       {
         "fund_code": "160119",
         "fund_name": "南方中证500ETF联接(LOF)A",
-        "market_value": 115.81,
-        "cost": 117.0,
-        "profit": -1.19,
-        "profit_rate": -1.02,
+        "market_value": 150.12,
+        "cost": 152.0,
+        "profit": -1.88,
+        "profit_rate": -1.24,
         "status": "核心载体已启用；A类长期养老"
       },
       {
         "fund_code": "000051",
         "fund_name": "华夏沪深300ETF联接A",
-        "market_value": 83.37,
-        "cost": 85.0,
-        "profit": -1.63,
-        "profit_rate": -1.92,
+        "market_value": 118.41,
+        "cost": 120.0,
+        "profit": -1.59,
+        "profit_rate": -1.33,
         "status": "核心载体已启用；A类长期养老"
       }
     ],
@@ -143,7 +143,7 @@
             {
               "label": "当前持有市值",
               "value": {
-                "value": 21386.13,
+                "value": 21562.45,
                 "format": "money"
               },
               "tone": "info"
@@ -151,7 +151,7 @@
             {
               "label": "持仓成本",
               "value": {
-                "value": 23512.32,
+                "value": 23690.32,
                 "format": "money"
               },
               "tone": "info"
@@ -159,7 +159,7 @@
             {
               "label": "持仓收益",
               "value": {
-                "value": -2126.1899999999987,
+                "value": -2127.869999999999,
                 "format": "money"
               },
               "tone": "neg"
@@ -167,7 +167,7 @@
             {
               "label": "持仓收益率",
               "value": {
-                "value": -9.042876245304583,
+                "value": -8.982023037257408,
                 "format": "pct"
               },
               "tone": "neg"
@@ -334,13 +334,13 @@
   "funds_page": {
     "period": "12-20~01-19",
     "injection": 1800.0,
-    "spent": 88.0,
-    "remaining": 1712.0,
+    "spent": 178.0,
+    "remaining": 1622.0,
     "cash_pool": 1826.53,
     "channels": [
       {
         "name": "定投",
-        "value": "88.0"
+        "value": "178.0"
       },
       {
         "name": "加仓",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T05:34:28",
+        "as_of": "2026-12-31T08:29:10",
         "next_review_date": "2027-01-04",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -475,9 +475,9 @@
           "params": {
             "scale_status": "清盘风险专项评估",
             "valuation_pct": 59.4,
-            "market_value": 1260.15,
-            "cost": 1394.0,
-            "profit_rate": -9.6,
+            "market_value": 1319.47,
+            "cost": 1454.0,
+            "profit_rate": -9.25,
             "current_amount": 30.0
           }
         },
@@ -506,8 +506,8 @@
             "profit_rate": -9.83,
             "drawdown": 23.74,
             "valuation_pct": 34.75,
-            "market_value": 379.6,
-            "cost": 421.0,
+            "market_value": 427.25,
+            "cost": 469.0,
             "current_amount": 25.0
           }
         },
@@ -536,8 +536,8 @@
             "profit_rate": -1.92,
             "drawdown": 0.0,
             "valuation_pct": 60.68,
-            "market_value": 83.37,
-            "cost": 85.0,
+            "market_value": 118.41,
+            "cost": 120.0,
             "current_amount": 0.0
           }
         },
@@ -565,8 +565,8 @@
             "profit_rate": -1.02,
             "drawdown": 0.0,
             "valuation_pct": 45.75,
-            "market_value": 115.81,
-            "cost": 117.0,
+            "market_value": 150.12,
+            "cost": 152.0,
             "current_amount": 0.0
           }
         }
@@ -1228,8 +1228,8 @@
             "profit_rate": -9.83,
             "drawdown": 23.74,
             "valuation_pct": 34.75,
-            "market_value": 379.6,
-            "cost": 421.0,
+            "market_value": 427.25,
+            "cost": 469.0,
             "current_amount": 25.0
           }
         },
@@ -1258,8 +1258,8 @@
             "profit_rate": -1.92,
             "drawdown": 0.0,
             "valuation_pct": 60.68,
-            "market_value": 83.37,
-            "cost": 85.0,
+            "market_value": 118.41,
+            "cost": 120.0,
             "current_amount": 0.0
           }
         },
@@ -1287,8 +1287,8 @@
             "profit_rate": -1.02,
             "drawdown": 0.0,
             "valuation_pct": 45.75,
-            "market_value": 115.81,
-            "cost": 117.0,
+            "market_value": 150.12,
+            "cost": 152.0,
             "current_amount": 0.0
           }
         }
@@ -3399,14 +3399,14 @@
                     "label": "核心",
                     "fund_count": 2,
                     "role_label": "核心",
-                    "holding_amount": 199.18,
+                    "holding_amount": 268.53,
                     "detail": "核心宽基；ERP按季度锁比例",
                     "rows": [
                       {
                         "fund_code": "000051",
                         "fund_name": "01. 华夏沪深300ETF联接A",
                         "role_label": "核心",
-                        "holding_amount": 83.37,
+                        "holding_amount": 118.41,
                         "regular": {
                           "amount": 0.0,
                           "decision": "暂停",
@@ -3429,7 +3429,7 @@
                         "fund_code": "160119",
                         "fund_name": "02. 南方中证500ETF联接(LOF)A",
                         "role_label": "核心",
-                        "holding_amount": 115.81,
+                        "holding_amount": 150.12,
                         "regular": {
                           "amount": 0.0,
                           "decision": "暂停",
@@ -3454,7 +3454,7 @@
                     "label": "卫星",
                     "fund_count": 3,
                     "role_label": "卫星",
-                    "holding_amount": 3747.3,
+                    "holding_amount": 3794.95,
                     "detail": "行业卫星；ERP按当期排名",
                     "rows": [
                       {
@@ -3484,7 +3484,7 @@
                         "fund_code": "017140",
                         "fund_name": "04. 华宝中证有色金属ETF联接A",
                         "role_label": "卫星",
-                        "holding_amount": 379.6,
+                        "holding_amount": 427.25,
                         "regular": {
                           "amount": 0.0,
                           "decision": "暂停",
@@ -3532,14 +3532,14 @@
                     "label": "养老FOF",
                     "fund_count": 1,
                     "role_label": "养老FOF",
-                    "holding_amount": 1260.15,
+                    "holding_amount": 1319.47,
                     "detail": "FOF独立规则",
                     "rows": [
                       {
                         "fund_code": "010267",
                         "fund_name": "06. 兴全安泰积极养老目标五年FOF A",
                         "role_label": "养老FOF",
-                        "holding_amount": 1260.15,
+                        "holding_amount": 1319.47,
                         "regular": {
                           "amount": 0.0,
                           "decision": "暂停",
@@ -3715,7 +3715,7 @@
                     "tone": "muted"
                   },
                   "detail": "11只基金；减仓以每日风控判决与实际成交回传为准",
-                  "holding_amount": 21386.13
+                  "holding_amount": 21562.45
                 },
                 "amount_rule": "金额单位为元；减仓未定价时以实际成交回传为准"
               },
@@ -4883,7 +4883,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T05:34:28",
+        "as_of": "2026-12-31T08:29:10",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -5107,9 +5107,9 @@
             "amount": 25.0,
             "valuation_pct": 41.05,
             "valuation_band": "合理",
-            "market_value": 379.6,
-            "cost": 421.0,
-            "profit_rate": -9.83,
+            "market_value": 427.25,
+            "cost": 469.0,
+            "profit_rate": -8.9,
             "current_amount": 25.0
           }
         },
@@ -5122,9 +5122,9 @@
           "params": {
             "fixed_amount": 30.0,
             "valuation_pct": 59.4,
-            "market_value": 1260.15,
-            "cost": 1394.0,
-            "profit_rate": -9.6,
+            "market_value": 1319.47,
+            "cost": 1454.0,
+            "profit_rate": -9.25,
             "current_amount": 30.0
           }
         },
@@ -5138,9 +5138,9 @@
             "role": "core",
             "reason_code": "core_locked_ratio",
             "valuation_pct": 57.28,
-            "market_value": 83.37,
-            "cost": 85.0,
-            "profit_rate": -1.92,
+            "market_value": 118.41,
+            "cost": 120.0,
+            "profit_rate": -1.33,
             "current_amount": 0.0
           }
         },
@@ -5154,9 +5154,9 @@
             "role": "core",
             "reason_code": "core_locked_ratio",
             "valuation_pct": 46.47,
-            "market_value": 115.81,
-            "cost": 117.0,
-            "profit_rate": -1.02,
+            "market_value": 150.12,
+            "cost": 152.0,
+            "profit_rate": -1.24,
             "current_amount": 0.0
           }
         },
@@ -6007,9 +6007,9 @@
             "amount": 25.0,
             "valuation_pct": 41.05,
             "valuation_band": "合理",
-            "market_value": 379.6,
-            "cost": 421.0,
-            "profit_rate": -9.83,
+            "market_value": 427.25,
+            "cost": 469.0,
+            "profit_rate": -8.9,
             "current_amount": 25.0
           }
         },
@@ -6022,9 +6022,9 @@
           "params": {
             "fixed_amount": 30.0,
             "valuation_pct": 59.4,
-            "market_value": 1260.15,
-            "cost": 1394.0,
-            "profit_rate": -9.6,
+            "market_value": 1319.47,
+            "cost": 1454.0,
+            "profit_rate": -9.25,
             "current_amount": 30.0
           }
         },
@@ -6038,9 +6038,9 @@
             "role": "core",
             "reason_code": "core_locked_ratio",
             "valuation_pct": 57.28,
-            "market_value": 83.37,
-            "cost": 85.0,
-            "profit_rate": -1.92,
+            "market_value": 118.41,
+            "cost": 120.0,
+            "profit_rate": -1.33,
             "current_amount": 0.0
           }
         },
@@ -6054,9 +6054,9 @@
             "role": "core",
             "reason_code": "core_locked_ratio",
             "valuation_pct": 46.47,
-            "market_value": 115.81,
-            "cost": 117.0,
-            "profit_rate": -1.02,
+            "market_value": 150.12,
+            "cost": 152.0,
+            "profit_rate": -1.24,
             "current_amount": 0.0
           }
         }
@@ -9062,7 +9062,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T05:34:29",
+        "as_of": "2026-12-31T08:29:10",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -10812,6 +10812,74 @@
       },
       "data_issues": [
         {
+          "issue_key": "band_eval:quality:024328",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
+          "status": "escalated",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-11-29T05:10:03",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": null,
+          "updated_at": "2026-12-31T07:12:18",
+          "band": "band_eval",
+          "gap_type": "quality",
+          "fund_code": "024328",
+          "detail": "{\"quality\": \"C\", \"valuation\": {\"data_date\": \"2026-12-20\", \"lag_trading_days\": 6, \"allowed_trading_days\": 2, \"lag_natural_days\": 8, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}}",
+          "owner": "小艺",
+          "occurrences": 4,
+          "last_seen_at": "2026-12-31T07:12:18",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "易方达恒生港股通创新药ETF联接A"
+        },
+        {
+          "issue_key": "band_eval:valuation:024328",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
+          "last_success_date": null,
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "刷新估值缓存并同基准补跑；小艺处理",
+          "status": "open",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-30T07:12:14",
+          "last_attempt_at": null,
+          "resolved_at": null,
+          "created_at": null,
+          "updated_at": "2026-12-31T07:12:18",
+          "band": "band_eval",
+          "gap_type": "valuation",
+          "fund_code": "024328",
+          "detail": "{\"data_date\": \"2026-12-20\", \"lag_trading_days\": 6, \"allowed_trading_days\": 2, \"lag_natural_days\": 8, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}",
+          "owner": "小艺",
+          "occurrences": 2,
+          "last_seen_at": "2026-12-31T07:12:18",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "易方达恒生港股通创新药ETF联接A"
+        },
+        {
           "issue_key": "dimension:2026-12-25:024328:flows",
           "source": "同基准衍生数据",
           "target_key": "024328",
@@ -10847,142 +10915,6 @@
           "missing_coverage": [
             "2026-12-25"
           ]
-        },
-        {
-          "issue_key": "band_eval:quality:024328",
-          "source": null,
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": null,
-          "next_action": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
-          "status": "resolved",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-11-29T05:10:03",
-          "last_attempt_at": null,
-          "resolved_at": "2026-12-30T07:23:28",
-          "created_at": null,
-          "updated_at": "2026-12-30T07:23:28",
-          "band": "band_eval",
-          "gap_type": "quality",
-          "fund_code": "024328",
-          "detail": "{\"quality\": \"C\", \"valuation\": {\"data_date\": \"2026-12-20\", \"lag_trading_days\": 6, \"allowed_trading_days\": 2, \"lag_natural_days\": 8, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}}",
-          "owner": "小艺",
-          "occurrences": 3,
-          "last_seen_at": "2026-12-30T07:12:14",
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": [],
-          "fund_name": "易方达恒生港股通创新药ETF联接A"
-        },
-        {
-          "issue_key": "band_eval:valuation:024328",
-          "source": null,
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": null,
-          "next_action": "刷新估值缓存并同基准补跑；小艺处理",
-          "status": "resolved",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-12-30T07:12:14",
-          "last_attempt_at": null,
-          "resolved_at": "2026-12-30T07:23:28",
-          "created_at": null,
-          "updated_at": "2026-12-30T07:23:28",
-          "band": "band_eval",
-          "gap_type": "valuation",
-          "fund_code": "024328",
-          "detail": "{\"data_date\": \"2026-12-20\", \"lag_trading_days\": 6, \"allowed_trading_days\": 2, \"lag_natural_days\": 8, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}",
-          "owner": "小艺",
-          "occurrences": 1,
-          "last_seen_at": "2026-12-30T07:12:14",
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": [],
-          "fund_name": "易方达恒生港股通创新药ETF联接A"
-        },
-        {
-          "issue_key": "band_daily:quality:024328",
-          "source": null,
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": null,
-          "next_action": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
-          "status": "resolved",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-11-27T04:40:08",
-          "last_attempt_at": null,
-          "resolved_at": "2026-12-30T07:23:22",
-          "created_at": null,
-          "updated_at": "2026-12-30T07:23:22",
-          "band": "band_daily",
-          "gap_type": "quality",
-          "fund_code": "024328",
-          "detail": "{\"quality\": \"C\", \"valuation\": {\"data_date\": \"2026-12-20\", \"lag_trading_days\": 7, \"allowed_trading_days\": 2, \"lag_natural_days\": 9, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}}",
-          "owner": "小艺",
-          "occurrences": 6,
-          "last_seen_at": "2026-12-30T07:12:14",
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": [],
-          "fund_name": "易方达恒生港股通创新药ETF联接A"
-        },
-        {
-          "issue_key": "band_daily:valuation:024328",
-          "source": null,
-          "target_key": null,
-          "metric": null,
-          "period_type": null,
-          "expected_coverage_json": null,
-          "actual_coverage_json": null,
-          "missing_coverage_json": null,
-          "last_success_date": null,
-          "error_category": null,
-          "raw_error": null,
-          "human_message": null,
-          "next_action": "刷新估值缓存并同基准补跑；小艺处理",
-          "status": "resolved",
-          "attempt_count": null,
-          "escalation_count": null,
-          "first_seen_at": "2026-12-09T05:10:16",
-          "last_attempt_at": null,
-          "resolved_at": "2026-12-30T07:23:22",
-          "created_at": null,
-          "updated_at": "2026-12-30T07:23:22",
-          "band": "band_daily",
-          "gap_type": "valuation",
-          "fund_code": "024328",
-          "detail": "{\"data_date\": \"2026-12-20\", \"lag_trading_days\": 7, \"allowed_trading_days\": 2, \"lag_natural_days\": 9, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}",
-          "owner": "小艺",
-          "occurrences": 3,
-          "last_seen_at": "2026-12-30T07:12:14",
-          "expected_coverage": [],
-          "actual_coverage": [],
-          "missing_coverage": [],
-          "fund_name": "易方达恒生港股通创新药ETF联接A"
         }
       ],
       "five_dimension_scores": {
@@ -13900,7 +13832,7 @@
                         "type": "kv",
                         "label": "定投",
                         "value": {
-                          "value": "88.0",
+                          "value": "178.0",
                           "format": "money"
                         },
                         "tone": "info",
@@ -14675,8 +14607,150 @@
                     "children": [
                       {
                         "type": "text",
-                        "text": "当前1项待处理；系统持续自动补数与升级，不依赖人工识别",
+                        "text": "当前3项待处理；系统持续自动补数与升级，不依赖人工识别",
                         "style": "lead"
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "待处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "刷新估值缓存并同基准补跑；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
                       },
                       {
                         "type": "details",
@@ -14742,290 +14816,6 @@
                             "label": "系统下一动作",
                             "value": {
                               "value": "下一正式补跑只重取该缺项",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "刷新估值缓存并同基准补跑；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "按M44取数链重试/刷新缓存；仍失败换源；小艺处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "None · None",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": null,
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "未知",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "0/0个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试0次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "今日已解决",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "刷新估值缓存并同基准补跑；小艺处理",
                               "format": "text"
                             },
                             "tone": "",
@@ -16580,7 +16370,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T05:34:29",
+        "as_of": "2026-12-31T08:29:10",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -16644,20 +16434,6 @@
           }
         },
         {
-          "fund_code": "017140",
-          "fund_name": "华宝中证有色金属ETF联接A",
-          "action": "持有",
-          "amount": null,
-          "reason": "估值分位排名第3，按排名与结构上限级联分配",
-          "params": {
-            "valuation_pct": 41.05,
-            "market_value": 379.6,
-            "cost": 421.0,
-            "profit_rate": -9.83,
-            "current_amount": 25.0
-          }
-        },
-        {
           "fund_code": "010267",
           "fund_name": "兴全安泰积极养老目标五年FOF A",
           "action": "持有",
@@ -16665,10 +16441,24 @@
           "reason": "持有期内，纳入到期倒排管理",
           "params": {
             "valuation_pct": 59.4,
-            "market_value": 1260.15,
-            "cost": 1394.0,
-            "profit_rate": -9.6,
+            "market_value": 1319.47,
+            "cost": 1454.0,
+            "profit_rate": -9.25,
             "current_amount": 30.0
+          }
+        },
+        {
+          "fund_code": "017140",
+          "fund_name": "华宝中证有色金属ETF联接A",
+          "action": "持有",
+          "amount": null,
+          "reason": "估值分位排名第3，按排名与结构上限级联分配",
+          "params": {
+            "valuation_pct": 41.05,
+            "market_value": 427.25,
+            "cost": 469.0,
+            "profit_rate": -8.9,
+            "current_amount": 25.0
           }
         },
         {
@@ -16887,9 +16677,9 @@
           "reason": "纳入季度配置复核",
           "params": {
             "valuation_pct": 57.28,
-            "market_value": 83.37,
-            "cost": 85.0,
-            "profit_rate": -1.92,
+            "market_value": 118.41,
+            "cost": 120.0,
+            "profit_rate": -1.33,
             "current_amount": 0.0
           }
         },
@@ -16901,9 +16691,9 @@
           "reason": "纳入季度配置复核",
           "params": {
             "valuation_pct": 46.47,
-            "market_value": 115.81,
-            "cost": 117.0,
-            "profit_rate": -1.02,
+            "market_value": 150.12,
+            "cost": 152.0,
+            "profit_rate": -1.24,
             "current_amount": 0.0
           }
         }
@@ -17675,9 +17465,9 @@
           "reason": "纳入季度配置复核",
           "params": {
             "valuation_pct": 57.28,
-            "market_value": 83.37,
-            "cost": 85.0,
-            "profit_rate": -1.92,
+            "market_value": 118.41,
+            "cost": 120.0,
+            "profit_rate": -1.33,
             "current_amount": 0.0
           }
         },
@@ -17689,9 +17479,9 @@
           "reason": "纳入季度配置复核",
           "params": {
             "valuation_pct": 46.47,
-            "market_value": 115.81,
-            "cost": 117.0,
-            "profit_rate": -1.02,
+            "market_value": 150.12,
+            "cost": 152.0,
+            "profit_rate": -1.24,
             "current_amount": 0.0
           }
         }
@@ -21582,7 +21372,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-31T05:34:29",
+    "generated_at": "2026-12-31T08:29:10",
     "projection_id": "wf_bffcfa4b1182ba8d",
     "visual": {
       "title": "操作流程总览",
@@ -23305,14 +23095,14 @@
         "type": "hero",
         "label": "总资产",
         "value": {
-          "value": 23212.66,
+          "value": 23388.98,
           "format": "money"
         },
         "sub": [
           {
             "label": "累计收益",
             "value": {
-              "value": -2126.1899999999987,
+              "value": -2127.869999999999,
               "format": "money"
             },
             "tone": "neg"
@@ -23320,7 +23110,7 @@
           {
             "label": "累计收益率",
             "value": {
-              "value": -9.042876245304583,
+              "value": -8.982023037257408,
               "format": "pct"
             },
             "tone": "neg"
@@ -23328,7 +23118,7 @@
           {
             "label": "本月收益",
             "value": {
-              "value": -475.62,
+              "value": -477.3,
               "format": "money"
             },
             "tone": "neg"
@@ -23336,7 +23126,7 @@
           {
             "label": "组合回撤",
             "value": {
-              "value": -2.0996191980849055,
+              "value": -1.3559820990624911,
               "format": "pct"
             },
             "tone": "neg"
@@ -23434,7 +23224,7 @@
             "type": "kv",
             "label": "基金持仓",
             "value": {
-              "value": 21386.13,
+              "value": 21562.45,
               "format": "money"
             },
             "tone": "info",
@@ -23454,13 +23244,13 @@
       },
       {
         "type": "details",
-        "summary": "本月收益明细 · -475.62 元",
+        "summary": "本月收益明细 · -477.30 元",
         "children": [
           {
             "type": "kv",
             "label": "本月合计",
             "value": {
-              "value": "-475.62 元",
+              "value": "-477.30 元",
               "format": "text"
             },
             "tone": "bad",
@@ -23470,7 +23260,7 @@
             "type": "kv",
             "label": "兴全安泰积极养老目标五年FOF A",
             "value": {
-              "value": "+23.75 元",
+              "value": "+23.07 元",
               "format": "text"
             },
             "tone": "good",
@@ -23500,7 +23290,7 @@
             "type": "kv",
             "label": "华夏沪深300ETF联接A",
             "value": {
-              "value": "-1.60 元",
+              "value": "-1.56 元",
               "format": "text"
             },
             "tone": "bad",
@@ -23510,7 +23300,7 @@
             "type": "kv",
             "label": "南方中证500ETF联接(LOF)A",
             "value": {
-              "value": "-3.31 元",
+              "value": "-4.00 元",
               "format": "text"
             },
             "tone": "bad",
@@ -23520,7 +23310,7 @@
             "type": "kv",
             "label": "华宝中证有色金属ETF联接A",
             "value": {
-              "value": "-7.10 元",
+              "value": "-7.45 元",
               "format": "text"
             },
             "tone": "bad",
@@ -23590,7 +23380,7 @@
       },
       {
         "type": "details",
-        "summary": "回撤风险 · -2.10%",
+        "summary": "回撤风险 · -1.36%",
         "children": [
           {
             "type": "kv",
@@ -23722,7 +23512,7 @@
             "type": "kv",
             "label": "本期已投",
             "value": {
-              "value": 88.0,
+              "value": 178.0,
               "format": "money"
             },
             "tone": "info",
@@ -23732,7 +23522,7 @@
             "type": "kv",
             "label": "本期剩余",
             "value": {
-              "value": 1712.0,
+              "value": 1622.0,
               "format": "money"
             },
             "tone": "info",
@@ -23776,14 +23566,14 @@
         "type": "hero",
         "label": "当前持有市值",
         "value": {
-          "value": 21386.13,
+          "value": 21562.45,
           "format": "money"
         },
         "sub": [
           {
             "label": "持仓成本",
             "value": {
-              "value": 23512.32,
+              "value": 23690.32,
               "format": "money"
             },
             "tone": "info"
@@ -23791,7 +23581,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -2126.1899999999987,
+              "value": -2127.869999999999,
               "format": "money"
             },
             "tone": "neg"
@@ -23799,7 +23589,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -9.042876245304583,
+              "value": -8.982023037257408,
               "format": "pct"
             },
             "tone": "neg"
@@ -23913,14 +23703,14 @@
       "type": "hero",
       "label": "当前持有市值",
       "value": {
-        "value": 21386.13,
+        "value": 21562.45,
         "format": "money"
       },
       "sub": [
         {
           "label": "持仓成本",
           "value": {
-            "value": 23512.32,
+            "value": 23690.32,
             "format": "money"
           },
           "tone": "info"
@@ -23928,7 +23718,7 @@
         {
           "label": "持仓收益",
           "value": {
-            "value": -2126.1899999999987,
+            "value": -2127.869999999999,
             "format": "money"
           },
           "tone": "neg"
@@ -23936,7 +23726,7 @@
         {
           "label": "持仓收益率",
           "value": {
-            "value": -9.042876245304583,
+            "value": -8.982023037257408,
             "format": "pct"
           },
           "tone": "neg"
@@ -24195,7 +23985,7 @@
         "title": "兴全安泰积极养老目标五年FOF A",
         "subtitle": "010267 · 养老FOF",
         "amount": {
-          "value": 1260.15,
+          "value": 1319.47,
           "format": "money",
           "tone": "info"
         },
@@ -24211,7 +24001,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -133.85,
+              "value": -134.53,
               "format": "money"
             },
             "tone": "neg"
@@ -24219,7 +24009,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -9.6,
+              "value": -9.25,
               "format": "pct"
             },
             "tone": "neg"
@@ -24526,7 +24316,7 @@
         "title": "华宝中证有色金属ETF联接A",
         "subtitle": "017140 · 卫星",
         "amount": {
-          "value": 379.6,
+          "value": 427.25,
           "format": "money",
           "tone": "info"
         },
@@ -24541,7 +24331,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -41.4,
+              "value": -41.75,
               "format": "money"
             },
             "tone": "neg"
@@ -24549,7 +24339,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -9.83,
+              "value": -8.9,
               "format": "pct"
             },
             "tone": "neg"
@@ -24602,7 +24392,7 @@
         "title": "南方中证500ETF联接(LOF)A",
         "subtitle": "160119 · 核心",
         "amount": {
-          "value": 115.81,
+          "value": 150.12,
           "format": "money",
           "tone": "info"
         },
@@ -24617,7 +24407,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -1.19,
+              "value": -1.88,
               "format": "money"
             },
             "tone": "neg"
@@ -24625,7 +24415,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -1.02,
+              "value": -1.24,
               "format": "pct"
             },
             "tone": "neg"
@@ -24678,7 +24468,7 @@
         "title": "华夏沪深300ETF联接A",
         "subtitle": "000051 · 核心",
         "amount": {
-          "value": 83.37,
+          "value": 118.41,
           "format": "money",
           "tone": "info"
         },
@@ -24693,7 +24483,7 @@
           {
             "label": "持仓收益",
             "value": {
-              "value": -1.63,
+              "value": -1.59,
               "format": "money"
             },
             "tone": "neg"
@@ -24701,7 +24491,7 @@
           {
             "label": "持仓收益率",
             "value": {
-              "value": -1.92,
+              "value": -1.33,
               "format": "pct"
             },
             "tone": "neg"
@@ -24760,7 +24550,7 @@
             "title": "南方中证500ETF联接(LOF)A",
             "subtitle": "160119 · 核心",
             "amount": {
-              "value": 115.81,
+              "value": 150.12,
               "format": "money",
               "tone": "info"
             },
@@ -24775,7 +24565,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -1.19,
+                  "value": -1.88,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -24783,7 +24573,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -1.02,
+                  "value": -1.24,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -24836,7 +24626,7 @@
             "title": "华夏沪深300ETF联接A",
             "subtitle": "000051 · 核心",
             "amount": {
-              "value": 83.37,
+              "value": 118.41,
               "format": "money",
               "tone": "info"
             },
@@ -24851,7 +24641,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -1.63,
+                  "value": -1.59,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -24859,7 +24649,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -1.92,
+                  "value": -1.33,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -24918,7 +24708,7 @@
             "title": "华宝中证有色金属ETF联接A",
             "subtitle": "017140 · 卫星",
             "amount": {
-              "value": 379.6,
+              "value": 427.25,
               "format": "money",
               "tone": "info"
             },
@@ -24933,7 +24723,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -41.4,
+                  "value": -41.75,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -24941,7 +24731,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -9.83,
+                  "value": -8.9,
                   "format": "pct"
                 },
                 "tone": "neg"
@@ -25503,7 +25293,7 @@
             "title": "兴全安泰积极养老目标五年FOF A",
             "subtitle": "010267 · 养老FOF",
             "amount": {
-              "value": 1260.15,
+              "value": 1319.47,
               "format": "money",
               "tone": "info"
             },
@@ -25519,7 +25309,7 @@
               {
                 "label": "持仓收益",
                 "value": {
-                  "value": -133.85,
+                  "value": -134.53,
                   "format": "money"
                 },
                 "tone": "neg"
@@ -25527,7 +25317,7 @@
               {
                 "label": "持仓收益率",
                 "value": {
-                  "value": -9.6,
+                  "value": -9.25,
                   "format": "pct"
                 },
                 "tone": "neg"

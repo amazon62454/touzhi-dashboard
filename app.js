@@ -199,21 +199,23 @@ function renderNode(node) {
         + `<div class="hero-subs">${subs}</div></div>`;
     }
     case 'alloc_compare': {
-      // R2691：实际/目标 两条 100% 堆叠条上下对比（合计恒为 100%，无 y 轴上限）。
+      // R2694：一条进度条 = 目标结构（ERP 目标），实际位置用三角标在条上。
       const rows = node.rows || [];
-      const bar = (which) => rows.map(it => {
-        const v = Math.max(0, Number(it[which]) || 0);
-        if (!v) return '';
-        const txt = v >= 12 ? `<b>${v.toFixed(0)}%</b>` : '';
-        return `<i class="alloc-cmp2-seg seg-${esc(it.key || '')}" style="width:${v.toFixed(1)}%">${txt}</i>`;
+      const segs = rows.map(it => {
+        const t = Math.max(0, Number(it.target) || 0);
+        if (!t) return '';
+        const txt = t >= 12 ? `<b>${t.toFixed(0)}%</b>` : '';
+        return `<i class="alloc-one-seg seg-${esc(it.key || '')}" style="width:${t.toFixed(1)}%">${txt}</i>`;
       }).join('');
-      const line = (which, cls, lab) => `<div class="alloc-cmp2-row"><span class="alloc-cmp2-label">${esc(lab || '')}</span>`
-        + `<span class="alloc-cmp2-track ${cls}">${bar(which)}</span></div>`;
+      const marks = rows.slice(0, Math.max(0, rows.length - 1)).map(it => {
+        const e = Number(it.actual_end);
+        if (!Number.isFinite(e)) return '';
+        return `<i class="alloc-one-mark seg-${esc(it.key || '')}" style="left:${Math.max(0, Math.min(100, e)).toFixed(1)}%"></i>`;
+      }).join('');
       const lb = node.labels || {};
-      return `<div class="alloc-cmp2">`
-        + line('actual', 'is-actual', lb.actual)
-        + line('target', 'is-target', lb.target)
-        + `</div>`;
+      return `<div class="alloc-one"><span class="alloc-one-label">${esc(lb.bar || '')}</span>`
+        + `<span class="alloc-one-track">${segs}${marks}</span></div>`
+        + (lb.mark ? `<div class="alloc-one-legend">${esc(lb.mark)}</div>` : '');
     }
     case 'alloc_bar': {
       const segs = (node.segments || []).filter(it => Number(it.pct) > 0)

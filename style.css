@@ -721,7 +721,8 @@ nav.top a.active::after {
 .seg-equity { background: #2563eb; } .seg-debt { background: #16a34a; }
 .seg-gold { background: #d97706; } .seg-cash { background: #94a3b8; }
 .alloc-cols { margin: 0 0 var(--sp-3); }
-.alloc-cols-plot { display: flex; align-items: flex-end; gap: var(--sp-1); }
+.alloc-cols-plot { position: relative; display: flex; align-items: flex-end; gap: var(--sp-1); }
+.alloc-cols-grid { position: absolute; left: 0; right: 0; bottom: 63px; height: 0; border-top: 1px dashed var(--c-border); pointer-events: none; }
 .alloc-cols-axis { flex: 0 0 auto; align-self: flex-start; font-size: 10px; color: var(--c-text-3); font-variant-numeric: tabular-nums; }
 .alloc-cols-axis b { font-weight: 600; }
 .alloc-col-group { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 0; }

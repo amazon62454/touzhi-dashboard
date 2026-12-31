@@ -217,8 +217,10 @@ function renderNode(node) {
           + `<span class="alloc-col-label">${esc(it.label || '')}</span></div>`;
       }).join('');
       const lb = node.labels || {};
+      // R2698（2026-12-31 用户：左上角 100% 没意义）：去掉 y 轴标签，只留一条 50% 淡参考线
+      // 给比例感；每个柱顶已有数值，轴标签冗余。四资产合计 100% 是柱图物理含义。
       return `<div class="alloc-cols"><div class="alloc-cols-plot">`
-        + `<span class="alloc-cols-axis"><b>100%</b></span>${groups}</div>`
+        + `<i class="alloc-cols-grid" aria-hidden="true"></i>${groups}</div>`
         + (lb.mark ? `<div class="alloc-one-legend">${esc(lb.mark)}</div>` : '') + `</div>`;
     }
     case 'alloc_bar': {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:33:25",
+  "generated_at": "2026-12-31T08:37:49",
   "base_date": "2026-12-30",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T08:33:24",
+        "as_of": "2026-12-31T08:37:49",
         "next_review_date": "2027-01-04",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4883,7 +4883,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T08:33:24",
+        "as_of": "2026-12-31T08:37:49",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -9062,7 +9062,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T08:33:24",
+        "as_of": "2026-12-31T08:37:49",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16370,7 +16370,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T08:33:24",
+        "as_of": "2026-12-31T08:37:49",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21372,7 +21372,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-31T08:33:25",
+    "generated_at": "2026-12-31T08:37:49",
     "projection_id": "wf_bffcfa4b1182ba8d",
     "visual": {
       "title": "操作流程总览",
@@ -22995,7 +22995,7 @@
     "ui_as_auto_done": "已执行 {n} 只：{items}",
     "ui_fund_risk_items_line": "风险项：{items}",
     "ui_as_alloc_target": "目标 {pct}%",
-    "ui_as_alloc_cmp_legend": "条=目标 · 三角=实际",
+    "ui_as_alloc_cmp_legend": "条=实际 · 虚线=目标",
     "ui_as_alloc_axis": "刻度上限 {pct}%",
     "ui_as_alloc_row_actual": "实际",
     "ui_as_alloc_row_target": "目标"
@@ -23179,8 +23179,8 @@
               }
             ],
             "labels": {
-              "bar": "目标",
-              "mark": "条=目标 · 三角=实际"
+              "bar": "实际",
+              "mark": "条=实际 · 虚线=目标"
             }
           },
           {

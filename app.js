@@ -199,18 +199,18 @@ function renderNode(node) {
         + `<div class="hero-subs">${subs}</div></div>`;
     }
     case 'alloc_compare': {
-      // R2694：一条进度条 = 目标结构（ERP 目标），实际位置用三角标在条上。
+      // R2695：条 = 实际堆叠（合计 100%），目标用竖虚线标在 target_end（段内=低配，段外=超配）。
       const rows = node.rows || [];
       const segs = rows.map(it => {
-        const t = Math.max(0, Number(it.target) || 0);
-        if (!t) return '';
-        const txt = t >= 12 ? `<b>${t.toFixed(0)}%</b>` : '';
-        return `<i class="alloc-one-seg seg-${esc(it.key || '')}" style="width:${t.toFixed(1)}%">${txt}</i>`;
+        const a = Math.max(0, Number(it.actual) || 0);
+        if (!a) return '';
+        const txt = a >= 12 ? `<b>${a.toFixed(0)}%</b>` : '';
+        return `<i class="alloc-one-seg seg-${esc(it.key || '')}" style="width:${a.toFixed(1)}%">${txt}</i>`;
       }).join('');
       const marks = rows.slice(0, Math.max(0, rows.length - 1)).map(it => {
-        const e = Number(it.actual_end);
+        const e = Number(it.target_end);
         if (!Number.isFinite(e)) return '';
-        return `<i class="alloc-one-mark seg-${esc(it.key || '')}" style="left:${Math.max(0, Math.min(100, e)).toFixed(1)}%"></i>`;
+        return `<i class="alloc-one-tmark" style="left:${Math.max(0, Math.min(100, e)).toFixed(1)}%"></i>`;
       }).join('');
       const lb = node.labels || {};
       return `<div class="alloc-one"><span class="alloc-one-label">${esc(lb.bar || '')}</span>`

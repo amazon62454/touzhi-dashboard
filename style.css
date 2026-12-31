@@ -727,6 +727,7 @@ nav.top a.active::after {
 .alloc-one-seg:first-child { border-radius: 4px 0 0 4px; }
 .alloc-one-seg:last-child { border-radius: 0 4px 4px 0; }
 .alloc-one-seg b { font-size: 10px; font-weight: 650; color: #fff; font-variant-numeric: tabular-nums; }
+.alloc-one-tmark { position: absolute; top: -3px; bottom: -3px; width: 0; margin-left: -1px; border-left: 2px dashed #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
 .alloc-one-mark { position: absolute; top: 100%; width: 0; height: 0; margin-top: 1px; transform: translateX(-50%);
   border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 7px solid currentColor; }
 .alloc-one-mark.seg-equity { color: #2563eb; }

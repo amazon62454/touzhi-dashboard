@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:51:08",
+  "generated_at": "2026-12-31T13:54:31",
   "base_date": "2026-12-30",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T13:51:08",
+        "as_of": "2026-12-31T13:54:31",
         "next_review_date": "2027-01-04",
         "source_param": "P142/P206",
         "state": "expired",
@@ -4781,7 +4781,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T13:51:08",
+        "as_of": "2026-12-31T13:54:31",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -8960,7 +8960,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T13:51:08",
+        "as_of": "2026-12-31T13:54:31",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -16268,7 +16268,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2026-12-31T13:51:08",
+        "as_of": "2026-12-31T13:54:31",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21270,7 +21270,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2026-12-31T13:51:08",
+    "generated_at": "2026-12-31T13:54:31",
     "projection_id": "wf_bffcfa4b1182ba8d",
     "visual": {
       "title": "操作流程总览",
@@ -22901,7 +22901,8 @@
     "ui_bond_split_action": "理财通：把 009290 当前可转份额全部超级转换到 {code} {name}；每周按新解锁份额转一笔，直到 009290 ≤ {cap_amt} 元",
     "ui_bond_split_lbl": "当前/建议只数",
     "ui_bond_split_cadence": "节奏：月度评审下达 · 每周一执行一次（转当前已解锁份额）",
-    "ui_action_group_bond_split": "债券层拆分"
+    "ui_action_group_bond_split": "债券层拆分",
+    "ui_bond_split_status": "拆分"
   },
   "action_display": {
     "engine_contract": "h5_app_action_v1",
@@ -22935,60 +22936,45 @@
         "title": "债券层拆分",
         "cards": [
           {
-            "type": "card",
+            "id": "bond_split",
             "title": "债券层拆分",
-            "kind": "warn",
-            "children": [
+            "subtitle": "1 → 至少 2 只",
+            "status": {
+              "text": "拆分",
+              "kind": "warn"
+            },
+            "tone": "warn",
+            "collapsible": true,
+            "has_action": true,
+            "action_key": "bond_split",
+            "detail": "理财通：把 009290 当前可转份额全部超级转换到 004103 中信保诚稳悦债券C；每周按新解锁份额转一笔，直到 009290 ≤ 6468.73 元",
+            "meta": [
               {
-                "type": "kv",
-                "label": "当前/建议只数",
-                "value": {
-                  "value": "1 → 至少 2 只",
-                  "format": "text"
-                },
-                "tone": "warn",
-                "note": ""
-              },
-              {
-                "type": "kv",
                 "label": "单只上限",
                 "value": {
                   "value": "30.0%（约 6468.73 元）",
                   "format": "text"
-                },
-                "tone": "",
-                "note": ""
+                }
               },
               {
-                "type": "kv",
                 "label": "超限金额",
                 "value": {
                   "value": "6178.8 元",
                   "format": "text"
                 },
-                "tone": "warn",
-                "note": ""
+                "tone": "warn"
               },
               {
-                "type": "kv",
                 "label": "第二只",
                 "value": {
                   "value": "004103 中信保诚稳悦债券C",
                   "format": "text"
-                },
-                "tone": "",
-                "note": ""
-              },
-              {
-                "type": "text",
-                "text": "节奏：月度评审下达 · 每周一执行一次（转当前已解锁份额）",
-                "style": "muted"
-              },
-              {
-                "type": "text",
-                "text": "理财通：把 009290 当前可转份额全部超级转换到 004103 中信保诚稳悦债券C；每周按新解锁份额转一笔，直到 009290 ≤ 6468.73 元",
-                "style": "warn"
+                }
               }
+            ],
+            "reasons": [
+              "节奏：月度评审下达 · 每周一执行一次（转当前已解锁份额）",
+              "债券层1只、建议至少2只（债券目标55.0%÷单只上限30.0%），集中度未分散"
             ]
           }
         ]

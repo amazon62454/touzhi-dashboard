@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:34:05",
+  "generated_at": "2027-01-02T05:30:03",
   "base_date": "2026-12-31",
   "fund_names": {
     "017491": "财通景气甄选一年持有C",
@@ -370,7 +370,7 @@
       "summary": "今天无需操作",
       "validity": {
         "publishable": true,
-        "as_of": "2027-01-01T05:34:05",
+        "as_of": "2027-01-02T05:30:02",
         "next_review_date": "2027-01-04",
         "source_param": "P142/P206",
         "state": "no_action",
@@ -4972,7 +4972,7 @@
       "summary": "本次动作已失效，不执行；等待重新评估",
       "validity": {
         "publishable": true,
-        "as_of": "2027-01-01T05:34:05",
+        "as_of": "2027-01-02T05:30:02",
         "next_review_date": "2027-01-03",
         "source_param": "P110/P111/P206",
         "state": "expired",
@@ -9155,7 +9155,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2027-01-01T05:34:05",
+        "as_of": "2027-01-02T05:30:02",
         "next_review_date": "2027-01-20",
         "source_param": "P114",
         "state": "observation",
@@ -10925,100 +10925,86 @@
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-31T07:12:18",
+          "updated_at": "2027-01-01T07:18:33",
           "band": "band_eval",
           "gap_type": "quality",
           "fund_code": "024328",
           "detail": "{\"quality\": \"C\", \"valuation\": {\"data_date\": \"2026-12-20\", \"lag_trading_days\": 6, \"allowed_trading_days\": 2, \"lag_natural_days\": 8, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}}",
           "owner": "小艺",
-          "occurrences": 4,
-          "last_seen_at": "2026-12-31T07:12:18",
+          "occurrences": 5,
+          "last_seen_at": "2027-01-01T07:18:33",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
           "fund_name": "易方达恒生港股通创新药ETF联接A"
         },
         {
-          "issue_key": "benchmark_quarter:中证700",
-          "source": "东方财富妙想",
-          "target_key": "中证700",
-          "metric": "区间涨跌幅",
-          "period_type": "QUARTER",
-          "expected_coverage_json": "[\"2026-09-30\",\"2026-12-31\"]",
-          "actual_coverage_json": "[]",
-          "missing_coverage_json": "[\"2026-09-30\",\"2026-12-31\"]",
+          "issue_key": "band_daily:review_missing:stop_reviews:017491",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
           "last_success_date": null,
-          "error_category": "fetch_error",
-          "raw_error": "妙想本周数据量额度已满，2027-01-04 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "human_message": "季度基准尚未补齐，已保留实际覆盖与原始错误",
-          "next_action": "下一执行周期先读本地序列，只补缺季度；配额恢复后自动重试",
-          "status": "open",
-          "attempt_count": 3,
-          "escalation_count": 1,
-          "first_seen_at": "2026-12-20T09:03:08",
-          "last_attempt_at": "2027-01-01T05:30:49",
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "escalated",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-03T05:10:04",
+          "last_attempt_at": null,
           "resolved_at": null,
-          "created_at": "2026-12-20T09:03:08",
-          "updated_at": "2027-01-01T05:30:49",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-09-30",
-            "2026-12-31"
-          ],
+          "created_at": null,
+          "updated_at": "2027-01-01T07:18:33",
+          "band": "band_daily",
+          "gap_type": "review_missing",
+          "fund_code": "017491",
+          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"017491\", \"fund_name\": \"财通景气甄选一年持有C\", \"missing\": [\"long_performance:基准指数季度不足:中证港股通综合指数(人民币)\"], \"status\": \"pending\"}",
+          "owner": "小艺",
+          "occurrences": 26,
+          "last_seen_at": "2027-01-01T07:18:33",
+          "expected_coverage": [],
           "actual_coverage": [],
-          "missing_coverage": [
-            "2026-09-30",
-            "2026-12-31"
-          ]
+          "missing_coverage": [],
+          "fund_name": "财通景气甄选一年持有C"
         },
         {
-          "issue_key": "benchmark_quarter:中证港股通综合指数",
-          "source": "东方财富妙想",
-          "target_key": "中证港股通综合指数",
-          "metric": "区间涨跌幅",
-          "period_type": "QUARTER",
-          "expected_coverage_json": "[\"2026-09-30\",\"2026-12-31\"]",
-          "actual_coverage_json": "[\"2025-12-31\",\"2026-03-31\",\"2026-06-30\",\"2026-09-30\"]",
-          "missing_coverage_json": "[\"2026-12-31\"]",
+          "issue_key": "band_daily:review_missing:stop_reviews:010363",
+          "source": null,
+          "target_key": null,
+          "metric": null,
+          "period_type": null,
+          "expected_coverage_json": null,
+          "actual_coverage_json": null,
+          "missing_coverage_json": null,
           "last_success_date": null,
-          "error_category": "fetch_error",
-          "raw_error": "妙想本周数据量额度已满，2027-01-04 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
-          "human_message": "季度基准尚未补齐，已保留实际覆盖与原始错误",
-          "next_action": "下一执行周期先读本地序列，只补缺季度；配额恢复后自动重试",
-          "status": "open",
-          "attempt_count": 2,
-          "escalation_count": 0,
-          "first_seen_at": "2026-11-22T01:35:02+00:00",
-          "last_attempt_at": "2027-01-01T05:30:22",
+          "error_category": null,
+          "raw_error": null,
+          "human_message": null,
+          "next_action": "补复核缺项/换源；小艺处理",
+          "status": "escalated",
+          "attempt_count": null,
+          "escalation_count": null,
+          "first_seen_at": "2026-12-03T05:10:04",
+          "last_attempt_at": null,
           "resolved_at": null,
-          "created_at": "2026-11-22T01:35:02+00:00",
-          "updated_at": "2027-01-01T05:30:22",
-          "band": null,
-          "gap_type": null,
-          "fund_code": null,
-          "detail": null,
-          "owner": null,
-          "occurrences": null,
-          "last_seen_at": null,
-          "expected_coverage": [
-            "2026-09-30",
-            "2026-12-31"
-          ],
-          "actual_coverage": [
-            "2025-12-31",
-            "2026-03-31",
-            "2026-06-30",
-            "2026-09-30"
-          ],
-          "missing_coverage": [
-            "2026-12-31"
-          ]
+          "created_at": null,
+          "updated_at": "2027-01-01T07:18:33",
+          "band": "band_daily",
+          "gap_type": "review_missing",
+          "fund_code": "010363",
+          "detail": "{\"kind\": \"stop_reviews\", \"fund_code\": \"010363\", \"fund_name\": \"信澳匠心臻选两年持有\", \"missing\": [\"long_performance:基准指数季度不足:中证中小盘700指数\"], \"status\": \"pending\"}",
+          "owner": "小艺",
+          "occurrences": 27,
+          "last_seen_at": "2027-01-01T07:18:33",
+          "expected_coverage": [],
+          "actual_coverage": [],
+          "missing_coverage": [],
+          "fund_name": "信澳匠心臻选两年持有"
         },
         {
           "issue_key": "band_eval:valuation:024328",
@@ -11034,21 +11020,21 @@
           "raw_error": null,
           "human_message": null,
           "next_action": "刷新估值缓存并同基准补跑；小艺处理",
-          "status": "open",
+          "status": "escalated",
           "attempt_count": null,
           "escalation_count": null,
           "first_seen_at": "2026-12-30T07:12:14",
           "last_attempt_at": null,
           "resolved_at": null,
           "created_at": null,
-          "updated_at": "2026-12-31T07:12:18",
+          "updated_at": "2027-01-01T07:18:33",
           "band": "band_eval",
           "gap_type": "valuation",
           "fund_code": "024328",
           "detail": "{\"data_date\": \"2026-12-20\", \"lag_trading_days\": 6, \"allowed_trading_days\": 2, \"lag_natural_days\": 8, \"allowed_natural_days\": 7, \"caliber\": \"cache_period\", \"status\": \"stale\"}",
           "owner": "小艺",
-          "occurrences": 2,
-          "last_seen_at": "2026-12-31T07:12:18",
+          "occurrences": 3,
+          "last_seen_at": "2027-01-01T07:18:33",
           "expected_coverage": [],
           "actual_coverage": [],
           "missing_coverage": [],
@@ -11089,6 +11075,88 @@
           "actual_coverage": [],
           "missing_coverage": [
             "2026-12-25"
+          ]
+        },
+        {
+          "issue_key": "benchmark_quarter:中证港股通综合指数",
+          "source": "东方财富妙想",
+          "target_key": "中证港股通综合指数",
+          "metric": "区间涨跌幅",
+          "period_type": "QUARTER",
+          "expected_coverage_json": "[\"2026-09-30\",\"2026-12-31\"]",
+          "actual_coverage_json": "[\"2025-12-31\",\"2026-03-31\",\"2026-06-30\",\"2026-09-30\"]",
+          "missing_coverage_json": "[\"2026-12-31\"]",
+          "last_success_date": null,
+          "error_category": "fetch_error",
+          "raw_error": "妙想本周数据量额度已满，2027-01-04 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "human_message": "季度基准尚未补齐，已保留实际覆盖与原始错误",
+          "next_action": "下一执行周期先读本地序列，只补缺季度；配额恢复后自动重试｜历史基准日缺口，超期自动归档",
+          "status": "resolved",
+          "attempt_count": 2,
+          "escalation_count": 0,
+          "first_seen_at": "2026-11-22T01:35:02+00:00",
+          "last_attempt_at": "2027-01-01T05:30:22",
+          "resolved_at": "2027-01-01T07:18:33",
+          "created_at": "2026-11-22T01:35:02+00:00",
+          "updated_at": "2027-01-01T07:18:33",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-09-30",
+            "2026-12-31"
+          ],
+          "actual_coverage": [
+            "2025-12-31",
+            "2026-03-31",
+            "2026-06-30",
+            "2026-09-30"
+          ],
+          "missing_coverage": [
+            "2026-12-31"
+          ]
+        },
+        {
+          "issue_key": "benchmark_quarter:中证700",
+          "source": "东方财富妙想",
+          "target_key": "中证700",
+          "metric": "区间涨跌幅",
+          "period_type": "QUARTER",
+          "expected_coverage_json": "[\"2026-09-30\",\"2026-12-31\"]",
+          "actual_coverage_json": "[]",
+          "missing_coverage_json": "[\"2026-09-30\",\"2026-12-31\"]",
+          "last_success_date": null,
+          "error_category": "fetch_error",
+          "raw_error": "妙想本周数据量额度已满，2027-01-04 前直接跳过（原始返回：妙想本周数据量额度已满，次周恢复: 您本周的妙想金融数据skill请求的数据量已达到上限，额度将于次周恢复，如需升级套餐额度，请联系客服电话400-620-1818）",
+          "human_message": "季度基准尚未补齐，已保留实际覆盖与原始错误",
+          "next_action": "下一执行周期先读本地序列，只补缺季度；配额恢复后自动重试｜历史基准日缺口，超期自动归档",
+          "status": "resolved",
+          "attempt_count": 3,
+          "escalation_count": 1,
+          "first_seen_at": "2026-12-20T09:03:08",
+          "last_attempt_at": "2027-01-01T05:30:49",
+          "resolved_at": "2027-01-01T07:18:33",
+          "created_at": "2026-12-20T09:03:08",
+          "updated_at": "2027-01-01T07:18:33",
+          "band": null,
+          "gap_type": null,
+          "fund_code": null,
+          "detail": null,
+          "owner": null,
+          "occurrences": null,
+          "last_seen_at": null,
+          "expected_coverage": [
+            "2026-09-30",
+            "2026-12-31"
+          ],
+          "actual_coverage": [],
+          "missing_coverage": [
+            "2026-09-30",
+            "2026-12-31"
           ]
         }
       ],
@@ -14882,18 +14950,18 @@
                       },
                       {
                         "type": "details",
-                        "summary": "中证700 · 区间涨跌幅",
+                        "summary": "None · None",
                         "children": [
                           {
                             "type": "text",
-                            "text": "季度基准尚未补齐，已保留实际覆盖与原始错误",
+                            "text": "",
                             "style": "warn"
                           },
                           {
                             "type": "kv",
                             "label": "数据来源",
                             "value": {
-                              "value": "东方财富妙想",
+                              "value": null,
                               "format": "text"
                             },
                             "tone": "",
@@ -14903,7 +14971,7 @@
                             "type": "kv",
                             "label": "失败原因",
                             "value": {
-                              "value": "取数失败",
+                              "value": "未知",
                               "format": "text"
                             },
                             "tone": "",
@@ -14913,7 +14981,7 @@
                             "type": "kv",
                             "label": "已验收覆盖",
                             "value": {
-                              "value": "0/2个日期",
+                              "value": "0/0个日期",
                               "format": "text"
                             },
                             "tone": "",
@@ -14923,7 +14991,7 @@
                             "type": "kv",
                             "label": "自动处理轨迹",
                             "value": {
-                              "value": "尝试3次 · 升级1次",
+                              "value": "尝试0次 · 升级0次",
                               "format": "text"
                             },
                             "tone": "",
@@ -14933,7 +15001,7 @@
                             "type": "kv",
                             "label": "处理状态",
                             "value": {
-                              "value": "待处理",
+                              "value": "已升级",
                               "format": "text"
                             },
                             "tone": "",
@@ -14943,78 +15011,7 @@
                             "type": "kv",
                             "label": "系统下一动作",
                             "value": {
-                              "value": "下一执行周期先读本地序列，只补缺季度；配额恢复后自动重试",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          }
-                        ]
-                      },
-                      {
-                        "type": "details",
-                        "summary": "中证港股通综合指数 · 区间涨跌幅",
-                        "children": [
-                          {
-                            "type": "text",
-                            "text": "季度基准尚未补齐，已保留实际覆盖与原始错误",
-                            "style": "warn"
-                          },
-                          {
-                            "type": "kv",
-                            "label": "数据来源",
-                            "value": {
-                              "value": "东方财富妙想",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "失败原因",
-                            "value": {
-                              "value": "取数失败",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "已验收覆盖",
-                            "value": {
-                              "value": "4/2个日期",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "自动处理轨迹",
-                            "value": {
-                              "value": "尝试2次 · 升级0次",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "处理状态",
-                            "value": {
-                              "value": "待处理",
-                              "format": "text"
-                            },
-                            "tone": "",
-                            "note": ""
-                          },
-                          {
-                            "type": "kv",
-                            "label": "系统下一动作",
-                            "value": {
-                              "value": "下一执行周期先读本地序列，只补缺季度；配额恢复后自动重试",
+                              "value": "补复核缺项/换源；小艺处理",
                               "format": "text"
                             },
                             "tone": "",
@@ -15075,7 +15072,78 @@
                             "type": "kv",
                             "label": "处理状态",
                             "value": {
-                              "value": "待处理",
+                              "value": "已升级",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "补复核缺项/换源；小艺处理",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "None · None",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": null,
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "未知",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/0个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试0次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "已升级",
                               "format": "text"
                             },
                             "tone": "",
@@ -15157,6 +15225,148 @@
                             "label": "系统下一动作",
                             "value": {
                               "value": "下一正式补跑只重取该缺项",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "中证港股通综合指数 · 区间涨跌幅",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "季度基准尚未补齐，已保留实际覆盖与原始错误",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "东方财富妙想",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "取数失败",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "4/2个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试2次 · 升级0次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一执行周期先读本地序列，只补缺季度；配额恢复后自动重试｜历史基准日缺口，超期自动归档",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          }
+                        ]
+                      },
+                      {
+                        "type": "details",
+                        "summary": "中证700 · 区间涨跌幅",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "季度基准尚未补齐，已保留实际覆盖与原始错误",
+                            "style": "warn"
+                          },
+                          {
+                            "type": "kv",
+                            "label": "数据来源",
+                            "value": {
+                              "value": "东方财富妙想",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "失败原因",
+                            "value": {
+                              "value": "取数失败",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "已验收覆盖",
+                            "value": {
+                              "value": "0/2个日期",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "自动处理轨迹",
+                            "value": {
+                              "value": "尝试3次 · 升级1次",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "处理状态",
+                            "value": {
+                              "value": "今日已解决",
+                              "format": "text"
+                            },
+                            "tone": "",
+                            "note": ""
+                          },
+                          {
+                            "type": "kv",
+                            "label": "系统下一动作",
+                            "value": {
+                              "value": "下一执行周期先读本地序列，只补缺季度；配额恢复后自动重试｜历史基准日缺口，超期自动归档",
                               "format": "text"
                             },
                             "tone": "",
@@ -16711,7 +16921,7 @@
       "summary": "本期无需直接操作，查看对应评估结论即可",
       "validity": {
         "publishable": true,
-        "as_of": "2027-01-01T05:34:05",
+        "as_of": "2027-01-02T05:30:03",
         "next_review_date": "2027-03-20",
         "source_param": "P115",
         "state": "observation",
@@ -21845,7 +22055,7 @@
     }
   },
   "param_chain": {
-    "generated_at": "2027-01-01T05:34:05",
+    "generated_at": "2027-01-02T05:30:03",
     "projection_id": "wf_ae2fbe36caa5ce0f",
     "visual": {
       "title": "操作流程总览",
